@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T21:30:05.463321+00:00",
- "items": 644,
- "recent": 620,
- "clusters": 464,
+ "at": "2026-12-27T21:40:05.465573+00:00",
+ "items": 646,
+ "recent": 621,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,7 +28,6 @@
     "aa",
     "ciner",
     "cumhuriyet",
-    "demiroren",
     "medyascope",
     "trt"
    ],
@@ -36,18 +35,6 @@
     "tip_bpt"
    ],
    "title": "Kadınlar Basketbol Türkiye Kupası finalinde Galatasaray - Fenerbahçe maçı, çıkan olaylar nedeniyle ertelendi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
    "score": 0
   },
   {
@@ -76,14 +63,13 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u andı",
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
    "score": 0
   },
   {
@@ -100,11 +86,22 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
     "ciner",
     "demiroren"
    ],
    "tips": [],
-   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
+   "title": "İL İL HAVA DURUMU TAHMİNLERİ 28 ARALIK: Yarın havalar nasıl olacak? Meteoroloji'den son dakika kar ve sağanak yağış uyarısı!",
    "score": 0
   },
   {
@@ -114,28 +111,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Balıkesir’de dere yatağında mahsur kalan 4 kişi kurtarıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Karbonmonoksit gazından zehirlenen 2 kişi öldü",
-   "score": 7.0
   },
   {
    "groups": [
@@ -144,7 +121,17 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Kavga sesleri duyuldu; okul müdür yardımcısı öldürüldü",
+   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Nusaybin’de karbonmonoksit gazından zehirlenen 2 kişi öldü",
    "score": 7.0
   },
   {
@@ -156,6 +143,16 @@
    "tips": [],
    "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
+   "score": 0
   }
  ],
  "picks": []
