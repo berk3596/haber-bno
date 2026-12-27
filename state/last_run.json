@@ -1,7 +1,7 @@
 {
- "at": "2026-12-27T18:50:05.451424+00:00",
- "items": 644,
- "recent": 621,
+ "at": "2026-12-27T19:00:05.465232+00:00",
+ "items": 643,
+ "recent": 620,
  "clusters": 482,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -27,7 +27,6 @@
    "groups": [
     "aa",
     "ciner",
-    "cumhuriyet",
     "demiroren",
     "medyascope",
     "trt"
@@ -81,7 +80,7 @@
    ],
    "tips": [],
    "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 10.0
+   "score": 0
   },
   {
    "groups": [
@@ -106,6 +105,16 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu"
@@ -126,16 +135,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Pendik'te bir binada patlama",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "demiroren",
     "sozcu",
     "trt"
@@ -147,73 +146,13 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
-    "trt"
+    "bbc",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
-   "score": 9.0
+   "title": "Tepki çeken görüntülerin ardından Aslan Park hakkında karar",
+   "score": 9.5
   }
  ],
- "picks": [
-  {
-   "id": "20261227-2150-2574",
-   "headline": "Uludağ'da telesiyejde 3 saat mahsur kalan 64 kişi kurtarıldı, tesis kapatıldı",
-   "summary": "Uludağ'da telesiyejin arızalanması sonucu havada 3 saat mahsur kalan 64 kişi kurtarıldı. Kurtarma çalışmalarının ardından arızalanan telesiyej için kapatma kararı alındı.",
-   "x_text": "Uludağ'da telesiyejde 3 saat mahsur kalan 64 kişi kurtarıldı. Arızalanan telesiyej için kapatma kararı verildi.\n\nKaynak: Habertürk, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "uludağ",
-    "bursa",
-    "telesiyej",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Uludağ",
-    "must": [
-     "Uludağ"
-    ],
-    "alt": [
-     "Uludag",
-     "Uludağ Bursa"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Uludag.JPG/1920px-Uludag.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Uludag.JPG",
-    "title": "File:Uludag.JPG",
-    "license": "CC BY-SA 4.0",
-    "artist": "Julian Nyča",
-    "w": 2800,
-    "h": 1867
-   },
-   "icon": "genel",
-   "sources": [
-    "Habertürk",
-    "TRT Haber",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.haberturk.com/gundem/son-dakika-haberi-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-3937988",
-    "https://www.trthaber.com/haber/turkiye/telesiyejde-mahsur-kalan-64-kisi-kurtarildi-967974.html",
-    "https://www.cumhuriyet.com.tr/turkiye/64-kisi-3-saat-mahsur-kalmisti-uludag-daki-telesiyej-icin-kapatma-karari-2568446",
-    "https://www.yenisafak.com/galeri/gundem/64-kisi-havada-mahsur-kalmisti-uludagda-arizalanan-telesiyej-kapatildi-4886403",
-    "https://www.yenisafak.com/gundem/uludagda-uc-saat-mahsur-kaldilar-4886347"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261227-2150-2574.jpg",
-   "ig": "18672710599018790",
-   "x": "6b315e1ccd21efd262b0bddb"
-  }
- ]
+ "picks": []
 }
