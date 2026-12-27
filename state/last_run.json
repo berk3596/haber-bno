@@ -1,0 +1,216 @@
+{
+ "at": "2026-12-27T16:47:52.493526+00:00",
+ "items": 643,
+ "recent": 619,
+ "clusters": 495,
+ "errors": {
+  "BirGün https://www.birgun.net/rss/home": "HTTPError('403 Client Error: Forbidden for url: https://www.birgun.net/rss/home')",
+  "Halk TV https://halktv.com.tr/service/rss.php": "HTTPError('403 Client Error: Forbidden for url: https://halktv.com.tr/service/rss.php')",
+  "Euronews Türkçe https://tr.euronews.com/rss": "HTTPError('406 Client Error: Not Acceptable for url: https://tr.euronews.com/rss')",
+  "Solcu Gazete https://solcugazete.com.tr/rss": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'solcugazete.com.tr\\', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionError(\"H",
+  "T24 https://t24.com.tr/rss": "ParseError('syntax error: line 1, column 0')"
+ },
+ "top": [
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Van Muradiye afet bölgesi ilan edildi",
+   "score": 12.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli: 2027 barış yılı olsun",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Mehmet Akif Ersoy, vefatının 90. yılında kabri başında anıldı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Fenerbahçe ayrılığı resmen açıkladı!",
+   "score": 12.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kocasını kızgın yağ ile öldürmüştü. Cezası belli oldu",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Antalya'da kent merkezinde sağanak ve yükseklerde kar. Yollar göle döndü, insanlar mahsur kaldı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Konya'da çöken binada üç kişi can vermişti. İlk bilirkişi raporu ortaya çıktı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Elektrikte serbest tüketici limiti 300 KWH'ye düştü",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Pendik'te bir binada patlama",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 7.5
+  }
+ ],
+ "picks": [
+  {
+   "id": "20261227-1947-8633",
+   "headline": "Van'ın Muradiye İlçesi Afet Bölgesi İlan Edildi",
+   "sources": [
+    "NTV",
+    "TRT Haber",
+    "Yeni Şafak",
+    "Cumhuriyet",
+    "BBC Türkçe"
+   ],
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": true,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
+    "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
+    "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
+    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387",
+    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420",
+    "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "id": "20261227-1947-6146",
+   "headline": "Fenerbahçe, Mert Hakan Yandaş ile Yollarını Ayırdı",
+   "sources": [
+    "Habertürk",
+    "Cumhuriyet",
+    "Hürriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "breaking": true,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.haberturk.com/spor/son-dakika-fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi-3938189",
+    "https://www.cumhuriyet.com.tr/spor/fenerbahce-de-mert-hakan-yandas-ile-yollar-resmen-ayrildi-sozlesmesi-feshedildi-2568479",
+    "https://www.hurriyet.com.tr/sporarena/fenerbahcede-mert-hakan-yandas-ile-yollar-ayrildi-43428873",
+    "https://www.aa.com.tr/tr/spor/fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi/4172548"
+   ]
+  },
+  {
+   "id": "20261227-1947-5750",
+   "headline": "Gazze'de Yağışlı Hava Dalgası Nedeniyle Alarm Seviyesi En Üst Düzeye Çıkarıldı",
+   "sources": [
+    "Hürriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.hurriyet.com.tr/dunya/gazzede-ust-duzey-alarm-durumu-ilan-edildi-43428877",
+    "https://www.aa.com.tr/tr/dunya/israilin-yikima-ugrattigi-gazzede-yeni-yagisli-hava-dalgasi-nedeniyle-alarm-seviyesi-en-ust-duzeye-cikarildi/4172531"
+   ]
+  }
+ ]
+}
