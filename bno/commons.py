@@ -12,10 +12,10 @@ import requests
 from PIL import Image
 
 API = "https://commons.wikimedia.org/w/api.php"
-UA = {"User-Agent": "HaberBNO/1.0 (https://github.com/berk3596/haber-bno; haber kartı, atıflı kullanım)"}
+UA = {"User-Agent": "HaberBNO/1.0 (https://github.com/berk3596/haber-bno; news cards with attribution)"}
 OK_LIC = re.compile(r"^(cc[- ]by(-sa)?[- ]?\d|cc0|public domain|pd|cc-by|cc-by-sa)", re.I)
 TAG = re.compile(r"<[^>]+>")
-TR = str.maketrans("İIÇĞÖŞÜ", "iıçğöşü")
+TR = str.maketrans("İIıÇçĞğÖöŞşÜüÂâÎî", "iiiccggoossuuaaii")   # eşleşmede aksan farkı yok
 
 
 def _norm(s):
