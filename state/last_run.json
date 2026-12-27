@@ -1,14 +1,33 @@
 {
- "at": "2026-12-27T16:47:52.493526+00:00",
+ "at": "2026-12-27T16:59:00.714586+00:00",
  "items": 643,
  "recent": 619,
- "clusters": 495,
+ "clusters": 497,
  "errors": {
-  "BirGün https://www.birgun.net/rss/home": "HTTPError('403 Client Error: Forbidden for url: https://www.birgun.net/rss/home')",
-  "Halk TV https://halktv.com.tr/service/rss.php": "HTTPError('403 Client Error: Forbidden for url: https://halktv.com.tr/service/rss.php')",
   "Euronews Türkçe https://tr.euronews.com/rss": "HTTPError('406 Client Error: Not Acceptable for url: https://tr.euronews.com/rss')",
-  "Solcu Gazete https://solcugazete.com.tr/rss": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'solcugazete.com.tr\\', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionError(\"H",
-  "T24 https://t24.com.tr/rss": "ParseError('syntax error: line 1, column 0')"
+  "Solcu Gazete https://solcugazete.com/feed": "HTTPError('404 Client Error: Not Found for url: https://solcugazete.com/feed')",
+  "T24 https://t24.com.tr/rss/haber/gundem": "ParseError('syntax error: line 1, column 0')"
+ },
+ "counts": {
+  "AA": 30,
+  "TRT Haber": 120,
+  "NTV": 40,
+  "CNN Türk": 35,
+  "Habertürk": 30,
+  "Hürriyet": 75,
+  "Milliyet": 20,
+  "Sabah": 10,
+  "Yeni Şafak": 60,
+  "Sözcü": 50,
+  "Cumhuriyet": 100,
+  "T24": 0,
+  "Medyascope": 12,
+  "BBC Türkçe": 16,
+  "DW Türkçe": 15,
+  "Euronews Türkçe": 0,
+  "Boşuna Tıklama (ipucu)": 18,
+  "BPT (ipucu)": 12,
+  "Solcu Gazete (ipucu)": 0
  },
  "top": [
   {
@@ -25,14 +44,16 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "ciner",
-    "dogus",
-    "trt"
+    "cumhuriyet",
+    "demiroren"
    ],
-   "tips": [],
-   "title": "Devlet Bahçeli: 2027 barış yılı olsun",
-   "score": 9.5
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Fenerbahçe, Mert Hakan Yandaş ile karşılıklı anlaşılarak sözleşmesinin feshedildiğini açıkladı.",
+   "score": 9.11
   },
   {
    "groups": [
@@ -47,24 +68,13 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Fenerbahçe ayrılığı resmen açıkladı!",
-   "score": 12.0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
+   "title": "İzmir'de başlatılan 'Yarısı Bizden' kampanyasının detayları belli oldu",
    "score": 9.5
   },
   {
@@ -75,7 +85,7 @@
    ],
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
-   "score": 9.0
+   "score": 0
   },
   {
    "groups": [
@@ -119,34 +129,45 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "trt"
+    "aa",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Pendik'te bir binada patlama",
-   "score": 7.5
+   "title": "Putin'den Trump'a mesaj: Umarım o da bana güveniyordur",
+   "score": 9.5
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
+    "aa",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 7.5
+   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Çorum'da betona saplanarak mahsur kalan kedi, itfaiye ekipleri tarafından kurtarıldı.",
+   "score": 3.65
   }
  ],
  "picks": [
   {
-   "id": "20261227-1947-8633",
-   "headline": "Van'ın Muradiye İlçesi Afet Bölgesi İlan Edildi",
+   "id": "20261227-1959-976",
+   "headline": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
    "sources": [
     "NTV",
     "TRT Haber",
-    "Yeni Şafak",
     "Cumhuriyet",
+    "Yeni Şafak",
     "BBC Türkçe"
    ],
    "groups": [
@@ -158,58 +179,70 @@
    ],
    "tips": [],
    "breaking": true,
-   "model": "gemini-flash-latest",
+   "model": "gemini-3.5-flash",
    "links": [
     "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
     "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
     "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
-    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387",
     "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420",
+    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387",
     "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss"
    ]
   },
   {
-   "id": "20261227-1947-6146",
-   "headline": "Fenerbahçe, Mert Hakan Yandaş ile Yollarını Ayırdı",
+   "id": "20261227-1959-1215",
+   "headline": "Mehmet Akif Ersoy vefatının 90. yılında anıldı",
    "sources": [
-    "Habertürk",
-    "Cumhuriyet",
+    "CNN Türk",
+    "Milliyet",
+    "TRT Haber",
     "Hürriyet",
+    "Sözcü",
     "AA"
    ],
    "groups": [
     "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
    "breaking": true,
-   "model": "gemini-3.5-flash",
+   "model": "gemini-flash-lite-latest",
    "links": [
-    "https://www.haberturk.com/spor/son-dakika-fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi-3938189",
-    "https://www.cumhuriyet.com.tr/spor/fenerbahce-de-mert-hakan-yandas-ile-yollar-resmen-ayrildi-sozlesmesi-feshedildi-2568479",
-    "https://www.hurriyet.com.tr/sporarena/fenerbahcede-mert-hakan-yandas-ile-yollar-ayrildi-43428873",
-    "https://www.aa.com.tr/tr/spor/fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi/4172548"
+    "https://www.cnnturk.com/video/turkiye/mehmet-akif-ersoy-vefatinin-90-yilinda-kabri-basinda-anildi-3514326",
+    "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi-3514318",
+    "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-vefatinin-90inci-yilinda-mehmet-akif-ersoyu-andi-7827963",
+    "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi-968048.html",
+    "https://www.trthaber.com/haber/kultur-sanat/mehmet-akif-ersoy-kabri-basinda-anildi-968031.html"
    ]
   },
   {
-   "id": "20261227-1947-5750",
-   "headline": "Gazze'de Yağışlı Hava Dalgası Nedeniyle Alarm Seviyesi En Üst Düzeye Çıkarıldı",
+   "id": "20261227-1959-6900",
+   "headline": "İzmir'de 'Yarısı Bizden' kampanyası ve yeni projeler açıklandı",
    "sources": [
+    "TRT Haber",
     "Hürriyet",
-    "AA"
+    "Yeni Şafak",
+    "Habertürk"
    ],
    "groups": [
-    "aa",
-    "demiroren"
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
    "breaking": false,
-   "model": "gemini-3.5-flash",
+   "model": "gemini-flash-lite-latest",
    "links": [
-    "https://www.hurriyet.com.tr/dunya/gazzede-ust-duzey-alarm-durumu-ilan-edildi-43428877",
-    "https://www.aa.com.tr/tr/dunya/israilin-yikima-ugrattigi-gazzede-yeni-yagisli-hava-dalgasi-nedeniyle-alarm-seviyesi-en-ust-duzeye-cikarildi/4172531"
+    "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz-967977.html",
+    "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-7-projeyi-acikladi-izmirde-hizmet-seferberligi-baslatiyoruz-43428293",
+    "https://www.yenisafak.com/gundem/izmir-seferberligi-basladi-4886336",
+    "https://www.yenisafak.com/galeri/gundem/izmir-seferberligi-basladi-4886348",
+    "https://www.haberturk.com/gundem/canli-cumhurbaskani-erdogan-izmir-de-konusuyor-3938005"
    ]
   }
  ]
