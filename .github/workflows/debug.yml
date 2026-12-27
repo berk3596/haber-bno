@@ -16,4 +16,5 @@ jobs:
       - run: pip install -q -r requirements.txt
       - env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m ${{ inputs.module }}

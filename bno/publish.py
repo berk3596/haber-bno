@@ -65,9 +65,9 @@ def x_via_buffer(text: str, channel_id: str, now: bool = True, image_url: str | 
     q = """mutation($input: CreatePostInput!) { createPost(input: $input) {
       ... on PostActionSuccess { post { id } } ... on MutationError { message } } }"""
     inp = {"text": text[:280], "channelId": channel_id, "schedulingType": "automatic",
-           "mode": "shareNow" if now else "addToQueue", "needsApproval": False, "assets": {}}
-    if image_url:
-        inp["assets"] = {"images": [{"url": image_url}]}
+           "mode": "shareNow" if now else "addToQueue", "needsApproval": False, "assets": []}
+    # Buffer görseli yalnız kendi yüklemesinden gelen asset id ile alıyor (URL kabul etmiyor) → şimdilik metin.
+    image_url = None
     r = requests.post("https://api.buffer.com", timeout=60, json={"query": q, "variables": {"input": inp}},
                       headers={"Authorization": f"Bearer {key}"})
     j = r.json()
