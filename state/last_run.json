@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T20:50:05.448761+00:00",
- "items": 644,
- "recent": 620,
- "clusters": 469,
+ "at": "2026-12-27T21:00:05.452809+00:00",
+ "items": 645,
+ "recent": 621,
+ "clusters": 468,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,20 @@
   "BPT (ipucu)": 14
  },
  "top": [
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 0
+  },
   {
    "groups": [
     "aa",
@@ -40,30 +54,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "demiroren",
@@ -71,7 +61,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u andı",
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
    "score": 0
   },
   {
@@ -83,7 +73,18 @@
    ],
    "tips": [],
    "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-   "score": 11.5
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "score": 0
   },
   {
    "groups": [
@@ -95,17 +96,6 @@
    "tips": [],
    "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Van Muradiye afet bölgesi ilan edildi",
-   "score": 0
   },
   {
    "groups": [
@@ -126,6 +116,16 @@
    "tips": [],
    "title": "Balıkesir’de dere yatağında mahsur kalan 4 kişi kurtarıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
+   "score": 7.0
   },
   {
    "groups": [
@@ -150,76 +150,13 @@
   {
    "groups": [
     "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Fenerbahçe ayrılığı resmen açıkladı!",
+   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
    "score": 7.5
   }
  ],
- "picks": [
-  {
-   "id": "20261227-2350-6414",
-   "headline": "Yarıyıl tatilinin erteleneceği iddialarına Bakan Tekin'den yanıt geldi",
-   "summary": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatilinin ertelenmesi veya ara tatillerin kaldırılması gibi bir durumun gündemlerinde olmadığını açıkladı.",
-   "x_text": "Milli Eğitim Bakanı Yusuf Tekin, yarıyıl tatilinin ertelenmesi ve ara tatillerin kaldırılmasına ilişkin iddiaların gündemlerinde olmadığını açıkladı.\n\nKaynak: NTV, Sabah",
-   "category": "Eğitim",
-   "hashtags": [
-    "eğitim",
-    "meb",
-    "yarıyıltatili",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Yusuf Tekin",
-    "must": [
-     "Yusuf",
-     "Tekin"
-    ],
-    "alt": [
-     "Turkish Minister of National Education"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Mohamed_Muizzu_meets_Yusuf_Tekin_%285%29.jpg/1920px-Mohamed_Muizzu_meets_Yusuf_Tekin_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Mohamed_Muizzu_meets_Yusuf_Tekin_(5).jpg",
-    "title": "File:Mohamed Muizzu meets Yusuf Tekin (5).jpg",
-    "license": "CC BY 4.0",
-    "artist": "The President's Office, Maldives",
-    "w": 6192,
-    "h": 4128
-   },
-   "icon": "egitim",
-   "sources": [
-    "NTV",
-    "Sabah",
-    "CNN Türk",
-    "Hürriyet",
-    "Milliyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/yariyil-tatili-ertelenecek-mi-milli-egitim-bakani-tekin-gundemimizde-yok-1757538",
-    "https://www.sabah.com.tr/gundem/2026/12/27/yariyil-tatili-ertelenecek-mi-bakan-tekin-acikladi",
-    "https://www.cnnturk.com/turkiye/milli-egitim-bakani-tekin-acikladi-yariyil-tatili-ertelenecek-mi-3514399",
-    "https://www.hurriyet.com.tr/gundem/yariyil-tatili-ertelenecek-mi-bakan-tekinden-iddialara-iliskin-aciklama-43429041",
-    "https://www.milliyet.com.tr/gundem/yariyil-tatili-ertelenecek-mi-bakan-tekin-acikladi-7828049",
-    "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-ara-tatilleri-kaldirmak-gundemimizde-yok-/4172747"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261227-2350-6414.jpg",
-   "ig": "18032684156704424",
-   "x": "6b317a5eff2c8162da8b4ab7"
-  }
- ]
+ "picks": []
 }
