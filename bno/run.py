@@ -158,7 +158,8 @@ def main():
             photo, credit = (found[0], f"Fotoğraf: {found[1]['artist']} · {found[1]['license']} · Wikimedia Commons") if found else (None, None)
             img = card.render(OUT / f"{pid}.jpg", d["headline"], d["summary"], d["category"], srcnames,
                               now.astimezone(TR), breaking=bool(c.get("breaking")), photo=photo, credit=credit,
-                              icon="deprem" if q else (d.get("icon") or "genel"))
+                              icon="deprem" if q else (d.get("icon") or "genel"),
+                              focus_y=0.12 if (d.get("image") or {}).get("kind") == "person" else 0.4)
             tags = " ".join("#" + t for t in d["hashtags"])
             ig_cap = f"{d['headline']}\n\n{d['summary']}\n\nKaynak: {', '.join(srcnames)}"
             if found:

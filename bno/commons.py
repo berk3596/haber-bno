@@ -43,7 +43,9 @@ def search(query: str, kind: str = "place", must: list[str] | None = None, limit
             continue
         if kind != "person" and h > w * 1.1:      # yer/bina için yatay
             continue
-        hay = _norm(p.get("title", "")) + " " + " ".join(_norm(c.get("title", "")) for c in p.get("categories", []))
+        hay = _norm(p.get("title", ""))
+        if kind != "person":   # kişi: ad-soyad DOSYA ADINDA olmalı (grup fotoğrafı/yanlış kişi riskine karşı)
+            hay += " " + " ".join(_norm(c.get("title", "")) for c in p.get("categories", []))
         if must and not all(m in hay for m in must):
             continue
         artist = html.unescape(TAG.sub("", (md.get("Artist") or {}).get("value", ""))).strip()[:60] or "Wikimedia Commons"

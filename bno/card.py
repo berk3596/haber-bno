@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 FONTS = ROOT / "fonts"
 W, H = 1080, 1350
-PH = 600                        # görsel alanı yüksekliği
+PH = 680                        # görsel alanı yüksekliği
 BG, FG, MUTED, ACC = (15, 17, 21), (255, 255, 255), (150, 158, 170), (25, 194, 180)
 RED = (235, 72, 72)
 
