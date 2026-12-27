@@ -1,7 +1,7 @@
 {
- "at": "2026-12-27T22:20:05.493502+00:00",
+ "at": "2026-12-27T22:30:05.490484+00:00",
  "items": 648,
- "recent": 621,
+ "recent": 622,
  "clusters": 464,
  "errors": {},
  "counts": {
@@ -25,16 +25,16 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "bbc",
+    "afad",
     "cumhuriyet",
     "demiroren",
-    "dogus",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Ege Denizi - [147.05 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -51,26 +51,38 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
+    "ciner",
+    "cumhuriyet",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 14.0
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "score": 0
   },
   {
    "groups": [
-    "ciner",
+    "aa",
+    "albayrak",
     "cumhuriyet",
-    "dogus",
-    "sozcu"
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+   "score": 11.5
   },
   {
    "groups": [
@@ -80,7 +92,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bir dava adamı: Mehmet Akif Ersoy",
+   "title": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u andı",
    "score": 9.5
   },
   {
@@ -101,44 +113,14 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "İL İL HAVA DURUMU TAHMİNLERİ 28 ARALIK: Yarın havalar nasıl olacak? Meteoroloji'den son dakika kar ve sağanak yağış uyarısı!",
+   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
    "score": 0
   },
   {
    "groups": [
     "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Balıkesir’de dere yatağında mahsur kalan 4 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Nusaybin’de karbonmonoksit gazından zehirlenen 2 kişi öldü",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
+    "demiroren"
    ],
    "tips": [],
    "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
@@ -153,6 +135,26 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Karbonmonoksit gazından zehirlenen 2 kişi öldü",
+   "score": 7.0
   }
  ],
  "picks": []
