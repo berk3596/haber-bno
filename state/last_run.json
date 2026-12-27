@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T19:20:05.452281+00:00",
+ "at": "2026-12-27T19:30:05.466825+00:00",
  "items": 643,
  "recent": 620,
  "clusters": 478,
@@ -26,20 +26,8 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "TUZLA BELEDİYE BAŞKANLIĞI",
-   "score": 16.5
-  },
-  {
-   "groups": [
-    "aa",
     "ciner",
+    "cumhuriyet",
     "demiroren",
     "medyascope",
     "trt"
@@ -59,8 +47,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
+   "title": "Van Muradiye afet bölgesi ilan edildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 11.5
   },
   {
    "groups": [
@@ -97,6 +96,26 @@
   },
   {
    "groups": [
+    "aa",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Dededen kalma geleneği sürdürüyor. Deve güreşlerine 64 yaşındaki Habibe teyze damga vurdu",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "demiroren"
@@ -104,16 +123,6 @@
    "tips": [],
    "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Pendik'te bir binada patlama",
-   "score": 7.5
   },
   {
    "groups": [
@@ -144,16 +153,6 @@
    "tips": [],
    "title": "Van'da konteynerlerin kurulumu sürüyor",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Dededen kalma geleneği sürdürüyor. Deve güreşlerine 64 yaşındaki Habibe teyze damga vurdu",
-   "score": 7.5
   }
  ],
  "picks": []
