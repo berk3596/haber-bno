@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T18:19:02.946660+00:00",
+ "at": "2026-12-27T18:30:05.476333+00:00",
  "items": 644,
  "recent": 621,
- "clusters": 487,
+ "clusters": 484,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -36,7 +36,7 @@
     "tip_bpt"
    ],
    "title": "Kadınlar Basketbol Türkiye Kupası finalinde Galatasaray - Fenerbahçe maçı, çıkan olaylar nedeniyle ertelendi",
-   "score": 15.58
+   "score": 0
   },
   {
    "groups": [
@@ -52,6 +52,18 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bir dava adamı: Mehmet Akif Ersoy",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "dogus",
@@ -63,17 +75,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Mehmet Akif Ersoy, vefatının 90. yılında kabri başında anıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "demiroren",
@@ -82,6 +83,17 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 10.0
   },
   {
    "groups": [
@@ -115,16 +127,6 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Elektrikte serbest tüketici limiti 300 KWH'ye düştü",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "demiroren"
@@ -135,16 +137,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "trt"
@@ -152,75 +144,17 @@
    "tips": [],
    "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
    "score": 9.0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261227-2119-4907",
-   "headline": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
-   "summary": "Galatasaray ile Fenerbahçe arasında oynanan Kadınlar Basketbolu Türkiye Kupası finali, tribünlerde çıkan olaylar ve arbede nedeniyle ertelendi.",
-   "x_text": "Galatasaray ile Fenerbahçe arasındaki Kadınlar Basketbolu Türkiye Kupası finali, çıkan olaylar nedeniyle ertelendi.\n\nKaynak: Habertürk, TRT Haber",
-   "category": "Spor",
-   "hashtags": [
-    "basketbol",
-    "kupa",
-    "galatasaray",
-    "fenerbahçe",
-    "spor"
-   ],
-   "image_hint": {
-    "kind": "team",
-    "query": "Turkey women's national basketball team",
-    "must": [
-     "Turkey"
-    ],
-    "alt": [
-     "Galatasaray",
-     "Fenerbahce"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Turkey_women%27s_national_basketball_team_20260820_2.JPG/1920px-Turkey_women%27s_national_basketball_team_20260820_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Turkey_women%27s_national_basketball_team_20260820_2.JPG",
-    "title": "File:Turkey women's national basketball team 20260820 2.JPG",
-    "license": "CC BY-SA 4.0",
-    "artist": "User:Zafer",
-    "w": 7728,
-    "h": 5152
-   },
-   "icon": "spor",
-   "sources": [
-    "Habertürk",
-    "TRT Haber",
-    "Medyascope",
-    "Hürriyet",
-    "Cumhuriyet",
-    "AA"
-   ],
    "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
     "demiroren",
-    "medyascope",
+    "sozcu",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "breaking": true,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://t.me/bpthaber/106009",
-    "https://www.haberturk.com/spor/galatasaray-cagdas-faktoring-fenerbahce-tarfin-finali-cikan-olaylar-sebebiyle-ertelendi-3938122",
-    "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html",
-    "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-968053.html",
-    "https://medyascope.tv/2026/12/27/galatasaray-fenerbahce-kadinlar-basketbol-turkiye-kupasi-ertelendi/",
-    "https://www.hurriyet.com.tr/sporarena/galatasaray-fenerbahce-arasinda-olayli-final-aziz-yildirim-tribune-cikti-derbi-ertelendi-43428970"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261227-2119-4907.jpg",
-   "ig": "18149696500597184",
-   "x": "6b3156dfff2c8162da7d7621"
+   "tips": [],
+   "title": "Elektrikte serbest tüketici limiti 300 kilovatsaat olacak",
+   "score": 7.5
   }
- ]
+ ],
+ "picks": []
 }
