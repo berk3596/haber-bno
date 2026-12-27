@@ -30,6 +30,9 @@ def search(query: str, kind: str = "place", must: list[str] | None = None, limit
     r.raise_for_status()
     pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     must = [_norm(m) for m in (must or []) if m]
+    qwords = [w for w in re.findall(r"\w+", _norm(query)) if len(w) > 2]
+    # sorgu kelimelerinin dosya adında geçme oranına göre sırala (alakasız ilk sonucu almamak için)
+    pages.sort(key=lambda p: -sum(w in _norm(p.get("title", "")) for w in qwords))
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]
         md = ii.get("extmetadata") or {}
@@ -47,6 +50,11 @@ def search(query: str, kind: str = "place", must: list[str] | None = None, limit
         if kind != "person":   # kişi: ad-soyad DOSYA ADINDA olmalı (grup fotoğrafı/yanlış kişi riskine karşı)
             hay += " " + " ".join(_norm(c.get("title", "")) for c in p.get("categories", []))
         if must and not all(m in hay for m in must):
+            continue
+        if kind != "person" and qwords and sum(w in _norm(p.get("title", "")) for w in qwords) < max(1, len(qwords) // 2):
+            continue
+        if re.search(r"(metro|station|istasyon|interior|ic mekan|logo|map|harita|flag|bayrak)", _norm(p.get("title", ""))) and \
+                not re.search(r"(metro|station|istasyon|logo|map|harita|flag|bayrak)", _norm(query)):
             continue
         artist = html.unescape(TAG.sub("", (md.get("Artist") or {}).get("value", ""))).strip()[:60] or "Wikimedia Commons"
         return {"url": ii.get("thumburl") or ii["url"], "page": ii.get("descriptionurl"), "title": p.get("title"),

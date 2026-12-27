@@ -173,15 +173,28 @@ def render(out: Path, headline: str, summary: str, category: str, sources: list[
         d.text((M, y), ln, font=hf, fill=FG)
         y += int(size * 1.13)
     y += 26
-    sf = _font("InterDisplay-Regular.otf", 34)
     kf = _font("InterDisplay-Medium.otf", 26)
     src_lines = _wrap(d, "Kaynak: " + ", ".join(sources[:3]), kf, maxw)[:2]
     limit = H - 110 - 38 * len(src_lines) - 30
-    for ln in _wrap(d, summary, sf, maxw):
-        if y + 48 > limit:
+    # özet: sığana kadar küçült; yine sığmazsa son TAM cümlede kes (cümle ortasında kesme yok)
+    text = summary
+    while True:
+        for sz in (34, 31, 28):
+            sf = _font("InterDisplay-Regular.otf", sz)
+            lines, lh = _wrap(d, text, sf, maxw), int(sz * 1.42)
+            if y + lh * len(lines) <= limit:
+                break
+        else:
+            parts = [p for p in text.replace("; ", ". ").split(". ") if p]
+            if len(parts) > 1:
+                text = ". ".join(parts[:-1]).rstrip(".") + "."
+                continue
+        break
+    for ln in lines:
+        if y + lh > limit:
             break
         d.text((M, y), ln, font=sf, fill=(214, 218, 225))
-        y += 48
+        y += lh
     yb = H - 100 - 38 * len(src_lines)
     d.line([M, yb - 22, W - M, yb - 22], fill=(40, 44, 52), width=2)
     for ln in src_lines:
