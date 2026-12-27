@@ -1,0 +1,182 @@
+"""Nöbetçi: her ~10 dk. Kaynakları oku → kümele → doğrula → yaz → kart → yayın. Durum state/ altında.
+
+Ortam: DRY_RUN=1 → yayın yok, yalnız seçim/metin/kart (artifacts). LIVE=1 olmadan da yayın yok.
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+import traceback
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import yaml
+
+from bno import card, cluster, feeds, publish, writer
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / "state"
+OUT = ROOT / "out"
+TR = ZoneInfo("Europe/Istanbul")
+CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
+DRY = os.environ.get("DRY_RUN") == "1" or os.environ.get("LIVE") != "1"
+
+
+def load(name, default):
+    p = STATE / name
+    return json.loads(p.read_text()) if p.exists() else default
+
+
+def save(name, obj):
+    STATE.mkdir(exist_ok=True)
+    (STATE / name).write_text(json.dumps(obj, ensure_ascii=False, indent=1))
+
+
+def gather(sources):
+    items, errs = [], {}
+    def one(s):
+        try:
+            return feeds.fetch(s)
+        except Exception as e:
+            errs[f"{s['name']} {s['url']}"] = repr(e)[:160]
+            return []
+    with ThreadPoolExecutor(8) as ex:
+        for res in ex.map(one, sources):
+            items += res
+    return items, errs
+
+
+def already_posted(c, posted):
+    for p in posted:
+        if cluster.sim(c["stems"], set(p["stems"])) >= 0.5:
+            return True
+    return False
+
+
+def decide(clusters, posted, now):
+    """Yayınlanacak kümeyi seç (en fazla 1 normal + son dakikalar)."""
+    rules = CFG["rules"]
+    hr = now.astimezone(TR).hour
+    quiet = rules["quiet_from"] <= hr or hr < rules["quiet_to"] if rules["quiet_from"] > rules["quiet_to"] \
+        else rules["quiet_from"] <= hr < rules["quiet_to"]
+    today = [p for p in posted if p["at"][:10] == now.astimezone(TR).date().isoformat()]
+    last = max((p["at_utc"] for p in posted if not p.get("breaking")), default=None)
+    gap_ok = not last or (now - datetime.fromisoformat(last)) >= timedelta(minutes=rules["min_gap_min"])
+    cands = []
+    for c in clusters:
+        age = cluster.minutes_since(c["first"])
+        if age > rules["max_age_min"] or already_posted(c, posted):
+            continue
+        if any("yayın yasağı" in (i["title"] + i["desc"]).lower() for i in c["items"]):
+            continue
+        n = len(c["groups"])
+        quake = next((i for i in c["items"] if i.get("quake")), None)
+        if quake:
+            if quake["mag"] >= CFG["quake"]["post_min"]:
+                c["breaking"] = quake["mag"] >= CFG["quake"]["breaking_min"]
+                c["score"] = 100 + quake["mag"]
+                cands.append(c)
+            continue
+        if n < rules["min_groups"]:
+            continue
+        span = (datetime.fromisoformat(c["last"]) - datetime.fromisoformat(c["first"])).total_seconds() / 60
+        c["breaking"] = n >= rules["breaking_groups"] and span <= rules["breaking_window_min"] and age <= 60
+        c["score"] = n * 2 + (2 if c["agency"] else 0) + len(c["leans"]) * 0.5 - age / 60
+        cands.append(c)
+    cands.sort(key=lambda c: -c["score"])
+    picks = [c for c in cands if c.get("breaking")][:2]
+    if not quiet and gap_ok and len(today) < rules["max_per_day"]:
+        rest = [c for c in cands if not c.get("breaking")]
+        if rest:
+            picks.append(rest[0])
+    if quiet:
+        picks = [c for c in picks if c.get("breaking") and len(c["groups"]) >= rules["quiet_breaking_groups"]
+                 or any(i.get("quake") for i in c["items"])]
+    return picks
+
+
+def quake_text(q):
+    t = datetime.fromisoformat(q["at"]).astimezone(TR).strftime("%H:%M")
+    return {"headline": f"{q['loc']} {q['mag']:.1f} büyüklüğünde deprem",
+            "summary": f"AFAD verilerine göre saat {t}'de {q['loc']} merkezli {q['mag']:.1f} büyüklüğünde deprem meydana geldi. "
+                       f"Depremin derinliği {q['depth']} km olarak ölçüldü.",
+            "x_text": f"{q['loc']} merkezli {q['mag']:.1f} büyüklüğünde deprem (AFAD, {t}). Derinlik {q['depth']} km.",
+            "category": "Gündem", "hashtags": ["deprem", "afad", "sondakika"], "model": "kural"}
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    srcs = yaml.safe_load((ROOT / "sources.yaml").read_text())
+    items, errs = gather(srcs["sources"])
+    try:
+        items += feeds.afad(min(CFG["quake"]["post_min"], srcs["official"]["afad_min_mag"]))
+    except Exception as e:
+        errs["AFAD"] = repr(e)[:160]
+    recent = [i for i in items if cluster.minutes_since(i["at"]) <= CFG["rules"]["window_min"]]
+    clusters = cluster.build(recent)
+    posted = load("posted.json", [])
+    posted = [p for p in posted if (now - datetime.fromisoformat(p["at_utc"])) < timedelta(days=2)]
+    picks = decide(clusters, posted, now)
+    report = {"at": now.isoformat(), "items": len(items), "recent": len(recent), "clusters": len(clusters),
+              "errors": errs, "top": [{"groups": c["groups"], "tips": c["tips"], "title": c["items"][0]["title"],
+                                       "score": round(c.get("score", 0), 2)}
+                                      for c in sorted(clusters, key=lambda c: -len(c["groups"]))[:12]],
+              "picks": []}
+    for c in picks:
+        try:
+            q = next((i for i in c["items"] if i.get("quake")), None)
+            d = quake_text(q) if q else writer.write(c)
+            if not d or d.get("skip") or d.get("conflict"):
+                report["picks"].append({"title": c["items"][0]["title"], "skipped": (d or {}).get("skip") and "skip"
+                                        or (d or {}).get("conflict") and "conflict" or "writer"})
+                if d and (d.get("skip") or d.get("conflict")):   # aynı haberi tekrar deneme
+                    posted.append({"at": now.astimezone(TR).isoformat(), "at_utc": now.isoformat(),
+                                   "stems": sorted(c["stems"]), "skipped": True, "breaking": True})
+                continue
+            srcnames = list(dict.fromkeys(i["source"] for i in c["items"] if i["type"] != "tip"))
+            pid = now.astimezone(TR).strftime("%Y%m%d-%H%M") + "-" + str(abs(hash(d["headline"])) % 10000)
+            img = card.render(OUT / f"{pid}.jpg", d["headline"], d["summary"], d["category"], srcnames,
+                              now.astimezone(TR), breaking=bool(c.get("breaking")))
+            tags = " ".join("#" + t for t in d["hashtags"])
+            ig_cap = f"{d['headline']}\n\n{d['summary']}\n\nKaynak: {', '.join(srcnames)}\n\n{tags} #haberbno"
+            x_txt = d["x_text"]
+            src_line = f"\n\nKaynak: {', '.join(srcnames[:2])}"
+            if len(x_txt) + len(src_line) <= 278:
+                x_txt += src_line
+            rec = {"id": pid, "headline": d["headline"], "sources": srcnames, "groups": c["groups"], "tips": c["tips"],
+                   "breaking": bool(c.get("breaking")), "model": d.get("model"), "links": [i["link"] for i in c["items"]][:6]}
+            if not DRY:
+                url = publish.host_image(img, f"{pid}.jpg")
+                rec["image"] = url
+                try:
+                    rec["ig"] = publish.instagram(url, ig_cap)
+                except Exception as e:
+                    rec["ig_error"] = repr(e)[:300]
+                try:
+                    rec["x"] = publish.x_via_buffer(x_txt, CFG["buffer_x_channel"], now=True, image_url=url)
+                except Exception as e:
+                    rec["x_error"] = repr(e)[:300]
+                body = (f"**{d['headline']}**{'  · 🔴 SON DAKİKA' if rec['breaking'] else ''}\n\n![kart]({url})\n\n{d['summary']}\n\n"
+                        f"X: {x_txt}\n\nKaynaklar:\n" + "\n".join(f"- [{i['source']}]({i['link']})" for i in c["items"][:8]) +
+                        f"\n\nIG: {rec.get('ig') or rec.get('ig_error')} · X: {rec.get('x') or rec.get('x_error')}")
+                try:
+                    publish.log_issue(now.astimezone(TR).strftime("%d.%m.%Y"), body)
+                except Exception as e:
+                    rec["log_error"] = repr(e)[:200]
+            posted.append({"at": now.astimezone(TR).isoformat(), "at_utc": now.isoformat(), "stems": sorted(c["stems"]),
+                           "breaking": rec["breaking"], "id": pid, "headline": d["headline"], "dry": DRY})
+            report["picks"].append(rec)
+        except Exception as e:
+            traceback.print_exc()
+            report["picks"].append({"title": c["items"][0]["title"], "error": repr(e)[:300]})
+    if not DRY:
+        save("posted.json", posted)
+    save("last_run.json", report)
+    print(json.dumps(report, ensure_ascii=False, indent=1)[:6000])
+
+
+if __name__ == "__main__":
+    main()

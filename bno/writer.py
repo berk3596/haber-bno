@@ -1,0 +1,71 @@
+"""Gemini ile tarafsız haber metni: yalnız kaynaklarda geçen bilgiler; JSON çıktı. Model yoğunsa sıradakine geçer."""
+from __future__ import annotations
+
+import json
+import os
+import time
+
+import requests
+
+B = "https://generativelanguage.googleapis.com/v1beta"
+MODELS = ["gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"]
+
+RULES = """Sen Haber BNO'nun editörüsün. Türkçe, TAM TARAFSIZ bir haber kartı yazacaksın.
+KURALLAR (çiğnenemez):
+- YALNIZ aşağıdaki kaynak metinlerinde açıkça geçen bilgileri kullan. Tahmin, yorum, sıfat, duygu, ima YOK.
+- Siyasi taraf kayırma YOK: iktidar, muhalefet, belediyeler, kurumlar için aynı mesafeli dil. "skandal", "şok",
+  "rezalet", "bomba" gibi kelimeler YOK. Hakaret/etiketleme YOK.
+- İddia, suçlama ve soruşturmalarda kimin söylediğini yaz ("... iddia etti", "... açıkladı", "soruşturma başlatıldı").
+  Kesinleşmemiş suçlamayı kesin bilgi gibi yazma; tutuklu/şüpheli için masumiyet karinesine uygun dil.
+- Rakamlar, isimler, unvanlar, yerler kaynaklarla birebir aynı olmalı. Kaynaklar çelişiyorsa "conflict": true yap.
+- Çocuk, mağdur, intihar vakalarında kimlik/yöntem ayrıntısı verme. Yayın yasağı varsa "skip": true.
+- Başlık en fazla 95 karakter; dikkat çekici ama doğru; tık tuzağı olabilir, yalan olamaz.
+- Özet 2-3 cümle, en fazla 330 karakter.
+- x_text: X için en fazla 240 karakter, başlık + en önemli bilgi; emoji yok, link yok.
+- category: Gündem | Siyaset | Ekonomi | Dünya | Yaşam | Spor | Teknoloji | Sağlık | Eğitim | Yerel
+- hashtags: 3-5 adet, Türkçe karakterli, # olmadan, genel ve konuyla ilgili (ör. gündem, ekonomi, istanbul).
+Sadece şu JSON'u döndür:
+{"skip": false, "conflict": false, "headline": "...", "summary": "...", "x_text": "...", "category": "...", "hashtags": ["..."]}"""
+
+
+def write(cluster: dict, key: str | None = None, tries_per_model: int = 2) -> dict | None:
+    key = key or os.environ["GEMINI_API_KEY"]
+    src = "\n\n".join(f"[{i['source']} · {i['at'][:16]}]\nBaşlık: {i['title']}\nMetin: {i['desc']}"
+                      for i in cluster["items"] if i["type"] != "tip")[:9000]
+    body = {"contents": [{"parts": [{"text": RULES + "\n\nKAYNAKLAR:\n" + src}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
+    last = None
+    for m in MODELS:
+        for k in range(tries_per_model):
+            try:
+                r = requests.post(f"{B}/models/{m}:generateContent", params={"key": key}, json=body, timeout=120)
+            except requests.RequestException as e:
+                last = repr(e); time.sleep(3); continue
+            if r.status_code in (429, 500, 503):
+                last = f"{m} {r.status_code}"; time.sleep(4 * (k + 1)); continue
+            if r.status_code == 404:
+                last = f"{m} 404"; break
+            r.raise_for_status()
+            try:
+                txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                d = json.loads(txt)
+            except Exception as e:
+                last = f"{m} parse {e!r}"; continue
+            d["model"] = m
+            return validate(d)
+    print("writer: başarısız:", last)
+    return None
+
+
+def validate(d: dict) -> dict | None:
+    if d.get("skip") or d.get("conflict"):
+        return d
+    h, s, x = (d.get("headline") or "").strip(), (d.get("summary") or "").strip(), (d.get("x_text") or "").strip()
+    if not (10 <= len(h) <= 110 and 40 <= len(s) <= 420 and 20 <= len(x) <= 260):
+        return None
+    for bad in ("skandal", "şok", "rezalet", "bomba", "flaş flaş"):
+        if bad in (h + " " + s).lower():
+            return None
+    d["headline"], d["summary"], d["x_text"] = h, s, x
+    d["hashtags"] = [t.strip("# ").replace(" ", "") for t in (d.get("hashtags") or [])][:5]
+    return d

@@ -1,0 +1,33 @@
+# Haber BNO kaynakları. type: agency | official | news | tip
+#  - agency/official/news: doğrulama sayılır (bağımsız yayıncı = farklı `group`)
+#  - tip: yalnız ipucu (toplayıcı sayfalar); tek başına ASLA yayın sebebi değil
+# lean: yalnız dengeyi izlemek için (sol / merkez / sağ / kamu / uluslararası) — seçimde kayırma YOK.
+# group: aynı medya grubundan iki yayın "iki bağımsız kaynak" sayılmaz.
+sources:
+  - {name: AA, url: "https://www.aa.com.tr/tr/rss/default?cat=guncel", type: agency, group: aa, lean: kamu}
+  - {name: TRT Haber, url: "https://www.trthaber.com/sondakika_articles.rss", type: news, group: trt, lean: kamu}
+  - {name: TRT Haber, url: "https://www.trthaber.com/manset_articles.rss", type: news, group: trt, lean: kamu}
+  - {name: NTV, url: "https://www.ntv.com.tr/son-dakika.rss", type: news, group: dogus, lean: merkez}
+  - {name: NTV, url: "https://www.ntv.com.tr/gundem.rss", type: news, group: dogus, lean: merkez}
+  - {name: CNN Türk, url: "https://www.cnnturk.com/feed/rss/all/news", type: news, group: demiroren, lean: sağ}
+  - {name: Habertürk, url: "https://www.haberturk.com/rss/manset.xml", type: news, group: ciner, lean: merkez}
+  - {name: Hürriyet, url: "https://www.hurriyet.com.tr/rss/anasayfa", type: news, group: demiroren, lean: sağ}
+  - {name: Milliyet, url: "https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml", type: news, group: demiroren, lean: sağ}
+  - {name: Sabah, url: "https://www.sabah.com.tr/rss/anasayfa.xml", type: news, group: turkuvaz, lean: sağ}
+  - {name: Yeni Şafak, url: "https://www.yenisafak.com/rss?xml=gundem", type: news, group: albayrak, lean: sağ}
+  - {name: Sözcü, url: "https://www.sozcu.com.tr/feeds-rss-category-sozcu", type: news, group: sozcu, lean: sol}
+  - {name: Cumhuriyet, url: "https://www.cumhuriyet.com.tr/rss/son_dakika.xml", type: news, group: cumhuriyet, lean: sol}
+  - {name: BirGün, url: "https://www.birgun.net/rss/home", type: news, group: birgun, lean: sol}
+  - {name: Halk TV, url: "https://halktv.com.tr/service/rss.php", type: news, group: halktv, lean: sol}
+  - {name: T24, url: "https://t24.com.tr/rss", type: news, group: t24, lean: sol}
+  - {name: Medyascope, url: "https://medyascope.tv/feed/", type: news, group: medyascope, lean: merkez}
+  - {name: BBC Türkçe, url: "https://feeds.bbci.co.uk/turkce/rss.xml", type: news, group: bbc, lean: uluslararası}
+  - {name: DW Türkçe, url: "https://rss.dw.com/rdf/rss-tur-all", type: news, group: dw, lean: uluslararası}
+  - {name: Euronews Türkçe, url: "https://tr.euronews.com/rss", type: news, group: euronews, lean: uluslararası}
+  # İpucu kaynakları (toplayıcılar) — Telegram herkese açık önizleme / web
+  - {name: Boşuna Tıklama, url: "https://t.me/s/bosunatiklama", type: tip, group: tip_bt, lean: tip, format: telegram}
+  - {name: BPT, url: "https://t.me/s/bpthaber", type: tip, group: tip_bpt, lean: tip, format: telegram}
+  - {name: Solcu Gazete, url: "https://solcugazete.com.tr/rss", type: tip, group: tip_sg, lean: tip}
+# Resmî/ölçüm kaynakları (özel ayrıştırıcılar)
+official:
+  afad_min_mag: 4.5          # bu büyüklük ve üstü deprem = resmî tek kaynakla yayın (AFAD), ≥5.5 son dakika
