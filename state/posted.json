@@ -154,5 +154,34 @@
   "id": "20261227-2150-2574",
   "headline": "Uludağ'da telesiyejde 3 saat mahsur kalan 64 kişi kurtarıldı, tesis kapatıldı",
   "dry": false
+ },
+ {
+  "at": "2026-12-27T22:50:05.472527+03:00",
+  "at_utc": "2026-12-27T19:50:05.472527+00:00",
+  "stems": [
+   "aslan",
+   "aykır",
+   "başka",
+   "beled",
+   "bulun",
+   "daki",
+   "edild",
+   "hayva",
+   "istan",
+   "karar",
+   "mevzu",
+   "nakle",
+   "park",
+   "taşın",
+   "tesis",
+   "tespi",
+   "tuzla",
+   "uygun",
+   "veril"
+  ],
+  "breaking": false,
+  "id": "20261227-2250-6717",
+  "headline": "Tuzla'daki Aslan Park'ta bulunan hayvanların başka tesislere nakledilmesine karar verildi",
+  "dry": false
  }
 ]

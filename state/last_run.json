@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T19:40:05.471711+00:00",
+ "at": "2026-12-27T19:50:05.472527+00:00",
  "items": 643,
  "recent": 619,
- "clusters": 477,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,6 +25,21 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Kadınlar Basketbol Türkiye Kupası finalinde Galatasaray - Fenerbahçe maçı, çıkan olaylar nedeniyle ertelendi",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "bbc",
     "cumhuriyet",
@@ -38,14 +53,13 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "medyascope",
+    "albayrak",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Kadınlar Basketbol Türkiye Kupası finalinde Galatasaray - Fenerbahçe maçı, çıkan olaylar nedeniyle ertelendi",
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
    "score": 0
   },
   {
@@ -61,25 +75,14 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Mehmet Akif Ersoy, vefatının 90. yılında kabri başında anıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
-    "cumhuriyet",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
+   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
+   "score": 9.5
   },
   {
    "groups": [
@@ -115,31 +118,31 @@
    "groups": [
     "demiroren",
     "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Yarıyıl tatili ertelenecek mi? Bakan Tekin açıkladı!",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "İL İL HAVA DURUMU TAHMİNLERİ 28 ARALIK: Yarın havalar nasıl olacak? Meteoroloji'den son dakika kar ve sağanak yağış uyarısı!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Elektrikte serbest tüketici limiti 300 KWH'ye düştü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
-   "score": 7.0
+   "title": "Balıkesir’de dere yatağında mahsur kalan 4 kişi kurtarıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -148,9 +151,69 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Apartman dairesindeki kavga kanlı bitti... Okul müdür yardımcısı silahla vurularak öldürüldü",
+   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
    "score": 7.0
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "id": "20261227-2250-6717",
+   "headline": "Tuzla'daki Aslan Park'ta bulunan hayvanların başka tesislere nakledilmesine karar verildi",
+   "summary": "İstanbul Tuzla'da bulunan Aslan Park'ta mevzuata aykırılıklar tespit edildi. Alınan karar doğrultusunda tesisteki hayvanların uygun başka tesislere nakledileceği bildirildi.",
+   "x_text": "Tuzla'daki Aslan Park'ta bulunan hayvanların başka tesislere nakledilmesine karar verildi. Tesiste yapılan incelemelerde mevzuata aykırılıklar tespit edildi.\n\nKaynak: NTV, CNN Türk",
+   "category": "Yaşam",
+   "hashtags": [
+    "tuzla",
+    "istanbul",
+    "aslanpark",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Tuzla Istanbul",
+    "must": [
+     "Tuzla"
+    ],
+    "alt": [
+     "Istanbul"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Tuzla%2C_%C4%B0stanbul_%2815012000%29.jpg/1920px-Tuzla%2C_%C4%B0stanbul_%2815012000%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuzla,_%C4%B0stanbul_(15012000).jpg",
+    "title": "File:Tuzla, İstanbul (15012000).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Evora Evora",
+    "w": 4288,
+    "h": 2416
+   },
+   "icon": "genel",
+   "sources": [
+    "NTV",
+    "CNN Türk",
+    "Hürriyet",
+    "Yeni Şafak",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/tuzladaki-aslanlar-baska-tesisleri-nakledilecek-1757531",
+    "https://www.cnnturk.com/yerel-haberler/ankara/istanbul-tuzladaki-aslan-parkta-bulunan-hayvanlarin-uygun-tesislere-nakledilmesine-karar-verildi-3514385",
+    "https://www.hurriyet.com.tr/resmi-ilanlar/tuzla-belediye-baskanligi-43428053",
+    "https://www.yenisafak.com/gundem/tuzladaki-aslan-parkta-mevzuata-aykiriliklar-tespit-edildi-hayvanlar-baska-tesislere-tasinacak-4886484",
+    "https://www.aa.com.tr/tr/gundem/istanbul-tuzladaki-aslan-parkta-bulunan-hayvanlarin-uygun-tesislere-nakledilmesine-karar-verildi/4172669"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261227-2250-6717.jpg",
+   "ig": "18001306358844112",
+   "x": "6b316c20cd21efd262b5ec70"
+  }
+ ]
 }
