@@ -1,7 +1,7 @@
 {
- "at": "2026-12-27T21:10:05.445323+00:00",
- "items": 645,
- "recent": 622,
+ "at": "2026-12-27T21:20:05.465778+00:00",
+ "items": 644,
+ "recent": 621,
  "clusters": 464,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -70,7 +70,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bir dava adamı: Mehmet Akif Ersoy",
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
    "score": 0
   },
   {
@@ -94,6 +94,16 @@
    "tips": [],
    "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
    "score": 11.5
+  },
+  {
+   "groups": [
+    "afad",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi - [147.05 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
+   "score": 104.8
   },
   {
    "groups": [
@@ -137,23 +147,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
+    "aa",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
-   "score": 0
+   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
+   "score": 9.0
   }
  ],
  "picks": []
