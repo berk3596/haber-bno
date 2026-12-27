@@ -1,7 +1,7 @@
 {
- "at": "2026-12-27T21:50:05.455711+00:00",
+ "at": "2026-12-27T22:00:05.488903+00:00",
  "items": 645,
- "recent": 620,
+ "recent": 619,
  "clusters": 467,
  "errors": {},
  "counts": {
@@ -23,21 +23,6 @@
   "BPT (ipucu)": 14
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Kadınlar Basketbol Türkiye Kupası finalinde Galatasaray - Fenerbahçe maçı, çıkan olaylar nedeniyle ertelendi",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -93,7 +78,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bir dava adamı: Mehmet Akif Ersoy",
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
    "score": 9.5
   },
   {
@@ -108,13 +93,13 @@
   },
   {
    "groups": [
+    "aa",
     "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "trt"
    ],
    "tips": [],
-   "title": "Fenerbahçe ayrılığı resmen açıkladı!",
-   "score": 7.5
+   "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
+   "score": 0
   },
   {
    "groups": [
@@ -138,6 +123,16 @@
   },
   {
    "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "albayrak",
     "bbc",
     "trt"
@@ -148,48 +143,14 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Nusaybin’de karbonmonoksit gazından zehirlenen 2 kişi öldü",
+   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
    "score": 7.0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-0050-9868",
-   "headline": "Ege Denizi - [147.05 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
-   "summary": "AFAD verilerine göre saat 00:06'de Ege Denizi - [147.05 km] Datça (Muğla) merkezli 4.8 büyüklüğünde deprem meydana geldi. Depremin derinliği 7 km olarak ölçüldü.",
-   "x_text": "Ege Denizi - [147.05 km] Datça (Muğla) merkezli 4.8 büyüklüğünde deprem (AFAD, 00:06). Derinlik 7 km.\n\nKaynak: AFAD, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "deprem",
-    "afad",
-    "sondakika"
-   ],
-   "image_hint": null,
-   "photo": null,
-   "icon": null,
-   "sources": [
-    "AFAD",
-    "TRT Haber"
-   ],
-   "groups": [
-    "afad",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "kural",
-   "links": [
-    "https://deprem.afad.gov.tr/event-detail/739271",
-    "https://www.trthaber.com/haber/turkiye/vanda-54-buyuklugunde-deprem-967348.html"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0050-9868.jpg",
-   "ig": "18111320273529144",
-   "x": "6b318823cd21efd262c1c2cc"
-  }
- ]
+ "picks": []
 }
