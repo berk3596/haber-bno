@@ -4,8 +4,8 @@ rules:
   window_min: 240           # son 4 saatin haberleri kümelenir
   max_age_min: 180          # ilk görülmesinden 3 saatten eski haber yayınlanmaz
   min_groups: 2             # en az 2 BAĞIMSIZ kaynak (ipucu sayfaları sayılmaz)
-  breaking_groups: 3        # 3+ kaynak ...
-  breaking_window_min: 40   # ... 40 dk içinde → son dakika (sırayı bekleme)
+  breaking_groups: 4        # 4+ kaynak (ajans/resmî dahil; yoksa 5+) ...
+  breaking_window_min: 30   # ... 30 dk içinde → son dakika (sırayı bekleme)
   min_gap_min: 55           # normal gönderiler arası en az
   max_per_day: 12
   quiet_from: 1             # TR saatiyle 01:00-07:00 sessiz (yalnız büyük son dakika / deprem)

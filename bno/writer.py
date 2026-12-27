@@ -19,7 +19,7 @@ KURALLAR (çiğnenemez):
   Kesinleşmemiş suçlamayı kesin bilgi gibi yazma; tutuklu/şüpheli için masumiyet karinesine uygun dil.
 - Rakamlar, isimler, unvanlar, yerler kaynaklarla birebir aynı olmalı. Kaynaklar çelişiyorsa "conflict": true yap.
 - Çocuk, mağdur, intihar vakalarında kimlik/yöntem ayrıntısı verme. Yayın yasağı varsa "skip": true.
-- Başlık en fazla 95 karakter; dikkat çekici ama doğru; tık tuzağı olabilir, yalan olamaz.
+- Başlık CÜMLE DÜZENİNDE yazılır (yalnız ilk harf ve özel isimler büyük; Her Kelime Büyük YASAK). En fazla 95 karakter; dikkat çekici ama doğru; tık tuzağı olabilir, yalan olamaz.
 - Özet 2-3 cümle, en fazla 330 karakter.
 - x_text: X için en fazla 240 karakter, başlık + en önemli bilgi; emoji yok, link yok.
 - category: Gündem | Siyaset | Ekonomi | Dünya | Yaşam | Spor | Teknoloji | Sağlık | Eğitim | Yerel
@@ -28,17 +28,20 @@ Sadece şu JSON'u döndür:
 {"skip": false, "conflict": false, "headline": "...", "summary": "...", "x_text": "...", "category": "...", "hashtags": ["..."]}"""
 
 
-def write(cluster: dict, key: str | None = None, tries_per_model: int = 2) -> dict | None:
+def write(cluster: dict, key: str | None = None, tries_per_model: int = 2, budget_s: float = 150) -> dict | None:
     key = key or os.environ["GEMINI_API_KEY"]
     src = "\n\n".join(f"[{i['source']} · {i['at'][:16]}]\nBaşlık: {i['title']}\nMetin: {i['desc']}"
                       for i in cluster["items"] if i["type"] != "tip")[:9000]
     body = {"contents": [{"parts": [{"text": RULES + "\n\nKAYNAKLAR:\n" + src}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
     last = None
+    t0 = time.time()
     for m in MODELS:
         for k in range(tries_per_model):
+            if time.time() - t0 > budget_s:
+                print('writer: süre doldu', last); return None
             try:
-                r = requests.post(f"{B}/models/{m}:generateContent", params={"key": key}, json=body, timeout=120)
+                r = requests.post(f"{B}/models/{m}:generateContent", params={"key": key}, json=body, timeout=45)
             except requests.RequestException as e:
                 last = repr(e); time.sleep(3); continue
             if r.status_code in (429, 500, 503):

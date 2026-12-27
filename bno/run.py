@@ -23,6 +23,10 @@ OUT = ROOT / "out"
 TR = ZoneInfo("Europe/Istanbul")
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
 DRY = os.environ.get("DRY_RUN") == "1" or os.environ.get("LIVE") != "1"
+import re
+# Arama trafiği için yazılmış kalıcı/SEO sayfaları haber değildir
+SEO = re.compile(r"(mi oldu|nerede oldu|canlı izle|hangi kanalda|saat kaçta|namaz vakti|hava durumu|burç yorum|"
+                 r"maç özeti|şifresiz|tahminler|kimdir|nedir\?|ne zaman\?|son dakika deprem|il il)")
 
 
 def load(name, default):
@@ -43,10 +47,13 @@ def gather(sources):
         except Exception as e:
             errs[f"{s['name']} {s['url']}"] = repr(e)[:160]
             return []
+    counts = {}
     with ThreadPoolExecutor(8) as ex:
-        for res in ex.map(one, sources):
+        for s, res in zip(sources, ex.map(one, sources)):
             items += res
-    return items, errs
+            k = s["name"] + (" (ipucu)" if s["type"] == "tip" else "")
+            counts[k] = counts.get(k, 0) + len(res)
+    return items, errs, counts
 
 
 def already_posted(c, posted):
@@ -72,6 +79,8 @@ def decide(clusters, posted, now):
             continue
         if any("yayın yasağı" in (i["title"] + i["desc"]).lower() for i in c["items"]):
             continue
+        if any(SEO.search(i["title"].lower()) for i in c["items"][:3]):
+            continue
         n = len(c["groups"])
         quake = next((i for i in c["items"] if i.get("quake")), None)
         if quake:
@@ -83,7 +92,8 @@ def decide(clusters, posted, now):
         if n < rules["min_groups"]:
             continue
         span = (datetime.fromisoformat(c["last"]) - datetime.fromisoformat(c["first"])).total_seconds() / 60
-        c["breaking"] = n >= rules["breaking_groups"] and span <= rules["breaking_window_min"] and age <= 60
+        c["breaking"] = (n >= rules["breaking_groups"] and span <= rules["breaking_window_min"] and age <= 60
+                         and (c["agency"] or n >= rules["breaking_groups"] + 1))
         c["score"] = n * 2 + (2 if c["agency"] else 0) + len(c["leans"]) * 0.5 - age / 60
         cands.append(c)
     cands.sort(key=lambda c: -c["score"])
@@ -110,7 +120,7 @@ def quake_text(q):
 def main():
     now = datetime.now(timezone.utc)
     srcs = yaml.safe_load((ROOT / "sources.yaml").read_text())
-    items, errs = gather(srcs["sources"])
+    items, errs, counts = gather(srcs["sources"])
     try:
         items += feeds.afad(min(CFG["quake"]["post_min"], srcs["official"]["afad_min_mag"]))
     except Exception as e:
@@ -121,7 +131,7 @@ def main():
     posted = [p for p in posted if (now - datetime.fromisoformat(p["at_utc"])) < timedelta(days=2)]
     picks = decide(clusters, posted, now)
     report = {"at": now.isoformat(), "items": len(items), "recent": len(recent), "clusters": len(clusters),
-              "errors": errs, "top": [{"groups": c["groups"], "tips": c["tips"], "title": c["items"][0]["title"],
+              "errors": errs, "counts": counts, "top": [{"groups": c["groups"], "tips": c["tips"], "title": c["items"][0]["title"],
                                        "score": round(c.get("score", 0), 2)}
                                       for c in sorted(clusters, key=lambda c: -len(c["groups"]))[:12]],
               "picks": []}

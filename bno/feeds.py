@@ -10,7 +10,8 @@ from xml.etree import ElementTree as ET
 
 import requests
 
-UA = {"User-Agent": "Mozilla/5.0 (compatible; HaberBNO/1.0; +https://github.com/berk3596/haber-bno)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; HaberBNO/1.0; +https://github.com/berk3596/haber-bno)",
+      "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5"}
 TAG = re.compile(r"<[^>]+>")
 
 
@@ -65,9 +66,13 @@ def telegram(src: dict, timeout=20) -> list[dict]:
     r = requests.get(src["url"], headers=UA, timeout=timeout)
     r.raise_for_status()
     out = []
-    for m in re.finditer(r'data-post="([^"]+)".*?class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>.*?<time[^>]*datetime="([^"]+)"',
-                         r.text, re.S):
-        post, body, when = m.groups()
+    for blk in r.text.split('data-post="')[1:]:
+        post = blk.split('"', 1)[0]
+        mt = re.search(r'class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', blk, re.S)
+        mw = re.search(r'<time[^>]*datetime="([^"]+)"', blk)
+        if not mt:
+            continue
+        body, when = mt.group(1), (mw.group(1) if mw else None)
         text = clean(body)
         if len(text) < 25:
             continue
