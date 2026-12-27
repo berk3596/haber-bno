@@ -70,8 +70,29 @@ def fetch_image(hit: dict) -> Image.Image:
     return im.convert("RGB")
 
 
+def by_title(title: str) -> dict | None:
+    """Belirli bir Commons dosyası (manager seçimi)."""
+    r = requests.get(API, headers=UA, timeout=25, params={"action": "query", "format": "json", "titles": title,
+                     "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1600})
+    r.raise_for_status()
+    for p in r.json()["query"]["pages"].values():
+        ii = (p.get("imageinfo") or [{}])[0]
+        md = ii.get("extmetadata") or {}
+        lic = (md.get("LicenseShortName") or {}).get("value", "").strip()
+        if not ii or not OK_LIC.search(lic):
+            return None
+        artist = html.unescape(TAG.sub("", (md.get("Artist") or {}).get("value", ""))).strip()[:60] or "Wikimedia Commons"
+        return {"url": ii.get("thumburl") or ii["url"], "page": ii.get("descriptionurl"), "title": p.get("title"),
+                "license": lic, "artist": re.sub(r"\s+", " ", artist), "w": ii.get("width"), "h": ii.get("height")}
+    return None
+
+
 def find(image: dict | None) -> tuple[Image.Image, dict] | None:
     """writer'ın önerdiği {"kind","query","must"} ile ara; olmazsa None (çizime düşülür)."""
+    if image and image.get("file"):
+        hit = by_title(image["file"])
+        if hit:
+            return fetch_image(hit), hit
     if not image or image.get("kind") in (None, "none") or not image.get("query"):
         return None
     tries = [image["query"]] + [q for q in image.get("alt", []) if q][:2]
