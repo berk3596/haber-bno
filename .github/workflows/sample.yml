@@ -1,0 +1,26 @@
+name: sample
+# Örnek kartlar: güncel en güçlü N haber, yayın yok → `samples` dalına
+on:
+  workflow_dispatch:
+    inputs:
+      n: {description: "Kaç haber", default: "4"}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SAMPLE: ${{ inputs.n }}
+          DRY_RUN: "1"
+        run: python -u -m bno.run
+      - run: |
+          mkdir -p /tmp/s && cp out/*.jpg /tmp/s/ 2>/dev/null; cp state/last_run.json /tmp/s/
+          git config user.name bno-bot && git config user.email bno-bot@users.noreply.github.com
+          git checkout --orphan samples && git rm -rqf . && cp /tmp/s/* . && git add -A && git commit -qm "örnekler" && git push -qf origin samples

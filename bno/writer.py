@@ -24,8 +24,15 @@ KURALLAR (çiğnenemez):
 - x_text: X için en fazla 240 karakter, başlık + en önemli bilgi; emoji yok, link yok.
 - category: Gündem | Siyaset | Ekonomi | Dünya | Yaşam | Spor | Teknoloji | Sağlık | Eğitim | Yerel
 - hashtags: 3-5 adet, Türkçe karakterli, # olmadan, genel ve konuyla ilgili (ör. gündem, ekonomi, istanbul).
+- image: Wikimedia Commons'ta aranacak fotoğraf. Haberin ASIL öznesi bir YER (il/ilçe/bina/stadyum/kurum binası) ya da
+  tanınmış bir KİŞİ ise onu seç. kind: "place" | "person" | "building" | "none". query: İngilizce/Türkçe Commons arama
+  ifadesi (ör. "Muradiye Van", "Grand National Assembly of Turkey building", "Mehmet Akif Ersoy"). must: dosyada geçmesi
+  ZORUNLU kelimeler (kişide ad ve soyad, yerde yer adı). alt: en fazla 2 yedek sorgu. Mağdur, çocuk, şüpheli, sıradan
+  vatandaş için ASLA kişi fotoğrafı önerme (kind: "none"). Emin değilsen "none".
+- icon: görsel bulunamazsa çizilecek simge: deprem | ekonomi | yargi | siyaset | dunya | hava | spor | saglik | egitim | trafik | genel
 Sadece şu JSON'u döndür:
-{"skip": false, "conflict": false, "headline": "...", "summary": "...", "x_text": "...", "category": "...", "hashtags": ["..."]}"""
+{"skip": false, "conflict": false, "headline": "...", "summary": "...", "x_text": "...", "category": "...", "hashtags": ["..."],
+ "image": {"kind": "place", "query": "...", "must": ["..."], "alt": ["..."]}, "icon": "genel"}"""
 
 
 def write(cluster: dict, key: str | None = None, tries_per_model: int = 2, budget_s: float = 150) -> dict | None:

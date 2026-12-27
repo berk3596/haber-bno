@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from bno import card, cluster, feeds, publish, writer
+from bno import card, cluster, commons, feeds, publish, writer
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
@@ -131,6 +131,9 @@ def main():
     posted = load("posted.json", [])
     posted = [p for p in posted if (now - datetime.fromisoformat(p["at_utc"])) < timedelta(days=2)]
     picks = decide(clusters, posted, now)
+    if os.environ.get("SAMPLE"):   # örnek üretimi: kurallardan bağımsız en güçlü N haber, yayın yok
+        good = [c for c in clusters if len(c["groups"]) >= 2 and not any(SEO.search(i["title"].lower()) for i in c["items"][:3])]
+        picks = sorted(good, key=lambda c: -len(c["groups"]))[:int(os.environ["SAMPLE"])]
     if DRY and os.environ.get("EVENT") == "schedule":
         picks = []   # canlı değilken zamanlanmış çalıştırmalar Gemini kotası harcamasın (yalnız tarama raporu)
     report = {"at": now.isoformat(), "items": len(items), "recent": len(recent), "clusters": len(clusters),
@@ -151,16 +154,22 @@ def main():
                 continue
             srcnames = list(dict.fromkeys(i["source"] for i in c["items"] if i["type"] != "tip"))
             pid = now.astimezone(TR).strftime("%Y%m%d-%H%M") + "-" + str(abs(hash(d["headline"])) % 10000)
+            found = None if q else commons.find(d.get("image"))
+            photo, credit = (found[0], f"Fotoğraf: {found[1]['artist']} · {found[1]['license']} · Wikimedia Commons") if found else (None, None)
             img = card.render(OUT / f"{pid}.jpg", d["headline"], d["summary"], d["category"], srcnames,
-                              now.astimezone(TR), breaking=bool(c.get("breaking")))
+                              now.astimezone(TR), breaking=bool(c.get("breaking")), photo=photo, credit=credit,
+                              icon="deprem" if q else (d.get("icon") or "genel"))
             tags = " ".join("#" + t for t in d["hashtags"])
-            ig_cap = f"{d['headline']}\n\n{d['summary']}\n\nKaynak: {', '.join(srcnames)}\n\n{tags} #haberbno"
+            ig_cap = f"{d['headline']}\n\n{d['summary']}\n\nKaynak: {', '.join(srcnames)}"
+            if found:
+                ig_cap += f"\n{credit} ({found[1]['page']})"
+            ig_cap += f"\n\n{tags} #haberbno"
             x_txt = d["x_text"]
             src_line = f"\n\nKaynak: {', '.join(srcnames[:2])}"
             if len(x_txt) + len(src_line) <= 278:
                 x_txt += src_line
             rec = {"id": pid, "headline": d["headline"], "summary": d["summary"], "x_text": x_txt, "category": d["category"],
-                   "hashtags": d["hashtags"], "sources": srcnames, "groups": c["groups"], "tips": c["tips"],
+                   "hashtags": d["hashtags"], "image_hint": d.get("image"), "photo": found[1] if found else None, "icon": d.get("icon"), "sources": srcnames, "groups": c["groups"], "tips": c["tips"],
                    "breaking": bool(c.get("breaking")), "model": d.get("model"), "links": [i["link"] for i in c["items"]][:6]}
             if not DRY:
                 url = publish.host_image(img, f"{pid}.jpg")
