@@ -3,8 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       module: {default: "bno.buffer_schema"}
+      queries: {default: ""}
 permissions:
-  contents: read
+  contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -17,4 +18,5 @@ jobs:
       - env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          QUERIES: ${{ inputs.queries }}
         run: python -m ${{ inputs.module }}
