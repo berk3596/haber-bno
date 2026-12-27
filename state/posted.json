@@ -97,5 +97,38 @@
    "riskl",
    "yarıs"
   ]
+ },
+ {
+  "at": "2026-12-27T21:19:02.946660+03:00",
+  "at_utc": "2026-12-27T18:19:02.946660+00:00",
+  "stems": [
+   "arası",
+   "arbed",
+   "aziz",
+   "baske",
+   "derbi",
+   "ertel",
+   "fener",
+   "final",
+   "galat",
+   "kadın",
+   "karar",
+   "kupas",
+   "maç",
+   "maçı",
+   "nda",
+   "neden",
+   "olayl",
+   "tribü",
+   "türki",
+   "yıldı",
+   "çıkan",
+   "çıkmı",
+   "çıktı"
+  ],
+  "breaking": true,
+  "id": "20261227-2119-4907",
+  "headline": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+  "dry": false
  }
 ]
