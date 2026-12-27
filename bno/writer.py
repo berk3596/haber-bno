@@ -23,7 +23,7 @@ KURALLAR (çiğnenemez):
 - Özet 2-3 cümle, en fazla 330 karakter.
 - x_text: X için en fazla 240 karakter, başlık + en önemli bilgi; emoji yok, link yok.
 - category: Gündem | Siyaset | Ekonomi | Dünya | Yaşam | Spor | Teknoloji | Sağlık | Eğitim | Yerel
-- hashtags: 3-5 adet, Türkçe karakterli, # olmadan, genel ve konuyla ilgili (ör. gündem, ekonomi, istanbul).
+- hashtags: 3-4 adet (Instagram toplam 5 sınırı; #haberbno ayrıca eklenir), Türkçe karakterli, # olmadan, genel ve konuyla ilgili (ör. gündem, ekonomi, istanbul).
 - image: Wikimedia Commons'ta aranacak fotoğraf. Haberin ASIL öznesi bir YER (il/ilçe/bina/stadyum/kurum binası) ya da
   tanınmış bir KİŞİ ise onu seç. Spor haberinde kulüp/milli takım fotoğrafı da olur: kind "team", query ör. "Fenerbahçe women's basketball" / "Turkey national basketball team", must: kulüp/ülke adı. kind: "place" | "person" | "building" | "team" | "none". query: İngilizce/Türkçe Commons arama
   ifadesi (ör. "Muradiye Van", "Grand National Assembly of Turkey building", "Mehmet Akif Ersoy"). must: dosyada geçmesi

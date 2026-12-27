@@ -160,7 +160,7 @@ def main():
                               now.astimezone(TR), breaking=bool(c.get("breaking")), photo=photo, credit=credit,
                               icon="deprem" if q else (d.get("icon") or "genel"),
                               focus_y=0.12 if (d.get("image") or {}).get("kind") == "person" else 0.4)
-            tags = " ".join("#" + t for t in d["hashtags"])
+            tags = " ".join("#" + t for t in [h for h in d["hashtags"] if h.lower() != "haberbno"][:4])   # IG: en fazla 5
             ig_cap = f"{d['headline']}\n\n{d['summary']}\n\nKaynak: {', '.join(srcnames)}"
             if found:
                 ig_cap += f"\n{credit} ({found[1]['page']})"
