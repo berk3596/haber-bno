@@ -10,12 +10,13 @@ for q in qs:
     r = requests.get(commons.API, headers=commons.UA, timeout=25, params={"action": "query", "format": "json", "generator": "search",
         "gsrnamespace": 6, "gsrsearch": q + " filetype:bitmap", "gsrlimit": 12, "prop": "imageinfo",
         "iiprop": "url|extmetadata|size", "iiurlwidth": 400})
+    print("Q", q, r.status_code, len((r.json().get("query") or {}).get("pages", {})), str(r.json().get("error") or "")[:200])
     for p in sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
         ii = (p.get("imageinfo") or [{}])[0]; lic = ((ii.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
         if commons.OK_LIC.search(lic.strip()) and ii.get("width", 0) >= 900:
             cands.append((p["title"], ii.get("thumburl"), lic))
 cands = list(dict.fromkeys(cands))[:24]
-sheet = Image.new("RGB", (6 * 300, ((len(cands) + 5) // 6) * 230), "white"); d = ImageDraw.Draw(sheet)
+sheet = Image.new("RGB", (6 * 300, max(1, (len(cands) + 5) // 6) * 230), "white"); d = ImageDraw.Draw(sheet)
 for k, (t, u, lic) in enumerate(cands):
     try:
         im = Image.open(BytesIO(requests.get(u, headers=commons.UA, timeout=20).content)).convert("RGB"); im.thumbnail((300, 200))
