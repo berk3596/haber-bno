@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T21:00:05.452809+00:00",
+ "at": "2026-12-27T21:10:05.445323+00:00",
  "items": 645,
- "recent": 621,
- "clusters": 468,
+ "recent": 622,
+ "clusters": 464,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,23 +26,8 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "ciner",
     "cumhuriyet",
-    "demiroren",
     "medyascope",
     "trt"
    ],
@@ -55,24 +40,37 @@
   {
    "groups": [
     "aa",
+    "demiroren",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "albayrak",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+   "title": "Bir dava adamı: Mehmet Akif Ersoy",
    "score": 0
   },
   {
@@ -139,16 +137,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bakan Göktaş paylaştı! 15 yaş altına sanal medya düzenlemesi",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "ciner",
     "demiroren",
     "trt"
@@ -156,6 +144,16 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
+   "score": 0
   }
  ],
  "picks": []
