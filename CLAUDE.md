@@ -1,0 +1,12 @@
+# Haber BNO — çalışma notları (manager oturumları için)
+
+- Sayfa: Instagram @haberbno (Graph API, IG_TOKEN_HABER, kullanıcı id 17841430202851200) + X @haberbno (Buffer API,
+  BUFFER_API_KEY, kanal id config.yaml → buffer_x_channel). Metin: Gemini (GEMINI_API_KEY, ücretsiz katman, model zinciri writer.py).
+- OWNER kararları (2026-12-27): genel gündem; TAM TARAFSIZ, partizan dil yok, kayırma yok ("kime batıyorsa batsın");
+  günde ~10; gönderiler OWNER'ı beklemeden çıkar, günlük issue'da gösterilir; X için para harcanmaz.
+- Doğruluk: en az 2 bağımsız medya grubu; ipucu kaynakları (Boşuna Tıklama, BPT) tek başına sebep değil; yayın yasağı/SEO elenir.
+- Görsel: yalnız Wikimedia Commons serbest lisanslı (atıflı) ya da kendi çizimimiz. Ajans fotoğrafı ve gerçekçi AI fotoğrafı YASAK.
+  Kişi fotoğrafı yalnız dosya adında ad-soyad varsa; mağdur/şüpheli/sıradan vatandaş için asla.
+- Siteler otomatik okuyucuyu reddediyorsa (403) zorlanmaz; kaynak çıkarılır.
+- Canlı/kapalı: config.yaml → live. Tarama: TR 06-02 her 10 dk, 02-06 saatte bir (watch.yml).
+- Bilinen eksik: X gönderisi metin (Buffer görseli yalnız kendi asset yüklemesiyle alıyor; araştırılacak).
