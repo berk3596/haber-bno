@@ -31,8 +31,11 @@ try: rec["ig"] = publish.instagram(url, cap)
 except Exception as e: rec["ig_error"] = repr(e)[:300]
 x = d["x_text"]
 if len(x) + 30 < 280: x += f"\n\nKaynak: {', '.join(d['sources'][:2])}"
-try: rec["x"] = publish.x_via_buffer(x, cfg["buffer_x_channel"], now=True)
-except Exception as e: rec["x_error"] = repr(e)[:300]
+if not d.get("skip_x"):
+    try: rec["x"] = publish.x_via_buffer(x, cfg["buffer_x_channel"], now=True)
+    except Exception as e: rec["x_error"] = repr(e)[:300]
+else:
+    rec["x"] = "atlandı (önceden paylaşıldı)"
 body = (f"**{d['headline']}** · (elle hazırlandı)\n\n![kart]({url})\n\n{cap}\n\nKaynaklar:\n" + "\n".join(f"- {l}" for l in d.get("links", []))
         + f"\n\nIG: {rec.get('ig') or rec.get('ig_error')} · X: {rec.get('x') or rec.get('x_error')}")
 publish.log_issue(now.astimezone(TR).strftime("%d.%m.%Y"), body)
