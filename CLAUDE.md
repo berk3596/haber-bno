@@ -9,5 +9,5 @@
   Kişi fotoğrafı yalnız dosya adında ad-soyad varsa; mağdur/şüpheli/sıradan vatandaş için asla.
 - Siteler otomatik okuyucuyu reddediyorsa (403) zorlanmaz; kaynak çıkarılır.
 - Canlı/kapalı: config.yaml → live. Tarama: TR 06-02 her 10 dk, 02-06 saatte bir (watch.yml).
-- Bilinen eksik: X gönderisi metin (Buffer görseli yalnız kendi asset yüklemesiyle alıyor; araştırılacak).
-- Hashtag: haber gönderilerinde (IG ve X) hashtag KULLANILMAZ (OWNER 2026-12-27).
+- X görseli: kart Buffer'a yüklenir (uploads.buffer.com, asset id) ve gönderiye eklenir; yükleme olmazsa metin gider.
+- Hashtag: Instagram'da 4 konu etiketi + #haberbno (IG sınırı 5); X'te hashtag YOK (OWNER 2026-12-27).

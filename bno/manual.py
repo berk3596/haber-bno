@@ -22,7 +22,7 @@ if d.get("extra_caption"):
 cap += f"\n\nKaynak: {', '.join(d['sources'])}"
 if found:
     cap += f"\n{credit} ({found[1]['page']})"
-# OWNER 2026-12-27: haber gönderilerinde hashtag yok
+cap += "\n\n" + " ".join("#" + t for t in d["hashtags"][:4]) + " #haberbno"
 rec = {"id": pid, "headline": d["headline"], "manual": True}
 if os.environ.get("DRY_RUN") == "1":   # önizleme: kart media dalına (yayın yok)
     print(cap); print("ÖNİZLEME", publish.host_image(img, f"preview-{pid}.jpg")); sys.exit(0)
