@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T21:40:05.465573+00:00",
- "items": 646,
- "recent": 621,
- "clusters": 466,
+ "at": "2026-12-27T21:50:05.455711+00:00",
+ "items": 645,
+ "recent": 620,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,6 +28,7 @@
     "aa",
     "ciner",
     "cumhuriyet",
+    "demiroren",
     "medyascope",
     "trt"
    ],
@@ -48,6 +49,18 @@
    "tips": [],
    "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+   "score": 14.0
   },
   {
    "groups": [
@@ -74,24 +87,13 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
+   "title": "Bir dava adamı: Mehmet Akif Ersoy",
    "score": 9.5
   },
   {
@@ -101,8 +103,18 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "İL İL HAVA DURUMU TAHMİNLERİ 28 ARALIK: Yarın havalar nasıl olacak? Meteoroloji'den son dakika kar ve sağanak yağış uyarısı!",
+   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Fenerbahçe ayrılığı resmen açıkladı!",
+   "score": 7.5
   },
   {
    "groups": [
@@ -111,38 +123,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Balıkesir’de dere yatağında mahsur kalan 4 kişi kurtarıldı",
-   "score": 0
+   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
+   "score": 7.5
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Nusaybin’de karbonmonoksit gazından zehirlenen 2 kişi öldü",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
-   "score": 9.0
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -153,7 +145,51 @@
    "tips": [],
    "title": "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Nusaybin’de karbonmonoksit gazından zehirlenen 2 kişi öldü",
+   "score": 7.0
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "id": "20261228-0050-9868",
+   "headline": "Ege Denizi - [147.05 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
+   "summary": "AFAD verilerine göre saat 00:06'de Ege Denizi - [147.05 km] Datça (Muğla) merkezli 4.8 büyüklüğünde deprem meydana geldi. Depremin derinliği 7 km olarak ölçüldü.",
+   "x_text": "Ege Denizi - [147.05 km] Datça (Muğla) merkezli 4.8 büyüklüğünde deprem (AFAD, 00:06). Derinlik 7 km.\n\nKaynak: AFAD, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "deprem",
+    "afad",
+    "sondakika"
+   ],
+   "image_hint": null,
+   "photo": null,
+   "icon": null,
+   "sources": [
+    "AFAD",
+    "TRT Haber"
+   ],
+   "groups": [
+    "afad",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "kural",
+   "links": [
+    "https://deprem.afad.gov.tr/event-detail/739271",
+    "https://www.trthaber.com/haber/turkiye/vanda-54-buyuklugunde-deprem-967348.html"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0050-9868.jpg",
+   "ig": "18111320273529144",
+   "x": "6b318823cd21efd262c1c2cc"
+  }
+ ]
 }
