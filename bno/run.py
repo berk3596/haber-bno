@@ -164,7 +164,7 @@ def main():
             ig_cap = f"{d['headline']}\n\n{d['summary']}\n\nKaynak: {', '.join(srcnames)}"
             if found:
                 ig_cap += f"\n{credit} ({found[1]['page']})"
-            ig_cap += f"\n\n{tags} #haberbno"
+            # OWNER 2026-12-27: haber gönderilerinde hashtag yok
             x_txt = d["x_text"]
             src_line = f"\n\nKaynak: {', '.join(srcnames[:2])}"
             if len(x_txt) + len(src_line) <= 278:

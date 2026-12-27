@@ -10,3 +10,4 @@
 - Siteler otomatik okuyucuyu reddediyorsa (403) zorlanmaz; kaynak çıkarılır.
 - Canlı/kapalı: config.yaml → live. Tarama: TR 06-02 her 10 dk, 02-06 saatte bir (watch.yml).
 - Bilinen eksik: X gönderisi metin (Buffer görseli yalnız kendi asset yüklemesiyle alıyor; araştırılacak).
+- Hashtag: haber gönderilerinde (IG ve X) hashtag KULLANILMAZ (OWNER 2026-12-27).
