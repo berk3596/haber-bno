@@ -23,6 +23,9 @@ def host_image(path: Path, name: str) -> str:
     url = f"{GH}/repos/{REPO}/contents/cards/{name}"
     body = {"message": f"kart {name} [skip ci]", "branch": "media",
             "content": base64.b64encode(path.read_bytes()).decode()}
+    ex = requests.get(url, headers=_gh_headers(), params={"ref": "media"}, timeout=30)
+    if ex.ok:   # aynı adlı dosya varsa üzerine yaz
+        body["sha"] = ex.json().get("sha")
     r = requests.put(url, headers=_gh_headers(), json=body, timeout=60)
     if r.status_code == 404 or (r.status_code == 422 and "branch" in r.text.lower()):
         ensure_media_branch()
