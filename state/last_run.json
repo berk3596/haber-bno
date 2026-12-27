@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T19:30:05.466825+00:00",
+ "at": "2026-12-27T19:40:05.471711+00:00",
  "items": 643,
- "recent": 620,
- "clusters": 478,
+ "recent": 619,
+ "clusters": 477,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,21 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Kadınlar Basketbol Türkiye Kupası finalinde Galatasaray - Fenerbahçe maçı, çıkan olaylar nedeniyle ertelendi",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "bbc",
     "cumhuriyet",
@@ -48,6 +33,19 @@
    ],
    "tips": [],
    "title": "Van Muradiye afet bölgesi ilan edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Kadınlar Basketbol Türkiye Kupası finalinde Galatasaray - Fenerbahçe maçı, çıkan olaylar nedeniyle ertelendi",
    "score": 0
   },
   {
@@ -63,14 +61,14 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
+    "aa",
     "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
-   "score": 9.5
+   "title": "Mehmet Akif Ersoy, vefatının 90. yılında kabri başında anıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -86,17 +84,6 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Mehmet Akif Ersoy, vefatının 90. yılında kabri başında anıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "dogus",
     "trt"
    ],
@@ -106,12 +93,32 @@
   },
   {
    "groups": [
+    "aa",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu"
    ],
    "tips": [],
    "title": "Dededen kalma geleneği sürdürüyor. Deve güreşlerine 64 yaşındaki Habibe teyze damga vurdu",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Elektrikte serbest tüketici limiti 300 KWH'ye düştü",
    "score": 7.5
   },
   {
@@ -126,32 +133,22 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
+    "albayrak",
+    "ciner",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Elektrikte serbest tüketici limiti 300 KWH'ye düştü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
-   "score": 9.0
+   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
+   "score": 7.0
   },
   {
    "groups": [
     "albayrak",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Van'da konteynerlerin kurulumu sürüyor",
+   "title": "Apartman dairesindeki kavga kanlı bitti... Okul müdür yardımcısı silahla vurularak öldürüldü",
    "score": 7.0
   }
  ],
