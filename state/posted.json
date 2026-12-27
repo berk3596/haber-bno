@@ -1,0 +1,53 @@
+[
+ {
+  "at": "2026-12-27T20:50:38.743212+03:00",
+  "at_utc": "2026-12-27T17:50:38.743212+00:00",
+  "stems": [
+   "afet",
+   "bölge",
+   "depre",
+   "edild",
+   "etkil",
+   "genel",
+   "hayat",
+   "ilan",
+   "ilçes",
+   "karar",
+   "murad",
+   "van",
+   "vurdu"
+  ],
+  "breaking": true,
+  "id": "20261227-2050-6714",
+  "headline": "Van'ın Muradiye ilçesi Genel Hayata Etkili Afet Bölgesi ilan edildi",
+  "dry": false
+ },
+ {
+  "at": "2026-12-27T20:50:38.743212+03:00",
+  "at_utc": "2026-12-27T17:50:38.743212+00:00",
+  "stems": [
+   "adamı",
+   "akif",
+   "andı",
+   "anıld",
+   "başka",
+   "başın",
+   "cumhu",
+   "dava",
+   "duran",
+   "erdoğ",
+   "ersoy",
+   "ileti",
+   "kabri",
+   "mehme",
+   "milli",
+   "vefat",
+   "yılın",
+   "şair"
+  ],
+  "breaking": false,
+  "id": "20261227-2050-8682",
+  "headline": "Mehmet Akif Ersoy vefatının 90. yılında kabri başında ve çeşitli mesajlarla anıldı",
+  "dry": false
+ }
+]
