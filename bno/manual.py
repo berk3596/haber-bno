@@ -24,8 +24,8 @@ if found:
     cap += f"\n{credit} ({found[1]['page']})"
 cap += "\n\n" + " ".join("#" + t for t in d["hashtags"]) + " #haberbno"
 rec = {"id": pid, "headline": d["headline"], "manual": True}
-if os.environ.get("DRY_RUN") == "1":
-    print(cap); sys.exit(0)
+if os.environ.get("DRY_RUN") == "1":   # önizleme: kart media dalına (yayın yok)
+    print(cap); print("ÖNİZLEME", publish.host_image(img, f"preview-{pid}.jpg")); sys.exit(0)
 url = publish.host_image(img, f"{pid}.jpg"); rec["image"] = url
 try: rec["ig"] = publish.instagram(url, cap)
 except Exception as e: rec["ig_error"] = repr(e)[:300]
