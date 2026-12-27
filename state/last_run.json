@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T20:30:05.451437+00:00",
+ "at": "2026-12-27T20:40:05.561503+00:00",
  "items": 642,
  "recent": 617,
- "clusters": 465,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -59,8 +59,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bir dava adamı: Mehmet Akif Ersoy",
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Milli Eğitim Bakanı Tekin: Ara tatilleri kaldırmak gündemimizde yok",
+   "score": 11.5
   },
   {
    "groups": [
@@ -72,6 +83,17 @@
    "tips": [],
    "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+   "score": 11.5
   },
   {
    "groups": [
@@ -94,36 +116,6 @@
    "tips": [],
    "title": "Fenerbahçe ayrılığı resmen açıkladı!",
    "score": 12.0
-  },
-  {
-   "groups": [
-    "aa",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Dededen kalma geleneği sürdürüyor. Deve güreşlerine 64 yaşındaki Habibe teyze damga vurdu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Bakan Tekin açıkladı!",
-   "score": 7.0
   },
   {
    "groups": [
@@ -154,6 +146,16 @@
    "tips": [],
    "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
+   "score": 7.0
   }
  ],
  "picks": []
