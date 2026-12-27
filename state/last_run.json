@@ -1,7 +1,7 @@
 {
- "at": "2026-12-27T20:20:05.560803+00:00",
- "items": 643,
- "recent": 618,
+ "at": "2026-12-27T20:30:05.451437+00:00",
+ "items": 642,
+ "recent": 617,
  "clusters": 465,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,20 +23,6 @@
   "BPT (ipucu)": 14
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -56,12 +42,24 @@
    "groups": [
     "aa",
     "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
+   "title": "Bir dava adamı: Mehmet Akif Ersoy",
    "score": 0
   },
   {
@@ -99,27 +97,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "dogus",
     "trt"
@@ -140,6 +117,16 @@
   },
   {
    "groups": [
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Yarıyıl tatili ertelenecek mi? Bakan Tekin açıkladı!",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "demiroren"
@@ -150,13 +137,23 @@
   },
   {
    "groups": [
-    "albayrak",
     "ciner",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Pendik'te bir binada patlama",
+   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
   }
  ],
  "picks": []
