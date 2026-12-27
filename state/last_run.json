@@ -1,7 +1,7 @@
 {
- "at": "2026-12-27T21:20:05.465778+00:00",
+ "at": "2026-12-27T21:30:05.463321+00:00",
  "items": 644,
- "recent": 621,
+ "recent": 620,
  "clusters": 464,
  "errors": {},
  "counts": {
@@ -28,6 +28,7 @@
     "aa",
     "ciner",
     "cumhuriyet",
+    "demiroren",
     "medyascope",
     "trt"
    ],
@@ -35,6 +36,18 @@
     "tip_bpt"
    ],
    "title": "Kadınlar Basketbol Türkiye Kupası finalinde Galatasaray - Fenerbahçe maçı, çıkan olaylar nedeniyle ertelendi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
    "score": 0
   },
   {
@@ -70,18 +83,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "title": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u andı",
    "score": 0
   },
   {
@@ -97,22 +99,12 @@
   },
   {
    "groups": [
-    "afad",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi - [147.05 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
-   "score": 104.8
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "demiroren"
    ],
    "tips": [],
-   "title": "İL İL HAVA DURUMU TAHMİNLERİ 28 ARALIK: Yarın havalar nasıl olacak? Meteoroloji'den son dakika kar ve sağanak yağış uyarısı!",
+   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
    "score": 0
   },
   {
@@ -122,18 +114,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Balıkesir’de dere yatağında mahsur kalan 4 kişi kurtarıldı",
-   "score": 0
+   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
+   "score": 7.5
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
-   "score": 7.0
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -142,7 +134,17 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Nusaybin’de karbonmonoksit gazından zehirlenen 2 kişi öldü",
+   "title": "Karbonmonoksit gazından zehirlenen 2 kişi öldü",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kavga sesleri duyuldu; okul müdür yardımcısı öldürüldü",
    "score": 7.0
   },
   {
