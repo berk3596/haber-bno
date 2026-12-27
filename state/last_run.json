@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T19:10:05.716713+00:00",
+ "at": "2026-12-27T19:20:05.452281+00:00",
  "items": 643,
  "recent": 620,
- "clusters": 479,
+ "clusters": 478,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,8 +26,20 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "TUZLA BELEDİYE BAŞKANLIĞI",
+   "score": 16.5
+  },
+  {
+   "groups": [
+    "aa",
     "ciner",
-    "cumhuriyet",
     "demiroren",
     "medyascope",
     "trt"
@@ -47,31 +59,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Van Muradiye afet bölgesi ilan edildi",
+   "title": "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Fenerbahçe ayrılığı resmen açıkladı!",
-   "score": 12.0
   },
   {
    "groups": [
@@ -98,11 +87,12 @@
   {
    "groups": [
     "aa",
-    "dogus",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
+   "title": "Mehmet Akif Ersoy, vefatının 90. yılında kabri başında anıldı",
    "score": 0
   },
   {
@@ -127,22 +117,12 @@
   },
   {
    "groups": [
-    "albayrak",
     "demiroren",
-    "dogus"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Dededen kalma geleneği sürdürüyor. Deve güreşlerine 64 yaşındaki Habibe teyze damga vurdu",
+   "title": "Elektrikte serbest tüketici limiti 300 KWH'ye düştü",
    "score": 7.5
   },
   {
@@ -154,6 +134,26 @@
    "tips": [],
    "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Van'da konteynerlerin kurulumu sürüyor",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Dededen kalma geleneği sürdürüyor. Deve güreşlerine 64 yaşındaki Habibe teyze damga vurdu",
+   "score": 7.5
   }
  ],
  "picks": []
