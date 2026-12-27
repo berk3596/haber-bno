@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T20:00:05.551079+00:00",
+ "at": "2026-12-27T20:10:05.462875+00:00",
  "items": 643,
  "recent": 619,
- "clusters": 473,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -40,6 +40,18 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "score": 11.5
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "cumhuriyet",
@@ -52,9 +64,20 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u andı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "bbc",
-    "cumhuriyet",
     "dogus",
     "trt"
    ],
@@ -65,25 +88,13 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
-    "dogus",
-    "sozcu"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
-   "score": 9.0
+   "title": "Fenerbahçe ayrılığı resmen açıkladı!",
+   "score": 12.0
   },
   {
    "groups": [
@@ -108,26 +119,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "dogus",
     "trt"
@@ -148,14 +139,85 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
+    "albayrak",
+    "ciner",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Bakan Tekin açıkladı!",
-   "score": 7.0
+   "title": "İL İL HAVA DURUMU TAHMİNLERİ 28 ARALIK: Yarın havalar nasıl olacak? Meteoroloji'den son dakika kar ve sağanak yağış uyarısı!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Balıkesir’de dere yatağında mahsur kalan 4 kişi kurtarıldı",
+   "score": 0
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "id": "20261227-2310-9310",
+   "headline": "Türkiye dahil altı ülkeden Sudan için ortak açıklama yapıldı",
+   "summary": "Türkiye'nin de aralarında bulunduğu altı ülke, Sudan hakkında ortak bir açıklama yayımladı. Açıklamada Sudan'a yönelik ortak tepki ve destek mesajları yer aldı.",
+   "x_text": "Türkiye dahil altı ülkeden Sudan için ortak açıklama yapıldı. Açıklamada ülkeye yönelik ortak tepki ve destek mesajları paylaşıldı.\n\nKaynak: NTV, Habertürk",
+   "category": "Dünya",
+   "hashtags": [
+    "türkiye",
+    "sudan",
+    "dünya",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Sudan flag",
+    "must": [
+     "Sudan"
+    ],
+    "alt": [
+     "Republic of the Sudan"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/CGI_Sudan_Flag.png/1920px-CGI_Sudan_Flag.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:CGI_Sudan_Flag.png",
+    "title": "File:CGI Sudan Flag.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Aerra Carnicom",
+    "w": 3840,
+    "h": 2160
+   },
+   "icon": "dunya",
+   "sources": [
+    "NTV",
+    "Habertürk",
+    "Sözcü",
+    "TRT Haber",
+    "Cumhuriyet"
+   ],
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": true,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/turkiye-dahil-alti-ulkeden-sudan-icin-ortak-aciklama-1757535",
+    "https://www.haberturk.com/dunya/son-dakika-turkiye-ve-5-ulkeden-sudan-in-dogu-sinirindaki-hareketlilige-ortak-tepki-3938225",
+    "https://www.sozcu.com.tr/turkiye-dahil-6-ulkeden-sudan-in-dogu-sinirindaki-hareketlilige-ortak-tepki-p394165",
+    "https://www.trthaber.com/haber/gundem/turkiyenin-de-aralarinda-bulundugu-6-ulkeden-sudan-aciklamasi-968056.html",
+    "https://www.cumhuriyet.com.tr/siyaset/turkiye-ve-bes-ulkeden-sudan-a-destek-icin-ortak-aciklama-2568538"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261227-2310-9310.jpg",
+   "ig": "17992148615889120",
+   "x": "6b31710a463a1e367889fdac"
+  }
+ ]
 }
