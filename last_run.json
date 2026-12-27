@@ -1,0 +1,411 @@
+{
+ "at": "2026-12-27T17:40:59.809481+00:00",
+ "items": 642,
+ "recent": 619,
+ "clusters": 493,
+ "errors": {},
+ "counts": {
+  "AA": 30,
+  "TRT Haber": 120,
+  "NTV": 40,
+  "CNN Türk": 35,
+  "Habertürk": 30,
+  "Hürriyet": 74,
+  "Milliyet": 20,
+  "Sabah": 10,
+  "Yeni Şafak": 60,
+  "Sözcü": 50,
+  "Cumhuriyet": 100,
+  "Medyascope": 12,
+  "BBC Türkçe": 16,
+  "DW Türkçe": 15,
+  "Boşuna Tıklama (ipucu)": 18,
+  "BPT (ipucu)": 12
+ },
+ "top": [
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Van Muradiye afet bölgesi ilan edildi",
+   "score": 12.5
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u andı",
+   "score": 13.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "MHP Genel Başkanı Devlet Bahçeli'den \"Barış 2027\" mesajı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "CANLI | Kadınlar Türkiye Kupası'nda final heyecanı!",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kocasını kızgın yağ dökerek öldürdü! Karar açıklandı!",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Pendik'te bir binada patlama",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Fenerbahçe ayrılığı resmen açıkladı!",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Durakta bekleyen 17 yaşındaki çocuk, komşusu tarafından silahla öldürüldü",
+   "score": 7.0
+  }
+ ],
+ "picks": [
+  {
+   "id": "20261227-2040-2065",
+   "headline": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
+   "summary": "Van'ın Muradiye ilçesi \"Genel Hayata Etkili Afet Bölgesi\" ilan edildi. Kararın, bölgede yaşanan depremlerin ardından alındığı bildirildi.",
+   "x_text": "Van'ın Muradiye ilçesi Genel Hayata Etkili Afet Bölgesi ilan edildi. Kararın bölgedeki depremlerin ardından alındığı açıklandı.\n\nKaynak: NTV, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "van",
+    "muradiye",
+    "afetbolgesi",
+    "deprem",
+    "gundem"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Muradiye Van",
+    "must": [
+     "Muradiye"
+    ],
+    "alt": [
+     "Muradiye",
+     "Van Muradiye"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/65500_G%C3%B6recek-Muradiye-Van%2C_Turkey_-_panoramio_%282%29.jpg/1920px-65500_G%C3%B6recek-Muradiye-Van%2C_Turkey_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:65500_G%C3%B6recek-Muradiye-Van,_Turkey_-_panoramio_(2).jpg",
+    "title": "File:65500 Görecek-Muradiye-Van, Turkey - panoramio (2).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ben Bender",
+    "w": 2048,
+    "h": 1148
+   },
+   "icon": "deprem",
+   "sources": [
+    "NTV",
+    "TRT Haber",
+    "Yeni Şafak",
+    "Cumhuriyet",
+    "BBC Türkçe"
+   ],
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": true,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
+    "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
+    "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
+    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387",
+    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420",
+    "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "id": "20261227-2040-9525",
+   "headline": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u andı",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, vefatının 90. yılında milli şair Mehmet Akif Ersoy'u andı. İletişim Başkanı Duran da Ersoy'u andı.",
+   "x_text": "Cumhurbaşkanı Erdoğan, vefatının 90. yılında milli şair Mehmet Akif Ersoy'u andı.\n\nKaynak: Hürriyet, CNN Türk",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "mehmetakifersoy",
+    "ankara"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Mehmet Akif Ersoy",
+    "must": [
+     "Mehmet",
+     "Akif",
+     "Ersoy"
+    ],
+    "alt": [
+     "Mehmet Akif Ersoy portrait"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/D%C3%A2r%C3%BClf%C3%BCn%C3%BBn_Edebiyat_%C5%9Eubesi_mezunlar%C4%B1_ve_heyet-i_talimiye%2C_1912.jpg/1920px-D%C3%A2r%C3%BClf%C3%BCn%C3%BBn_Edebiyat_%C5%9Eubesi_mezunlar%C4%B1_ve_heyet-i_talimiye%2C_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:D%C3%A2r%C3%BClf%C3%BCn%C3%BBn_Edebiyat_%C5%9Eubesi_mezunlar%C4%B1_ve_heyet-i_talimiye,_1912.jpg",
+    "title": "File:Dârülfünûn Edebiyat Şubesi mezunları ve heyet-i talimiye, 1912.jpg",
+    "license": "Public domain",
+    "artist": "Resne Fotoğrafhanesi (Bahaettin Rahmi Bediz)",
+    "w": 2716,
+    "h": 1748
+   },
+   "icon": "genel",
+   "sources": [
+    "Hürriyet",
+    "CNN Türk",
+    "TRT Haber",
+    "Yeni Şafak",
+    "Sözcü",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-mehmet-akif-ersoyu-andi-43428932",
+    "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi-3514318",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi-968048.html",
+    "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html",
+    "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html",
+    "https://www.yenisafak.com/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-yad-etti-ilmi-ve-ornek-ahlakiyla-abidevi-bir-karakter-4886465"
+   ]
+  },
+  {
+   "id": "20261227-2040-326",
+   "headline": "Devlet Bahçeli'den 2027 yılı için barış mesajı",
+   "summary": "MHP Genel Başkanı Devlet Bahçeli, 2027 yılının barış yılı olmasını diledi. Bahçeli, bu kapsamda ilk adıma talip olduklarını açıkladı.",
+   "x_text": "MHP Genel Başkanı Devlet Bahçeli, 2027 yılının barış yılı olması temennisinde bulunarak ilk adıma talip olduklarını belirtti.\n\nKaynak: Habertürk, NTV",
+   "category": "Siyaset",
+   "hashtags": [
+    "gündem",
+    "siyaset",
+    "devletbahçeli"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Devlet Bahçeli",
+    "must": [
+     "Devlet",
+     "Bahçeli"
+    ],
+    "alt": [
+     "MHP Genel Merkezi"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Devlet_Bah%C3%A7eli_VOA_2015_(cropped).jpg",
+    "title": "File:Devlet Bahçeli VOA 2015 (cropped).jpg",
+    "license": "Public domain",
+    "artist": "Yıldız Yazıcıoğlu",
+    "w": 953,
+    "h": 1271
+   },
+   "icon": "siyaset",
+   "sources": [
+    "Habertürk",
+    "NTV",
+    "TRT Haber",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.haberturk.com/gundem/son-dakika-bahceli-turk-barisi-nin-tum-dunyaya-umut-vermesini-diliyorum-3938109",
+    "https://www.ntv.com.tr/turkiye/devlet-bahceli-2027-baris-yili-olsun-1757453",
+    "https://www.trthaber.com/haber/gundem/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-968012.html",
+    "https://www.trthaber.com/haber/gundem/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-968012.html",
+    "https://www.yenisafak.com/gundem/bahceliden-2027-mesaji-turk-barisi-tum-dunyaya-umut-olsun-4886352"
+   ]
+  },
+  {
+   "id": "20261227-2040-4877",
+   "headline": "Kadınlar basketbolu türkiye kupası finali olaylar nedeniyle durdu",
+   "summary": "Kadınlar basketbolu türkiye kupası finali, yaşanan olaylar sebebiyle durduruldu. Galatasaray çağdaş faktoring ile fenerbahçe tarfin takımları karşı karşıya geldi.",
+   "x_text": "Kadınlar basketbolu türkiye kupası finali olaylar nedeniyle durdu.\n\nKaynak: Habertürk, Hürriyet",
+   "category": "Spor",
+   "hashtags": [
+    "spor",
+    "basketbol",
+    "kupa",
+    "galatasaray",
+    "fenerbahce"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "spor",
+   "sources": [
+    "Habertürk",
+    "Hürriyet",
+    "TRT Haber",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.haberturk.com/spor/canli-galatasaray-cagdas-faktoring-fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasi-finali-3938122",
+    "https://www.hurriyet.com.tr/sporarena/canli-anlatim-galatasaray-cagdas-faktoring-fenerbahce-tarfin-kadin-basketbol-turkiye-kupasi-finali-43428942",
+    "https://www.trthaber.com/haber/turkiye/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-durdu-968053.html",
+    "https://www.aa.com.tr/tr/spor/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-durdu/4172647"
+   ]
+  },
+  {
+   "id": "20261227-2040-6989",
+   "headline": "Kocasını kızgın yağ dökerek öldüren kadının cezası belli oldu",
+   "summary": "25 yıllık kocasını kızgın yağ dökerek öldüren kadın hakkında yürütülen davada karar açıklandı. Mahkeme sanığın cezasını belirledi.",
+   "x_text": "25 yıllık kocasını kızgın yağ dökerek öldüren kadın hakkında yürütülen davada karar açıklandı.\n\nKaynak: Habertürk, NTV",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "yargı",
+    "mahkeme"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "yargi",
+   "sources": [
+    "Habertürk",
+    "NTV",
+    "Sözcü"
+   ],
+   "groups": [
+    "ciner",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.haberturk.com/gundem/kocasini-kizgin-yag-dokerek-oldurdu-haksiz-tahrik-indirimiyle-16-yil-ceza-aldi-3938167",
+    "https://www.ntv.com.tr/turkiye/kocasini-kizgin-yag-ile-oldurmustu-cezasi-belli-oldu-1757502",
+    "https://www.sozcu.com.tr/25-yillik-kocasini-kizgin-yag-ile-oldurdu-cezasi-belli-oldu-p394073"
+   ]
+  }
+ ]
+}
