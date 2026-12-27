@@ -26,8 +26,13 @@ def search(query: str, kind: str = "place", must: list[str] | None = None, limit
     params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
               "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": limit,
               "prop": "imageinfo|categories", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1600, "cllimit": 30}
-    r = requests.get(API, params=params, headers=UA, timeout=25)
-    r.raise_for_status()
+    import time
+    for k in range(4):   # paylaşılan GitHub IP'lerinde arama sık "too busy" dönüyor → bekleyip yeniden dene
+        r = requests.get(API, params=params, headers=UA, timeout=25)
+        r.raise_for_status()
+        if (r.json().get("error") or {}).get("code") != "cirrussearch-too-busy-error":
+            break
+        time.sleep(6 * (k + 1))
     pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     must = [_norm(m) for m in (must or []) if m]
     qwords = [w for w in re.findall(r"\w+", _norm(query)) if len(w) > 2]

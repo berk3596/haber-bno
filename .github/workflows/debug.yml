@@ -4,6 +4,7 @@ on:
     inputs:
       module: {default: "bno.buffer_schema"}
       queries: {default: ""}
+      cats: {default: ""}
 permissions:
   contents: write
 jobs:
@@ -19,4 +20,5 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           QUERIES: ${{ inputs.queries }}
+          CATS: ${{ inputs.cats }}
         run: python -m ${{ inputs.module }}

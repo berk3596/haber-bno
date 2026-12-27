@@ -6,7 +6,16 @@ from bno import commons, publish
 from pathlib import Path
 qs = os.environ.get("QUERIES", "").split("|")
 cands = []
-for q in qs:
+for cat in [c for c in os.environ.get("CATS", "").split("|") if c]:
+    r = requests.get(commons.API, headers=commons.UA, timeout=25, params={"action": "query", "format": "json", "generator": "categorymembers",
+        "gcmtitle": cat, "gcmtype": "file", "gcmlimit": 30, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 400})
+    pg = (r.json().get("query") or {}).get("pages", {})
+    print("C", cat, len(pg))
+    for p in pg.values():
+        ii = (p.get("imageinfo") or [{}])[0]; lic = ((ii.get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "")
+        if commons.OK_LIC.search(lic.strip()) and ii.get("width", 0) >= 900 and ii.get("width", 0) >= ii.get("height", 1):
+            cands.append((p["title"], ii.get("thumburl"), lic))
+for q in [q for q in qs if q]:
     r = requests.get(commons.API, headers=commons.UA, timeout=25, params={"action": "query", "format": "json", "generator": "search",
         "gsrnamespace": 6, "gsrsearch": q + " filetype:bitmap", "gsrlimit": 12, "prop": "imageinfo",
         "iiprop": "url|extmetadata|size", "iiurlwidth": 400})
