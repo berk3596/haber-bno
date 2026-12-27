@@ -134,7 +134,7 @@ def main():
     if os.environ.get("SAMPLE"):   # örnek üretimi: kurallardan bağımsız en güçlü N haber, yayın yok
         good = [c for c in clusters if len(c["groups"]) >= 2 and not any(SEO.search(i["title"].lower()) for i in c["items"][:3])]
         picks = sorted(good, key=lambda c: -len(c["groups"]))[:int(os.environ["SAMPLE"])]
-    if DRY and os.environ.get("EVENT") == "schedule":
+    if DRY and os.environ.get("DRY_RUN") != "1":
         picks = []   # canlı değilken zamanlanmış çalıştırmalar Gemini kotası harcamasın (yalnız tarama raporu)
     report = {"at": now.isoformat(), "items": len(items), "recent": len(recent), "clusters": len(clusters),
               "errors": errs, "counts": counts, "top": [{"groups": c["groups"], "tips": c["tips"], "title": c["items"][0]["title"],
