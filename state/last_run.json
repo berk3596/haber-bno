@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T22:50:05.462516+00:00",
+ "at": "2026-12-27T23:00:05.450035+00:00",
  "items": 649,
  "recent": 622,
- "clusters": 464,
+ "clusters": 463,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -93,7 +93,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bir dava adamı: Mehmet Akif Ersoy",
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
    "score": 9.5
   },
   {
@@ -109,32 +109,32 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "trt"
    ],
    "tips": [],
-   "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
+   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
+    "aa",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
+   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da binadaki patlamaya ilişkin soruşturma başlatıldı",
    "score": 7.5
   },
   {
@@ -144,17 +144,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
+   "title": "İzmir'de başlatılan 'Yarısı Bizden' kampanyasının detayları belli oldu",
+   "score": 7.5
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
+    "ciner",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
   }
  ],
