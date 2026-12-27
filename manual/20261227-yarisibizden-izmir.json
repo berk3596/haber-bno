@@ -1,0 +1,13 @@
+{
+ "headline": "İzmir'de 'Yarısı Bizden' başladı: riskli konuta 875 bin TL hibe, 875 bin TL kredi",
+ "summary": "26 Aralık tarihli Resmî Gazete kararıyla İzmir'de riskli yapıların dönüşümünde konut başına 875 bin TL hibe, 875 bin TL kredi ve 125 bin TL tahliye desteği verilecek. Kredide vade 120 ay, ilk 12 taksit faizsiz; sözleşmeler 31 Aralık 2027'ye kadar imzalanabilecek.",
+ "x_text": "İzmir'de 'Yarısı Bizden' başladı: riskli yapılarda konut başına 875 bin TL hibe + 875 bin TL kredi + 125 bin TL tahliye desteği. Kredi 120 ay vadeli, ilk 12 taksit faizsiz. Son tarih 31 Aralık 2027.",
+ "category": "Ekonomi",
+ "hashtags": ["izmir", "yarısıbizden", "kentseldönüşüm", "deprem", "konut"],
+ "sources": ["Resmî Gazete", "Medyaege", "TRT Haber"],
+ "links": ["https://www.medyaege.com.tr/yarisi-bizden-izmire-geldi-kentsel-donusum-destegi-resmi-gazetede-287969h.htm"],
+ "image": {"kind": "place", "query": "Izmir skyline", "must": ["izmir"], "alt": ["Izmir Konak", "Izmir Kordon"]},
+ "icon": "ekonomi",
+ "extra_caption": "Şartlar: Bina 6306 sayılı Kanun'a göre riskli yapı olmalı, yeni yapı ruhsatı 1 Ocak 2026 ve sonrası tarihli olmalı, kat irtifakı kurulmalı; yeni proje eski binanın en fazla 1,5 katı olabilir. İş yerlerinde hibe ve kredi 437.500'er TL. Kredi ödemeleri ruhsattan 24 ay sonra başlıyor; gelir ve kredi notu şartı yok.",
+ "stems_from": "İzmir Yarısı Bizden kentsel dönüşüm hibe kredi kampanyası Erdoğan İzmir'de konuştu"
+}
