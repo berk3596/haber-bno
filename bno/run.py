@@ -157,7 +157,8 @@ def main():
             src_line = f"\n\nKaynak: {', '.join(srcnames[:2])}"
             if len(x_txt) + len(src_line) <= 278:
                 x_txt += src_line
-            rec = {"id": pid, "headline": d["headline"], "sources": srcnames, "groups": c["groups"], "tips": c["tips"],
+            rec = {"id": pid, "headline": d["headline"], "summary": d["summary"], "x_text": x_txt, "category": d["category"],
+                   "hashtags": d["hashtags"], "sources": srcnames, "groups": c["groups"], "tips": c["tips"],
                    "breaking": bool(c.get("breaking")), "model": d.get("model"), "links": [i["link"] for i in c["items"]][:6]}
             if not DRY:
                 url = publish.host_image(img, f"{pid}.jpg")
