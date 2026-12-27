@@ -25,7 +25,7 @@ KURALLAR (çiğnenemez):
 - category: Gündem | Siyaset | Ekonomi | Dünya | Yaşam | Spor | Teknoloji | Sağlık | Eğitim | Yerel
 - hashtags: 3-5 adet, Türkçe karakterli, # olmadan, genel ve konuyla ilgili (ör. gündem, ekonomi, istanbul).
 - image: Wikimedia Commons'ta aranacak fotoğraf. Haberin ASIL öznesi bir YER (il/ilçe/bina/stadyum/kurum binası) ya da
-  tanınmış bir KİŞİ ise onu seç. kind: "place" | "person" | "building" | "none". query: İngilizce/Türkçe Commons arama
+  tanınmış bir KİŞİ ise onu seç. Spor haberinde kulüp/milli takım fotoğrafı da olur: kind "team", query ör. "Fenerbahçe women's basketball" / "Turkey national basketball team", must: kulüp/ülke adı. kind: "place" | "person" | "building" | "team" | "none". query: İngilizce/Türkçe Commons arama
   ifadesi (ör. "Muradiye Van", "Grand National Assembly of Turkey building", "Mehmet Akif Ersoy"). must: dosyada geçmesi
   ZORUNLU kelimeler (kişide ad ve soyad, yerde yer adı). alt: en fazla 2 yedek sorgu. Mağdur, çocuk, şüpheli, sıradan
   vatandaş için ASLA kişi fotoğrafı önerme (kind: "none"). Emin değilsen "none".
