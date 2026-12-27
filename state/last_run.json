@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T19:00:05.465232+00:00",
+ "at": "2026-12-27T19:10:05.716713+00:00",
  "items": 643,
  "recent": 620,
- "clusters": 482,
+ "clusters": 479,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -27,6 +27,7 @@
    "groups": [
     "aa",
     "ciner",
+    "cumhuriyet",
     "demiroren",
     "medyascope",
     "trt"
@@ -51,14 +52,26 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
-    "ciner",
-    "dogus",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli: 2027 barış yılı olsun",
-   "score": 9.5
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Fenerbahçe ayrılığı resmen açıkladı!",
+   "score": 12.0
   },
   {
    "groups": [
@@ -85,23 +98,32 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Mehmet Akif Ersoy, vefatının 90. yılında kabri başında anıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "dogus",
     "trt"
    ],
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Pendik'te bir binada patlama",
+   "score": 7.5
   },
   {
    "groups": [
@@ -125,33 +147,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
+    "aa",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Elektrikte serbest tüketici limiti 300 KWH'ye düştü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "bbc",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Tepki çeken görüntülerin ardından Aslan Park hakkında karar",
-   "score": 9.5
+   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
+   "score": 9.0
   }
  ],
  "picks": []
