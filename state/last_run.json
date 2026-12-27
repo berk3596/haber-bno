@@ -1,13 +1,9 @@
 {
- "at": "2026-12-27T16:59:00.714586+00:00",
+ "at": "2026-12-27T17:06:12.417988+00:00",
  "items": 643,
  "recent": 619,
- "clusters": 497,
- "errors": {
-  "Euronews Türkçe https://tr.euronews.com/rss": "HTTPError('406 Client Error: Not Acceptable for url: https://tr.euronews.com/rss')",
-  "Solcu Gazete https://solcugazete.com/feed": "HTTPError('404 Client Error: Not Found for url: https://solcugazete.com/feed')",
-  "T24 https://t24.com.tr/rss/haber/gundem": "ParseError('syntax error: line 1, column 0')"
- },
+ "clusters": 494,
+ "errors": {},
  "counts": {
   "AA": 30,
   "TRT Haber": 120,
@@ -20,14 +16,11 @@
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
-  "T24": 0,
   "Medyascope": 12,
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
-  "Euronews Türkçe": 0,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 12,
-  "Solcu Gazete (ipucu)": 0
+  "BPT (ipucu)": 12
  },
  "top": [
   {
@@ -53,7 +46,7 @@
     "tip_bpt"
    ],
    "title": "Fenerbahçe, Mert Hakan Yandaş ile karşılıklı anlaşılarak sözleşmesinin feshedildiğini açıkladı.",
-   "score": 9.11
+   "score": 0
   },
   {
    "groups": [
@@ -70,12 +63,23 @@
    "groups": [
     "albayrak",
     "ciner",
-    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "İzmir'de başlatılan 'Yarısı Bizden' kampanyasının detayları belli oldu",
+   "title": "Devlet Bahçeli: 2027 barış yılı olsun",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 10.0
   },
   {
    "groups": [
@@ -86,6 +90,16 @@
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Elektrikte serbest tüketici limiti 300 KWH'ye düştü",
+   "score": 7.5
   },
   {
    "groups": [
@@ -119,56 +133,45 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Elektrikte serbest tüketici limiti 300 KWH'ye düştü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Putin'den Trump'a mesaj: Umarım o da bana güveniyordur",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
-   "score": 9.0
-  },
-  {
-   "groups": [
+    "albayrak",
     "ciner",
-    "trt"
+    "demiroren"
    ],
-   "tips": [
-    "tip_bpt"
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan 7 projeyi açıkladı: İzmir’de hizmet seferberliği başlatıyoruz",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
    ],
-   "title": "Çorum'da betona saplanarak mahsur kalan kedi, itfaiye ekipleri tarafından kurtarıldı.",
-   "score": 3.65
+   "tips": [],
+   "title": "Meteoroloji'den sağanak yağış, kuvvetli rüzgar ve kar uyarısı | Antalya'da ve Muğla'da sağanak: Sokaklar suya gömüldü",
+   "score": 7.0
   }
  ],
  "picks": [
   {
-   "id": "20261227-1959-976",
+   "id": "20261227-2006-3286",
    "headline": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
+   "summary": "Van'da yaşanan depremlerin ardından Muradiye ilçesi için karar alındı. İlçenin Genel Hayata Etkili Afet Bölgesi ilan edildiği bildirildi.",
+   "x_text": "Van'ın Muradiye ilçesi, depremlerin ardından Genel Hayata Etkili Afet Bölgesi ilan edildi.\n\nKaynak: NTV, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "van",
+    "muradiye",
+    "deprem",
+    "afetbölgesi",
+    "gündem"
+   ],
    "sources": [
     "NTV",
     "TRT Haber",
     "Cumhuriyet",
-    "Yeni Şafak",
-    "BBC Türkçe"
+    "BBC Türkçe",
+    "Yeni Şafak"
    ],
    "groups": [
     "albayrak",
@@ -185,19 +188,27 @@
     "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
     "https://www.trthaber.com/haber/gundem/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-edildi-968030.html",
     "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420",
-    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387",
-    "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
+    "https://www.yenisafak.com/gundem/son-dakika-gelismesi-vanin-muradiye-ilcesi-genel-hayata-etkili-afet-bolgesi-ilan-edildi-4886387"
    ]
   },
   {
-   "id": "20261227-1959-1215",
+   "id": "20261227-2006-3736",
    "headline": "Mehmet Akif Ersoy vefatının 90. yılında anıldı",
+   "summary": "Milli şair Mehmet Akif Ersoy, vefatının 90. yılında kabri başında anıldı. Cumhurbaşkanı Erdoğan ve İletişim Başkanı Duran da Mehmet Akif Ersoy'u vefatının 90. yılında andı.",
+   "x_text": "Mehmet Akif Ersoy vefatının 90. yılında anıldı. Kabri başında düzenlenen anmanın yanı sıra Cumhurbaşkanı Erdoğan ve İletişim Başkanı Duran da Mehmet Akif Ersoy'u vefatının 90. yılında andı.\n\nKaynak: CNN Türk, Hürriyet",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "mehmetakifersoy",
+    "anma"
+   ],
    "sources": [
     "CNN Türk",
-    "Milliyet",
-    "TRT Haber",
     "Hürriyet",
+    "TRT Haber",
     "Sözcü",
+    "Milliyet",
     "AA"
    ],
    "groups": [
@@ -207,42 +218,15 @@
     "trt"
    ],
    "tips": [],
-   "breaking": true,
-   "model": "gemini-flash-lite-latest",
+   "breaking": false,
+   "model": "gemini-3.5-flash",
    "links": [
     "https://www.cnnturk.com/video/turkiye/mehmet-akif-ersoy-vefatinin-90-yilinda-kabri-basinda-anildi-3514326",
     "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi-3514318",
-    "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-vefatinin-90inci-yilinda-mehmet-akif-ersoyu-andi-7827963",
-    "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html",
+    "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-mehmet-akif-ersoyu-andi-43428932",
     "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi-968048.html",
-    "https://www.trthaber.com/haber/kultur-sanat/mehmet-akif-ersoy-kabri-basinda-anildi-968031.html"
-   ]
-  },
-  {
-   "id": "20261227-1959-6900",
-   "headline": "İzmir'de 'Yarısı Bizden' kampanyası ve yeni projeler açıklandı",
-   "sources": [
-    "TRT Haber",
-    "Hürriyet",
-    "Yeni Şafak",
-    "Habertürk"
-   ],
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.trthaber.com/haber/gundem/izmirde-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-967984.html",
-    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yarisi-bizden-kampanyamizi-izmirde-de-baslatiyoruz-967977.html",
-    "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-7-projeyi-acikladi-izmirde-hizmet-seferberligi-baslatiyoruz-43428293",
-    "https://www.yenisafak.com/gundem/izmir-seferberligi-basladi-4886336",
-    "https://www.yenisafak.com/galeri/gundem/izmir-seferberligi-basladi-4886348",
-    "https://www.haberturk.com/gundem/canli-cumhurbaskani-erdogan-izmir-de-konusuyor-3938005"
+    "https://www.trthaber.com/haber/kultur-sanat/mehmet-akif-ersoy-kabri-basinda-anildi-968031.html",
+    "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html"
    ]
   }
  ]
