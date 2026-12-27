@@ -131,6 +131,8 @@ def main():
     posted = load("posted.json", [])
     posted = [p for p in posted if (now - datetime.fromisoformat(p["at_utc"])) < timedelta(days=2)]
     picks = decide(clusters, posted, now)
+    if DRY and os.environ.get("EVENT") == "schedule":
+        picks = []   # canlı değilken zamanlanmış çalıştırmalar Gemini kotası harcamasın (yalnız tarama raporu)
     report = {"at": now.isoformat(), "items": len(items), "recent": len(recent), "clusters": len(clusters),
               "errors": errs, "counts": counts, "top": [{"groups": c["groups"], "tips": c["tips"], "title": c["items"][0]["title"],
                                        "score": round(c.get("score", 0), 2)}
