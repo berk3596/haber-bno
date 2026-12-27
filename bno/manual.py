@@ -32,7 +32,7 @@ except Exception as e: rec["ig_error"] = repr(e)[:300]
 x = d["x_text"]
 if len(x) + 30 < 280: x += f"\n\nKaynak: {', '.join(d['sources'][:2])}"
 if not d.get("skip_x"):
-    try: rec["x"] = publish.x_via_buffer(x, cfg["buffer_x_channel"], now=True)
+    try: rec["x"] = publish.x_via_buffer(x, cfg["buffer_x_channel"], now=True, image_path=img)
     except Exception as e: rec["x_error"] = repr(e)[:300]
 else:
     rec["x"] = "atlandı (önceden paylaşıldı)"

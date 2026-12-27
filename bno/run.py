@@ -180,7 +180,7 @@ def main():
                 except Exception as e:
                     rec["ig_error"] = repr(e)[:300]
                 try:
-                    rec["x"] = publish.x_via_buffer(x_txt, CFG["buffer_x_channel"], now=True, image_url=url)
+                    rec["x"] = publish.x_via_buffer(x_txt, CFG["buffer_x_channel"], now=True, image_path=img)
                 except Exception as e:
                     rec["x_error"] = repr(e)[:300]
                 body = (f"**{d['headline']}**{'  · 🔴 SON DAKİKA' if rec['breaking'] else ''}\n\n![kart]({url})\n\n{d['summary']}\n\n"

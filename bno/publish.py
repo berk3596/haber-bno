@@ -63,21 +63,43 @@ def instagram(image_url: str, caption: str) -> str:
     return p.json()["id"]
 
 
-def x_via_buffer(text: str, channel_id: str, now: bool = True, image_url: str | None = None) -> str:
+BUFFER_ORG = "6b313a6b756b15cfa3c0d109"
+
+
+def buffer_upload(path: Path) -> str | None:
+    """Kartı Buffer'a yükle (tus tek istek) → asset id. Olmazsa None (gönderi metin olarak gider)."""
+    key = os.environ["BUFFER_API_KEY"]
+    data = path.read_bytes()
+    meta = "filename " + base64.b64encode(path.name.encode()).decode() + ",organizationId " + base64.b64encode(BUFFER_ORG.encode()).decode()
+    try:
+        r = requests.post("https://uploads.buffer.com/uploads", data=data, timeout=90, headers={
+            "Authorization": f"Bearer {key}", "Tus-Resumable": "1.0.0", "Content-Type": "application/offset+octet-stream",
+            "Upload-Length": str(len(data)), "Upload-Metadata": meta})
+        if r.status_code in (200, 201):
+            j = r.json()
+            if j.get("status") in ("ready", None) and j.get("id"):
+                return j["id"]
+        print("buffer upload:", r.status_code, r.text[:200])
+    except Exception as e:
+        print("buffer upload:", repr(e)[:200])
+    return None
+
+
+def x_via_buffer(text: str, channel_id: str, now: bool = True, image_path: Path | None = None, **_) -> str:
     key = os.environ["BUFFER_API_KEY"]
     q = """mutation($input: CreatePostInput!) { createPost(input: $input) {
       ... on PostActionSuccess { post { id } } ... on MutationError { message } } }"""
+    aid = buffer_upload(image_path) if image_path else None
     inp = {"text": text[:280], "channelId": channel_id, "schedulingType": "automatic",
-           "mode": "shareNow" if now else "addToQueue", "needsApproval": False, "assets": []}
-    # Buffer görseli yalnız kendi yüklemesinden gelen asset id ile alıyor (URL kabul etmiyor) → şimdilik metin.
-    image_url = None
+           "mode": "shareNow" if now else "addToQueue", "needsApproval": False,
+           "assets": [{"image": {"id": aid}}] if aid else []}
     r = requests.post("https://api.buffer.com", timeout=60, json={"query": q, "variables": {"input": inp}},
                       headers={"Authorization": f"Bearer {key}"})
     j = r.json()
     res = (j.get("data") or {}).get("createPost") or {}
     if "post" in res:
-        return res["post"]["id"]
-    if image_url:  # görselli gönderi şeması tutmazsa metinle dene
+        return res["post"]["id"] + ("" if aid else " (metin)")
+    if aid:   # görselli olmadıysa metinle dene
         return x_via_buffer(text, channel_id, now, None)
     raise RuntimeError(f"Buffer: {res.get('message') or j.get('errors') or r.text[:300]}")
 
