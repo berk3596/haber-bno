@@ -22,7 +22,7 @@ STATE = ROOT / "state"
 OUT = ROOT / "out"
 TR = ZoneInfo("Europe/Istanbul")
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
-DRY = os.environ.get("DRY_RUN") == "1" or os.environ.get("LIVE") != "1"
+DRY = os.environ.get("DRY_RUN") == "1" or not (CFG.get("live") or os.environ.get("LIVE") == "1")
 import re
 # Arama trafiği için yazılmış kalıcı/SEO sayfaları haber değildir
 SEO = re.compile(r"(mi oldu|nerede oldu|canlı izle|hangi kanalda|saat kaçta|namaz vakti|hava durumu|burç yorum|"

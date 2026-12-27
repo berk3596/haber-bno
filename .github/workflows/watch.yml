@@ -32,7 +32,7 @@ jobs:
           IG_TOKEN_HABER: ${{ secrets.IG_TOKEN_HABER }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Canlı yayın yalnız repo değişkeni LIVE=1 iken ve elle "kuru" seçilmemişken
+          # Canlı yayın: config.yaml → live: true (ya da repo değişkeni LIVE=1); elle "kuru" seçilirse yayın yok
           LIVE: ${{ vars.LIVE }}
           EVENT: ${{ github.event_name }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}

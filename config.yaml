@@ -1,3 +1,5 @@
+# live: true → otomatik yayın açık (OWNER onayı 2026-12-27 18:49). Durdurmak için false yap.
+live: true
 # Haber BNO yayın kuralları (OWNER 2026-12-27: genel gündem, tam tarafsız, günde ~10)
 buffer_x_channel: "6b313abbff36e1dda2fdf850"
 rules:
