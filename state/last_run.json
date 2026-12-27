@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T22:00:05.488903+00:00",
- "items": 645,
- "recent": 619,
- "clusters": 467,
+ "at": "2026-12-27T22:10:05.464168+00:00",
+ "items": 646,
+ "recent": 620,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 15
  },
  "top": [
   {
@@ -78,7 +78,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
+   "title": "Bir dava adamı: Mehmet Akif Ersoy",
    "score": 9.5
   },
   {
@@ -90,6 +90,16 @@
    "tips": [],
    "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Pendik'te bir binada patlama",
+   "score": 7.5
   },
   {
    "groups": [
@@ -123,16 +133,6 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "albayrak",
     "bbc",
     "trt"
@@ -143,13 +143,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
+    "aa",
+    "cumhuriyet",
+    "trt"
    ],
    "tips": [],
-   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
-   "score": 7.0
+   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
+   "score": 9.0
   }
  ],
  "picks": []
