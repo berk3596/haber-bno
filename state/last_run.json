@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T22:30:05.490484+00:00",
- "items": 648,
- "recent": 622,
- "clusters": 464,
+ "at": "2026-12-27T22:40:05.476343+00:00",
+ "items": 649,
+ "recent": 623,
+ "clusters": 463,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,6 +25,7 @@
  "top": [
   {
    "groups": [
+    "aa",
     "afad",
     "cumhuriyet",
     "demiroren",
@@ -46,19 +47,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "title": "Milli Eğitim Bakanı Tekin açıkladı! Yarıyıl tatili ertelenecek mi?",
    "score": 0
   },
   {
@@ -70,19 +59,30 @@
     "dogus"
    ],
    "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "title": "Aslan Park'taki hayvanlar için nakil kararı",
    "score": 0
   },
   {
    "groups": [
-    "aa",
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 11.5
+   "score": 10.0
   },
   {
    "groups": [
@@ -92,7 +92,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u andı",
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
    "score": 9.5
   },
   {
@@ -113,17 +113,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Bugün hava nasıl olacak? Meteoroloji'den sağanak, kuvvetli rüzgar ve sis uyarısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
+   "title": "İL İL HAVA DURUMU TAHMİNLERİ 28 ARALIK: Yarın havalar nasıl olacak? Meteoroloji'den son dakika kar ve sağanak yağış uyarısı!",
    "score": 0
   },
   {
@@ -133,18 +123,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuştu",
-   "score": 7.5
+   "title": "Balıkesir’de dere yatağında mahsur kalan 4 kişi kurtarıldı",
+   "score": 0
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
+   "title": "Adana'da silahla vurulan okul müdür yardımcısı yaşamını yitirdi",
+   "score": 7.0
   },
   {
    "groups": [
@@ -153,8 +143,18 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Karbonmonoksit gazından zehirlenen 2 kişi öldü",
+   "title": "Nusaybin’de karbonmonoksit gazından zehirlenen 2 kişi öldü",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
+   "score": 0
   }
  ],
  "picks": []
