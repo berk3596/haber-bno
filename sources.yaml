@@ -17,16 +17,14 @@ sources:
   - {name: Yeni Şafak, url: "https://www.yenisafak.com/rss?xml=gundem", type: news, group: albayrak, lean: sağ}
   - {name: Sözcü, url: "https://www.sozcu.com.tr/feeds-rss-category-sozcu", type: news, group: sozcu, lean: sol}
   - {name: Cumhuriyet, url: "https://www.cumhuriyet.com.tr/rss/son_dakika.xml", type: news, group: cumhuriyet, lean: sol}
-  - {name: T24, url: "https://t24.com.tr/rss/haber/gundem", type: news, group: t24, lean: sol}
   - {name: Medyascope, url: "https://medyascope.tv/feed/", type: news, group: medyascope, lean: merkez}
   - {name: BBC Türkçe, url: "https://feeds.bbci.co.uk/turkce/rss.xml", type: news, group: bbc, lean: uluslararası}
   - {name: DW Türkçe, url: "https://rss.dw.com/rdf/rss-tur-all", type: news, group: dw, lean: uluslararası}
-  - {name: Euronews Türkçe, url: "https://tr.euronews.com/rss", type: news, group: euronews, lean: uluslararası}
   # İpucu kaynakları (toplayıcılar) — Telegram herkese açık önizleme / web
   - {name: Boşuna Tıklama, url: "https://t.me/s/bosunatiklama", type: tip, group: tip_bt, lean: tip, format: telegram}
   - {name: BPT, url: "https://t.me/s/bpthaber", type: tip, group: tip_bpt, lean: tip, format: telegram}
-  - {name: Solcu Gazete, url: "https://solcugazete.com/feed", type: tip, group: tip_sg, lean: tip}
 # Resmî/ölçüm kaynakları (özel ayrıştırıcılar)
 official:
   afad_min_mag: 4.5          # bu büyüklük ve üstü deprem = resmî tek kaynakla yayın (AFAD), ≥5.5 son dakika
 # Not: BirGün ve Halk TV RSS'leri otomatik istemcileri reddediyor (403); site isteği gereği okunmuyor.
+# Euronews (406), T24 (RSS bozuk), Solcu Gazete (akış yok) şimdilik çıkarıldı; çalışan resmî akış bulunursa eklenir.

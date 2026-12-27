@@ -55,7 +55,8 @@ def rss(src: dict, timeout=20) -> list[dict]:
         desc = clean((f.get("description") or f.get("summary") or f.get("content") or ET.Element("x")).text)
         when = _date((f.get("pubDate") or f.get("published") or f.get("updated") or f.get("date") or ET.Element("x")).text)
         if title:
-            out.append({"id": _id(src["name"], link, title), "source": src["name"], "group": src["group"],
+            sd = "son" in src["url"].lower() or title.lower().startswith(("son dakika", "flaş"))
+            out.append({"id": _id(src["name"], link, title), "source": src["name"], "group": src["group"], "sd": sd,
                         "type": src["type"], "lean": src.get("lean"), "title": title, "desc": desc[:600],
                         "link": link, "at": (when or datetime.now(timezone.utc)).isoformat()})
     return out

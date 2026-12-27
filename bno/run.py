@@ -93,7 +93,8 @@ def decide(clusters, posted, now):
             continue
         span = (datetime.fromisoformat(c["last"]) - datetime.fromisoformat(c["first"])).total_seconds() / 60
         c["breaking"] = (n >= rules["breaking_groups"] and span <= rules["breaking_window_min"] and age <= 60
-                         and (c["agency"] or n >= rules["breaking_groups"] + 1))
+                         and (c["agency"] or n >= rules["breaking_groups"] + 1)
+                         and len({i["group"] for i in c["items"] if i.get("sd")}) >= 2)   # en az 2 yayın "son dakika" diyor
         c["score"] = n * 2 + (2 if c["agency"] else 0) + len(c["leans"]) * 0.5 - age / 60
         cands.append(c)
     cands.sort(key=lambda c: -c["score"])
