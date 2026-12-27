@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T18:30:05.476333+00:00",
+ "at": "2026-12-27T18:40:05.487659+00:00",
  "items": 644,
  "recent": 621,
  "clusters": 484,
@@ -27,7 +27,6 @@
    "groups": [
     "aa",
     "ciner",
-    "cumhuriyet",
     "demiroren",
     "medyascope",
     "trt"
@@ -59,7 +58,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bir dava adamı: Mehmet Akif Ersoy",
+   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
    "score": 0
   },
   {
@@ -117,16 +116,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Konya'da çöken binada üç kişi can vermişti. İlk bilirkişi raporu ortaya çıktı",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "demiroren"
@@ -144,6 +133,16 @@
    "tips": [],
    "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Van'da konteynerlerin kurulumu sürüyor",
+   "score": 7.0
   },
   {
    "groups": [
