@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T08:10:05.391347+00:00",
- "items": 641,
- "recent": 612,
- "clusters": 462,
+ "at": "2026-12-28T08:20:05.388220+00:00",
+ "items": 640,
+ "recent": 611,
+ "clusters": 463,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -30,36 +30,26 @@
     "ciner",
     "cumhuriyet",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "dogus",
+    "sozcu",
     "trt",
     "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
+   "tips": [],
+   "title": "SON DAKİKA | ABD, Küba'ya askeri saldırı başlattığını açıkladı! Donald Trump'tan açıklama",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
+    "dogus",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
-   "tips": [],
-   "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
    "score": 0
   },
   {
@@ -76,13 +66,13 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
+    "cumhuriyet",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Ekonomi Koordinasyon Kurulu toplandı",
-   "score": 9.0
+   "title": "Son Dakika | Ticaret Bakanlığı şikayetler sonrası harekete geçti: AVM'lere 'Cuma Namazı' genelgesi",
+   "score": 0
   },
   {
    "groups": [
@@ -93,6 +83,17 @@
    ],
    "tips": [],
    "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "dw",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Sırbistan'da cumhurbaşkanlığı seçimi: Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
    "score": 0
   },
   {
@@ -128,12 +129,12 @@
   {
    "groups": [
     "demiroren",
-    "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "SPK: Yatırımcılara toplam 199,5 milyar TL ödeme yapıldı",
-   "score": 7.5
+   "title": "SON DAKİKA! SPK açıkladı: 444 bin yatırımcıya 199,5 milyar lira ödeme yapıldı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -148,12 +149,12 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İran: Hürmüz Boğazı'nda mayına çarpan 3 petrol tankerinde patlama meydana geldi",
-   "score": 9.0
+   "title": "ASELSAN ile TUSAŞ arasında 549 milyon dolarlık imza",
+   "score": 0
   }
  ],
  "picks": []
