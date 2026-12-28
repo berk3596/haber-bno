@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T08:00:05.433731+00:00",
- "items": 640,
- "recent": 611,
- "clusters": 459,
+ "at": "2026-12-28T08:10:05.391347+00:00",
+ "items": 641,
+ "recent": 612,
+ "clusters": 462,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 16
  },
  "top": [
   {
@@ -30,9 +30,7 @@
     "ciner",
     "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "sozcu"
    ],
    "tips": [],
    "title": "Trump: Küba'ya saldırı gerçekleştirdik",
@@ -61,7 +59,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Son Dakika | Ticaret Bakanlığı şikayetler sonrası harekete geçti: AVM'lere 'Cuma Namazı' genelgesi",
+   "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
    "score": 0
   },
   {
@@ -83,19 +81,8 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Ekonomi Koordinasyon Kurulu yılın son toplantısı için toplandı",
+   "title": "Ekonomi Koordinasyon Kurulu toplandı",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ASELSAN ve TUSAŞ arasında 549 milyon dolarlık anlaşma",
-   "score": 11.5
   },
   {
    "groups": [
@@ -105,18 +92,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde deprem hareketliği",
+   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
    "score": 0
   },
   {
    "groups": [
-    "demiroren",
+    "cumhuriyet",
     "dogus",
     "trt"
    ],
    "tips": [],
    "title": "Türkşeker 259 işçi alımı yapacak. İŞKUR Türkşeker işçi alımı başvurusu nasıl yapılır?",
-   "score": 7.5
+   "score": 0
   },
   {
    "groups": [
@@ -140,74 +127,34 @@
   },
   {
    "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Trump, Fed'i düşman ilan etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
-   "score": 0
-  }
- ],
- "picks": [
-  {
-   "id": "20261228-1100-5404",
-   "headline": "ASELSAN ile TUSAŞ arasında 549,3 milyon dolarlık sözleşme imzalandı",
-   "summary": "ASELSAN ile TUSAŞ arasında yeni sözleşmeler imzalandığı duyuruldu. Yapılan anlaşmanın toplam tutarının 549,3 milyon dolar olduğu açıklandı.",
-   "x_text": "ASELSAN ile TUSAŞ arasında 549,3 milyon dolarlık sözleşme imzalandı.\n\nKaynak: CNN Türk, TRT Haber",
-   "category": "Ekonomi",
-   "hashtags": [
-    "aselsan",
-    "tusaş",
-    "ekonomi"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "ASELSAN building",
-    "must": [
-     "ASELSAN"
-    ],
-    "alt": [
-     "TUSAŞ"
-    ]
-   },
-   "photo": null,
-   "icon": "ekonomi",
-   "sources": [
-    "CNN Türk",
-    "TRT Haber",
-    "Sözcü",
-    "AA"
-   ],
-   "groups": [
-    "aa",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.cnnturk.com/ekonomi/aselsan-ve-tusas-arasinda-549-milyon-dolarlik-anlasma-3514547",
-    "https://www.trthaber.com/haber/savunma/aselsan-ile-tusas-arasinda-549-milyon-dolarlik-imza-968084.html",
-    "https://www.trthaber.com/haber/savunma/aselsan-ile-tusas-arasinda-549-milyon-dolarlik-imza-968084.html",
-    "https://www.sozcu.com.tr/aselsan-ve-tusas-arasinda-milyon-dolarlik-sozlesme-p394285",
-    "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ve-tusas-arasinda-549-3-milyon-dolarlik-sozlesmeler-imzalandi/4172872"
+   "title": "SPK: Yatırımcılara toplam 199,5 milyar TL ödeme yapıldı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1100-5404.jpg",
-   "ig": "17936470134431636",
-   "x": "6b321768566862e1b5b2f98f"
+   "tips": [],
+   "title": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İran: Hürmüz Boğazı'nda mayına çarpan 3 petrol tankerinde patlama meydana geldi",
+   "score": 9.0
   }
- ]
+ ],
+ "picks": []
 }
