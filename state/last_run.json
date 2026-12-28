@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T14:40:05.799513+00:00",
+ "at": "2026-12-28T14:50:05.775443+00:00",
  "items": 639,
  "recent": 616,
- "clusters": 482,
+ "clusters": 484,
  "errors": {},
  "counts": {
   "AA": 26,
@@ -34,7 +34,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
-   "score": 10.41
+   "score": 10.24
   },
   {
    "groups": [
@@ -49,25 +49,33 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "ciner",
+    "sozcu",
+    "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "KPSS yerleştirme sonuçları açıklandı.",
-   "score": 5.73
+   "tips": [],
+   "title": "Ataköy’deki çifte cinayetin perde arkası: 150 milyonluk alacak, 10 milyonluk cinayet!",
+   "score": 7.5
   },
   {
    "groups": [
-    "bbc",
+    "ciner",
     "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Yapay zekalı şantaj",
+   "score": 7.0
   },
   {
    "groups": [
@@ -101,22 +109,32 @@
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA! Ataköy’deki çifte cinayette detaylar ortaya çıktı! Tetikçi cinayeti kabul etti:“10 milyon alacaktım ama...\"",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
+    "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
+   "title": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
    "score": 0
   },
   {
@@ -128,26 +146,6 @@
    "tips": [],
    "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | AK Parti Sözcüsü Ömer Çelik: Küba'nın egemenliğine saldırılar kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Ankara'da silah fabrikasında çıkan yangın söndürüldü",
-   "score": 7.0
   }
  ],
  "picks": [],
