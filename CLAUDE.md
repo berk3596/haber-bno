@@ -11,3 +11,6 @@
 - Canlı/kapalı: config.yaml → live. Tarama: TR 06-02 her 10 dk, 02-06 saatte bir (watch.yml).
 - X görseli: kart Buffer'a yüklenir (uploads.buffer.com, asset id) ve gönderiye eklenir; yükleme olmazsa metin gider.
 - Hashtag: Instagram'da 4 konu etiketi + #haberbno (IG sınırı 5); X'te hashtag YOK (OWNER 2026-12-27).
+- Ek biçimler (OWNER 2026-12-28): her haber IG hikâyesi; son dakika / 4+ kaynak → ayrıca Reels (yalnız Reels sekmesi);
+  21:00 "Bugün Ne Oldu" (5-7 haber, kaydırmalı + X), 08:00 "Güne Başlarken" (son 11 saatten 3+ haber). state/summaries.json.
+- Tanıtım gönderisi: şimdilik YOK (OWNER). X'te gelişmeleri aynı zincire ekleme: henüz yapılmadı.
