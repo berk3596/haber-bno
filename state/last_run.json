@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T10:40:05.352238+00:00",
- "items": 629,
- "recent": 608,
- "clusters": 480,
+ "at": "2026-12-28T10:50:05.375741+00:00",
+ "items": 628,
+ "recent": 607,
+ "clusters": 482,
  "errors": {},
  "counts": {
-  "AA": 22,
+  "AA": 21,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,14 +26,11 @@
   {
    "groups": [
     "bbc",
-    "ciner",
     "cumhuriyet",
     "demiroren",
     "dw",
     "medyascope",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "sozcu"
    ],
    "tips": [],
    "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
@@ -41,14 +38,14 @@
   },
   {
    "groups": [
+    "afad",
     "albayrak",
-    "cumhuriyet",
     "demiroren",
     "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "title": "Ege Denizi - [173.73 km] Datça (Muğla) 4.6 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -76,15 +73,24 @@
   },
   {
    "groups": [
-    "aa",
+    "bbc",
+    "cumhuriyet",
+    "dw",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Osman Kavala’dan Gezi davasındaki hak ihlallerine tepki: “İnsan hayatıyla oynamak bu kadar kolay olmamalı”",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "demiroren",
-    "trt"
+    "dogus",
+    "sozcu"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Cumhurbaşkanı Erdoğan: \"2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız da milletimizin hizmetinde olacak.\"",
-   "score": 8.85
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan: Sağlık hizmetlerinde devrim yaptık",
+   "score": 7.5
   },
   {
    "groups": [
@@ -95,6 +101,16 @@
    "tips": [],
    "title": "31 Aralık Perşembe yarım gün mü, okullar tatil mi? 1 Ocak resmi tatil mi?",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | ABD, Küba'ya askeri saldırı başlattığını açıkladı! Donald Trump'tan açıklama",
+   "score": 0
   },
   {
    "groups": [
@@ -118,16 +134,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Helikopter destekli operasyonda 320 kilogram uyuşturucu ele geçirildi",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
     "trt"
@@ -145,16 +151,6 @@
    "tips": [],
    "title": "Prof. Dr. Medaim Yanık vefat etti",
    "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Osman Kavala’dan Gezi davasındaki hak ihlallerine tepki: “İnsan hayatıyla oynamak bu kadar kolay olmamalı”",
-   "score": 7.5
   }
  ],
  "picks": []
