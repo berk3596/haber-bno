@@ -8,9 +8,9 @@ rules:
   min_groups: 2             # en az 2 BAĞIMSIZ kaynak (ipucu sayfaları sayılmaz)
   breaking_groups: 4        # 4+ kaynak (ajans/resmî dahil; yoksa 5+) ...
   breaking_window_min: 30   # ... 30 dk içinde → son dakika (sırayı bekleme)
-  min_gap_min: 55           # normal gönderiler arası en az
-  max_per_day: 12           # normal haber (son dakika hariç), 23:00'e kadar eşit aralıkla yayılır
-  max_breaking_per_day: 4
+  min_gap_min: 20          # normal gönderiler arası en az (gerçek aralık: kalan hak 23:00'e yayılır)
+  max_per_day: 24           # OWNER 2026-12-28: 20-25 normal haber; 07-23 arası ~40 dk'da bir
+  max_breaking_per_day: 6
   day_end: 23
   quiet_from: 1             # TR saatiyle 01:00-07:00 sessiz (yalnız büyük son dakika / deprem)
   quiet_to: 7
