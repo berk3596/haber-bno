@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T16:40:05.815286+00:00",
- "items": 619,
- "recent": 599,
- "clusters": 474,
+ "at": "2026-12-28T16:50:05.785169+00:00",
+ "items": 623,
+ "recent": 603,
+ "clusters": 476,
  "errors": {},
  "counts": {
-  "AA": 10,
+  "AA": 12,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -32,6 +32,28 @@
    ],
    "tips": [],
    "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -59,33 +81,13 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "sozcu"
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan: Sağlık hizmetlerinde devrim yaptık",
-   "score": 7.5
+   "score": 0
   },
   {
    "groups": [
@@ -105,16 +107,6 @@
    ],
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -140,6 +132,16 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren"
    ],
@@ -148,61 +150,6 @@
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-1940-2794",
-   "headline": "Cumhurbaşkanı Erdoğan: Sağlık alanında 24 senede devrim yaptık",
-   "summary": "Cumhurbaşkanı Erdoğan, sağlık alanında 24 senede devrim yaptıklarını söyledi. Erdoğan, herkesin sağlık hizmetine erişimini hak olarak kabul ettiklerini belirtti.",
-   "x_text": "Cumhurbaşkanı Erdoğan: Sağlık alanında 24 senede devrim yaptık. Erdoğan, herkesin sağlık hizmetine erişimini hak kabul ettiklerini ifade etti.\n\nKaynak: NTV, Hürriyet",
-   "category": "Sağlık",
-   "hashtags": [
-    "sağlık",
-    "erdoğan",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Recep Tayyip Erdoğan",
-    "must": [
-     "Erdoğan"
-    ],
-    "alt": [
-     "Recep Tayyip Erdogan"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg",
-    "title": "File:Turkish President Recep Tayyip Erdoğan in January 2024 (cropped).jpg",
-    "license": "CC BY 2.0",
-    "artist": "Rory Arnold",
-    "w": 1527,
-    "h": 1976
-   },
-   "icon": "saglik",
-   "sources": [
-    "NTV",
-    "Hürriyet",
-    "Sözcü"
-   ],
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-insan-merkezli-siyaset-yapiyoruz-1757622",
-    "https://www.hurriyet.com.tr/gundem/saglik-araclari-filosu-gucleniyor-cumhurbaskani-erdogandan-onemli-aciklamalar-43429561",
-    "https://www.sozcu.com.tr/cumhurbaskani-erdogan-saglik-alaninda-24-senede-devrim-yaptik-p394346"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1940-2794.jpg",
-   "ig": "18158999626519763",
-   "x": "6b329139fc98c37142396df9",
-   "story": "18084800534392214"
-  }
- ],
+ "picks": [],
  "summary": null
 }
