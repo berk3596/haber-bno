@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T08:40:05.388151+00:00",
- "items": 636,
- "recent": 611,
- "clusters": 465,
+ "at": "2026-12-28T08:50:05.376894+00:00",
+ "items": 637,
+ "recent": 612,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,12 +25,12 @@
  "top": [
   {
    "groups": [
-    "aa",
     "bbc",
     "ciner",
     "cumhuriyet",
     "demiroren",
     "sozcu",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
@@ -53,13 +53,24 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
     "cumhuriyet",
-    "dogus"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "title": "Ege Denizi'nde deprem hareketliği",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Ekonomi Koordinasyon Kurulu toplandı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -85,34 +96,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Ekonomi Koordinasyon Kurulu toplandı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
+    "bbc",
     "cumhuriyet",
-    "demiroren",
-    "trt"
+    "dw",
+    "medyascope"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "title": "Sırbistan'da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti",
    "score": 0
   },
   {
@@ -127,16 +117,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkşeker 259 işçi alımı yapacak. İŞKUR Türkşeker işçi alımı başvurusu nasıl yapılır?",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "dogus",
     "trt"
@@ -147,12 +127,32 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
+   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SPK'dan tasfiye edilen yatırım fonları açıklaması: 199,5 milyar TL ödeme yapıldı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Avrupa'da siber saldırılar son çeyrekte yüzde 207 arttı",
    "score": 9.0
   }
  ],
