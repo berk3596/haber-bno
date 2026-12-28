@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T18:20:05.795121+00:00",
+ "at": "2026-12-28T18:23:58.735001+00:00",
  "items": 627,
  "recent": 604,
- "clusters": 469,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 15,
@@ -27,17 +27,39 @@
    "groups": [
     "aa",
     "albayrak",
-    "bbc",
-    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "title": "ABD’nin Küba saldırısı altını nasıl etkiledi?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
    "score": 0
   },
   {
@@ -49,17 +71,6 @@
    ],
    "tips": [],
    "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
    "score": 0
   },
   {
@@ -105,6 +116,16 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Ersoy Ve Bakan Çiftçi’den vize zirvesi… Körfez ve Avrupa ülkelerine yönelik vize uygulamaları masaya yatırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -132,82 +153,8 @@
    "tips": [],
    "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
    "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 28 Aralık 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
-   "score": 5.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Akım videosu çığlık çığlığa bitti",
-   "score": 5.0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-2120-2231",
-   "headline": "Bakanlar Ersoy ve Çiftçi Körfez ve Avrupa vize uygulamalarını değerlendirdi",
-   "summary": "Bakan Ersoy ve Bakan Çiftçi gerçekleştirilen zirvede bir araya geldi. Görüşmede Körfez ve Avrupa ülkelerine yönelik vize uygulamaları masaya yatırıldı.",
-   "x_text": "Bakanlar Ersoy ve Çiftçi Körfez ve Avrupa vize uygulamalarını değerlendirdi. Zirvede Körfez ve Avrupa ülkelerine yönelik vize konuları ele alındı.\n\nKaynak: Hürriyet, Milliyet",
-   "category": "Siyaset",
-   "hashtags": [
-    "vize",
-    "siyaset",
-    "gündem",
-    "avrupa"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Mehmet Nuri Ersoy",
-    "must": [
-     "Mehmet",
-     "Ersoy"
-    ],
-    "alt": [
-     "Mehmet Nuri Ersoy"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Mehmet_Nuri_Ersoy_in_November_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Nuri_Ersoy_in_November_2023.jpg",
-    "title": "File:Mehmet Nuri Ersoy in November 2023.jpg",
-    "license": "CC BY 4.0",
-    "artist": "The President's Office, Maldives",
-    "w": 1272,
-    "h": 1813
-   },
-   "icon": "siyaset",
-   "sources": [
-    "Hürriyet",
-    "Milliyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "demiroren"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.hurriyet.com.tr/gundem/bakan-ersoy-ve-bakan-ciftciden-vize-zirvesi-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalari-masaya-yatirildi-43430014",
-    "https://www.milliyet.com.tr/gundem/bakan-ciftci-ve-bakan-ersoydan-vize-mesaisi-korfez-ulkeleri-ve-avrupa-masada-7831985",
-    "https://www.aa.com.tr/tr/gundem/bakanlar-ciftci-ve-ersoy-korfez-ve-avrupa-ulkelerine-yonelik-vize-uygulamalarini-degerlendirdi/4173929"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2120-2231.jpg",
-   "ig": "17955561207370697",
-   "x": "6b32a907342c77b88143d6fe",
-   "story": "17903561400613179"
-  }
- ],
+ "picks": [],
  "summary": null
 }
