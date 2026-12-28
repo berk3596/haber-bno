@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T17:30:05.780206+00:00",
- "items": 621,
- "recent": 600,
- "clusters": 471,
+ "at": "2026-12-28T17:40:05.755987+00:00",
+ "items": 622,
+ "recent": 601,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 13,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -29,6 +29,7 @@
     "bbc",
     "ciner",
     "cumhuriyet",
+    "demiroren",
     "dogus",
     "dw",
     "sozcu",
@@ -53,14 +54,13 @@
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "trt"
+    "dogus",
+    "sozcu",
+    "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
-   "score": 0
+   "tips": [],
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "score": 9.5
   },
   {
    "groups": [
@@ -74,16 +74,6 @@
   },
   {
    "groups": [
-    "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "dw"
@@ -94,42 +84,12 @@
   },
   {
    "groups": [
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "dogus",
     "trt"
    ],
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kırşehir'de otomobil ile tırın çarpışması sonucu 4 kişi öldü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -151,8 +111,103 @@
    "tips": [],
    "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye Kupası'nda son 16 turu heyecanı 12 Ocak'ta başlayacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Esenyurt'ta kentsel dönüşüm nedeniyle yıkımı yapılan bina E-5 karayoluna doğru çöktü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "KPSS yerleştirme sonuçları açıklandı.",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261228-2040-3514",
+   "headline": "Kırşehir'de tır ile otomobilin çarpıştığı kazada 4 kişi hayatını kaybetti",
+   "summary": "Kırşehir-Kayseri yolunda tır ile otomobilin çarpışması sonucu 4 kişi yaşamını yitirdi. Kazayla ilgili detaylar paylaşılırken hayatını kaybedenlerin aynı aileden olduğu bildirildi.",
+   "x_text": "Kırşehir-Kayseri yolunda tır ile otomobilin çarpıştığı kazada aynı aileden 4 kişi hayatını kaybetti.\n\nKaynak: NTV, Sabah",
+   "category": "Yaşam",
+   "hashtags": [
+    "kırşehir",
+    "kaza",
+    "trafik",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Kırşehir",
+    "must": [
+     "Kırşehir"
+    ],
+    "alt": [
+     "Kırşehir Turkey",
+     "Kırşehir city"
+    ]
+   },
+   "photo": null,
+   "icon": "trafik",
+   "sources": [
+    "NTV",
+    "Sabah",
+    "Sözcü",
+    "Cumhuriyet"
+   ],
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/kirsehirde-feci-kaza-4-kisi-hayatini-kaybetti-1757671",
+    "https://www.sabah.com.tr/yasam/kirsehir-kayseri-yolunda-feci-kaza-4-kisi-hayatini-kaybetti-7731464",
+    "https://www.sozcu.com.tr/kirsehir-kaza-4-olu-p394431",
+    "https://www.cumhuriyet.com.tr/turkiye/kirsehir-de-feci-kaza-tir-otomobile-carpti-ayni-aileden-4-kisi-oldu-2568767"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2040-3514.jpg",
+   "ig": "18384031885241942",
+   "x": "6b329fc79efd29bb4728954f",
+   "story": "17908775652672929",
+   "reel": "18137876197771408"
+  }
+ ],
  "summary": null
 }

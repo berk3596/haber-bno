@@ -695,5 +695,32 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2010-8775.jpg",
   "groups": 3,
   "ig": "18391187767234029"
+ },
+ {
+  "at": "2026-12-28T20:40:05.755987+03:00",
+  "at_utc": "2026-12-28T17:40:05.755987+00:00",
+  "stems": [
+   "ailed",
+   "aynı",
+   "feci",
+   "hayat",
+   "kaybe",
+   "kayse",
+   "kaza",
+   "kişi",
+   "kırşe",
+   "otomo",
+   "tır",
+   "yolun",
+   "çarpt",
+   "öldü"
+  ],
+  "breaking": false,
+  "id": "20261228-2040-3514",
+  "headline": "Kırşehir'de tır ile otomobilin çarpıştığı kazada 4 kişi hayatını kaybetti",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2040-3514.jpg",
+  "groups": 4,
+  "ig": "18384031885241942"
  }
 ]
