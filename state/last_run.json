@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T22:10:05.832923+00:00",
- "items": 627,
- "recent": 603,
- "clusters": 462,
+ "at": "2026-12-28T22:20:05.620995+00:00",
+ "items": 628,
+ "recent": 605,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 17,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 15
  },
  "top": [
   {
@@ -68,6 +68,19 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "ciner",
     "cumhuriyet",
@@ -77,30 +90,6 @@
    ],
    "tips": [],
    "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi ve Bakan Ersoy'dan vize zirvesi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -129,13 +118,23 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
+    "ciner",
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "Arda Güler'e büyük onur: 2 ödülün sahibi oldu",
+   "title": "Bakan Çiftçi ve Bakan Ersoy'dan vize zirvesi",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Siverek'te komşu kavgası: 5 yaralı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -144,7 +143,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+   "title": "Türkiye Kupası Galatasaray'ın!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki bakan Avrupa ve Körfez ülkelerine yönelik vize uygulamalarını değerlendirdi",
    "score": 0
   },
   {
@@ -155,16 +164,6 @@
    ],
    "tips": [],
    "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye Kupası'nda son 16 turu heyecanı 12 Ocak'ta başlayacak",
    "score": 0
   }
  ],
