@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T12:40:05.780898+00:00",
- "items": 629,
- "recent": 607,
+ "at": "2026-12-28T12:50:06.069523+00:00",
+ "items": 628,
+ "recent": 606,
  "clusters": 484,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -37,17 +37,6 @@
    "tips": [],
    "title": "Ege Denizi - [144.13 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Devlet Bahçeli: Barışın merkezi Ankara",
-   "score": 9.5
   },
   {
    "groups": [
@@ -91,13 +80,13 @@
   },
   {
    "groups": [
-    "demiroren",
+    "ciner",
     "medyascope",
     "trt"
    ],
    "tips": [],
-   "title": "ABD 65 yıl sonra Küba'yı vurdu! Domuzlar Körfezi'nden Havana saldırısına: İki ülke arasındaki krizlerin tarihi",
-   "score": 7.5
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
+   "score": 0
   },
   {
    "groups": [
@@ -116,7 +105,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA: Cumhurbaşkanı Erdoğan'dan ödül töreninde dikkat çeken mesaj! ''Mahalle baskısını reddediyoruz''",
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
   },
   {
@@ -126,7 +115,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
+   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
    "score": 0
   },
   {
@@ -136,7 +125,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Medaim Yanık kimdir? Prof. Dr. Medaim Yanık neden öldü? Medaim ne demek?",
+   "title": "Prof. Dr. Medaim Yanık vefat etti",
    "score": 0
   },
   {
@@ -148,6 +137,15 @@
    "tips": [],
    "title": "Osman Kavala’dan Gezi davasındaki hak ihlallerine tepki: “İnsan hayatıyla oynamak bu kadar kolay olmamalı”",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
   }
  ],
  "picks": [],
