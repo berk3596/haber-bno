@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T16:00:05.842496+00:00",
- "items": 626,
- "recent": 604,
- "clusters": 473,
+ "at": "2026-12-28T16:10:05.780894+00:00",
+ "items": 623,
+ "recent": 603,
+ "clusters": 475,
  "errors": {},
  "counts": {
-  "AA": 15,
+  "AA": 13,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 13
  },
  "top": [
   {
@@ -33,7 +33,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
    "score": 0
   },
   {
@@ -51,23 +51,12 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "title": "AKP Sözcüsü Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
    "score": 0
   },
   {
@@ -80,6 +69,26 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
    "score": 0
   },
   {
@@ -119,18 +128,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Ataköy’deki çifte cinayetin perde arkası: 150 milyonluk alacak, 10 milyonluk cinayet!",
+   "title": "SON DAKİKA! Ataköy’deki çifte cinayette detaylar ortaya çıktı! Tetikçi cinayeti kabul etti:“10 milyon alacaktım ama...\"",
    "score": 7.5
   },
   {
    "groups": [
     "aa",
-    "demiroren",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
-   "score": 9.0
+   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+   "score": 0
   },
   {
    "groups": [
@@ -139,20 +148,65 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki",
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261228-1910-2353",
+   "headline": "Ataköy'deki çifte cinayette tetikçinin cinayeti kabul ettiği bildirildi",
+   "summary": "İstanbul Ataköy'de meydana gelen çifte cinayetle ilgili detaylar ortaya çıktı. Cinayeti kabul ettiği belirtilen tetikçinin 10 milyon lira almak üzere anlaştığını söylediği aktarıldı. Olayın arkasında 150 milyon liralık bir alacak konusunun bulunduğu ifade edildi.",
+   "x_text": "Ataköy'deki çifte cinayette tetikçinin cinayeti kabul ettiği bildirildi. Cinayetin 150 milyon liralık bir alacak iddiası ve 10 milyon liralık bir anlaşmayla bağlantılı olduğu aktarıldı.\n\nKaynak: Sabah, Habertürk",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "istanbul",
+    "ataköy"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Atakoy Istanbul",
+    "must": [
+     "Atakoy"
+    ],
+    "alt": [
+     "Bakirkoy Istanbul"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Atakoy_-_panoramio_-_sasikan_%282%29.jpg/1920px-Atakoy_-_panoramio_-_sasikan_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Atakoy_-_panoramio_-_sasikan_(2).jpg",
+    "title": "File:Atakoy - panoramio - sasikan (2).jpg",
+    "license": "CC BY 3.0",
+    "artist": "sasikan",
+    "w": 3648,
+    "h": 2736
+   },
+   "icon": "yargi",
+   "sources": [
+    "Sabah",
+    "Habertürk",
+    "Sözcü"
+   ],
+   "groups": [
+    "ciner",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.sabah.com.tr/yasam/son-dakika-atakoydeki-cifte-cinayette-detaylar-ortaya-cikti-tetikci-cinayeti-kabul-etti10-milyon-alacaktim-ama-7731342",
+    "https://www.haberturk.com/gundem/atakoy-deki-cifte-cinayetin-perde-arkasi-150-milyonluk-alacak-10-milyonluk-cinayet-3938425",
+    "https://www.sozcu.com.tr/istanbul-da-cifte-cinayetin-perde-arkasi-ortaya-cikti-p394397"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1910-2353.jpg",
+   "ig": "18179624227458611",
+   "x": "6b328aa3342c77b881368ba1 (metin)",
+   "story": "17892867006622886"
+  }
+ ],
  "summary": null
 }
