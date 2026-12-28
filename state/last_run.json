@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T09:10:05.435236+00:00",
- "items": 638,
- "recent": 615,
+ "at": "2026-12-28T09:20:05.380131+00:00",
+ "items": 637,
+ "recent": 614,
  "clusters": 483,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -35,7 +35,20 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
    "score": 0
   },
   {
@@ -62,15 +75,23 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
    ],
-   "tips": [
-    "tip_bpt"
+   "tips": [],
+   "title": "Mersin'de uyuşturucu operasyonu. Bakan Gürlek: 903 ton arek cevizinde uyarıcı madde tespit edildi",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
    ],
-   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
-   "score": 0
+   "tips": [],
+   "title": "31 Aralık Perşembe yarım gün mü, okullar tatil mi? 1 Ocak resmi tatil mi?",
+   "score": 7.5
   },
   {
    "groups": [
@@ -79,7 +100,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
+   "title": "Trump çip tasarısını imzalamayacak! Neden geri adım attı?",
    "score": 7.5
   },
   {
@@ -94,16 +115,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "PERŞEMBE YARIM GÜN MÜ? Yılbaşı tatili kaç gün? 31 Aralık Perşembe günü okullar yarım gün mü? 1 Ocak resmi tatil mi? MEB takvimine göre yılbaşı tatili - Özel okullar ve kurslar için durum",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "demiroren",
     "trt",
     "turkuvaz"
@@ -111,16 +122,6 @@
    "tips": [],
    "title": "SPK'dan tasfiye edilen yatırım fonları açıklaması: 199,5 milyar TL ödeme yapıldı",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-   "score": 0
   },
   {
    "groups": [
@@ -145,12 +146,12 @@
   {
    "groups": [
     "aa",
-    "sozcu",
+    "albayrak",
     "trt"
    ],
    "tips": [],
-   "title": "Prof. Dr. Medaim Yanık vefat etti",
-   "score": 0
+   "title": "Van'da hasar tespit çalışmaları tamamlandı",
+   "score": 9.0
   }
  ],
  "picks": []
