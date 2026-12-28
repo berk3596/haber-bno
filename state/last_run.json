@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T06:40:05.351147+00:00",
- "items": 642,
- "recent": 611,
- "clusters": 470,
+ "at": "2026-12-28T06:50:05.364636+00:00",
+ "items": 640,
+ "recent": 610,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -40,19 +40,8 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde deprem hareketliği",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "sozcu",
     "trt",
@@ -60,7 +49,19 @@
    ],
    "tips": [],
    "title": "Ticaret Bakanlığı'ndan AVM'lere cuma namazı genelgesi",
-   "score": 11.5
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+   "score": 0
   },
   {
    "groups": [
@@ -116,36 +117,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump'tan olay sözler: ABD'nin en tehlikeli düşmanı Fed",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "trt"
@@ -153,62 +124,37 @@
    "tips": [],
    "title": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı 38 uzman yardımcısı alacak",
    "score": 9.0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261228-0940-6353",
-   "headline": "Ticaret Bakanlığı'ndan AVM'lere cuma namazı genelgesi gönderildi",
-   "summary": "Ticaret Bakanlığı, şikayetler üzerine AVM'lere cuma namazı genelgesi gönderdi. Yeni düzenlemeyle ilgili detaylar ve kararlar kamuoyuna duyuruldu.",
-   "x_text": "Ticaret Bakanlığı'ndan AVM'lere cuma namazı genelgesi gönderildi. Şikayetler üzerine harekete geçen bakanlık yeni kararları duyurdu.\n\nKaynak: CNN Türk, Sabah",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "ticaretbakanlığı",
-    "avm",
-    "haber"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of Trade Turkey building",
-    "must": [
-     "Ministry",
-     "Trade"
-    ],
-    "alt": [
-     "Ticaret Bakanligi",
-     "Ankara Ministry building"
-    ]
-   },
-   "photo": null,
-   "icon": "siyaset",
-   "sources": [
-    "CNN Türk",
-    "Sabah",
-    "Sözcü",
-    "TRT Haber",
-    "Yeni Şafak"
-   ],
    "groups": [
     "albayrak",
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "breaking": true,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.cnnturk.com/turkiye/ticaret-bakanligindan-avmlere-cuma-namazi-genelgesi-3514492",
-    "https://www.sabah.com.tr/gundem/2026/12/28/son-dakika-ticaret-bakanligi-sikayetler-sonrasi-harekete-gecti-avmlere-cuma-namazi-genelgesi",
-    "https://www.sozcu.com.tr/bakanlik-genelge-gonderdi-avm-lerde-cuma-namazi-karari-p394226",
-    "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
-    "https://www.yenisafak.com/gundem/bakanliktan-cuma-namazi-genelgesi-ibadete-engel-olan-avmlere-ceza-yagacak-4886563"
+   "title": "Muğla'da yaylada mahsur kalan 10 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0940-6353.jpg",
-   "ig": "18667178602013412",
-   "x": "6b3204e265381f754b9133f0"
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Aksaray'da, caddede yürürken etrafa ateş açan ve alkollü olduğu iddia edilen 58 yaşındaki Mesut Kılıç, otobüs durağında bekleyen ve kendisini, \"Havaya ateş açma\" diye uyaran 18 yaşındaki komşusu Suhanmir Başbuğ'u, tabanc",
+   "score": 4.08
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kıyı Emniyeti işçi alımı başvuru ekranı. 96 daimi işçi alımı yapılacak, başvuru nasıl yapılır?",
+   "score": 5.0
   }
- ]
+ ],
+ "picks": []
 }
