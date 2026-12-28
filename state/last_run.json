@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T13:50:05.819564+00:00",
- "items": 633,
- "recent": 611,
- "clusters": 484,
+ "at": "2026-12-28T14:00:05.856474+00:00",
+ "items": 634,
+ "recent": 612,
+ "clusters": 483,
  "errors": {},
  "counts": {
-  "AA": 25,
+  "AA": 26,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,19 +20,19 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 12
+  "BPT (ipucu)": 13
  },
  "top": [
   {
    "groups": [
+    "albayrak",
     "ciner",
     "demiroren",
-    "medyascope",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
-   "score": 0
+   "title": "Yapay zekalı şantaj",
+   "score": 9.5
   },
   {
    "groups": [
@@ -55,7 +55,29 @@
     "tip_bpt"
    ],
    "title": "KPSS yerleştirme sonuçları açıklandı.",
-   "score": 6.56
+   "score": 6.4
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
+   "score": 8.58
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
+   "score": 0
   },
   {
    "groups": [
@@ -99,6 +121,16 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "AK Parti MYK toplandı.. Parti Sözcüsü Çelik'ten önemli mesajlar",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "ciner",
     "sozcu",
     "turkuvaz"
@@ -110,41 +142,11 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Yapay zekalı şantaj",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "trt"
    ],
    "tips": [],
    "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Prof. Dr. Medaim Yanık vefat etti",
    "score": 0
   }
  ],
