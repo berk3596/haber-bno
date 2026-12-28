@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T15:20:06.004813+00:00",
- "items": 634,
- "recent": 610,
- "clusters": 479,
+ "at": "2026-12-28T15:30:05.887211+00:00",
+ "items": 631,
+ "recent": 609,
+ "clusters": 481,
  "errors": {},
  "counts": {
   "AA": 20,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 13
  },
  "top": [
   {
@@ -46,29 +46,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
-   "score": 9.74
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki",
-   "score": 0
+   "score": 9.58
   },
   {
    "groups": [
@@ -92,6 +70,16 @@
   },
   {
    "groups": [
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "dogus",
     "trt"
@@ -99,6 +87,16 @@
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA! Ataköy’deki çifte cinayette detaylar ortaya çıktı! Tetikçi cinayeti kabul etti:“10 milyon alacaktım ama...\"",
+   "score": 7.5
   },
   {
    "groups": [
@@ -122,6 +120,16 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "trt"
@@ -137,67 +145,10 @@
     "trt"
    ],
    "tips": [],
-   "title": "Çöp kutusunda mahsur kalan sansar kurtarıldı",
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kayıp olarak aranırken 18 gün sonra cansız bedeni bulundu",
-   "score": 7.0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-1820-1282",
-   "headline": "16 ilde siber suç operasyonu: 80 kişi tutuklandı",
-   "summary": "16 ilde düzenlenen siber suç operasyonlarında 80 kişi tutuklandı. Operasyon kapsamında yatırım ve kapora tuzağının ortaya çıkarıldığı bildirildi.",
-   "x_text": "16 ilde siber suç operasyonu: 80 kişi tutuklandı. Operasyonla yatırım ve kapora tuzağının ortaya çıkarıldığı bildirildi.\n\nKaynak: NTV, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "sibersuç",
-    "operasyon"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "yargi",
-   "sources": [
-    "NTV",
-    "TRT Haber",
-    "CNN Türk",
-    "Sözcü"
-   ],
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/siber-suc-operasyonunda-80-tutuklama-yatirim-ve-kapora-tuzagi-ortaya-cikarildi-1757619",
-    "https://www.trthaber.com/haber/turkiye/16-ilde-siber-suc-operasyonu-80-tutuklama-968142.html",
-    "https://www.cnnturk.com/yerel-haberler/afyonkarahisar/uyusturucu-operasyonlarinda-7-tutuklama-3514917",
-    "https://www.sozcu.com.tr/16-ilde-siber-suc-operasyonu-80-tutuklama-p394354"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1820-1282.jpg",
-   "ig": "17926637574465064",
-   "x": "6b327e90fc98c3714231fa0e",
-   "story": "17950038768394371",
-   "reel": "17973179070198116"
-  }
- ],
+ "picks": [],
  "summary": null
 }
