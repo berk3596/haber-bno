@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T20:00:05.658287+00:00",
+ "at": "2026-12-28T20:10:05.686302+00:00",
  "items": 631,
- "recent": 609,
+ "recent": 608,
  "clusters": 463,
  "errors": {},
  "counts": {
@@ -41,15 +41,15 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "aa",
+    "ciner",
     "demiroren",
     "dogus",
     "sozcu",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
    "score": 0
   },
   {
@@ -80,35 +80,23 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
     "demiroren",
     "dogus"
    ],
    "tips": [],
    "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 11.5
+   "score": 0
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "albayrak",
     "dogus",
-    "sozcu"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -120,6 +108,17 @@
    ],
    "tips": [],
    "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kırşehir'de otomobil ile tırın çarpışması sonucu 4 kişi öldü",
    "score": 0
   },
   {
@@ -160,75 +159,10 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "ABD'li Senatör Sanders'tan ABD'nin Küba'ya yönelik saldırısına tepki",
+   "title": "ABD'li Senatör Sanders'tan ABD'nin Küba saldırısına tepki: 'Trump'ın savaşlarına artık finansman sağlanmasın'",
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-2300-6449",
-   "headline": "İçişleri Bakanı Çiftçi'den kimlik kartı yenileme uyarısı",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, 2016'da başlayan yeni nesil kimlik kartlarında 10 yıllık sürenin dolduğunu belirterek, önümüzdeki yıl 8 milyon 655 bin 712 kimlik kartının geçerlilik süresinin sona ereceğini açıkladı. Süresi dolan kartların resmi işlemlerde kullanılamayacağını vurgulayan Çiftçi, vatandaşlara yenileme işlemlerini zamanında yapmaları çağrısında bulundu.",
-   "x_text": "İçişleri Bakanı Mustafa Çiftçi, 10 yıllık geçerlilik süresi dolan kimlik kartları için uyarıda bulundu. Önümüzdeki yıl 8 milyon 655 bin 712 kimlik kartının süresi sona erecek.\n\nKaynak: NTV, CNN Türk",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "kimlik",
-    "içişleribakanlığı",
-    "haber",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Mustafa Çiftçi",
-    "must": [
-     "Mustafa",
-     "Çiftçi"
-    ],
-    "alt": [
-     "Turkish politician",
-     "Ministry of Interior Turkey"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mustafa_%C3%87ift%C3%A7i_9042026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Mustafa_%C3%87ift%C3%A7i_9042026.jpg",
-    "title": "File:Mustafa Çiftçi 9042026.jpg",
-    "license": "CC BY 4.0",
-    "artist": "Press Service of the President of the Republic of Azerbaijan",
-    "w": 1340,
-    "h": 977
-   },
-   "icon": "yargi",
-   "sources": [
-    "NTV",
-    "CNN Türk",
-    "Hürriyet",
-    "Yeni Şafak",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/galeri-bakan-ciftciden-kimlik-karti-uyarisi-8-milyondan-fazla-kisiyi-ilgilendiriyor-1757685",
-    "https://www.cnnturk.com/turkiye/bakan-ciftciden-kimlik-karti-uyarisi-8-6-milyon-kisinin-gecerlilik-suresi-sona-eriyor-3514969",
-    "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049",
-    "https://www.yenisafak.com/gundem/bakan-ciftciden-86-milyon-kisiyi-ilgilendiren-uyari-suresi-dolan-kimlik-kartlari-resmi-islemlerde-kullanilamayacak-4886758",
-    "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari/4173975"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2300-6449.jpg",
-   "ig": "18356871523249904",
-   "x": "6b32c022308dc3a0c64122bd",
-   "story": "18438622297148348",
-   "reel": "18123390062039159"
-  }
- ],
+ "picks": [],
  "summary": null
 }
