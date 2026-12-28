@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T10:20:05.380508+00:00",
- "items": 623,
- "recent": 599,
- "clusters": 470,
+ "at": "2026-12-28T10:30:05.572503+00:00",
+ "items": 628,
+ "recent": 604,
+ "clusters": 478,
  "errors": {},
  "counts": {
-  "AA": 17,
+  "AA": 21,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -36,21 +36,19 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
    "groups": [
-    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan konuşuyor",
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
    "score": 0
   },
   {
@@ -67,17 +65,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
@@ -86,6 +73,16 @@
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan: İnsan merkezli siyaset yapıyoruz",
+   "score": 9.0
   },
   {
    "groups": [
@@ -109,12 +106,42 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Helikopter destekli operasyonda 320 kilogram uyuşturucu ele geçirildi",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Prof. Dr. Medaim Yanık vefat etti",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Bakanlıktan Cuma namazı genelgesi: İbadete engel olan AVM’lere ceza yağacak",
+   "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
    "score": 0
   },
   {
@@ -124,37 +151,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde deprem hareketliği: Büyüklükleri 4.8 ile 5.0 arasında",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Hakkari'de helikopter destekli narkotik operasyonu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Osman Kavala’dan Gezi davasındaki hak ihlallerine tepki: “İnsan hayatıyla oynamak bu kadar kolay olmamalı”",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Sırbistan’da Vučić dönemini sona erdiren öğrenciler, cumhurbaşkanlığı seçimini de kazandı",
+   "title": "Ege Denizi'nde deprem hareketliği",
    "score": 0
   }
  ],
