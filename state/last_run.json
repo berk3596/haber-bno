@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T10:10:05.440893+00:00",
- "items": 620,
- "recent": 596,
- "clusters": 471,
+ "at": "2026-12-28T10:20:05.380508+00:00",
+ "items": 623,
+ "recent": 599,
+ "clusters": 470,
  "errors": {},
  "counts": {
-  "AA": 12,
+  "AA": 17,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,14 +28,30 @@
     "bbc",
     "ciner",
     "cumhuriyet",
+    "demiroren",
     "dw",
     "medyascope",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 16.0
+   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan konuşuyor",
+   "score": 0
   },
   {
    "groups": [
@@ -51,15 +67,14 @@
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
-    "sozcu",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
-   "score": 11.5
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
   },
   {
    "groups": [
@@ -75,32 +90,22 @@
   {
    "groups": [
     "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "demiroren",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Helikopter destekli operasyonda 320 kilogram uyuşturucu ele geçirildi",
+   "title": "31 Aralık Perşembe yarım gün mü, okullar tatil mi? 1 Ocak resmi tatil mi?",
    "score": 7.5
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
-   "score": 7.0
+   "title": "Alanya'da sağanak nedeniyle mahsur kalan 2 kişi kurtarıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -109,28 +114,28 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
+   "title": "Bakanlıktan Cuma namazı genelgesi: İbadete engel olan AVM’lere ceza yağacak",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "trt"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Ege Denizi'nde deprem hareketliği: Büyüklükleri 4.8 ile 5.0 arasında",
    "score": 0
   },
   {
    "groups": [
     "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Şırnak’ta kayıp muhtar arazide ölü bulundu",
-   "score": 7.0
+   "title": "Hakkari'de helikopter destekli narkotik operasyonu",
+   "score": 7.5
   },
   {
    "groups": [
@@ -153,122 +158,5 @@
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-1310-7537",
-   "headline": "Trump, ABD'nin Küba'ya saldırı düzenlediğini duyurdu",
-   "summary": "Trump, ABD ordusunun Küba'daki hedeflere saldırı gerçekleştirdiğini açıkladı. İranlı bir yetkili ise saldırının, Trump'ın İran'daki yenilgi çıkmazından kaçma çabası olduğunu öne sürdü.",
-   "x_text": "Trump, ABD'nin Küba'ya saldırı düzenlediğini duyurdu. İranlı bir yetkili ise saldırının Trump'ın İran'daki yenilgi çıkmazından kaçma çabası olduğunu iddia etti.\n\nKaynak: Habertürk, TRT Haber",
-   "category": "Dünya",
-   "hashtags": [
-    "dünya",
-    "abd",
-    "kuba",
-    "trump"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Donald Trump",
-    "must": [
-     "Donald",
-     "Trump"
-    ],
-    "alt": [
-     "Trump",
-     "Donald J. Trump"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1920px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
-    "title": "File:Donald Trump official portrait.jpg",
-    "license": "Public domain",
-    "artist": "Shealeah Craighead",
-    "w": 2250,
-    "h": 2850
-   },
-   "icon": "dunya",
-   "sources": [
-    "Habertürk",
-    "TRT Haber",
-    "Medyascope",
-    "BBC Türkçe",
-    "Sözcü",
-    "Cumhuriyet",
-    "DW Türkçe"
-   ],
-   "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "dw",
-    "medyascope",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": true,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.haberturk.com/dunya/son-dakika-trump-kuba-ya-saldiri-gerceklestirdik-3938309",
-    "https://www.trthaber.com/haber/dunya/iranli-yetkili-abdnin-kubaya-saldirisi-trumpin-irandaki-yenilgi-cikmazindan-kacma-cabasidir-968126.html",
-    "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html",
-    "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html",
-    "https://medyascope.tv/2026/12/28/trump-duyurdu-abd-kubaya-saldirdi/",
-    "https://www.bbc.com/turkce/articles/cr4gg75nxpyeo?at_medium=RSS&at_campaign=rss"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1310-7537.jpg",
-   "ig": "18118632827189269",
-   "x": "6b3235eddb0813d082c304bb"
-  },
-  {
-   "id": "20261228-1310-7732",
-   "headline": "Cumhurbaşkanı Erdoğan'dan vefat eden Prof. Dr. Medaim Yanık için başsağlığı mesajı",
-   "summary": "Cumhurbaşkanı Erdoğan, vefat eden Prof. Dr. Medaim Yanık için taziye mesajı yayımladı. Yanık'ın yaşamını yitirmesi basın kuruluşlarında yer aldı.",
-   "x_text": "Cumhurbaşkanı Erdoğan, vefat eden Prof. Dr. Medaim Yanık için başsağlığı mesajı yayımladı.\n\nKaynak: TRT Haber, Milliyet",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "başsağlığı",
-    "medaimyanık",
-    "haber"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "genel",
-   "sources": [
-    "TRT Haber",
-    "Milliyet",
-    "Yeni Şafak",
-    "Sözcü",
-    "Cumhuriyet"
-   ],
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": true,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-medaim-yanik-icin-bassagligi-mesaji-968100.html",
-    "https://www.milliyet.com.tr/siyaset/cumhurbaskani-erdogandan-kultur-bakanligi-ozel-odulleri-toreninde-onemli-aciklamalar-6893080",
-    "https://www.yenisafak.com/gundem/cumhurbaskani-erdogandan-prof-dr-medaim-yanik-icin-taziye-mesaji-4886618",
-    "https://www.sozcu.com.tr/medaim-yanik-kimdir-prof-dr-medaim-yanik-neden-oldu-medaim-ne-demek-p394307",
-    "https://www.sozcu.com.tr/prof-dr-medaim-yanik-tan-aci-haber-p394302",
-    "https://www.cumhuriyet.com.tr/turkiye/medaim-yanik-kimdir-prof-dr-medaim-yanik-neden-oldu-2568647"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1310-7732.jpg",
-   "ig": "18103330061693469",
-   "x": "6b32367071989f398811a3c4"
-  }
- ]
+ "picks": []
 }
