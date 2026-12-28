@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T00:00:05.474999+00:00",
+ "at": "2026-12-28T00:00:29.223555+00:00",
  "items": 648,
  "recent": 620,
  "clusters": 452,
@@ -36,19 +36,6 @@
     "tip_bpt"
    ],
    "title": "Ege Denizi - [168.97 km] Datça (Muğla) 5.0 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
   },
   {
@@ -99,24 +86,24 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "sozcu",
+    "ciner",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Bir dava adamı: Mehmet Akif Ersoy",
-   "score": 9.5
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 10.0
+   "title": "Cumhurbaşkanı Erdoğan, Mehmet Akif Ersoy'u andı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -126,8 +113,18 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Sırbistan'da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti",
+   "title": "Sırbistan'da Öğrenci Listesi'nin adayı Saicic, cumhurbaşkanı seçiminde zaferini ilan etti",
    "score": 12.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 0
   },
   {
    "groups": [
