@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T19:30:05.655591+00:00",
- "items": 628,
- "recent": 605,
- "clusters": 469,
+ "at": "2026-12-28T19:40:05.611912+00:00",
+ "items": 631,
+ "recent": 609,
+ "clusters": 466,
  "errors": {},
  "counts": {
-  "AA": 16,
+  "AA": 18,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -37,20 +37,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD’nin Küba saldırısı altını nasıl etkiledi?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
    "score": 0
   },
   {
@@ -63,7 +50,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -75,7 +62,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi ve Bakan Ersoy'dan vize zirvesi",
+   "title": "Ankara'da vize zirvesi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -86,7 +85,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "ON NUMARA SONUÇLARI: 28 Aralık On Numara sonuçları nasıl öğrenilir?",
+   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
    "score": 0
   },
   {
@@ -97,7 +96,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
+   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
    "score": 0
   },
   {
@@ -108,7 +107,17 @@
    ],
    "tips": [],
    "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
-   "score": 7.5
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "score": 0
   },
   {
    "groups": [
@@ -127,96 +136,30 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galatasaray, Fenerbahçe'yi 55-51 mağlup ederek 12 yıl sonra Kadınlar Türkiye Kupası şampiyonu oldu.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
    "score": 0
   },
   {
    "groups": [
     "aa",
+    "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran'dan 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
-   "score": 0
-  }
- ],
- "picks": [
+   "title": "İçişleri Bakanı Çiftçi’den kimlik kartı uyarısı",
+   "score": 9.5
+  },
   {
-   "id": "20261228-2230-6147",
-   "headline": "Dışişleri Bakanı Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
-   "summary": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan Al Suud ile telefonda görüştü. Görüşmede bölgedeki son gelişmeler ele alındı.",
-   "x_text": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistan Dışişleri Bakanı Faysal bin Ferhan Al Suud ile telefonda görüştü. Görüşmede bölgedeki son gelişmeler ele alındı.\n\nKaynak: NTV, Milliyet",
-   "category": "Dünya",
-   "hashtags": [
-    "dışişleri",
-    "suudiarabistan",
-    "hakanfidan",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Hakan Fidan",
-    "must": [
-     "Hakan",
-     "Fidan"
-    ],
-    "alt": [
-     "Ministry of Foreign Affairs Turkey"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ahmed_Attaf_with_Hakan_Fidan_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Ahmed_Attaf_with_Hakan_Fidan_2023.png",
-    "title": "File:Ahmed Attaf with Hakan Fidan 2023.png",
-    "license": "CC BY 3.0",
-    "artist": "Algeria Press Service",
-    "w": 910,
-    "h": 562
-   },
-   "icon": "siyaset",
-   "sources": [
-    "NTV",
-    "Milliyet",
-    "TRT Haber"
-   ],
    "groups": [
+    "cumhuriyet",
     "demiroren",
-    "dogus",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/bakan-fidan-suudi-arabistanli-mevkidasiyla-gorustu-1757684",
-    "https://www.milliyet.com.tr/dunya/disisleri-bakani-hakan-fidan-suudi-arabistan-disisleri-bakani-bin-ferhan-ile-gorustu-7832021",
-    "https://www.trthaber.com/haber/gundem/bakan-fidan-suudi-arabistanli-mevkidasi-ile-gorustu-968171.html"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2230-6147.jpg",
-   "ig": "18111928778570256",
-   "x": "6b32b8f09efd29bb4732ce3c",
-   "story": "18100953260132213"
+   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
