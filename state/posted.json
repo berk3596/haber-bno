@@ -427,5 +427,25 @@
   "id": "20261228-1020-8274",
   "headline": "ABD Başkanı Trump, Küba'ya saldırı başlattıklarını duyurdu",
   "dry": false
+ },
+ {
+  "at": "2026-12-28T11:00:05.433731+03:00",
+  "at_utc": "2026-12-28T08:00:05.433731+00:00",
+  "stems": [
+   "549",
+   "anlaş",
+   "arası",
+   "asels",
+   "dolar",
+   "imza",
+   "imzal",
+   "milyo",
+   "sözle",
+   "tusaş"
+  ],
+  "breaking": false,
+  "id": "20261228-1100-5404",
+  "headline": "ASELSAN ile TUSAŞ arasında 549,3 milyon dolarlık sözleşme imzalandı",
+  "dry": false
  }
 ]
