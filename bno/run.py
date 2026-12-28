@@ -158,7 +158,13 @@ def summaries(now, posted):
     if len(pool) < need:
         done[key] = "yetersiz"; save("summaries.json", done)
         return None
-    top = sorted(pool, key=lambda p: (-(p.get("breaking") or 0), -(p.get("groups") or 0), p["at"]))[:7 if kind == "aksam" else 5]
+    # aynı haberin birden fazla gönderisi varsa özette bir kez (en çok kaynaklı olan) yer alsın
+    uniq = []
+    for p in sorted(pool, key=lambda p: (-(p.get("groups") or 0), p["at"])):
+        hs = cluster.stems(p["headline"])
+        if not any(cluster.sim(hs, cluster.stems(u["headline"])) >= 0.4 for u in uniq):
+            uniq.append(p)
+    top = sorted(uniq, key=lambda p: (-(p.get("groups") or 0), -(p.get("breaking") or 0), p["at"]))[:7 if kind == "aksam" else 5]
     top.sort(key=lambda p: p["at"])
     heads = [p["headline"] for p in top]
     cover = extras.summary_cover(OUT / f"{key}-kapak.jpg", title, sub, heads, tr)
