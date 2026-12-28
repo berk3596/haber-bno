@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T21:40:05.887309+00:00",
+ "at": "2026-12-28T21:50:05.635477+00:00",
  "items": 629,
  "recent": 606,
- "clusters": 458,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 17,
@@ -36,7 +36,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
    "score": 0
   },
   {
@@ -46,7 +46,8 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
    "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
@@ -62,7 +63,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
    "score": 0
   },
   {
@@ -75,19 +76,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -139,16 +128,6 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "demiroren",
     "sozcu"
@@ -159,15 +138,92 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Ankara'da vize zirvesi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki bakan Avrupa ve Körfez ülkelerine yönelik vize uygulamalarını değerlendirdi",
+   "score": 0
+  }
+ ],
+ "picks": [
+  {
+   "id": "20261229-0050-7432",
+   "headline": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
+   "summary": "Yunanistan Sağlık Bakanlığı, artan grip ve COVID-19 vakaları nedeniyle hastanelerde personel, hasta ve ziyaretçilere maske zorunluluğu başlattı. Bakanlık verilerine göre ülkede bir haftada 1340 hasta hastaneye yatırıldı. 14-20 Aralık haftasında ise COVID-19 ve grip kaynaklı 33 ölüm kaydedildi.",
+   "x_text": "Yunanistan'da hastanelerde maske zorunluluğu başladı. Artan grip ve COVID-19 vakaları nedeniyle personel, hasta ve ziyaretçilere maske takma zorunluluğu getirildi. Ülkede bir haftada 1340 yeni hastane yatışı kaydedildi.\n\nKaynak: TRT Haber, Milliyet",
+   "category": "Sağlık",
+   "hashtags": [
+    "yunanistan",
+    "saglik",
+    "covid19",
+    "maske"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Greece",
+    "must": [
+     "Greece"
+    ],
+    "alt": [
+     "Athens",
+     "Greece hospital"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Palea_Kameni_-_Santorini_-_Greece_-_11.jpg/1920px-Palea_Kameni_-_Santorini_-_Greece_-_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Palea_Kameni_-_Santorini_-_Greece_-_11.jpg",
+    "title": "File:Palea Kameni - Santorini - Greece - 11.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Norbert Nagel",
+    "w": 4840,
+    "h": 3206
+   },
+   "icon": "saglik",
+   "sources": [
+    "TRT Haber",
+    "Milliyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
-   "score": 0
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.trthaber.com/haber/dunya/yunanistanda-hastanelerde-maske-zorunlulugu-basladi-968178.html",
+    "https://www.milliyet.com.tr/dunya/yunanistanda-grip-ve-kovid-19-alarmi-hastanelerde-maske-zorunlulugu-basladi-7832039",
+    "https://www.aa.com.tr/tr/dunya/yunanistanda-grip-ve-kovid-19-salgini-nedeniyle-hastanelerde-maske-zorunlulugu-basladi/4174043"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0050-7432.jpg",
+   "ig": "18460213366131060",
+   "x": "6b32d9de26472f34b88974a0",
+   "story": "18394840483230626"
   }
  ],
- "picks": [],
  "summary": null
 }
