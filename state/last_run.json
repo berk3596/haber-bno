@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T12:30:05.474593+00:00",
- "items": 628,
- "recent": 606,
- "clusters": 487,
+ "at": "2026-12-28T12:36:13.522036+00:00",
+ "items": 629,
+ "recent": 607,
+ "clusters": 488,
  "errors": {},
  "counts": {
-  "AA": 18,
+  "AA": 19,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,28 +25,18 @@
  "top": [
   {
    "groups": [
+    "aa",
     "afad",
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
    "title": "Ege Denizi - [144.13 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
-   "score": 14.0
   },
   {
    "groups": [
@@ -57,17 +47,6 @@
    ],
    "tips": [],
    "title": "Devlet Bahçeli: Barışın merkezi Ankara",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "dw",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Osman Kavala’dan Gezi davasındaki hak ihlallerine tepki: “İnsan hayatıyla oynamak bu kadar kolay olmamalı”",
    "score": 9.5
   },
   {
@@ -89,6 +68,16 @@
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
+   "score": 7.5
   },
   {
    "groups": [
@@ -127,7 +116,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
    "score": 0
   },
   {
@@ -142,14 +131,25 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "demiroren"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dw",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Osman Kavala’dan Gezi davasındaki hak ihlallerine tepki: “İnsan hayatıyla oynamak bu kadar kolay olmamalı”",
+   "score": 7.0
   }
  ],
- "picks": []
+ "picks": [],
+ "summary": null
 }
