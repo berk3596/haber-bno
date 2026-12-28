@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T03:20:05.333867+00:00",
+ "at": "2026-12-28T03:30:05.308487+00:00",
  "items": 647,
  "recent": 614,
- "clusters": 456,
+ "clusters": 454,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,6 +25,18 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "dogus",
@@ -34,40 +46,6 @@
    "tips": [],
    "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
-   "score": 11.5
   },
   {
    "groups": [
@@ -83,13 +61,24 @@
   {
    "groups": [
     "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 10.0
+   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
+   "score": 11.5
   },
   {
    "groups": [
@@ -127,30 +116,40 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren"
+    "dogus"
    ],
    "tips": [],
-   "title": "Manisa'da otomobil ile minibüs çarpıştı; 5 yaralı",
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
+    "albayrak",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
-   "score": 9.0
+   "title": "Akif örnek ahlakıyla abidevi bir karakterdi",
+   "score": 7.5
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Manisa'da otomobil ile minibüs çarpıştı: Beş kişi yaralandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "İskeleden düşerek ölen sıva ustası soruşturmasında 4 tutuklama",
+   "title": "Okul müdür yardımcısı apartman dairesinde silahla öldürüldü",
    "score": 7.0
   }
  ],
