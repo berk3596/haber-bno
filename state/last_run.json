@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T07:30:05.353985+00:00",
- "items": 637,
- "recent": 608,
- "clusters": 456,
+ "at": "2026-12-28T07:40:05.395122+00:00",
+ "items": 639,
+ "recent": 610,
+ "clusters": 459,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,55 +26,53 @@
   {
    "groups": [
     "aa",
-    "albayrak",
+    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Trump: Küba'ya önleyici saldırı başlattık",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Son Dakika | Ticaret Bakanlığı şikayetler sonrası harekete geçti: AVM'lere 'Cuma Namazı' genelgesi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "dogus",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "medyascope",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde deprem hareketliği",
    "score": 0
   },
   {
@@ -90,34 +88,24 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "İstanbul’da haftanın ilk iş gününde trafik çilesi! Yoğunluk yüzde 76'ya ulaştı",
-   "score": 9.0
+   "title": "ASELSAN ve TUSAŞ arasında 549 milyon dolarlık anlaşma",
+   "score": 11.5
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
     "dogus",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya önleyici saldırı başlattık",
-   "score": 0
+   "title": "Türkşeker 259 işçi alımı yapacak. İŞKUR Türkşeker işçi alımı başvurusu nasıl yapılır?",
+   "score": 7.5
   },
   {
    "groups": [
@@ -141,12 +129,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
+    "aa",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
+   "title": "Trump, Fed'i düşman ilan etti",
    "score": 0
   },
   {
@@ -158,6 +146,16 @@
    "tips": [],
    "title": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
   }
  ],
  "picks": []
