@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T11:00:05.387944+00:00",
- "items": 630,
- "recent": 609,
- "clusters": 477,
+ "at": "2026-12-28T11:10:05.388128+00:00",
+ "items": 633,
+ "recent": 613,
+ "clusters": 478,
  "errors": {},
  "counts": {
-  "AA": 22,
+  "AA": 23,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,24 +25,9 @@
  "top": [
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "medyascope",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
-  },
-  {
-   "groups": [
     "afad",
     "albayrak",
+    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
@@ -50,6 +35,32 @@
    ],
    "tips": [],
    "title": "Ege Denizi - [173.73 km] Datça (Muğla) 4.6 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dw",
+    "medyascope",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | ABD, Küba'ya askeri saldırı başlattığını açıkladı! Donald Trump'tan açıklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
    "score": 0
   },
   {
@@ -63,17 +74,6 @@
    "tips": [],
    "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
-   "score": 0
   },
   {
    "groups": [
@@ -96,7 +96,7 @@
     "tip_bpt"
    ],
    "title": "Cumhurbaşkanı Erdoğan: \"2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız da milletimizin hizmetinde olacak.\"",
-   "score": 8.52
+   "score": 8.35
   },
   {
    "groups": [
@@ -120,13 +120,13 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA: Cumhurbaşkanı Erdoğan'dan ödül töreninde dikkat çeken mesaj! ''Mahalle baskısını reddediyoruz''",
-   "score": 0
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "score": 7.5
   },
   {
    "groups": [
@@ -150,12 +150,12 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "sozcu",
+    "albayrak",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Prof. Dr. Medaim Yanık vefat etti",
+   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
    "score": 0
   }
  ],
