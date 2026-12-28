@@ -341,5 +341,24 @@
   "id": "20261228-0900-7813",
   "headline": "Sırbistan'da cumhurbaşkanlığı seçimini öğrenci hareketinin adayı Saicic kazandı",
   "dry": false
+ },
+ {
+  "at": "2026-12-28T09:20:05.364048+03:00",
+  "at_utc": "2026-12-28T06:20:05.364048+00:00",
+  "stems": [
+   "afad",
+   "açıkl",
+   "beşik",
+   "büyük",
+   "datça",
+   "depre",
+   "duyur",
+   "geldi",
+   "meyda",
+   "murad",
+   "van"
+  ],
+  "skipped": true,
+  "breaking": true
  }
 ]

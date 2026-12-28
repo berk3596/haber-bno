@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T06:10:05.399922+00:00",
- "items": 642,
- "recent": 611,
- "clusters": 466,
+ "at": "2026-12-28T06:20:05.364048+00:00",
+ "items": 639,
+ "recent": 608,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,6 +26,21 @@
   {
    "groups": [
     "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
+   "score": 15.77
+  },
+  {
+   "groups": [
+    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
@@ -38,16 +53,36 @@
   },
   {
    "groups": [
-    "demiroren",
+    "aa",
+    "albayrak",
     "dogus",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
+   "tips": [],
+   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu",
+    "trt"
    ],
-   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
-   "score": 9.43
+   "tips": [],
+   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 0
   },
   {
    "groups": [
@@ -63,13 +98,13 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "dogus"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
+   "title": "Ticaret Bakanlığından AVMlere cuma namazı genelgesi",
+   "score": 9.5
   },
   {
    "groups": [
@@ -79,18 +114,17 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da haftanın ilk iş gününde trafik yoğunluğu yüzde 76'ya ulaştı",
+   "title": "İstanbul'da haftanın ilk iş gününde trafik kilitlendi: Yoğunluk yüzde 76'ya çıktı",
    "score": 9.0
   },
   {
    "groups": [
-    "aa",
-    "bbc",
     "cumhuriyet",
-    "medyascope"
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "Sırbistan’da Vučić dönemini sona erdiren öğrenciler, cumhurbaşkanlığı seçimini de kazandı",
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
    "score": 0
   },
   {
@@ -99,11 +133,9 @@
     "cumhuriyet",
     "dogus"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Aksaray'da, caddede yürürken etrafa ateş açan ve alkollü olduğu iddia edilen 58 yaşındaki Mesut Kılıç, otobüs durağında bekleyen ve kendisini, \"Havaya ateş açma\" diye uyaran 18 yaşındaki komşusu Suhanmir Başbuğ'u, tabanc",
-   "score": 6.75
+   "tips": [],
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "score": 0
   },
   {
    "groups": [
@@ -117,44 +149,19 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
-    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "YUSUF TEKİN’DEN ARA TATİL AÇIKLAMASI | Yarıyıl tatili ertelenecek mi, Ramazan ile birleşecek mi? Ara tatiller kaldırılacak mı?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Son dakika... Van'ın Muradiye ilçesi yine sallandı!",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bakanlık genelge gönderdi: AVM'lerde cuma namazı kararı",
-   "score": 7.5
+   "title": "Lübnan'ın başkenti Beyrut'ta patlama sesleri",
+   "score": 9.0
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
+   "skipped": "conflict"
+  }
+ ]
 }
