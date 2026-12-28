@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T05:50:05.291402+00:00",
+ "at": "2026-12-28T05:50:27.602000+00:00",
  "items": 639,
  "recent": 606,
- "clusters": 464,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -38,13 +38,37 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
   },
   {
@@ -56,28 +80,6 @@
    ],
    "tips": [],
    "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
   },
   {
@@ -99,16 +101,6 @@
    ],
    "tips": [],
    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "YUSUF TEKİN’DEN ARA TATİL AÇIKLAMASI | Yarıyıl tatili ertelenecek mi, Ramazan ile birleşecek mi? Ara tatiller kaldırılacak mı?",
    "score": 0
   },
   {
@@ -148,7 +140,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Lübnan'ın başkenti Beyrut'ta patlama sesleri",
+   "title": "Trump'tan olay sözler: ABD'nin en tehlikeli düşmanı Fed",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu",
    "score": 9.0
   }
  ],
