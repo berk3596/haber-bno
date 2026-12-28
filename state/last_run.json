@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T07:40:05.395122+00:00",
- "items": 639,
- "recent": 610,
- "clusters": 459,
+ "at": "2026-12-28T07:50:05.380523+00:00",
+ "items": 642,
+ "recent": 613,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,28 +26,16 @@
   {
    "groups": [
     "aa",
+    "bbc",
     "ciner",
     "cumhuriyet",
     "demiroren",
-    "dogus",
     "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya önleyici saldırı başlattık",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Son Dakika | Ticaret Bakanlığı şikayetler sonrası harekete geçti: AVM'lere 'Cuma Namazı' genelgesi",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -59,7 +47,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+   "title": "Ege Denizi'nde deprem hareketliği",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
    "score": 0
   },
   {
@@ -129,12 +129,12 @@
   },
   {
    "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Trump, Fed'i düşman ilan etti",
+   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
    "score": 0
   },
   {
@@ -149,12 +149,12 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
-    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı 38 uzman yardımcısı alacak",
    "score": 0
   }
  ],
