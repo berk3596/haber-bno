@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T06:20:05.364048+00:00",
+ "at": "2026-12-28T06:30:05.384102+00:00",
  "items": 639,
  "recent": 608,
- "clusters": 465,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -36,7 +36,7 @@
     "tip_bpt"
    ],
    "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
-   "score": 15.77
+   "score": 0
   },
   {
    "groups": [
@@ -48,30 +48,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Son dakika haberi: Ege Denizi'nde 1,5 saatte üç deprem",
+   "title": "Ege Denizi'nde deprem hareketliği",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 10.0
   },
   {
    "groups": [
@@ -86,24 +64,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Ticaret Bakanlığından AVMlere cuma namazı genelgesi",
+   "title": "Son Dakika | Ticaret Bakanlığı şikayetler sonrası harekete geçti: AVM'lere 'Cuma Namazı' genelgesi",
    "score": 9.5
   },
   {
@@ -114,8 +81,20 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da haftanın ilk iş gününde trafik kilitlendi: Yoğunluk yüzde 76'ya çıktı",
+   "title": "İstanbul'da trafik yoğunluğu",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Aksaray'da, caddede yürürken etrafa ateş açan ve alkollü olduğu iddia edilen 58 yaşındaki Mesut Kılıç, otobüs durağında bekleyen ve kendisini, \"Havaya ateş açma\" diye uyaran 18 yaşındaki komşusu Suhanmir Başbuğ'u, tabanc",
+   "score": 6.41
   },
   {
    "groups": [
@@ -130,16 +109,6 @@
   {
    "groups": [
     "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
     "sozcu",
     "trt"
    ],
@@ -149,19 +118,44 @@
   },
   {
    "groups": [
-    "aa",
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Lübnan'ın başkenti Beyrut'ta patlama sesleri",
-   "score": 9.0
+   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galatasaray – Fenerbahçe Kadınlar Basketbol Türkiye Kupası’nda arbede çıktı: Maç ertelendi",
+   "score": 0
   }
  ],
- "picks": [
-  {
-   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
-   "skipped": "conflict"
-  }
- ]
+ "picks": []
 }
