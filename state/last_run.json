@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T08:20:05.388220+00:00",
- "items": 640,
- "recent": 611,
- "clusters": 463,
+ "at": "2026-12-28T08:30:05.385068+00:00",
+ "items": 637,
+ "recent": 612,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 16
+  "BPT (ipucu)": 13
  },
  "top": [
   {
@@ -35,22 +35,19 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA | ABD, Küba'ya askeri saldırı başlattığını açıkladı! Donald Trump'tan açıklama",
+   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "trt",
+    "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
-   "score": 0
+   "tips": [],
+   "title": "Ekonomi Koordinasyon Kurulu yılın son toplantısı için toplandı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -77,6 +74,28 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Prof. Dr. Medaim Yanık vefat etti",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -87,14 +106,35 @@
   },
   {
    "groups": [
-    "bbc",
     "cumhuriyet",
-    "dw",
-    "medyascope"
+    "dogus",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "Sırbistan'da cumhurbaşkanlığı seçimi: Öğrenci Listesi'nin adayı Saicic, zaferini ilan etti",
-   "score": 0
+   "title": "PERŞEMBE YARIM GÜN MÜ? Yılbaşı tatili kaç gün? 31 Aralık Perşembe günü okullar yarım gün mü? 1 Ocak resmi tatil mi? MEB takvimine göre yılbaşı tatili - Özel okullar ve kurslar için durum",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SPK'dan tasfiye edilen yatırım fonları açıklaması: 199,5 milyar TL ödeme yapıldı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -114,46 +154,6 @@
    ],
    "tips": [],
    "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA! SPK açıkladı: 444 bin yatırımcıya 199,5 milyar lira ödeme yapıldı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ASELSAN ile TUSAŞ arasında 549 milyon dolarlık imza",
    "score": 0
   }
  ],
