@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T13:00:05.803071+00:00",
- "items": 626,
- "recent": 604,
- "clusters": 482,
+ "at": "2026-12-28T13:10:05.763456+00:00",
+ "items": 631,
+ "recent": 608,
+ "clusters": 481,
  "errors": {},
  "counts": {
-  "AA": 19,
+  "AA": 21,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -51,6 +51,16 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan: Sağlık hizmetlerinde devrim yaptık",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "dogus",
     "sozcu",
     "trt"
@@ -81,12 +91,42 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "medyascope",
+    "trt"
    ],
    "tips": [],
-   "title": "Türkşeker 259 işçi alımı yapacak. İŞKUR Türkşeker işçi alımı başvurusu nasıl yapılır?",
+   "title": "ABD 65 yıl sonra Küba'yı vurdu! Domuzlar Körfezi'nden Havana saldırısına: İki ülke arasındaki krizlerin tarihi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ekonomi Koordinasyon Kurulu'ndan \"Made in EU\" mesajı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Yapay zekalı şantaj",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
   },
   {
@@ -101,51 +141,14 @@
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ekonomi Koordinasyon Kurulu toplandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Osman Kavala’dan Gezi davasındaki hak ihlallerine tepki: “İnsan hayatıyla oynamak bu kadar kolay olmamalı”",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
     "dogus",
-    "sozcu"
+    "turkuvaz"
    ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Sağlık hizmetlerinde devrim yaptık",
-   "score": 5.0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Esenyurt'ta kentsel dönüşüm nedeniyle yıkımı yapılan bina E-5 karayoluna doğru çöktü",
+   "score": 4.1
   }
  ],
  "picks": [],
