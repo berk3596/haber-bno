@@ -40,6 +40,7 @@ jobs:
           end=$((SECONDS + 20400))
           while true; do
             git pull -q --rebase || true
+            pip install -q -r requirements.txt || true
             timeout 600 python -u -m bno.run || echo "tur hatası"
             git add state/ && git commit -qm "durum [skip ci]" && (git pull -q --rebase && git push -q) || true
             [ "$DRY_RUN" = "1" ] && break
