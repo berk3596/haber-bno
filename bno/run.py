@@ -57,9 +57,14 @@ def gather(sources):
 
 
 def already_posted(c, posted):
+    """Aynı haber daha önce çıktı mı: küme kökleri VEYA tek tek başlıklar paylaşılan başlığa benziyorsa evet."""
     for p in posted:
         if cluster.sim(c["stems"], set(p["stems"])) >= 0.5:
             return True
+        if p.get("headline"):
+            hs = cluster.stems(p["headline"])
+            if any(cluster.sim(cluster.stems(i["title"]), hs) >= 0.45 for i in c["items"][:6]):
+                return True
     return False
 
 
