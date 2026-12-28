@@ -63,7 +63,7 @@ def already_posted(c, posted):
             return True
         if p.get("headline"):
             hs = cluster.stems(p["headline"])
-            if any(cluster.sim(cluster.stems(i["title"]), hs) >= 0.45 for i in c["items"][:6]):
+            if any(cluster.sim(cluster.stems(i["title"]), hs) >= 0.4 for i in c["items"][:6]):
                 return True
     return False
 
