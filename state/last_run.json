@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T20:10:05.686302+00:00",
- "items": 631,
- "recent": 608,
- "clusters": 463,
+ "at": "2026-12-28T20:20:05.619159+00:00",
+ "items": 629,
+ "recent": 607,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 18,
@@ -10,35 +10,19 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
   "Medyascope": 12,
-  "BBC Türkçe": 16,
+  "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
   "BPT (ipucu)": 14
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -90,6 +74,17 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "dogus",
     "sozcu",
@@ -101,66 +96,70 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kırşehir'de tır ile otomobil çarpıştı: 4 ölü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kırşehir'de otomobil ile tırın çarpışması sonucu 4 kişi öldü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dw",
     "sozcu"
    ],
-   "tips": [],
-   "title": "ABD'li Senatör Sanders'tan ABD'nin Küba saldırısına tepki: 'Trump'ın savaşlarına artık finansman sağlanmasın'",
-   "score": 0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Hakkari merkez ile Yüksekova ilçesinde kar yağışı nedeniyle eğitime 1 gün ara verildi.",
+   "score": 9.05
   }
  ],
  "picks": [],
