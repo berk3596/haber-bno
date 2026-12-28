@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T17:20:05.758890+00:00",
+ "at": "2026-12-28T17:30:05.780206+00:00",
  "items": 621,
- "recent": 601,
- "clusters": 470,
+ "recent": 600,
+ "clusters": 471,
  "errors": {},
  "counts": {
   "AA": 13,
@@ -26,27 +26,17 @@
   {
    "groups": [
     "aa",
+    "bbc",
     "ciner",
-    "demiroren",
+    "cumhuriyet",
     "dogus",
     "dw",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
     "sozcu",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
-   "score": 11.5
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "score": 0
   },
   {
    "groups": [
@@ -62,28 +52,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -92,6 +60,36 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
    "score": 0
   },
   {
@@ -116,6 +114,26 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kırşehir'de otomobil ile tırın çarpışması sonucu 4 kişi öldü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "trt"
@@ -132,26 +150,6 @@
    ],
    "tips": [],
    "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "16 ilde siber suçlara yönelik operasyon: 114 şüpheli yakalandı",
    "score": 0
   }
  ],
