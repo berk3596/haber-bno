@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T03:50:05.289523+00:00",
+ "at": "2026-12-28T04:00:05.290731+00:00",
  "items": 646,
  "recent": 613,
- "clusters": 460,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,6 +25,18 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "dogus",
@@ -32,18 +44,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "title": "Milli Eğitim Bakanı Tekin açıkladı! Yarıyıl tatili ertelenecek mi?",
    "score": 0
   },
   {
@@ -60,13 +61,13 @@
   {
    "groups": [
     "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 10.0
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "score": 0
   },
   {
    "groups": [
@@ -87,7 +88,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump'tan çarpıcı 'Fed' açıklaması: ABD'nin en tehlikeli düşmanı",
+   "title": "Trump: Ülkemizin en büyük ve en tehlikeli düşmanı Fed'dir",
    "score": 11.5
   },
   {
@@ -98,7 +99,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizinde deprem hareketliği",
+   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -109,26 +110,6 @@
    ],
    "tips": [],
    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
    "score": 0
   },
   {
@@ -150,7 +131,86 @@
    "tips": [],
    "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İskeleden düşerek ölen sıva ustası soruşturmasında 4 tutuklama",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 0
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "id": "20261228-0700-1864",
+   "headline": "Trump, Fed'i ABD'nin en büyük ve en tehlikeli düşmanı olarak nitelendirdi",
+   "summary": "Donald Trump, Amerikan Merkez Bankası'nı (Fed) ABD'nin en büyük ve en tehlikeli düşmanı olarak tanımladı.",
+   "x_text": "Trump, Fed'i ABD'nin en büyük ve en tehlikeli düşmanı olarak nitelendirdi.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Dünya",
+   "hashtags": [
+    "trump",
+    "fed",
+    "dunya",
+    "abd"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Donald Trump",
+    "must": [
+     "Donald",
+     "Trump"
+    ],
+    "alt": [
+     "Donald Trump portrait"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1920px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+    "title": "File:Donald Trump official portrait.jpg",
+    "license": "Public domain",
+    "artist": "Shealeah Craighead",
+    "w": 2250,
+    "h": 2850
+   },
+   "icon": "dunya",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "Hürriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.trthaber.com/haber/dunya/trump-ulkemizin-en-buyuk-ve-en-tehlikeli-dusmani-feddir-968066.html",
+    "https://www.sozcu.com.tr/trump-tan-olay-sozler-abd-nin-en-tehlikeli-dusmani-fed-p394189",
+    "https://www.hurriyet.com.tr/dunya/trumptan-carpici-fed-aciklamasi-abdnin-en-tehlikeli-dusmani-43429121",
+    "https://www.aa.com.tr/tr/ekonomi/trump-fedi-abdnin-en-buyuk-ve-en-tehlikeli-dusmani-olarak-nitelendirdi/4172834"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0700-1864.jpg",
+   "ig": "18100510154163303",
+   "x": "6b31def8da623337d26ffcac"
+  }
+ ]
 }
