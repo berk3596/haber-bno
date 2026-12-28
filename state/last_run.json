@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T05:40:05.332076+00:00",
- "items": 644,
- "recent": 611,
- "clusters": 466,
+ "at": "2026-12-28T05:50:05.291402+00:00",
+ "items": 639,
+ "recent": 606,
+ "clusters": 464,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -27,18 +27,7 @@
    "groups": [
     "aa",
     "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
+    "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
@@ -55,7 +44,18 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
   },
   {
@@ -82,17 +82,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "bbc",
     "cumhuriyet",
@@ -114,13 +103,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
+    "aa",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
-   "score": 7.5
+   "title": "YUSUF TEKİN’DEN ARA TATİL AÇIKLAMASI | Yarıyıl tatili ertelenecek mi, Ramazan ile birleşecek mi? Ara tatiller kaldırılacak mı?",
+   "score": 0
   },
   {
    "groups": [
@@ -134,12 +123,22 @@
   },
   {
    "groups": [
-    "albayrak",
-    "trt",
-    "turkuvaz"
+    "ciner",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Mehmetçik daima hazır",
+   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İstanbul'da trafik yoğunluğu",
    "score": 7.0
   },
   {
