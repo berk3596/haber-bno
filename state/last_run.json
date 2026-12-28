@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T09:00:05.404737+00:00",
- "items": 639,
- "recent": 614,
- "clusters": 476,
+ "at": "2026-12-28T09:10:05.435236+00:00",
+ "items": 638,
+ "recent": 615,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,31 +20,23 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 13
  },
  "top": [
   {
    "groups": [
     "bbc",
+    "ciner",
     "cumhuriyet",
     "demiroren",
     "medyascope",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
+    "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
    "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 9.5
+   "score": 0
   },
   {
    "groups": [
@@ -65,7 +57,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+   "title": "Ege Denizi'nde deprem hareketliği",
    "score": 0
   },
   {
@@ -78,26 +70,6 @@
     "tip_bpt"
    ],
    "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
-   "score": 4.6
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "31 Aralık Perşembe yarım gün mü, okullar tatil mi? 1 Ocak resmi tatil mi?",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
    "score": 0
   },
   {
@@ -112,13 +84,43 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Hakkari'deki helikopter destekli operasyonda 320 kilogram uyuşturucu ele geçirildi",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "PERŞEMBE YARIM GÜN MÜ? Yılbaşı tatili kaç gün? 31 Aralık Perşembe günü okullar yarım gün mü? 1 Ocak resmi tatil mi? MEB takvimine göre yılbaşı tatili - Özel okullar ve kurslar için durum",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "demiroren",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA! SPK açıkladı: 445 bin yatırımcıya 199,5 milyar lira ödeme yapıldı",
+   "title": "SPK'dan tasfiye edilen yatırım fonları açıklaması: 199,5 milyar TL ödeme yapıldı",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+   "score": 0
   },
   {
    "groups": [
@@ -132,85 +134,24 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Van'da hasar tespit çalışmaları tamamlandı",
-   "score": 9.0
+   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
+   "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
+    "aa",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Prof. Dr. Medaim Yanık vefat etti",
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-1200-9588",
-   "headline": "ABD Başkanı Donald Trump, Küba'ya askeri saldırı başlattıklarını açıkladı",
-   "summary": "ABD Başkanı Donald Trump, ABD'nin Küba'ya yönelik bir askeri saldırı gerçekleştirdiğini duyurdu. Saldırıya ilişkin bilgi doğrudan Donald Trump'ın açıklamalarıyla paylaşıldı.",
-   "x_text": "ABD Başkanı Donald Trump, ABD'nin Küba'ya askeri saldırı başlattığını açıkladı.\n\nKaynak: Habertürk, Sabah",
-   "category": "Dünya",
-   "hashtags": [
-    "dünya",
-    "abd",
-    "küba",
-    "trump"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Donald Trump",
-    "must": [
-     "Donald",
-     "Trump"
-    ],
-    "alt": [
-     "Donald Trump portrait",
-     "Donald Trump official photo"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1920px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
-    "title": "File:Donald Trump official portrait.jpg",
-    "license": "Public domain",
-    "artist": "Shealeah Craighead",
-    "w": 2250,
-    "h": 2850
-   },
-   "icon": "dunya",
-   "sources": [
-    "Habertürk",
-    "Sabah",
-    "TRT Haber",
-    "Hürriyet"
-   ],
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.haberturk.com/dunya/son-dakika-trump-kuba-ya-saldiri-gerceklestirdik-3938309",
-    "https://www.sabah.com.tr/gundem/2026/12/28/canli-son-dakika-abd-kubaya-askeri-saldiri-baslattigini-acikladi-donald-trumptan-aciklama",
-    "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html",
-    "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html",
-    "https://www.hurriyet.com.tr/dunya/live-son-dakika-abd-kubaya-saldiri-baslatti-43429281"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1200-9588.jpg",
-   "ig": "18202092667399761",
-   "x": "6b3225bdf9cc51f51ec6008d"
-  }
- ]
+ "picks": []
 }
