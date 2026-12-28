@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T17:00:05.788089+00:00",
- "items": 624,
- "recent": 603,
- "clusters": 469,
+ "at": "2026-12-28T17:10:05.798112+00:00",
+ "items": 623,
+ "recent": 602,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 13,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,13 +28,25 @@
     "aa",
     "albayrak",
     "ciner",
-    "cumhuriyet",
     "demiroren",
     "dogus",
+    "dw",
     "sozcu"
    ],
    "tips": [],
    "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
    "score": 0
   },
   {
@@ -50,13 +62,24 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Datça açıklarında 4,8 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -69,16 +92,6 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Sağlık hizmetlerinde devrim yaptık",
    "score": 0
   },
   {
@@ -103,12 +116,12 @@
   },
   {
    "groups": [
-    "dw",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -133,25 +146,72 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
+    "aa",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "16 ilde siber suçlara yönelik operasyon: 114 şüpheli yakalandı",
-   "score": 0
+   "title": "AKP Sözcüsü Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
+   "score": 9.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261228-2010-8775",
+   "headline": "Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
+   "summary": "AK Parti Sözcüsü Ömer Çelik, Küba'nın egemenliğine ve toprak bütünlüğüne yönelik saldırıların kabul edilemez olduğunu belirtti. Çelik, sorunların müzakere yoluyla çözülmesi gerektiğini ifade etti.",
+   "x_text": "Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez. AK Parti Sözcüsü Çelik, Küba'nın toprak bütünlüğüne yönelik saldırıların kabul edilemeyeceğini ve sorunların müzakereyle çözülmesi gerektiğini belirtti.\n\nKaynak: Cumhuriyet, Hürriyet",
+   "category": "Siyaset",
+   "hashtags": [
+    "ömerçelik",
+    "küba",
+    "akparti",
+    "dışpolitika"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Ömer Çelik",
+    "must": [
+     "Ömer",
+     "Çelik"
+    ],
+    "alt": [
+     "Omer Celik"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/%C3%96mer_%C3%87elik_in_Izmir_19_May_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%96mer_%C3%87elik_in_Izmir_19_May_2015.jpg",
+    "title": "File:Ömer Çelik in Izmir 19 May 2015.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Sakhalinio",
+    "w": 1873,
+    "h": 2483
+   },
+   "icon": "siyaset",
+   "sources": [
+    "Cumhuriyet",
+    "Hürriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://www.cumhuriyet.com.tr/siyaset/akp-sozcusu-omer-celik-kuba-nin-egemenligine-donuk-saldirilar-kabul-edilemez-2568724",
+    "https://www.hurriyet.com.tr/gundem/ak-parti-sozcusu-omer-celikten-onemli-aciklamalar-43429828",
+    "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celik-kubanin-egemenligine-ve-toprak-butunlugune-donuk-saldirilar-kabul-edilemez/4173806"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2010-8775.jpg",
+   "ig": "18391187767234029",
+   "x": "6b32982bbea3262700eeff67",
+   "story": "18086147825449503"
+  }
+ ],
  "summary": null
 }

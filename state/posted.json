@@ -665,5 +665,35 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1940-2794.jpg",
   "groups": 3,
   "ig": "18158999626519763"
+ },
+ {
+  "at": "2026-12-28T20:10:05.798112+03:00",
+  "at_utc": "2026-12-28T17:10:05.798112+00:00",
+  "stems": [
+   "akp",
+   "bütün",
+   "dönük",
+   "edile",
+   "egeme",
+   "kabul",
+   "küba",
+   "müzak",
+   "nın",
+   "parti",
+   "saldı",
+   "sorun",
+   "sözcü",
+   "topra",
+   "çelik",
+   "çözül",
+   "ömer"
+  ],
+  "breaking": false,
+  "id": "20261228-2010-8775",
+  "headline": "Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2010-8775.jpg",
+  "groups": 3,
+  "ig": "18391187767234029"
  }
 ]
