@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T04:40:05.290563+00:00",
- "items": 640,
- "recent": 607,
+ "at": "2026-12-28T04:50:05.334970+00:00",
+ "items": 643,
+ "recent": 610,
  "clusters": 461,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -32,19 +32,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Milli Eğitim Bakanı Tekin açıkladı! Yarıyıl tatili ertelenecek mi?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
    "score": 0
   },
   {
@@ -60,13 +48,24 @@
   },
   {
    "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+   "score": 10.0
+  },
+  {
+   "groups": [
     "ciner",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
    "score": 10.0
   },
   {
@@ -77,7 +76,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump: Ülkemizin en büyük ve en tehlikeli düşmanı Fed'dir",
+   "title": "Trump'tan çarpıcı 'Fed' açıklaması: ABD'nin en tehlikeli düşmanı",
    "score": 0
   },
   {
@@ -88,7 +87,29 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+   "title": "Ege Denizinde deprem hareketliği",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "bbc",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Sırbistan’ın yeni Cumhurbaşkanı... Öğrenci Listesi adayı kazandı",
+   "score": 12.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
    "score": 0
   },
   {
@@ -105,21 +126,21 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren"
+    "dogus"
    ],
    "tips": [],
-   "title": "Manisa'da otomobil ile minibüs çarpıştı; 5 yaralı",
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
+    "albayrak",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
-   "score": 9.0
+   "title": "Mehmetçik daima hazır",
+   "score": 7.0
   },
   {
    "groups": [
@@ -128,28 +149,8 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "İskeleden düşerek ölen sıva ustası soruşturmasında 4 tutuklama",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
-   "score": 7.5
+   "title": "İSTANBUL, ANKARA, İZMİR HAVA DURUMU: Bugün (28 Aralık) Hava Nasıl Olacak? Yılbaşında Yağış, Kar Var Mı?",
+   "score": 0
   }
  ],
  "picks": []
