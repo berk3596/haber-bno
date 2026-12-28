@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T03:10:05.351630+00:00",
+ "at": "2026-12-28T03:20:05.333867+00:00",
  "items": 647,
  "recent": 614,
- "clusters": 457,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -37,14 +37,15 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
-   "score": 10.0
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 0
   },
   {
    "groups": [
@@ -54,8 +55,30 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
+   "score": 10.0
   },
   {
    "groups": [
@@ -76,7 +99,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
+   "title": "Trump: Ülkemizin en büyük ve en tehlikeli düşmanı Fed'dir",
    "score": 11.5
   },
   {
@@ -87,18 +110,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump'tan çarpıcı 'Fed' açıklaması: ABD'nin en tehlikeli düşmanı",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizinde deprem hareketliği",
+   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -109,26 +121,6 @@
    ],
    "tips": [],
    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
   },
   {
@@ -150,6 +142,16 @@
    "tips": [],
    "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İskeleden düşerek ölen sıva ustası soruşturmasında 4 tutuklama",
+   "score": 7.0
   }
  ],
  "picks": []
