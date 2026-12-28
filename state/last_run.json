@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T20:40:05.653680+00:00",
- "items": 630,
- "recent": 608,
- "clusters": 455,
+ "at": "2026-12-28T20:50:05.630070+00:00",
+ "items": 631,
+ "recent": 610,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,22 +23,6 @@
   "BPT (ipucu)": 14
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -54,15 +38,41 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
+    "albayrak",
+    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dw",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'li Senatör Sanders'tan ABD'nin Küba'ya yönelik saldırısına tepki",
    "score": 0
   },
   {
@@ -79,30 +89,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dw",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -114,13 +100,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
+    "albayrak",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Türkiye Kupası Galatasaray'ın!",
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -131,7 +117,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "title": "Kırşehir’de feci kaza kamerada: TIR’ın çarptığı otomobildeki aynı aileden 4 kişi yaşamını yitirdi",
    "score": 0
   },
   {
@@ -148,12 +134,22 @@
   },
   {
    "groups": [
+    "ciner",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
    "score": 0
   },
   {
@@ -163,10 +159,67 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
+   "title": "Akım videosu çığlık çığlığa bitti",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261228-2350-3571",
+   "headline": "Arda Güler'e Globe Soccer Awards'ta iki ödül birden verildi",
+   "summary": "Dubai'de düzenlenen Globe Soccer Awards töreninde milli futbolcu Arda Güler, Maradona Ödülü'nün sahibi oldu. Ayrıca Güler'in Elche'ye attığı yaklaşık 70 metrelik gol, La Liga'da sezonun en iyi golü seçildi.",
+   "x_text": "Dubai'deki Globe Soccer Awards'ta milli futbolcu Arda Güler Maradona Ödülü'nü kazandı. Güler'in Elche'ye attığı yaklaşık 70 metrelik gol de La Liga'da sezonun en iyi golü seçildi.\n\nKaynak: Cumhuriyet, TRT Haber",
+   "category": "Spor",
+   "hashtags": [
+    "ardağüler",
+    "spor",
+    "globesoccerawards",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Arda Güler",
+    "must": [
+     "Arda",
+     "Güler"
+    ],
+    "alt": [
+     "Real Madrid Arda Güler"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg/1920px-Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg",
+    "title": "File:Arda Güler Fenerbahçe Forması İle lig kupası maçında.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Mintone97",
+    "w": 1933,
+    "h": 2000
+   },
+   "icon": "spor",
+   "sources": [
+    "Cumhuriyet",
+    "TRT Haber",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.cumhuriyet.com.tr/spor/arda-guler-e-buyuk-onur-yilin-golu-secildi-2568761",
+    "https://www.trthaber.com/haber/turkiye/arda-gulere-buyuk-onur-2-odulun-sahibi-oldu-968176.html",
+    "https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2350-3571.jpg",
+   "ig": "17890459281512506",
+   "x": "6b32cbc4308dc3a0c645cb33",
+   "story": "18109655303555368"
+  }
+ ],
  "summary": null
 }
