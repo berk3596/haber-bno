@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T12:36:13.522036+00:00",
+ "at": "2026-12-28T12:40:05.780898+00:00",
  "items": 629,
  "recent": 607,
- "clusters": 488,
+ "clusters": 484,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -91,23 +91,23 @@
   },
   {
    "groups": [
-    "ciner",
+    "demiroren",
     "medyascope",
     "trt"
    ],
    "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
-   "score": 7.0
+   "title": "ABD 65 yıl sonra Küba'yı vurdu! Domuzlar Körfezi'nden Havana saldırısına: İki ülke arasındaki krizlerin tarihi",
+   "score": 7.5
   },
   {
    "groups": [
-    "aa",
     "ciner",
+    "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "Ekonomi Koordinasyon Kurulu'ndan \"Made in EU\" mesajı",
-   "score": 9.0
+   "score": 7.5
   },
   {
    "groups": [
@@ -116,7 +116,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
+   "title": "SON DAKİKA: Cumhurbaşkanı Erdoğan'dan ödül töreninde dikkat çeken mesaj! ''Mahalle baskısını reddediyoruz''",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
    "score": 0
   },
   {
@@ -126,17 +136,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Prof. Dr. Medaim Yanık vefat etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Medaim Yanık kimdir? Prof. Dr. Medaim Yanık neden öldü? Medaim ne demek?",
    "score": 0
   },
   {
