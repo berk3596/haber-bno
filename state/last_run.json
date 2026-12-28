@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T22:40:05.908484+00:00",
+ "at": "2026-12-28T22:50:05.649179+00:00",
  "items": 631,
- "recent": 607,
- "clusters": 458,
+ "recent": 606,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 17,
@@ -55,19 +55,7 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "dw",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
-  },
-  {
-   "groups": [
+    "albayrak",
     "ciner",
     "demiroren",
     "dogus",
@@ -80,20 +68,9 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
+    "demiroren",
     "dogus",
     "sozcu",
     "turkuvaz"
@@ -104,24 +81,26 @@
   },
   {
    "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
+   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
    "score": 0
   },
   {
@@ -138,33 +117,54 @@
   },
   {
    "groups": [
+    "aa",
     "demiroren",
-    "dogus",
     "trt"
    ],
-   "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yunanistan'da grip ve COVID-19 vakalarındaki artış nedeniyle hastanelerde maske takmak zorunlu oldu",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
+   "title": "İki bakan Avrupa ve Körfez ülkelerine yönelik vize uygulamalarını değerlendirdi",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "sozcu"
+    "cumhuriyet",
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
+   "tips": [],
+   "title": "Arda Güler'e büyük onur: 2 ödülün sahibi oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "trt"
    ],
-   "title": "Kayseri'de bir metal fabrikasında henüz belirlenemeyen bir nedenle yangın çıktı",
+   "tips": [],
+   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
    "score": 0
   }
  ],
