@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T11:10:05.388128+00:00",
- "items": 633,
- "recent": 613,
- "clusters": 478,
+ "at": "2026-12-28T11:20:05.396245+00:00",
+ "items": 634,
+ "recent": 614,
+ "clusters": 479,
  "errors": {},
  "counts": {
   "AA": 23,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,22 @@
  "top": [
   {
    "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dw",
+    "medyascope",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
+   "score": 0
+  },
+  {
+   "groups": [
     "afad",
     "albayrak",
     "cumhuriyet",
@@ -35,20 +51,6 @@
    ],
    "tips": [],
    "title": "Ege Denizi - [173.73 km] Datça (Muğla) 4.6 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "medyascope",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | ABD, Küba'ya askeri saldırı başlattığını açıkladı! Donald Trump'tan açıklama",
    "score": 0
   },
   {
@@ -96,7 +98,7 @@
     "tip_bpt"
    ],
    "title": "Cumhurbaşkanı Erdoğan: \"2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız da milletimizin hizmetinde olacak.\"",
-   "score": 8.35
+   "score": 8.19
   },
   {
    "groups": [
@@ -120,26 +122,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "trt"
@@ -155,7 +137,27 @@
     "trt"
    ],
    "tips": [],
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Prof. Dr. Medaim Yanık vefat etti",
    "score": 0
   }
  ],
