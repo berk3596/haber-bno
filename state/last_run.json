@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T06:00:05.369797+00:00",
+ "at": "2026-12-28T06:10:05.399922+00:00",
  "items": 642,
- "recent": 610,
- "clusters": 467,
+ "recent": 611,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -38,48 +38,16 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
     "demiroren",
     "dogus",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
-   "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
+   "tips": [
+    "tip_bpt"
    ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
+   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
+   "score": 9.43
   },
   {
    "groups": [
@@ -94,14 +62,14 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "bbc",
     "cumhuriyet",
-    "medyascope"
+    "dogus"
    ],
    "tips": [],
-   "title": "Sırbistan’da Vučić dönemini sona erdiren öğrenciler, cumhurbaşkanlığı seçimini de kazandı",
-   "score": 12.0
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "score": 0
   },
   {
    "groups": [
@@ -111,18 +79,31 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da trafik yoğunluğu",
+   "title": "İstanbul'da haftanın ilk iş gününde trafik yoğunluğu yüzde 76'ya ulaştı",
    "score": 9.0
   },
   {
    "groups": [
+    "aa",
+    "bbc",
     "cumhuriyet",
-    "dogus",
-    "trt"
+    "medyascope"
    ],
    "tips": [],
-   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "title": "Sırbistan’da Vučić dönemini sona erdiren öğrenciler, cumhurbaşkanlığı seçimini de kazandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Aksaray'da, caddede yürürken etrafa ateş açan ve alkollü olduğu iddia edilen 58 yaşındaki Mesut Kılıç, otobüs durağında bekleyen ve kendisini, \"Havaya ateş açma\" diye uyaran 18 yaşındaki komşusu Suhanmir Başbuğ'u, tabanc",
+   "score": 6.75
   },
   {
    "groups": [
@@ -136,81 +117,44 @@
   },
   {
    "groups": [
-    "albayrak",
-    "trt",
-    "turkuvaz"
+    "ciner",
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
-   "title": "Mehmetçik 2026'da harbe hazırlık seviyesini korudu",
-   "score": 7.0
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "score": 0
   },
   {
    "groups": [
     "aa",
-    "sozcu",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Lübnan'ın başkenti Beyrut'ta patlama sesleri",
-   "score": 9.0
-  }
- ],
- "picks": [
+   "title": "YUSUF TEKİN’DEN ARA TATİL AÇIKLAMASI | Yarıyıl tatili ertelenecek mi, Ramazan ile birleşecek mi? Ara tatiller kaldırılacak mı?",
+   "score": 0
+  },
   {
-   "id": "20261228-0900-7813",
-   "headline": "Sırbistan'da cumhurbaşkanlığı seçimini öğrenci hareketinin adayı Saicic kazandı",
-   "summary": "Sırbistan'da Devlet Seçim Komisyonu sonuçlarına göre cumhurbaşkanlığı seçimini Öğrenci Listesi'nin adayı Saicic kazandı. Öğrenci hareketi seçimde zafer ilan etti.",
-   "x_text": "Sırbistan'da cumhurbaşkanlığı seçimini Devlet Seçim Komisyonu sonuçlarına göre Öğrenci Listesi'nin adayı Saicic kazandı.\n\nKaynak: Medyascope, BBC Türkçe",
-   "category": "Dünya",
-   "hashtags": [
-    "sırbistan",
-    "seçim",
-    "dünya"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Belgrade",
-    "must": [
-     "Belgrade"
-    ],
-    "alt": [
-     "Serbia"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg/1920px-Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
-    "title": "File:Church of Saint Sava (Belgrade, Serbia).jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Petar Milošević",
-    "w": 4608,
-    "h": 3456
-   },
-   "icon": "dunya",
-   "sources": [
-    "Medyascope",
-    "BBC Türkçe",
-    "Cumhuriyet",
-    "AA"
-   ],
    "groups": [
-    "aa",
-    "bbc",
+    "albayrak",
     "cumhuriyet",
-    "medyascope"
+    "sozcu"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://medyascope.tv/2026/12/28/sirbistanda-vucic-donemini-sona-erdiren-ogrenciler-cumhurbaskanligi-secimini-de-kazandi/",
-    "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o?at_medium=RSS&at_campaign=rss",
-    "https://www.cumhuriyet.com.tr/dunya/sirbistan-da-cumhurbaskanligi-secimi-ogrenci-listesi-nin-adayi-saicic-zaferini-ilan-etti-2568552",
-    "https://www.aa.com.tr/tr/dunya/sirbistanda-devlet-secim-komisyonu-sonuclarina-gore-cumhurbaskani-secimini-saicic-kazandi/4172771"
+   "title": "Son dakika... Van'ın Muradiye ilçesi yine sallandı!",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0900-7813.jpg",
-   "ig": "18122184113605984",
-   "x": "6b31fb9fda623337d279e479"
+   "tips": [],
+   "title": "Bakanlık genelge gönderdi: AVM'lerde cuma namazı kararı",
+   "score": 7.5
   }
- ]
+ ],
+ "picks": []
 }
