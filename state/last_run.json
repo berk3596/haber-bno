@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T05:10:05.290329+00:00",
- "items": 646,
- "recent": 613,
- "clusters": 467,
+ "at": "2026-12-28T05:20:05.290565+00:00",
+ "items": 644,
+ "recent": 611,
+ "clusters": 464,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,18 +25,6 @@
  "top": [
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "demiroren",
@@ -45,6 +33,18 @@
    ],
    "tips": [],
    "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
   },
   {
@@ -62,6 +62,17 @@
   {
    "groups": [
     "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
     "demiroren",
     "sozcu",
     "trt"
@@ -72,16 +83,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "trt"
@@ -89,6 +90,26 @@
    "tips": [],
    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
    "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
+   "score": 7.5
   },
   {
    "groups": [
@@ -113,12 +134,12 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
+   "title": "Mehmetçik daima hazır",
+   "score": 7.0
   },
   {
    "groups": [
@@ -127,28 +148,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump'tan olay sözler: ABD'nin en tehlikeli düşmanı Fed",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu",
+   "title": "Lübnan'ın başkenti Beyrut'ta patlama sesleri",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galatasaray – Fenerbahçe Kadınlar Basketbol Türkiye Kupası’nda arbede çıktı: Maç ertelendi",
-   "score": 0
   }
  ],
  "picks": []
