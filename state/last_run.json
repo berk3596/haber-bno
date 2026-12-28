@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T21:00:05.786325+00:00",
- "items": 631,
- "recent": 610,
- "clusters": 455,
+ "at": "2026-12-28T21:10:05.863954+00:00",
+ "items": 629,
+ "recent": 608,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,22 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "demiroren",
@@ -49,7 +33,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ankara'da vize zirvesi",
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
    "score": 0
   },
   {
@@ -62,14 +46,13 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
    "score": 0
   },
   {
    "groups": [
     "aa",
     "albayrak",
-    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu"
@@ -87,19 +70,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
+    "demiroren",
     "dogus",
     "sozcu",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
    "score": 0
   },
   {
@@ -117,24 +100,24 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Türkiye Kupası Galatasaray'ın!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
+   "title": "Kırşehir'de tır ile otomobil çarpıştı: 4 ölü",
    "score": 0
   },
   {
@@ -150,13 +133,25 @@
   },
   {
    "groups": [
+    "bbc",
     "ciner",
     "demiroren",
-    "sozcu"
+    "dw"
    ],
    "tips": [],
-   "title": "Siverek'te komşu kavgası: 5 yaralı",
-   "score": 7.5
+   "title": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
+   "score": 0
   },
   {
    "groups": [
