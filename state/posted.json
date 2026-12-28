@@ -899,5 +899,37 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2300-6449.jpg",
   "groups": 4,
   "ig": "18356871523249904"
+ },
+ {
+  "at": "2026-12-28T23:30:05.627935+03:00",
+  "at_utc": "2026-12-28T20:30:05.627935+00:00",
+  "stems": [
+   "ara",
+   "bazı",
+   "bölge",
+   "duyur",
+   "engel",
+   "eğiti",
+   "gün",
+   "hakka",
+   "ilçes",
+   "kar",
+   "merke",
+   "neden",
+   "okull",
+   "tatil",
+   "valil",
+   "van",
+   "veril",
+   "yağış",
+   "yükse"
+  ],
+  "breaking": false,
+  "id": "20261228-2330-1225",
+  "headline": "Hakkari merkez ve Yüksekova'da eğitime kar engeli",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2330-1225.jpg",
+  "groups": 4,
+  "ig": "17986034388141278"
  }
 ]

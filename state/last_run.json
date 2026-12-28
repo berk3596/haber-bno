@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T20:20:05.619159+00:00",
+ "at": "2026-12-28T20:30:05.627935+00:00",
  "items": 629,
- "recent": 607,
- "clusters": 460,
+ "recent": 608,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 18,
@@ -26,6 +26,19 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "ciner",
     "demiroren",
     "dogus",
@@ -38,15 +51,28 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "ciner",
     "cumhuriyet",
+    "demiroren",
     "dw",
-    "trt",
-    "turkuvaz"
+    "sozcu"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "title": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
    "score": 0
   },
   {
@@ -63,29 +89,8 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "dogus",
     "sozcu",
     "turkuvaz"
@@ -96,24 +101,26 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "dogus",
+    "sozcu",
     "trt"
    ],
-   "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
-   "score": 0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Hakkari merkez ile Yüksekova ilçesinde kar yağışı nedeniyle eğitime 1 gün ara verildi.",
+   "score": 10.88
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
-    "trt"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Kırşehir'de tır ile otomobil çarpıştı: 4 ölü",
+   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
    "score": 0
   },
   {
@@ -130,38 +137,99 @@
   {
    "groups": [
     "bbc",
-    "ciner",
-    "demiroren",
-    "dw"
+    "cumhuriyet",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
     "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
+   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
    "score": 0
   },
   {
    "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
+   "score": 0
+  }
+ ],
+ "picks": [
+  {
+   "id": "20261228-2330-1225",
+   "headline": "Hakkari merkez ve Yüksekova'da eğitime kar engeli",
+   "summary": "Hakkari Valiliği, beklenen kar yağışı ve olumsuz hava koşulları nedeniyle il merkezi ve Yüksekova ilçesinde tüm resmi ve özel okullarda 29 Aralık'ta eğitime bir gün ara verildiğini duyurdu. Karar kapsamında hamile, engelli ve kronik rahatsızlığı bulunan kamu görevlileri de idari izinli sayılacak.",
+   "x_text": "Hakkari Valiliği, olumsuz hava koşulları nedeniyle il merkezi ve Yüksekova ilçesinde 29 Aralık'ta tüm eğitim kurumlarında eğitime bir gün ara verildiğini açıkladı. Belirli kamu personeli de idari izinli sayılacak.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Eğitim",
+   "hashtags": [
+    "hakkari",
+    "yüksekova",
+    "kartatili",
+    "eğitim"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Hakkari",
+    "must": [
+     "Hakkari"
+    ],
+    "alt": [
+     "Yüksekova",
+     "Hakkari city"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Y%C3%BCksekova_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Y%C3%BCksekova_12.jpg",
+    "title": "File:Yüksekova 12.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Perencal",
+    "w": 960,
+    "h": 720
+   },
+   "icon": "hava",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "Milliyet",
+    "AA"
+   ],
+   "groups": [
     "aa",
     "demiroren",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
-   "title": "Hakkari merkez ile Yüksekova ilçesinde kar yağışı nedeniyle eğitime 1 gün ara verildi.",
-   "score": 9.05
+   "breaking": false,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://t.me/bpthaber/106070",
+    "https://www.trthaber.com/haber/turkiye/hakkaride-egitime-kar-engeli-968175.html",
+    "https://www.sozcu.com.tr/hakkari-ve-yuksekova-da-okullara-kar-tatili-p394448",
+    "https://www.milliyet.com.tr/gundem/valilik-duyurdu-hakkaride-kar-tatili-7832028",
+    "https://www.aa.com.tr/tr/gundem/hakkari-ve-vanda-kar-nedeniyle-bazi-bolgelerde-egitime-bir-gun-ara-verildi/4174001"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2330-1225.jpg",
+   "ig": "17986034388141278",
+   "x": "6b32c729342c77b88150b9ce",
+   "story": "18171709726489444",
+   "reel": "18084762101751971"
   }
  ],
- "picks": [],
  "summary": null
 }
