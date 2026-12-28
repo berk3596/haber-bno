@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T11:40:05.392494+00:00",
+ "at": "2026-12-28T11:40:31.164091+00:00",
  "items": 632,
  "recent": 612,
- "clusters": 484,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 21,
@@ -44,8 +44,7 @@
     "cumhuriyet",
     "dw",
     "medyascope",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
    "title": "Trump: Küba'ya saldırı gerçekleştirdik",
@@ -64,6 +63,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "demiroren",
     "dogus",
@@ -72,6 +82,17 @@
    "tips": [],
    "title": "Devlet Bahçeli: Barışın merkezi Ankara",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Prof. Dr. Medaim Yanık için taziye mesajı",
+   "score": 0
   },
   {
    "groups": [
@@ -98,16 +119,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "turkuvaz"
@@ -120,31 +131,11 @@
    "groups": [
     "albayrak",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Prof. Dr. Medaim Yanık vefat etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
-   "score": 0
+   "title": "Lise müdürünün ölümünden 'yapay zekalı şantaj' çıktı: 2 öğrenci tutuklandı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -153,7 +144,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Muğla'da kar nedeniyle yaylada mahsur kalan 10 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakanlıktan Cuma namazı genelgesi: İbadete engel olan AVM’lere ceza yağacak",
    "score": 0
   }
  ],
