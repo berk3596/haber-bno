@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T16:20:05.772052+00:00",
- "items": 623,
- "recent": 602,
- "clusters": 476,
+ "at": "2026-12-28T16:30:05.777246+00:00",
+ "items": 620,
+ "recent": 599,
+ "clusters": 471,
  "errors": {},
  "counts": {
-  "AA": 12,
+  "AA": 9,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -53,7 +53,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
    "score": 0
   },
   {
@@ -64,7 +75,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Son dakika... AK Parti Sözcüsü Çelik: Küba'nın egemenliğine yönelik saldırılar kabul edilemez",
+   "title": "AKP Sözcüsü Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
    "score": 0
   },
   {
@@ -116,17 +127,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Ataköy’deki çifte cinayetin perde arkası: 150 milyonluk alacak, 10 milyonluk cinayet!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+   "title": "SON DAKİKA! Ataköy’deki çifte cinayette detaylar ortaya çıktı! Tetikçi cinayeti kabul etti:“10 milyon alacaktım ama...\"",
    "score": 0
   },
   {
