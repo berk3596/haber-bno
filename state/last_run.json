@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T07:10:05.371752+00:00",
+ "at": "2026-12-28T07:20:05.394892+00:00",
  "items": 637,
  "recent": 607,
- "clusters": 463,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -56,13 +56,25 @@
   {
    "groups": [
     "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Trump: Küba'ya önleyici saldırı başlattık",
+   "score": 14.0
+  },
+  {
+   "groups": [
+    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde deprem hareketliği",
+   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -84,8 +96,20 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da trafik yoğunluğu",
+   "title": "İstanbul’da haftanın ilk iş gününde trafik çilesi! Yoğunluk yüzde 76'ya ulaştı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Aksaray'da, caddede yürürken etrafa ateş açan ve alkollü olduğu iddia edilen 58 yaşındaki Mesut Kılıç, otobüs durağında bekleyen ve kendisini, \"Havaya ateş açma\" diye uyaran 18 yaşındaki komşusu Suhanmir Başbuğ'u, tabanc",
+   "score": 5.58
   },
   {
    "groups": [
@@ -95,6 +119,16 @@
    ],
    "tips": [],
    "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
    "score": 0
   },
   {
@@ -119,16 +153,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
@@ -136,27 +160,69 @@
    "tips": [],
    "title": "ASELSAN ve TUSAŞ arasında 549 milyon dolarlık anlaşma",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Tekirdağ'da iki otomobilin çarpıştığı kazada 2 kişi yaralandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
-   "score": 0
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "id": "20261228-1020-8274",
+   "headline": "ABD Başkanı Trump, Küba'ya saldırı başlattıklarını duyurdu",
+   "summary": "ABD Başkanı Trump, Küba'ya karşı askeri saldırı başlattıklarını duyurdu. Gelişme basın kaynaklarında yer aldı.",
+   "x_text": "ABD Başkanı Trump, Küba'ya karşı askeri saldırı başlattıklarını duyurdu.\n\nKaynak: NTV, Milliyet",
+   "category": "Dünya",
+   "hashtags": [
+    "gündem",
+    "dünya",
+    "abd",
+    "küba"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Donald Trump",
+    "must": [
+     "Donald",
+     "Trump"
+    ],
+    "alt": [
+     "US President Donald Trump"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1920px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+    "title": "File:Donald Trump official portrait.jpg",
+    "license": "Public domain",
+    "artist": "Shealeah Craighead",
+    "w": 2250,
+    "h": 2850
+   },
+   "icon": "dunya",
+   "sources": [
+    "NTV",
+    "Milliyet",
+    "Cumhuriyet",
+    "Sözcü",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": true,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/trump-kubaya-onleyici-saldiri-baslattik-1757585",
+    "https://www.milliyet.com.tr/dunya/son-dakika-abd-baskani-trump-duyurdu-kubaya-saldiri-baslattik-7828290",
+    "https://www.cumhuriyet.com.tr/dunya/abd-baskani-trump-kuba-ya-saldirdiklarini-duyurdu-2568591",
+    "https://www.sozcu.com.tr/trump-duyurdu-abd-kuba-ya-saldirdi-p394275",
+    "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-kuba-ya-karsi-askeri-saldiri-baslattiklarini-duyurdu/4172917"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1020-8274.jpg",
+   "ig": "17874825708661336",
+   "x": "6b320dfef9cc51f51ebbf18e"
+  }
+ ]
 }
