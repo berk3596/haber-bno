@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T18:30:06.120981+00:00",
+ "at": "2026-12-28T18:40:06.134036+00:00",
  "items": 628,
- "recent": 605,
- "clusters": 471,
+ "recent": 606,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 16,
@@ -42,6 +42,19 @@
   },
   {
    "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -50,17 +63,6 @@
    ],
    "tips": [],
    "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
    "score": 0
   },
   {
@@ -82,16 +84,6 @@
    ],
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
    "score": 0
   },
   {
@@ -150,8 +142,57 @@
    "tips": [],
    "title": "Akım videosu çığlık çığlığa bitti",
    "score": 5.0
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261228-2140-6256",
+   "headline": "İletişim Başkanı Duran'dan 1 Ocak'taki Filistin yürüyüşüne ilişkin paylaşım",
+   "summary": "İletişim Başkanı Duran, 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin açıklamada bulundu. Duran, konuya ilişkin sosyal medya hesabından bir paylaşım gerçekleştirdi.",
+   "x_text": "İletişim Başkanı Duran, 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşımda bulundu.\n\nKaynak: CNN Türk, AA",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "filistin",
+    "türkiye"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "siyaset",
+   "sources": [
+    "CNN Türk",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://www.cnnturk.com/turkiye/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-3514956",
+    "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim/4173914"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2140-6256.jpg",
+   "ig": "18112281869336293",
+   "x": "6b32ad2ffc98c37142460aba",
+   "story": "18447559981178970"
+  }
+ ],
  "summary": null
 }
