@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T22:50:05.649179+00:00",
+ "at": "2026-12-28T23:00:05.645785+00:00",
  "items": 631,
  "recent": 606,
  "clusters": 461,
@@ -56,19 +56,6 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -81,7 +68,18 @@
   },
   {
    "groups": [
-    "bbc",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "dw",
@@ -89,7 +87,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -139,6 +137,16 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye Kupası Galatasaray'ın!",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "sozcu",
     "trt"
@@ -149,22 +157,12 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
+    "albayrak",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Arda Güler'e büyük onur: 2 ödülün sahibi oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   }
  ],
