@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T09:50:05.397368+00:00",
- "items": 625,
- "recent": 603,
- "clusters": 479,
+ "at": "2026-12-28T10:00:05.389986+00:00",
+ "items": 623,
+ "recent": 600,
+ "clusters": 477,
  "errors": {},
  "counts": {
-  "AA": 16,
+  "AA": 13,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,11 +25,8 @@
  "top": [
   {
    "groups": [
-    "bbc",
     "ciner",
     "cumhuriyet",
-    "demiroren",
-    "dw",
     "medyascope",
     "sozcu",
     "trt",
@@ -66,22 +63,23 @@
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "dogus"
+    "dogus",
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
    "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
-   "score": 7.5
+   "score": 9.5
   },
   {
    "groups": [
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
-    "dogus"
+    "trt"
    ],
    "tips": [],
-   "title": "31 Aralık Perşembe yarım gün mü, okullar tatil mi? 1 Ocak resmi tatil mi?",
-   "score": 7.5
+   "title": "Alanya'da sağanak nedeniyle mahsur kalan 2 kişi kurtarıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -90,8 +88,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Hakkari'deki helikopter destekli operasyonda 320 kilogram uyuşturucu ele geçirildi",
+   "title": "Hakkari’de 320 kilo uyuşturucu ele geçirildi",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Şırnak’ta kayıp muhtar arazide ölü bulundu",
+   "score": 7.0
   },
   {
    "groups": [
@@ -115,16 +123,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Prof. Dr. Medaim Yanık vefat etti",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "trt"
@@ -135,12 +133,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
+    "cumhuriyet",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Prof. Dr. Medaim Yanık vefat etti",
    "score": 0
   },
   {
@@ -154,5 +152,68 @@
    "score": 0
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "id": "20261228-1300-4198",
+   "headline": "Bakan Akın Gürlek duyurdu: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
+   "summary": "Bakan Akın Gürlek, 3 ilde yürütülen soruşturma kapsamında 903 ton arek cevizi ele geçirildiğini açıkladı. Operasyonlar sonucunda 5 şüpheli tutuklandı.",
+   "x_text": "Bakan Akın Gürlek duyurdu: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı. Soruşturmanın 3 ilde yürütüldüğü bildirildi.\n\nKaynak: NTV, CNN Türk",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "akingürlek",
+    "operasyon",
+    "mersin"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Akın Gürlek",
+    "must": [
+     "Akın",
+     "Gürlek"
+    ],
+    "alt": [
+     "Akin Gurlek"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ak%C4%B1n_G%C3%BCrlek_in_July_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Ak%C4%B1n_G%C3%BCrlek_in_July_2026.jpg",
+    "title": "File:Akın Gürlek in July 2026.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Press Service of the President of the Republic of Azerbaijan",
+    "w": 1340,
+    "h": 893
+   },
+   "icon": "yargi",
+   "sources": [
+    "NTV",
+    "CNN Türk",
+    "Hürriyet",
+    "Milliyet",
+    "Cumhuriyet",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/bakan-gurlek-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-1757603",
+    "https://www.cnnturk.com/turkiye/bakan-gurlek-paylasti-903-ton-arek-cevizi-ele-gecirildi-3514659",
+    "https://www.hurriyet.com.tr/gundem/bakan-gurlek-duyurdu-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-43429436",
+    "https://www.milliyet.com.tr/gundem/bakan-gurlek-duyurdu-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-7828420",
+    "https://www.cumhuriyet.com.tr/turkiye/akin-gurlek-duyurdu-3-ilde-arek-cevizi-sorusturmasi-5-supheli-tutuklandi-2568624",
+    "https://www.yenisafak.com/gundem/mersinde-dev-operasyon-903-ton-arek-cevizi-ele-gecirildi-4886638"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1300-4198.jpg",
+   "ig": "18200595526400112",
+   "x": "6b3233845e47106afe5e988f"
+  }
+ ]
 }
