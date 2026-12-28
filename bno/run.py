@@ -74,9 +74,16 @@ def decide(clusters, posted, now):
     hr = now.astimezone(TR).hour
     quiet = rules["quiet_from"] <= hr or hr < rules["quiet_to"] if rules["quiet_from"] > rules["quiet_to"] \
         else rules["quiet_from"] <= hr < rules["quiet_to"]
-    today = [p for p in posted if p["at"][:10] == now.astimezone(TR).date().isoformat()]
-    last = max((p["at_utc"] for p in posted if not p.get("breaking")), default=None)
-    gap_ok = not last or (now - datetime.fromisoformat(last)) >= timedelta(minutes=rules["min_gap_min"])
+    trn = now.astimezone(TR)
+    today = [p for p in posted if p["at"][:10] == trn.date().isoformat() and not p.get("skipped")]
+    today_reg = [p for p in today if not p.get("breaking")]
+    today_brk = [p for p in today if p.get("breaking")]
+    last = max((p["at_utc"] for p in posted if not p.get("breaking") and not p.get("skipped")), default=None)
+    # Günün kalanına yay: kalan hak / 23:00'e kalan süre → aradaki boşluk (en az min_gap)
+    left = max(0, rules["max_per_day"] - len(today_reg))
+    mins_left = max(0, (trn.replace(hour=rules["day_end"], minute=0, second=0) - trn).total_seconds() / 60)
+    gap = max(rules["min_gap_min"], mins_left / (left + 0.5)) if left else 10 ** 9
+    gap_ok = left > 0 and (not last or (now - datetime.fromisoformat(last)) >= timedelta(minutes=gap))
     cands = []
     for c in clusters:
         age = cluster.minutes_since(c["first"])
@@ -103,8 +110,12 @@ def decide(clusters, posted, now):
         c["score"] = n * 2 + (2 if c["agency"] else 0) + len(c["leans"]) * 0.5 - age / 60
         cands.append(c)
     cands.sort(key=lambda c: -c["score"])
-    picks = [c for c in cands if c.get("breaking")][:2]
-    if not quiet and gap_ok and len(today) < rules["max_per_day"]:
+    if len(today_brk) >= rules["max_breaking_per_day"]:   # son dakika hakkı bittiyse normal haber gibi sıraya girer
+        for c in cands:
+            if c.get("breaking") and not any(i.get("quake") for i in c["items"]):
+                c["breaking"] = False
+    picks = [c for c in cands if c.get("breaking")][:1]
+    if not quiet and gap_ok:
         rest = [c for c in cands if not c.get("breaking")]
         if rest:
             picks.append(rest[0])

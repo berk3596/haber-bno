@@ -9,7 +9,9 @@ rules:
   breaking_groups: 4        # 4+ kaynak (ajans/resmî dahil; yoksa 5+) ...
   breaking_window_min: 30   # ... 30 dk içinde → son dakika (sırayı bekleme)
   min_gap_min: 55           # normal gönderiler arası en az
-  max_per_day: 12
+  max_per_day: 12           # normal haber (son dakika hariç), 23:00'e kadar eşit aralıkla yayılır
+  max_breaking_per_day: 4
+  day_end: 23
   quiet_from: 1             # TR saatiyle 01:00-07:00 sessiz (yalnız büyük son dakika / deprem)
   quiet_to: 7
   quiet_breaking_groups: 4
