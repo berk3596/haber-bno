@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T15:30:05.887211+00:00",
- "items": 631,
- "recent": 609,
- "clusters": 481,
+ "at": "2026-12-28T15:40:05.802253+00:00",
+ "items": 627,
+ "recent": 605,
+ "clusters": 480,
  "errors": {},
  "counts": {
-  "AA": 20,
+  "AA": 16,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -46,16 +46,17 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
-   "score": 9.58
+   "score": 9.41
   },
   {
    "groups": [
-    "bbc",
-    "dogus",
-    "sozcu"
+    "ciner",
+    "demiroren",
+    "dw",
+    "trt"
    ],
    "tips": [],
-   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
+   "title": "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki",
    "score": 0
   },
   {
@@ -100,6 +101,16 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
@@ -120,16 +131,6 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
     "trt"
@@ -141,11 +142,11 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "trt"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "16 ilde siber suçlara yönelik operasyon: 114 şüpheli yakalandı",
    "score": 0
   }
  ],
