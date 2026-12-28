@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T06:30:05.384102+00:00",
- "items": 639,
- "recent": 608,
- "clusters": 467,
+ "at": "2026-12-28T06:40:05.351147+00:00",
+ "items": 642,
+ "recent": 611,
+ "clusters": 470,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -44,12 +44,23 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "Ege Denizi'nde deprem hareketliği",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Ticaret Bakanlığı'ndan AVM'lere cuma namazı genelgesi",
+   "score": 11.5
   },
   {
    "groups": [
@@ -65,17 +76,6 @@
   {
    "groups": [
     "albayrak",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Son Dakika | Ticaret Bakanlığı şikayetler sonrası harekete geçti: AVM'lere 'Cuma Namazı' genelgesi",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu"
@@ -86,44 +86,12 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Aksaray'da, caddede yürürken etrafa ateş açan ve alkollü olduğu iddia edilen 58 yaşındaki Mesut Kılıç, otobüs durağında bekleyen ve kendisini, \"Havaya ateş açma\" diye uyaran 18 yaşındaki komşusu Suhanmir Başbuğ'u, tabanc",
-   "score": 6.41
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
    ],
    "tips": [],
    "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
    "score": 0
   },
   {
@@ -138,8 +106,18 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
-    "sozcu",
     "trt"
    ],
    "tips": [],
@@ -148,14 +126,89 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "medyascope",
+    "aa",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Galatasaray – Fenerbahçe Kadınlar Basketbol Türkiye Kupası’nda arbede çıktı: Maç ertelendi",
+   "title": "Trump'tan olay sözler: ABD'nin en tehlikeli düşmanı Fed",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı 38 uzman yardımcısı alacak",
+   "score": 9.0
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "id": "20261228-0940-6353",
+   "headline": "Ticaret Bakanlığı'ndan AVM'lere cuma namazı genelgesi gönderildi",
+   "summary": "Ticaret Bakanlığı, şikayetler üzerine AVM'lere cuma namazı genelgesi gönderdi. Yeni düzenlemeyle ilgili detaylar ve kararlar kamuoyuna duyuruldu.",
+   "x_text": "Ticaret Bakanlığı'ndan AVM'lere cuma namazı genelgesi gönderildi. Şikayetler üzerine harekete geçen bakanlık yeni kararları duyurdu.\n\nKaynak: CNN Türk, Sabah",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "ticaretbakanlığı",
+    "avm",
+    "haber"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Ministry of Trade Turkey building",
+    "must": [
+     "Ministry",
+     "Trade"
+    ],
+    "alt": [
+     "Ticaret Bakanligi",
+     "Ankara Ministry building"
+    ]
+   },
+   "photo": null,
+   "icon": "siyaset",
+   "sources": [
+    "CNN Türk",
+    "Sabah",
+    "Sözcü",
+    "TRT Haber",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": true,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.cnnturk.com/turkiye/ticaret-bakanligindan-avmlere-cuma-namazi-genelgesi-3514492",
+    "https://www.sabah.com.tr/gundem/2026/12/28/son-dakika-ticaret-bakanligi-sikayetler-sonrasi-harekete-gecti-avmlere-cuma-namazi-genelgesi",
+    "https://www.sozcu.com.tr/bakanlik-genelge-gonderdi-avm-lerde-cuma-namazi-karari-p394226",
+    "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html",
+    "https://www.yenisafak.com/gundem/bakanliktan-cuma-namazi-genelgesi-ibadete-engel-olan-avmlere-ceza-yagacak-4886563"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0940-6353.jpg",
+   "ig": "18667178602013412",
+   "x": "6b3204e265381f754b9133f0"
+  }
+ ]
 }
