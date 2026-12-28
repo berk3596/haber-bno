@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T03:30:05.308487+00:00",
- "items": 647,
- "recent": 614,
- "clusters": 454,
+ "at": "2026-12-28T03:40:05.298196+00:00",
+ "items": 646,
+ "recent": 613,
+ "clusters": 458,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 76,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,18 +23,6 @@
   "BPT (ipucu)": 15
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -50,23 +38,12 @@
   {
    "groups": [
     "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "ciner",
     "cumhuriyet",
     "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
    "score": 0
   },
   {
@@ -82,13 +59,35 @@
   },
   {
    "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 10.0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Trump: Ülkemizin en büyük ve en tehlikeli düşmanı Fed'dir",
+   "title": "Trump'tan çarpıcı 'Fed' açıklaması: ABD'nin en tehlikeli düşmanı",
    "score": 11.5
   },
   {
@@ -99,7 +98,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+   "title": "Ege Denizinde deprem hareketliği",
    "score": 0
   },
   {
@@ -125,31 +124,31 @@
   {
    "groups": [
     "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Akif örnek ahlakıyla abidevi bir karakterdi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "Manisa'da otomobil ile minibüs çarpıştı: Beş kişi yaralandı",
+   "title": "Manisa'da otomobil ile minibüs çarpıştı; 5 yaralı",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Okul müdür yardımcısı apartman dairesinde silahla öldürüldü",
+   "title": "İskeleden düşerek ölen sıva ustası soruşturmasında 4 tutuklama",
    "score": 7.0
   }
  ],
