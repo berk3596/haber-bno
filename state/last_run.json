@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T22:20:05.620995+00:00",
- "items": 628,
- "recent": 605,
- "clusters": 460,
+ "at": "2026-12-28T22:30:05.859117+00:00",
+ "items": 630,
+ "recent": 607,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 17,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -36,7 +36,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD’nin Küba saldırısı altını nasıl etkiledi?",
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
    "score": 0
   },
   {
@@ -50,20 +50,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı: 8,6 milyon kişinin geçerlilik süresi sona eriyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistanlı mevkidaşı ile görüştü",
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
    "score": 0
   },
   {
@@ -73,6 +60,7 @@
     "demiroren",
     "dogus",
     "sozcu",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
@@ -89,13 +77,35 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AKP Sözcüsü Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "demiroren",
     "sozcu",
     "trt"
    ],
@@ -107,34 +117,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi ve Bakan Ersoy'dan vize zirvesi",
+   "title": "Ankara'da vize zirvesi",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Siverek'te komşu kavgası: 5 yaralı",
-   "score": 7.5
   },
   {
    "groups": [
@@ -149,6 +138,16 @@
   {
    "groups": [
     "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
     "sozcu",
     "trt"
    ],
@@ -158,12 +157,12 @@
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
+   "title": "Türkiye Kupası'nda son 16 turunun programı belli oldu",
    "score": 0
   }
  ],
