@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T22:30:05.859117+00:00",
- "items": 630,
+ "at": "2026-12-28T22:40:05.908484+00:00",
+ "items": 631,
  "recent": 607,
- "clusters": 461,
+ "clusters": 458,
  "errors": {},
  "counts": {
   "AA": 17,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 16
  },
  "top": [
   {
@@ -36,7 +36,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
    "score": 0
   },
   {
@@ -51,20 +51,6 @@
    ],
    "tips": [],
    "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -89,7 +75,31 @@
     "trt"
    ],
    "tips": [],
-   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -100,7 +110,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "AKP Sözcüsü Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
+   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
    "score": 0
   },
   {
@@ -117,26 +138,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Ankara'da vize zirvesi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye Kupası Galatasaray'ın!",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "trt"
@@ -147,22 +148,23 @@
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İki bakan Avrupa ve Körfez ülkelerine yönelik vize uygulamalarını değerlendirdi",
+   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
    "score": 0
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
+    "aa",
+    "sozcu"
    ],
-   "tips": [],
-   "title": "Türkiye Kupası'nda son 16 turunun programı belli oldu",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Kayseri'de bir metal fabrikasında henüz belirlenemeyen bir nedenle yangın çıktı",
    "score": 0
   }
  ],
