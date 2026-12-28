@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T21:10:05.863954+00:00",
+ "at": "2026-12-28T21:20:05.874679+00:00",
  "items": 629,
- "recent": 608,
- "clusters": 461,
+ "recent": 607,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -25,6 +25,35 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "ciner",
     "demiroren",
@@ -38,27 +67,15 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
+    "albayrak",
     "cumhuriyet",
-    "dw",
-    "trt",
+    "demiroren",
+    "dogus",
+    "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -71,18 +88,6 @@
    ],
    "tips": [],
    "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
    "score": 0
   },
   {
@@ -100,13 +105,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu",
+    "ciner",
+    "dw",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
    "score": 0
   },
   {
@@ -117,50 +122,47 @@
     "trt"
    ],
    "tips": [],
-   "title": "Kırşehir'de tır ile otomobil çarpıştı: 4 ölü",
+   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
     "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Arda Güler'e büyük onur: 2 ödülün sahibi oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   }
  ],
