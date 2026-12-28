@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T14:20:05.794172+00:00",
- "items": 638,
- "recent": 617,
+ "at": "2026-12-28T14:30:05.895971+00:00",
+ "items": 640,
+ "recent": 619,
  "clusters": 483,
  "errors": {},
  "counts": {
-  "AA": 26,
+  "AA": 27,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -34,7 +34,29 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
-   "score": 10.74
+   "score": 10.58
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "medyascope",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
+   "score": 0
   },
   {
    "groups": [
@@ -46,27 +68,7 @@
     "tip_bpt"
    ],
    "title": "KPSS yerleştirme sonuçları açıklandı.",
-   "score": 6.06
-  },
-  {
-   "groups": [
-    "aa",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "medyascope",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
-   "score": 0
+   "score": 5.9
   },
   {
    "groups": [
@@ -100,23 +102,13 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "AK Parti MYK toplandı.. Parti Sözcüsü Çelik'ten önemli mesajlar",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "ciner",
-    "sozcu",
-    "turkuvaz"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA! Ataköy’deki çifte cinayette detaylar ortaya çıktı! Tetikçi cinayeti kabul etti:“10 milyon alacaktım ama...\"",
-   "score": 7.5
+   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığını Duyurdu!",
+   "score": 0
   },
   {
    "groups": [
@@ -141,12 +133,22 @@
   {
    "groups": [
     "ciner",
-    "demiroren",
-    "trt"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
-   "score": 0
+   "title": "Ataköy’deki çifte cinayetin perde arkası: 150 milyonluk alacak, 10 milyonluk cinayet!",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Yapay zekalı şantaj",
+   "score": 7.0
   }
  ],
  "picks": [],
