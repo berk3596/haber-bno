@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T03:40:05.298196+00:00",
+ "at": "2026-12-28T03:50:05.289523+00:00",
  "items": 646,
  "recent": 613,
- "clusters": 458,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -48,17 +48,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "ciner",
     "demiroren",
     "sozcu",
@@ -78,6 +67,17 @@
    "tips": [],
    "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
+   "score": 11.5
   },
   {
    "groups": [
@@ -123,6 +123,16 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren"
@@ -140,16 +150,6 @@
    "tips": [],
    "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İskeleden düşerek ölen sıva ustası soruşturmasında 4 tutuklama",
-   "score": 7.0
   }
  ],
  "picks": []
