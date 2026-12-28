@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T11:50:05.461533+00:00",
- "items": 630,
- "recent": 610,
- "clusters": 486,
+ "at": "2026-12-28T12:00:05.454297+00:00",
+ "items": 629,
+ "recent": 609,
+ "clusters": 485,
  "errors": {},
  "counts": {
   "AA": 20,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -42,7 +42,6 @@
     "bbc",
     "ciner",
     "cumhuriyet",
-    "demiroren",
     "dw",
     "medyascope",
     "trt"
@@ -50,17 +49,6 @@
    "tips": [],
    "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MHP Genel Başkanı Devlet Bahçeli'den \"Barış 2027\" mesajı",
-   "score": 9.5
   },
   {
    "groups": [
@@ -72,6 +60,17 @@
    "tips": [],
    "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli: Barışın merkezi Ankara",
+   "score": 9.5
   },
   {
    "groups": [
@@ -123,27 +122,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "BM helikopteri KKTC'de sınırı ihlal etti: Türk F-16'ları havalandı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
+   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
    "score": 0
   },
   {
@@ -155,6 +134,27 @@
    "tips": [],
    "title": "Prof. Dr. Medaim Yanık vefat etti",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Cumhurbaşkanı Erdoğan: \"2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız da milletimizin hizmetinde olacak.\"",
+   "score": 3.52
   }
  ],
  "picks": []
