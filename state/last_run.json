@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T12:00:05.454297+00:00",
- "items": 629,
- "recent": 609,
- "clusters": 485,
+ "at": "2026-12-28T12:10:05.457313+00:00",
+ "items": 627,
+ "recent": 606,
+ "clusters": 487,
  "errors": {},
  "counts": {
-  "AA": 20,
+  "AA": 19,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -39,30 +39,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "dw",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
-   "score": 10.0
-  },
-  {
-   "groups": [
     "ciner",
     "demiroren",
     "dogus",
@@ -85,15 +61,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "medyascope",
+    "dogus",
+    "sozcu",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD, Küba'ya yönelik saldırıda F-35 savaş uçaklarını kullandıklarını açıkladı.",
-   "score": 0
+   "tips": [],
+   "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -117,12 +91,42 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Türkşeker 259 işçi alımı yapacak. İŞKUR Türkşeker işçi alımı başvurusu nasıl yapılır?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ekonomi Koordinasyon Kurulu'ndan \"Made in EU\" mesajı",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
   },
   {
@@ -137,16 +141,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "trt"
    ],
@@ -154,7 +148,7 @@
     "tip_bpt"
    ],
    "title": "Cumhurbaşkanı Erdoğan: \"2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız da milletimizin hizmetinde olacak.\"",
-   "score": 3.52
+   "score": 3.35
   }
  ],
  "picks": []
