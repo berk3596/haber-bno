@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T09:30:05.390170+00:00",
- "items": 634,
- "recent": 612,
- "clusters": 482,
+ "at": "2026-12-28T09:40:05.357755+00:00",
+ "items": 625,
+ "recent": 603,
+ "clusters": 479,
  "errors": {},
  "counts": {
-  "AA": 27,
+  "AA": 18,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,22 +25,6 @@
  "top": [
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "medyascope",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus",
@@ -51,6 +35,28 @@
    ],
    "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Mersin'de uyuşturucu operasyonu. Bakan Gürlek: 903 ton arek cevizinde uyarıcı madde tespit edildi",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump, misilleme olmaması durumunda Küba'ya ilave saldırı planlanmadığını belirtti",
+   "score": 9.5
   },
   {
    "groups": [
@@ -70,18 +76,18 @@
     "dogus"
    ],
    "tips": [],
-   "title": "Mersin'de uyuşturucu operasyonu. Bakan Gürlek: 903 ton arek cevizinde uyarıcı madde tespit edildi",
+   "title": "31 Aralık Perşembe yarım gün mü, okullar tatil mi? 1 Ocak resmi tatil mi?",
    "score": 7.5
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
+    "ciner",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "31 Aralık Perşembe yarım gün mü, okullar tatil mi? 1 Ocak resmi tatil mi?",
-   "score": 7.5
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "score": 0
   },
   {
    "groups": [
@@ -90,17 +96,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump çip tasarısını imzalamayacak! Neden geri adım attı?",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Hakkari'deki helikopter destekli operasyonda 320 kilogram uyuşturucu ele geçirildi",
+   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
    "score": 7.5
   },
   {
@@ -110,7 +106,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SPK'dan tasfiye edilen yatırım fonları açıklaması: 199,5 milyar TL ödeme yapıldı",
+   "title": "Marketlerden restoranlara 81 ilde eş zamanlı gıda denetimi! Bakan Yumaklı'dan sıfır tolerans uyarısı",
    "score": 7.0
   },
   {
@@ -120,17 +116,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
+   "title": "Başkan Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
    "score": 7.0
   },
   {
@@ -150,8 +136,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Muğla'da yaylada mahsur kalan 10 kişi kurtarıldı",
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Helikopter destekli operasyonda 320 kilogram uyuşturucu ele geçirildi",
+   "score": 7.5
   }
  ],
  "picks": []
