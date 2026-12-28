@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T18:00:05.768720+00:00",
- "items": 626,
- "recent": 604,
- "clusters": 468,
+ "at": "2026-12-28T18:10:05.832929+00:00",
+ "items": 627,
+ "recent": 605,
+ "clusters": 470,
  "errors": {},
  "counts": {
   "AA": 15,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -42,14 +42,14 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "demiroren",
-    "trt"
+    "dw",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -65,24 +65,14 @@
   },
   {
    "groups": [
-    "ciner",
-    "dw",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
-   "score": 0
-  },
-  {
-   "groups": [
+    "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
-   "score": 7.5
+   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
+   "score": 0
   },
   {
    "groups": [
@@ -92,36 +82,6 @@
    ],
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
    "score": 0
   },
   {
@@ -137,12 +97,21 @@
   {
    "groups": [
     "cumhuriyet",
-    "sozcu"
+    "demiroren",
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
+   "tips": [],
+   "title": "Türkiye Kupası'nda son 16 turu heyecanı 12 Ocak'ta başlayacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
-   "title": "KPSS yerleştirme sonuçları açıklandı.",
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -155,69 +124,37 @@
    ],
    "title": "SON DAKİKA | Küba, ABD ile tüm diplomatik ilişkilerini kesti.",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261228-2100-4179",
-   "headline": "Esenyurt'ta yıkım çalışması yapılan 16 katlı bina yola çöktü",
-   "summary": "İstanbul Esenyurt'ta yıkım çalışması yürütülen 16 katlı bina yola çöktü. Olayın ardından bölgeye ekipler sevk edildi ve yol trafiğe kapatıldı.",
-   "x_text": "Esenyurt'ta yıkım çalışması yapılan 16 katlı bina yola çöktü. Bölgeye ekipler sevk edilirken yol trafiğe kapatıldı.\n\nKaynak: NTV, Hürriyet",
-   "category": "Yerel",
-   "hashtags": [
-    "esenyurt",
-    "istanbul",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Esenyurt Istanbul",
-    "must": [
-     "Esenyurt"
-    ],
-    "alt": [
-     "Esenyurt",
-     "Istanbul Esenyurt"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Haramidere_G%C3%B6kdelenler_B%C3%B6lgesi_Esenyurt_%C4%B0stanbul.JPG/1920px-Haramidere_G%C3%B6kdelenler_B%C3%B6lgesi_Esenyurt_%C4%B0stanbul.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Haramidere_G%C3%B6kdelenler_B%C3%B6lgesi_Esenyurt_%C4%B0stanbul.JPG",
-    "title": "File:Haramidere Gökdelenler Bölgesi Esenyurt İstanbul.JPG",
-    "license": "CC BY-SA 3.0",
-    "artist": "buzkozan",
-    "w": 3264,
-    "h": 2448
-   },
-   "icon": "genel",
-   "sources": [
-    "NTV",
-    "Hürriyet",
-    "TRT Haber"
-   ],
    "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galatasaray, Fenerbahçe'yi 55-51 mağlup ederek 12 yıl sonra Kadınlar Türkiye Kupası şampiyonu oldu.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/esenyurtta-11-katli-bina-yikim-sirasinda-yola-coktu-1757648",
-    "https://www.hurriyet.com.tr/gundem/esenyurtta-yikimi-yapilan-bina-coktu-yol-trafige-kapatildi-ekipler-sevk-edildi-43429741",
-    "https://www.trthaber.com/haber/turkiye/esenyurtta-yikimi-yapilan-bina-coktu-o-anlar-kamerada-968149.html"
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2100-4179.jpg",
-   "ig": "18125436317053341",
-   "x": "6b32a40d26472f34b871d5ee",
-   "story": "18043579583890907"
+   "tips": [],
+   "title": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 28 Aralık 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
+   "score": 5.0
   }
  ],
- "summary": {
-  "kind": "aksam",
-  "count": 7,
-  "ig": "18410605099205171",
-  "x": "6b32a47e308dc3a0c635fe34"
- }
+ "picks": [],
+ "summary": null
 }
