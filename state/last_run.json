@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T11:20:05.396245+00:00",
- "items": 634,
- "recent": 614,
- "clusters": 479,
+ "at": "2026-12-28T11:30:05.398666+00:00",
+ "items": 633,
+ "recent": 612,
+ "clusters": 482,
  "errors": {},
  "counts": {
-  "AA": 23,
+  "AA": 22,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -23,22 +23,6 @@
   "BPT (ipucu)": 12
  },
  "top": [
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "medyascope",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
-   "score": 0
-  },
   {
    "groups": [
     "afad",
@@ -67,15 +51,36 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
     "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli: Barışın merkezi Ankara",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "medyascope",
     "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
-   "score": 11.5
+   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
+   "score": 0
   },
   {
    "groups": [
@@ -90,34 +95,24 @@
   },
   {
    "groups": [
-    "aa",
     "demiroren",
+    "medyascope",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
-   "title": "Cumhurbaşkanı Erdoğan: \"2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız da milletimizin hizmetinde olacak.\"",
-   "score": 8.19
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Sağlık hizmetlerinde devrim yaptık",
-   "score": 7.5
+   "title": "ABD, Küba'ya yönelik saldırıda F-35 savaş uçaklarını kullandıklarını açıkladı.",
+   "score": 0
   },
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "dogus"
+    "dogus",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "31 Aralık Perşembe yarım gün mü, okullar tatil mi? 1 Ocak resmi tatil mi?",
+   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
    "score": 7.5
   },
   {
