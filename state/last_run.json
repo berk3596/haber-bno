@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T12:20:05.468041+00:00",
+ "at": "2026-12-28T12:30:05.474593+00:00",
  "items": 628,
- "recent": 607,
- "clusters": 491,
+ "recent": 606,
+ "clusters": 487,
  "errors": {},
  "counts": {
   "AA": 18,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -30,12 +30,23 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Ege Denizi - [173.73 km] Datça (Muğla) 4.6 büyüklüğünde deprem",
+   "title": "Ege Denizi - [144.13 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
+   "score": 14.0
   },
   {
    "groups": [
@@ -82,16 +93,6 @@
   {
    "groups": [
     "cumhuriyet",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "demiroren",
     "dogus"
    ],
@@ -106,8 +107,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ekonomi Koordinasyon Kurulu'ndan \"Made in EU\" mesajı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -118,16 +129,6 @@
    "tips": [],
    "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki",
-   "score": 7.0
   },
   {
    "groups": [
@@ -142,12 +143,12 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "trt"
+    "albayrak",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Ekonomi Koordinasyon Kurulu toplandı",
-   "score": 9.0
+   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
+   "score": 0
   }
  ],
  "picks": []
