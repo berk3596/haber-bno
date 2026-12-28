@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T05:00:05.315016+00:00",
- "items": 644,
- "recent": 611,
- "clusters": 465,
+ "at": "2026-12-28T05:10:05.290329+00:00",
+ "items": 646,
+ "recent": 613,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,18 @@
  "top": [
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "demiroren",
@@ -32,7 +44,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Milli Eğitim Bakanı Tekin açıkladı! Yarıyıl tatili ertelenecek mi?",
+   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
    "score": 0
   },
   {
@@ -44,18 +56,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde deprem hareketliği: Büyüklükleri 4.8 ile 5.0 arasında",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "title": "Ege Denizinde deprem hareketliği",
    "score": 0
   },
   {
@@ -67,7 +68,17 @@
    ],
    "tips": [],
    "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-   "score": 10.0
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
+   "score": 7.5
   },
   {
    "groups": [
@@ -101,36 +112,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus"
@@ -141,74 +122,34 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Akif örnek ahlakıyla abidevi bir karakterdi",
-   "score": 7.5
+   "title": "Trump'tan olay sözler: ABD'nin en tehlikeli düşmanı Fed",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galatasaray – Fenerbahçe Kadınlar Basketbol Türkiye Kupası’nda arbede çıktı: Maç ertelendi",
+   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-0800-8308",
-   "headline": "Uludağ ve Muğla'da mahsur kalan vatandaşlar kurtarıldı",
-   "summary": "Uludağ'da telesiyejde mahsur kalan 64 kişi ile Muğla'da yaylada kar nedeniyle mahsur kalan 10 kişi kurtarıldı.",
-   "x_text": "Uludağ'da telesiyejde mahsur kalan 64 kişi ile Muğla'da yaylada mahsur kalan 10 kişi kurtarıldı.\n\nKaynak: Habertürk, Hürriyet",
-   "category": "Yaşam",
-   "hashtags": [
-    "uludağ",
-    "muğla",
-    "gündem",
-    "haber"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Uludag ski resort",
-    "must": [
-     "Uludag"
-    ],
-    "alt": [
-     "Bursa Uludag",
-     "Mugla"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ski_resort_under_clouds.jpg/1920px-Ski_resort_under_clouds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Ski_resort_under_clouds.jpg",
-    "title": "File:Ski resort under clouds.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Cihaticil",
-    "w": 3072,
-    "h": 2048
-   },
-   "icon": "genel",
-   "sources": [
-    "Habertürk",
-    "Hürriyet",
-    "TRT Haber",
-    "Sözcü"
-   ],
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.haberturk.com/gundem/son-dakika-haberi-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-3937988",
-    "https://www.hurriyet.com.tr/gundem/muglada-kar-yagisi-mahsur-kalan-10-kisi-kurtarildi-43429138",
-    "https://www.trthaber.com/haber/turkiye/muglada-yaylada-mahsur-kalan-10-kisi-kurtarildi-968061.html",
-    "https://www.trthaber.com/haber/turkiye/telesiyejde-mahsur-kalan-64-kisi-kurtarildi-967974.html",
-    "https://www.sozcu.com.tr/mugla-da-kar-nedeniyle-yaylada-mahsur-kalan-10-kisi-kurtarildi-p394185"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0800-8308.jpg",
-   "ig": "18138541933755677",
-   "x": "6b31ed5eff2c8162dab5b6c4"
-  }
- ]
+ "picks": []
 }
