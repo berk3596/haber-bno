@@ -248,5 +248,24 @@
   "id": "20261228-0050-9868",
   "headline": "Ege Denizi - [147.05 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
   "dry": false
+ },
+ {
+  "at": "2026-12-28T06:00:05.326678+03:00",
+  "at_utc": "2026-12-28T03:00:05.326678+00:00",
+  "stems": [
+   "afad",
+   "büyük",
+   "deniz",
+   "depre",
+   "ege",
+   "harek",
+   "nde",
+   "peş",
+   "peşe"
+  ],
+  "breaking": true,
+  "id": "20261228-0600-8408",
+  "headline": "Ege Denizi'nde 5 büyüklüğünde deprem meydana geldi",
+  "dry": false
  }
 ]

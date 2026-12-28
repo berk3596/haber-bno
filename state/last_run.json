@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T02:00:05.307518+00:00",
- "items": 648,
- "recent": 617,
+ "at": "2026-12-28T03:00:05.326678+00:00",
+ "items": 647,
+ "recent": 614,
  "clusters": 455,
  "errors": {},
  "counts": {
@@ -25,16 +25,14 @@
  "top": [
   {
    "groups": [
-    "afad",
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "sozcu",
-    "trt"
+    "dogus",
+    "trt",
+    "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Muğla Datça açıklarında 5.0 büyüklüğünde bir deprem meydana geldi.",
+   "tips": [],
+   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
    "score": 0
   },
   {
@@ -46,19 +44,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Türkiye ve 5 ülkeden ortak tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Milli Eğitim Bakanı Tekin açıkladı! Yarıyıl tatili ertelenecek mi?",
+   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
    "score": 0
   },
   {
@@ -74,6 +60,17 @@
   },
   {
    "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 10.0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "sozcu",
@@ -85,12 +82,33 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
+    "aa",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Son Dakika! Ege Denizi'nde peş peşe depremler: AFAD büyüklüklerini açıkladı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
   },
   {
@@ -132,27 +150,65 @@
    "tips": [],
    "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
    "score": 9.0
-  },
+  }
+ ],
+ "picks": [
   {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
+   "id": "20261228-0600-8408",
+   "headline": "Ege Denizi'nde 5 büyüklüğünde deprem meydana geldi",
+   "summary": "Ege Denizi'nde 5 büyüklüğünde deprem meydana geldi. AFAD bölgede yaşanan peş peşe depremlerin büyüklüklerini açıklarken, bölgedeki deprem hareketliliği devam ediyor.",
+   "x_text": "Ege Denizi'nde 5 büyüklüğünde deprem meydana geldi. AFAD bölgede peş peşe depremler yaşandığını bildirdi.\n\nKaynak: Sözcü, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "deprem",
+    "egedenizi",
+    "afad",
+    "gündem"
    ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
-  },
-  {
+   "image_hint": {
+    "kind": "place",
+    "query": "Aegean Sea",
+    "must": [
+     "Aegean"
+    ],
+    "alt": [
+     "Ege Denizi"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Aegean_sea_Kolymbia.jpg/1920px-Aegean_sea_Kolymbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Aegean_sea_Kolymbia.jpg",
+    "title": "File:Aegean sea Kolymbia.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "WikipedystaGA",
+    "w": 5472,
+    "h": 3080
+   },
+   "icon": "deprem",
+   "sources": [
+    "Sözcü",
+    "TRT Haber",
+    "Hürriyet",
+    "AA"
+   ],
    "groups": [
-    "albayrak",
+    "aa",
+    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Akif örnek ahlakıyla abidevi bir karakterdi",
-   "score": 7.5
+   "breaking": true,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.sozcu.com.tr/son-dakika-ege-denizi-nde-pes-pese-depremler-afad-buyukluklerini-acikladi-p394184",
+    "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html",
+    "https://www.hurriyet.com.tr/gundem/ege-denizinde-deprem-hareketligi-43429114",
+    "https://www.aa.com.tr/tr/gundem/ege-denizinde-5-buyuklugunde-deprem/4172804"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0600-8408.jpg",
+   "ig": "18099295289181488",
+   "x": "6b31d0f1cd21efd262dcc627"
   }
- ],
- "picks": []
+ ]
 }
