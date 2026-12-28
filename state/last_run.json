@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T18:50:05.833565+00:00",
+ "at": "2026-12-28T19:00:05.750027+00:00",
  "items": 628,
  "recent": 606,
- "clusters": 476,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 16,
@@ -27,12 +27,9 @@
    "groups": [
     "aa",
     "albayrak",
-    "bbc",
-    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "dw",
     "sozcu",
     "trt"
    ],
@@ -42,9 +39,33 @@
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
+    "ciner",
     "cumhuriyet",
     "demiroren",
+    "dw",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
     "dogus",
     "sozcu",
     "turkuvaz"
@@ -58,24 +79,23 @@
     "bbc",
     "ciner",
     "cumhuriyet",
-    "dw",
-    "trt",
-    "turkuvaz"
+    "dogus",
+    "dw"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "ciner",
+    "cumhuriyet",
     "demiroren",
-    "trt"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi ve Bakan Ersoy'dan vize zirvesi",
-   "score": 0
+   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -85,7 +105,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
+   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
    "score": 0
   },
   {
@@ -105,7 +135,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
    "score": 0
   },
   {
@@ -117,42 +157,6 @@
     "tip_bpt"
    ],
    "title": "Galatasaray, Fenerbahçe'yi 55-51 mağlup ederek 12 yıl sonra Kadınlar Türkiye Kupası şampiyonu oldu.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 28 Aralık 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
-   "score": 5.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Akım videosu çığlık çığlığa bitti",
-   "score": 5.0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
    "score": 0
   }
  ],
