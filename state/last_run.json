@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T19:40:05.611912+00:00",
- "items": 631,
- "recent": 609,
- "clusters": 466,
+ "at": "2026-12-28T19:50:05.636823+00:00",
+ "items": 630,
+ "recent": 607,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 18,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,19 +25,43 @@
  "top": [
   {
    "groups": [
-    "aa",
     "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "bbc",
     "ciner",
     "cumhuriyet",
     "demiroren",
-    "dogus",
     "dw",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'li Senatör Sanders'tan ABD'nin Küba'ya yönelik saldırısına tepki",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
    "score": 0
   },
   {
@@ -50,7 +74,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
    "score": 0
   },
   {
@@ -62,19 +86,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ankara'da vize zirvesi",
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "ciner",
+    "demiroren",
     "dogus",
-    "sozcu",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
    "score": 0
   },
   {
@@ -90,33 +113,24 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Basketbol Kadınlar Türkiye Kupası’nda şampiyon Galatasaray! Fenerbahçe...",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "title": "AKP Sözcüsü Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
    "score": 0
   },
   {
@@ -136,27 +150,16 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren"
+    "ciner",
+    "dogus"
    ],
    "tips": [],
-   "title": "İçişleri Bakanı Çiftçi’den kimlik kartı uyarısı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
    "score": 0
   }
  ],
