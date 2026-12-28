@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T15:50:05.778579+00:00",
- "items": 629,
- "recent": 607,
- "clusters": 478,
+ "at": "2026-12-28T16:00:05.842496+00:00",
+ "items": 626,
+ "recent": 604,
+ "clusters": 473,
  "errors": {},
  "counts": {
-  "AA": 17,
+  "AA": 15,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -27,6 +27,19 @@
    "groups": [
     "aa",
     "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
     "demiroren",
     "dogus",
     "sozcu"
@@ -38,25 +51,12 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
-   "score": 9.24
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
+    "ciner",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
+   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
    "score": 0
   },
   {
@@ -72,12 +72,14 @@
   },
   {
    "groups": [
-    "ciner",
-    "dogus",
-    "sozcu"
+    "cumhuriyet",
+    "demiroren",
+    "trt"
    ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
    "score": 0
   },
   {
@@ -123,12 +125,12 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
-   "score": 0
+   "title": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
+   "score": 9.0
   },
   {
    "groups": [
@@ -137,73 +139,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   },
   {
    "groups": [
-    "aa",
     "demiroren",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
-   "score": 9.0
+   "title": "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki",
+   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-1850-9003",
-   "headline": "Ziraat Türkiye Kupası'nda son 16 turu maç programı açıklandı",
-   "summary": "Ziraat Türkiye Kupası'nda son 16 turu heyecanı 12 Ocak'ta başlayacak. Müsabakaların programı duyuruldu.",
-   "x_text": "Ziraat Türkiye Kupası'nda son 16 turu maç programı açıklandı. Maçlar 12 Ocak'ta başlayacak.\n\nKaynak: TRT Haber, CNN Türk",
-   "category": "Spor",
-   "hashtags": [
-    "türkiyekupası",
-    "futbol",
-    "spor",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "spor",
-   "sources": [
-    "TRT Haber",
-    "CNN Türk",
-    "Hürriyet",
-    "Cumhuriyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://t.me/bpthaber/106048",
-    "https://www.trthaber.com/haber/spor/turkiye-kupasinda-son-16-turu-heyecani-12-ocakta-baslayacak-968154.html",
-    "https://www.cnnturk.com/spor/futbol/ziraat-turkiye-kupasinda-mac-programi-aciklandi-3514922",
-    "https://www.hurriyet.com.tr/sporarena/ziraat-turkiye-kupasinda-son-16-turu-musabakalarinin-programi-aciklandi-43429846",
-    "https://www.cumhuriyet.com.tr/spor/turkiye-kupasi-nda-son-16-turunun-programi-belli-oldu-2568726",
-    "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-maclarinin-programi-aciklandi/4173640"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1850-9003.jpg",
-   "ig": "18081424802470560",
-   "x": "6b32859e308dc3a0c628eef5",
-   "story": "18199183828397319",
-   "reel": "18133057156667357"
-  }
- ],
+ "picks": [],
  "summary": null
 }
