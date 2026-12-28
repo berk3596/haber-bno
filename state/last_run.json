@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T23:00:05.450035+00:00",
- "items": 649,
- "recent": 622,
- "clusters": 463,
+ "at": "2026-12-28T00:00:05.474999+00:00",
+ "items": 648,
+ "recent": 620,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -35,7 +35,20 @@
    "tips": [
     "tip_bpt"
    ],
-   "title": "Ege Denizi - [147.05 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
+   "title": "Ege Denizi - [168.97 km] Datça (Muğla) 5.0 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
   },
   {
@@ -52,30 +65,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 14.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus",
@@ -88,13 +77,46 @@
   {
    "groups": [
     "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Manisa'da otomobil ile minibüs çarpıştı; 5 yaralı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
+   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bir dava adamı: Mehmet Akif Ersoy",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "score": 10.0
   },
   {
    "groups": [
@@ -104,57 +126,37 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Sırbistan'da Öğrenci Listesi'nin adayı Saicic, cumhurbaşkanı seçiminde zaferini ilan etti",
+   "title": "Sırbistan'da cumhurbaşkanı seçimi: Öğrenci hareketi zafer ilan etti",
    "score": 12.0
   },
   {
    "groups": [
     "aa",
-    "ciner",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
-   "score": 0
+   "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
+   "score": 9.0
   },
   {
    "groups": [
-    "aa",
     "cumhuriyet",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Ankara'da uyuşturucu operasyonu: 31 şüpheli tutuklandı",
-   "score": 9.0
+   "title": "İskeleden düşerek ölen sıva ustası soruşturmasında 4 tutuklama",
+   "score": 7.0
   },
   {
    "groups": [
     "albayrak",
     "ciner",
-    "trt"
+    "demiroren"
    ],
    "tips": [],
-   "title": "İstanbul'da binadaki patlamaya ilişkin soruşturma başlatıldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İzmir'de başlatılan 'Yarısı Bizden' kampanyasının detayları belli oldu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "İL İL HAVA DURUMU TAHMİNLERİ 28 ARALIK: Yarın havalar nasıl olacak? Meteoroloji'den son dakika kar ve sağanak yağış uyarısı!",
    "score": 0
   }
  ],
