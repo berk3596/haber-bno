@@ -63,6 +63,52 @@ def instagram(image_url: str, caption: str) -> str:
     return p.json()["id"]
 
 
+def _ig():
+    tok = os.environ["IG_TOKEN_HABER"]
+    host = "https://graph.instagram.com" if tok.startswith("IG") else "https://graph.facebook.com"
+    uid = os.environ.get("IG_USER_ID_HABER") or "17841430202851200"
+    return tok, host, uid
+
+
+def _ig_container(data: dict, wait_s: int = 240) -> str:
+    tok, host, uid = _ig()
+    r = requests.post(f"{host}/{IG_VER}/{uid}/media", timeout=90, data={**data, "access_token": tok})
+    if not r.ok:
+        raise RuntimeError(f"IG container {r.status_code}: {r.text[:400]}")
+    cid = r.json()["id"]
+    t0 = time.time()
+    while time.time() - t0 < wait_s:
+        s = requests.get(f"{host}/{IG_VER}/{cid}", timeout=30, params={"fields": "status_code", "access_token": tok}).json()
+        if s.get("status_code") in ("FINISHED", None):
+            return cid
+        if s.get("status_code") == "ERROR":
+            raise RuntimeError(f"IG işleme hatası: {s}")
+        time.sleep(5)
+    raise RuntimeError("IG işleme zaman aşımı")
+
+
+def _ig_publish(cid: str) -> str:
+    tok, host, uid = _ig()
+    p = requests.post(f"{host}/{IG_VER}/{uid}/media_publish", timeout=60, data={"creation_id": cid, "access_token": tok})
+    if not p.ok:
+        raise RuntimeError(f"IG publish {p.status_code}: {p.text[:400]}")
+    return p.json()["id"]
+
+
+def instagram_story(image_url: str) -> str:
+    return _ig_publish(_ig_container({"media_type": "STORIES", "image_url": image_url}))
+
+
+def instagram_carousel(image_urls: list[str], caption: str) -> str:
+    kids = [_ig_container({"image_url": u, "is_carousel_item": "true"}) for u in image_urls[:10]]
+    return _ig_publish(_ig_container({"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption[:2200]}))
+
+
+def instagram_reel(video_url: str, caption: str) -> str:
+    return _ig_publish(_ig_container({"media_type": "REELS", "video_url": video_url, "caption": caption[:2200],
+                                      "share_to_feed": "false", "thumb_offset": "1500"}, wait_s=420))
+
+
 BUFFER_ORG = "6b313a6b756b15cfa3c0d109"
 
 

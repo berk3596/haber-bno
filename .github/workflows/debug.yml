@@ -18,6 +18,7 @@ jobs:
       - run: pip install -q -r requirements.txt
       - env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          IG_TOKEN_HABER: ${{ secrets.IG_TOKEN_HABER }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           QUERIES: ${{ inputs.queries }}
           CATS: ${{ inputs.cats }}

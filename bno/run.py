@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from bno import card, cluster, commons, feeds, publish, writer
+from bno import card, cluster, commons, extras, feeds, publish, writer
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
@@ -118,6 +118,60 @@ def quake_text(q):
             "category": "Gündem", "hashtags": ["deprem", "afad", "sondakika"], "model": "kural"}
 
 
+MONTHS = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+
+
+def summaries(now, posted):
+    """Akşam 21:00 'Bugün Ne Oldu' (günün en önemli 5-7 haberi) ve sabah 08:00 'Güne Başlarken' (gece/sabah, 3+)."""
+    tr = now.astimezone(TR)
+    done = load("summaries.json", {})
+    kind = "aksam" if tr.hour == 21 else "sabah" if tr.hour == 8 else None
+    key = f"{tr.date().isoformat()}-{kind}"
+    if not kind or done.get(key):
+        return None
+    raw = f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'berk3596/haber-bno')}/media/cards/"
+    real = [{**p, "image": p.get("image") or raw + p["id"] + ".jpg"} for p in posted
+            if p.get("id") and p.get("headline") and not p.get("skipped") and not p.get("dry")]
+    if kind == "aksam":
+        pool = [p for p in real if p["at"][:10] == tr.date().isoformat()]
+        need, title, sub = 4, "Bugün Ne Oldu", f"{tr.day} {MONTHS[tr.month - 1]}'ın öne çıkanları"
+    else:
+        since = now - timedelta(hours=11)
+        pool = [p for p in real if datetime.fromisoformat(p["at_utc"]) >= since]
+        need, title, sub = 3, "Güne Başlarken", f"{tr.day} {MONTHS[tr.month - 1]} sabahı bilmeniz gerekenler"
+    if len(pool) < need:
+        done[key] = "yetersiz"; save("summaries.json", done)
+        return None
+    top = sorted(pool, key=lambda p: (-(p.get("breaking") or 0), -(p.get("groups") or 0), p["at"]))[:7 if kind == "aksam" else 5]
+    top.sort(key=lambda p: p["at"])
+    heads = [p["headline"] for p in top]
+    cover = extras.summary_cover(OUT / f"{key}-kapak.jpg", title, sub, heads, tr)
+    cover_url = publish.host_image(cover, f"{key}-kapak.jpg")
+    cap = f"{title} · {sub}\n\n" + "\n".join(f"{k}. {h}" for k, h in enumerate(heads, 1)) + \
+          "\n\nAyrıntılar kartlarda, kaynaklar her haberin altında.\n\n#gündem #haber #türkiye #sondakika #haberbno"
+    res = {"kind": kind, "count": len(top)}
+    try:
+        res["ig"] = publish.instagram_carousel([cover_url] + [p["image"] for p in top], cap)
+    except Exception as e:
+        res["ig_error"] = repr(e)[:300]
+    x = f"{title} ({tr.day} {MONTHS[tr.month - 1]})\n\n" + "\n".join(f"{k}. {h}" for k, h in enumerate(heads, 1))
+    while len(x) > 278 and len(heads) > 3:
+        heads = heads[:-1]
+        x = f"{title} ({tr.day} {MONTHS[tr.month - 1]})\n\n" + "\n".join(f"{k}. {h}" for k, h in enumerate(heads, 1))
+    try:
+        res["x"] = publish.x_via_buffer(x[:280], CFG["buffer_x_channel"], now=True, image_path=cover)
+    except Exception as e:
+        res["x_error"] = repr(e)[:300]
+    try:
+        publish.log_issue(tr.strftime("%d.%m.%Y"), f"**{title}** (özet)\n\n![kapak]({cover_url})\n\n" +
+                          "\n".join(f"{k}. {h}" for k, h in enumerate([p['headline'] for p in top], 1)) +
+                          f"\n\nIG: {res.get('ig') or res.get('ig_error')} · X: {res.get('x') or res.get('x_error')}")
+    except Exception:
+        pass
+    done[key] = res; save("summaries.json", done)
+    return res
+
+
 def main():
     now = datetime.now(timezone.utc)
     srcs = yaml.safe_load((ROOT / "sources.yaml").read_text())
@@ -183,20 +237,39 @@ def main():
                     rec["x"] = publish.x_via_buffer(x_txt, CFG["buffer_x_channel"], now=True, image_path=img)
                 except Exception as e:
                     rec["x_error"] = repr(e)[:300]
+                if rec.get("ig"):   # hikâye: her haber; Reels: son dakika ya da 4+ kaynaklı önemli haber
+                    try:
+                        st = extras.story(img, OUT / f"{pid}-story.jpg", breaking=rec["breaking"])
+                        rec["story"] = publish.instagram_story(publish.host_image(st, f"{pid}-story.jpg"))
+                    except Exception as e:
+                        rec["story_error"] = repr(e)[:200]
+                    if rec["breaking"] or len(c["groups"]) >= 4:
+                        try:
+                            rv = extras.reel(img, OUT / f"{pid}.mp4")
+                            rec["reel"] = publish.instagram_reel(publish.host_image(rv, f"{pid}.mp4"), ig_cap)
+                        except Exception as e:
+                            rec["reel_error"] = repr(e)[:200]
                 body = (f"**{d['headline']}**{'  · 🔴 SON DAKİKA' if rec['breaking'] else ''}\n\n![kart]({url})\n\n{d['summary']}\n\n"
                         f"X: {x_txt}\n\nKaynaklar:\n" + "\n".join(f"- [{i['source']}]({i['link']})" for i in c["items"][:8]) +
-                        f"\n\nIG: {rec.get('ig') or rec.get('ig_error')} · X: {rec.get('x') or rec.get('x_error')}")
+                        f"\n\nIG: {rec.get('ig') or rec.get('ig_error')} · hikâye: {rec.get('story') or rec.get('story_error')}"
+                        f"{' · Reels: ' + str(rec.get('reel') or rec.get('reel_error')) if ('reel' in rec or 'reel_error' in rec) else ''}"
+                        f" · X: {rec.get('x') or rec.get('x_error')}")
                 try:
                     publish.log_issue(now.astimezone(TR).strftime("%d.%m.%Y"), body)
                 except Exception as e:
                     rec["log_error"] = repr(e)[:200]
             posted.append({"at": now.astimezone(TR).isoformat(), "at_utc": now.isoformat(), "stems": sorted(c["stems"]),
-                           "breaking": rec["breaking"], "id": pid, "headline": d["headline"], "dry": DRY})
+                           "breaking": rec["breaking"], "id": pid, "headline": d["headline"], "dry": DRY,
+                           "image": rec.get("image"), "groups": len(c["groups"]), "ig": rec.get("ig")})
             report["picks"].append(rec)
         except Exception as e:
             traceback.print_exc()
             report["picks"].append({"title": c["items"][0]["title"], "error": repr(e)[:300]})
     if not DRY:
+        try:
+            report["summary"] = summaries(now, posted)
+        except Exception as e:
+            traceback.print_exc(); report["summary_error"] = repr(e)[:300]
         save("posted.json", posted)
     save("last_run.json", report)
     print(json.dumps(report, ensure_ascii=False, indent=1)[:6000])
