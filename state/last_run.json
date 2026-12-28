@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T10:00:05.389986+00:00",
- "items": 623,
- "recent": 600,
- "clusters": 477,
+ "at": "2026-12-28T10:10:05.440893+00:00",
+ "items": 620,
+ "recent": 596,
+ "clusters": 471,
  "errors": {},
  "counts": {
-  "AA": 13,
+  "AA": 12,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,29 +25,41 @@
  "top": [
   {
    "groups": [
+    "bbc",
     "ciner",
     "cumhuriyet",
+    "dw",
     "medyascope",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
    "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
+   "score": 16.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
+   "score": 11.5
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "dogus",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Van’da 4.4 büyüklüğünde deprem meydana geldi.",
-   "score": 0
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
+   "score": 11.5
   },
   {
    "groups": [
@@ -58,27 +70,16 @@
    ],
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
-   "score": 9.5
+   "score": 0
   },
   {
    "groups": [
     "cumhuriyet",
     "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Alanya'da sağanak nedeniyle mahsur kalan 2 kişi kurtarıldı",
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
    "score": 0
   },
   {
@@ -88,37 +89,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Hakkari’de 320 kilo uyuşturucu ele geçirildi",
+   "title": "Helikopter destekli operasyonda 320 kilogram uyuşturucu ele geçirildi",
    "score": 7.5
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Şırnak’ta kayıp muhtar arazide ölü bulundu",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "demiroren",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Marketlerden restoranlara 81 ilde eş zamanlı gıda denetimi! Bakan Yumaklı'dan sıfır tolerans uyarısı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Başkan Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
+   "title": "Yılbaşı öncesinde 81 ilde eş zamanlı gıda denetimi",
    "score": 7.0
   },
   {
@@ -133,87 +114,161 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "sozcu",
+    "albayrak",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Prof. Dr. Medaim Yanık vefat etti",
+   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde deprem hareketliği",
+   "title": "Şırnak’ta kayıp muhtar arazide ölü bulundu",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Osman Kavala’dan Gezi davasındaki hak ihlallerine tepki: “İnsan hayatıyla oynamak bu kadar kolay olmamalı”",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "dw",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Sırbistan’da Vučić dönemini sona erdiren öğrenciler, cumhurbaşkanlığı seçimini de kazandı",
    "score": 0
   }
  ],
  "picks": [
   {
-   "id": "20261228-1300-4198",
-   "headline": "Bakan Akın Gürlek duyurdu: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
-   "summary": "Bakan Akın Gürlek, 3 ilde yürütülen soruşturma kapsamında 903 ton arek cevizi ele geçirildiğini açıkladı. Operasyonlar sonucunda 5 şüpheli tutuklandı.",
-   "x_text": "Bakan Akın Gürlek duyurdu: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı. Soruşturmanın 3 ilde yürütüldüğü bildirildi.\n\nKaynak: NTV, CNN Türk",
-   "category": "Gündem",
+   "id": "20261228-1310-7537",
+   "headline": "Trump, ABD'nin Küba'ya saldırı düzenlediğini duyurdu",
+   "summary": "Trump, ABD ordusunun Küba'daki hedeflere saldırı gerçekleştirdiğini açıkladı. İranlı bir yetkili ise saldırının, Trump'ın İran'daki yenilgi çıkmazından kaçma çabası olduğunu öne sürdü.",
+   "x_text": "Trump, ABD'nin Küba'ya saldırı düzenlediğini duyurdu. İranlı bir yetkili ise saldırının Trump'ın İran'daki yenilgi çıkmazından kaçma çabası olduğunu iddia etti.\n\nKaynak: Habertürk, TRT Haber",
+   "category": "Dünya",
    "hashtags": [
-    "gündem",
-    "akingürlek",
-    "operasyon",
-    "mersin"
+    "dünya",
+    "abd",
+    "kuba",
+    "trump"
    ],
    "image_hint": {
     "kind": "person",
-    "query": "Akın Gürlek",
+    "query": "Donald Trump",
     "must": [
-     "Akın",
-     "Gürlek"
+     "Donald",
+     "Trump"
     ],
     "alt": [
-     "Akin Gurlek"
+     "Trump",
+     "Donald J. Trump"
     ]
    },
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ak%C4%B1n_G%C3%BCrlek_in_July_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Ak%C4%B1n_G%C3%BCrlek_in_July_2026.jpg",
-    "title": "File:Akın Gürlek in July 2026.jpg",
-    "license": "CC BY 4.0",
-    "artist": "Press Service of the President of the Republic of Azerbaijan",
-    "w": 1340,
-    "h": 893
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1920px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+    "title": "File:Donald Trump official portrait.jpg",
+    "license": "Public domain",
+    "artist": "Shealeah Craighead",
+    "w": 2250,
+    "h": 2850
    },
-   "icon": "yargi",
+   "icon": "dunya",
    "sources": [
-    "NTV",
-    "CNN Türk",
-    "Hürriyet",
-    "Milliyet",
+    "Habertürk",
+    "TRT Haber",
+    "Medyascope",
+    "BBC Türkçe",
+    "Sözcü",
     "Cumhuriyet",
-    "Yeni Şafak"
+    "DW Türkçe"
+   ],
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "dw",
+    "medyascope",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": true,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.haberturk.com/dunya/son-dakika-trump-kuba-ya-saldiri-gerceklestirdik-3938309",
+    "https://www.trthaber.com/haber/dunya/iranli-yetkili-abdnin-kubaya-saldirisi-trumpin-irandaki-yenilgi-cikmazindan-kacma-cabasidir-968126.html",
+    "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html",
+    "https://www.trthaber.com/haber/dunya/trump-abd-kubayi-vurdu-968092.html",
+    "https://medyascope.tv/2026/12/28/trump-duyurdu-abd-kubaya-saldirdi/",
+    "https://www.bbc.com/turkce/articles/cr4gg75nxpyeo?at_medium=RSS&at_campaign=rss"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1310-7537.jpg",
+   "ig": "18118632827189269",
+   "x": "6b3235eddb0813d082c304bb"
+  },
+  {
+   "id": "20261228-1310-7732",
+   "headline": "Cumhurbaşkanı Erdoğan'dan vefat eden Prof. Dr. Medaim Yanık için başsağlığı mesajı",
+   "summary": "Cumhurbaşkanı Erdoğan, vefat eden Prof. Dr. Medaim Yanık için taziye mesajı yayımladı. Yanık'ın yaşamını yitirmesi basın kuruluşlarında yer aldı.",
+   "x_text": "Cumhurbaşkanı Erdoğan, vefat eden Prof. Dr. Medaim Yanık için başsağlığı mesajı yayımladı.\n\nKaynak: TRT Haber, Milliyet",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "başsağlığı",
+    "medaimyanık",
+    "haber"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "genel",
+   "sources": [
+    "TRT Haber",
+    "Milliyet",
+    "Yeni Şafak",
+    "Sözcü",
+    "Cumhuriyet"
    ],
    "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
+   "breaking": true,
+   "model": "gemini-flash-lite-latest",
    "links": [
-    "https://www.ntv.com.tr/turkiye/bakan-gurlek-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-1757603",
-    "https://www.cnnturk.com/turkiye/bakan-gurlek-paylasti-903-ton-arek-cevizi-ele-gecirildi-3514659",
-    "https://www.hurriyet.com.tr/gundem/bakan-gurlek-duyurdu-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-43429436",
-    "https://www.milliyet.com.tr/gundem/bakan-gurlek-duyurdu-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-7828420",
-    "https://www.cumhuriyet.com.tr/turkiye/akin-gurlek-duyurdu-3-ilde-arek-cevizi-sorusturmasi-5-supheli-tutuklandi-2568624",
-    "https://www.yenisafak.com/gundem/mersinde-dev-operasyon-903-ton-arek-cevizi-ele-gecirildi-4886638"
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-medaim-yanik-icin-bassagligi-mesaji-968100.html",
+    "https://www.milliyet.com.tr/siyaset/cumhurbaskani-erdogandan-kultur-bakanligi-ozel-odulleri-toreninde-onemli-aciklamalar-6893080",
+    "https://www.yenisafak.com/gundem/cumhurbaskani-erdogandan-prof-dr-medaim-yanik-icin-taziye-mesaji-4886618",
+    "https://www.sozcu.com.tr/medaim-yanik-kimdir-prof-dr-medaim-yanik-neden-oldu-medaim-ne-demek-p394307",
+    "https://www.sozcu.com.tr/prof-dr-medaim-yanik-tan-aci-haber-p394302",
+    "https://www.cumhuriyet.com.tr/turkiye/medaim-yanik-kimdir-prof-dr-medaim-yanik-neden-oldu-2568647"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1300-4198.jpg",
-   "ig": "18200595526400112",
-   "x": "6b3233845e47106afe5e988f"
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1310-7732.jpg",
+   "ig": "18103330061693469",
+   "x": "6b32367071989f398811a3c4"
   }
  ]
 }
