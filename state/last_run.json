@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T04:50:05.334970+00:00",
- "items": 643,
- "recent": 610,
- "clusters": 461,
+ "at": "2026-12-28T05:00:05.315016+00:00",
+ "items": 644,
+ "recent": 611,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -32,7 +32,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+   "title": "Milli Eğitim Bakanı Tekin açıkladı! Yarıyıl tatili ertelenecek mi?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde deprem hareketliği: Büyüklükleri 4.8 ile 5.0 arasında",
    "score": 0
   },
   {
@@ -43,19 +55,8 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
-   "score": 10.0
   },
   {
    "groups": [
@@ -65,52 +66,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
+   "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
    "score": 10.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump'tan çarpıcı 'Fed' açıklaması: ABD'nin en tehlikeli düşmanı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizinde deprem hareketliği",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "bbc",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Sırbistan’ın yeni Cumhurbaşkanı... Öğrenci Listesi adayı kazandı",
-   "score": 12.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
-   "score": 0
   },
   {
    "groups": [
@@ -121,6 +78,56 @@
    "tips": [],
    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İSTANBUL, ANKARA, İZMİR HAVA DURUMU: Bugün (28 Aralık) Hava Nasıl Olacak? Yılbaşında Yağış, Kar Var Mı?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Manisa'da otomobil ile minibüs çarpıştı; 5 yaralı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+   "score": 7.5
   },
   {
    "groups": [
@@ -135,23 +142,73 @@
   {
    "groups": [
     "albayrak",
-    "trt",
-    "turkuvaz"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Mehmetçik daima hazır",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İSTANBUL, ANKARA, İZMİR HAVA DURUMU: Bugün (28 Aralık) Hava Nasıl Olacak? Yılbaşında Yağış, Kar Var Mı?",
-   "score": 0
+   "title": "Akif örnek ahlakıyla abidevi bir karakterdi",
+   "score": 7.5
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "id": "20261228-0800-8308",
+   "headline": "Uludağ ve Muğla'da mahsur kalan vatandaşlar kurtarıldı",
+   "summary": "Uludağ'da telesiyejde mahsur kalan 64 kişi ile Muğla'da yaylada kar nedeniyle mahsur kalan 10 kişi kurtarıldı.",
+   "x_text": "Uludağ'da telesiyejde mahsur kalan 64 kişi ile Muğla'da yaylada mahsur kalan 10 kişi kurtarıldı.\n\nKaynak: Habertürk, Hürriyet",
+   "category": "Yaşam",
+   "hashtags": [
+    "uludağ",
+    "muğla",
+    "gündem",
+    "haber"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Uludag ski resort",
+    "must": [
+     "Uludag"
+    ],
+    "alt": [
+     "Bursa Uludag",
+     "Mugla"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ski_resort_under_clouds.jpg/1920px-Ski_resort_under_clouds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ski_resort_under_clouds.jpg",
+    "title": "File:Ski resort under clouds.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Cihaticil",
+    "w": 3072,
+    "h": 2048
+   },
+   "icon": "genel",
+   "sources": [
+    "Habertürk",
+    "Hürriyet",
+    "TRT Haber",
+    "Sözcü"
+   ],
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.haberturk.com/gundem/son-dakika-haberi-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-3937988",
+    "https://www.hurriyet.com.tr/gundem/muglada-kar-yagisi-mahsur-kalan-10-kisi-kurtarildi-43429138",
+    "https://www.trthaber.com/haber/turkiye/muglada-yaylada-mahsur-kalan-10-kisi-kurtarildi-968061.html",
+    "https://www.trthaber.com/haber/turkiye/telesiyejde-mahsur-kalan-64-kisi-kurtarildi-967974.html",
+    "https://www.sozcu.com.tr/mugla-da-kar-nedeniyle-yaylada-mahsur-kalan-10-kisi-kurtarildi-p394185"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0800-8308.jpg",
+   "ig": "18138541933755677",
+   "x": "6b31ed5eff2c8162dab5b6c4"
+  }
+ ]
 }
