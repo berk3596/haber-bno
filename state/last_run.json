@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T07:00:05.344009+00:00",
- "items": 639,
- "recent": 609,
- "clusters": 469,
+ "at": "2026-12-28T07:10:05.371752+00:00",
+ "items": 637,
+ "recent": 607,
+ "clusters": 463,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,9 +26,11 @@
   {
    "groups": [
     "aa",
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "sozcu",
     "trt",
     "turkuvaz"
    ],
@@ -97,6 +99,16 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkşeker 259 işçi alımı yapacak. İŞKUR Türkşeker işçi alımı başvurusu nasıl yapılır?",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "albayrak",
     "dogus",
     "trt"
@@ -118,11 +130,21 @@
   {
    "groups": [
     "aa",
-    "trt",
-    "turkuvaz"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Trump, Fed'i düşman ilan etti",
+   "title": "ASELSAN ve TUSAŞ arasında 549 milyon dolarlık anlaşma",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Tekirdağ'da iki otomobilin çarpıştığı kazada 2 kişi yaralandı",
    "score": 0
   },
   {
@@ -134,83 +156,7 @@
    "tips": [],
    "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı 38 uzman yardımcısı alacak",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Aksaray'da, caddede yürürken etrafa ateş açan ve alkollü olduğu iddia edilen 58 yaşındaki Mesut Kılıç, otobüs durağında bekleyen ve kendisini, \"Havaya ateş açma\" diye uyaran 18 yaşındaki komşusu Suhanmir Başbuğ'u, tabanc",
-   "score": 3.91
   }
  ],
- "picks": [
-  {
-   "id": "20261228-1000-9180",
-   "headline": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı 38 uzman yardımcısı alacak",
-   "summary": "Resmi Gazete'de yayımlanan ilana göre, Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı bünyesinde istihdam edilmek üzere 38 uzman yardımcısı alınacak.",
-   "x_text": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, Resmi Gazete'de yayımlanan duyuruya göre 38 uzman yardımcısı alımı gerçekleştirecek.\n\nKaynak: TRT Haber, Yeni Şafak",
-   "category": "Ekonomi",
-   "hashtags": [
-    "gündem",
-    "ekonomi",
-    "memur",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Presidents Complex Ankara",
-    "must": [
-     "Ankara"
-    ],
-    "alt": [
-     " Cumhurbaşkanlığı Külliyesi"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Presidential_Complex_Ankara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Presidential_Complex_Ankara.jpg",
-    "title": "File:Presidential Complex Ankara.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Ex13",
-    "w": 1598,
-    "h": 1196
-   },
-   "icon": "ekonomi",
-   "sources": [
-    "TRT Haber",
-    "Yeni Şafak",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.trthaber.com/haber/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak-968081.html",
-    "https://www.yenisafak.com/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak-4886559",
-    "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak/4172858"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1000-9180.jpg",
-   "ig": "17922713589501293",
-   "x": "6b3209457b4f623d92cfc5b6"
-  }
- ]
+ "picks": []
 }
