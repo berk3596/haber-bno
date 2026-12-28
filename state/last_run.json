@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T01:00:05.321923+00:00",
+ "at": "2026-12-28T02:00:05.307518+00:00",
  "items": 648,
- "recent": 618,
- "clusters": 452,
+ "recent": 617,
+ "clusters": 455,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,7 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
     "afad",
     "cumhuriyet",
     "demiroren",
@@ -40,6 +39,18 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "dogus",
@@ -47,41 +58,8 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Yarıyıl tatili ertelenecek mi? Milli Eğitim Bakanı Tekin: Gündemimizde yok",
+   "title": "Milli Eğitim Bakanı Tekin açıkladı! Yarıyıl tatili ertelenecek mi?",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Manisa'da otomobil ile minibüs çarpıştı; 5 yaralı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
-   "score": 11.5
   },
   {
    "groups": [
@@ -96,9 +74,19 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump'tan olay sözler: ABD'nin en tehlikeli düşmanı Fed",
+   "score": 11.5
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
-    "cumhuriyet",
     "trt"
    ],
    "tips": [],
@@ -108,22 +96,11 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
-    "dogus"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "title": "Manisa'da otomobil ile minibüs çarpıştı; 5 yaralı",
    "score": 0
   },
   {
@@ -148,13 +125,33 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren"
+    "aa",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "İL İL HAVA DURUMU TAHMİNLERİ 28 ARALIK: Yarın havalar nasıl olacak? Meteoroloji'den son dakika kar ve sağanak yağış uyarısı!",
+   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Akif örnek ahlakıyla abidevi bir karakterdi",
+   "score": 7.5
   }
  ],
  "picks": []
