@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T10:50:05.375741+00:00",
- "items": 628,
- "recent": 607,
- "clusters": 482,
+ "at": "2026-12-28T11:00:05.387944+00:00",
+ "items": 630,
+ "recent": 609,
+ "clusters": 477,
  "errors": {},
  "counts": {
-  "AA": 21,
+  "AA": 22,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,14 +26,17 @@
   {
    "groups": [
     "bbc",
+    "ciner",
     "cumhuriyet",
     "demiroren",
     "dw",
     "medyascope",
-    "sozcu"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığın Duyurdu!",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -42,6 +45,7 @@
     "albayrak",
     "demiroren",
     "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [],
@@ -84,6 +88,18 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Cumhurbaşkanı Erdoğan: \"2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız da milletimizin hizmetinde olacak.\"",
+   "score": 8.52
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu"
@@ -104,12 +120,12 @@
   },
   {
    "groups": [
-    "ciner",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | ABD, Küba'ya askeri saldırı başlattığını açıkladı! Donald Trump'tan açıklama",
+   "title": "SON DAKİKA: Cumhurbaşkanı Erdoğan'dan ödül töreninde dikkat çeken mesaj! ''Mahalle baskısını reddediyoruz''",
    "score": 0
   },
   {
@@ -119,7 +135,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Alanya'da sağanak nedeniyle mahsur kalan 2 kişi kurtarıldı",
+   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
    "score": 0
   },
   {
@@ -130,16 +146,6 @@
    ],
    "tips": [],
    "title": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
    "score": 0
   },
   {
