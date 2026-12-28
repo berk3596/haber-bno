@@ -557,5 +557,29 @@
   "id": "20261228-1310-7732",
   "headline": "Cumhurbaşkanı Erdoğan'dan vefat eden Prof. Dr. Medaim Yanık için başsağlığı mesajı",
   "dry": false
+ },
+ {
+  "at": "2026-12-28T18:20:06.004813+03:00",
+  "at_utc": "2026-12-28T15:20:06.004813+00:00",
+  "stems": [
+   "ilde",
+   "kapor",
+   "opera",
+   "ortay",
+   "siber",
+   "suç",
+   "tutuk",
+   "tuzağ",
+   "uyuşt",
+   "yatır",
+   "çıkar"
+  ],
+  "breaking": false,
+  "id": "20261228-1820-1282",
+  "headline": "16 ilde siber suç operasyonu: 80 kişi tutuklandı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1820-1282.jpg",
+  "groups": 4,
+  "ig": "17926637574465064"
  }
 ]

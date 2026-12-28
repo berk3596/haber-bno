@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T15:10:05.776498+00:00",
- "items": 638,
- "recent": 614,
- "clusters": 484,
+ "at": "2026-12-28T15:20:06.004813+00:00",
+ "items": 634,
+ "recent": 610,
+ "clusters": 479,
  "errors": {},
  "counts": {
-  "AA": 24,
+  "AA": 20,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -26,6 +26,18 @@
   {
    "groups": [
     "aa",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -34,18 +46,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
-   "score": 9.91
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
+   "score": 9.74
   },
   {
    "groups": [
@@ -57,6 +58,17 @@
    "tips": [],
    "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki",
+   "score": 0
   },
   {
    "groups": [
@@ -90,13 +102,33 @@
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
-    "turkuvaz"
+    "aa",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA! Ataköy’deki çifte cinayette detaylar ortaya çıktı! Tetikçi cinayeti kabul etti:“10 milyon alacaktım ama...\"",
-   "score": 7.5
+   "title": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
+   "score": 0
   },
   {
    "groups": [
@@ -117,38 +149,55 @@
    "tips": [],
    "title": "Kayıp olarak aranırken 18 gün sonra cansız bedeni bulundu",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığını Duyurdu!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
-   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261228-1820-1282",
+   "headline": "16 ilde siber suç operasyonu: 80 kişi tutuklandı",
+   "summary": "16 ilde düzenlenen siber suç operasyonlarında 80 kişi tutuklandı. Operasyon kapsamında yatırım ve kapora tuzağının ortaya çıkarıldığı bildirildi.",
+   "x_text": "16 ilde siber suç operasyonu: 80 kişi tutuklandı. Operasyonla yatırım ve kapora tuzağının ortaya çıkarıldığı bildirildi.\n\nKaynak: NTV, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "sibersuç",
+    "operasyon"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "yargi",
+   "sources": [
+    "NTV",
+    "TRT Haber",
+    "CNN Türk",
+    "Sözcü"
+   ],
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/siber-suc-operasyonunda-80-tutuklama-yatirim-ve-kapora-tuzagi-ortaya-cikarildi-1757619",
+    "https://www.trthaber.com/haber/turkiye/16-ilde-siber-suc-operasyonu-80-tutuklama-968142.html",
+    "https://www.cnnturk.com/yerel-haberler/afyonkarahisar/uyusturucu-operasyonlarinda-7-tutuklama-3514917",
+    "https://www.sozcu.com.tr/16-ilde-siber-suc-operasyonu-80-tutuklama-p394354"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1820-1282.jpg",
+   "ig": "17926637574465064",
+   "x": "6b327e90fc98c3714231fa0e",
+   "story": "17950038768394371",
+   "reel": "17973179070198116"
+  }
+ ],
  "summary": null
 }
