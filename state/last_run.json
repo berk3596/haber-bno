@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T12:10:05.457313+00:00",
- "items": 627,
- "recent": 606,
- "clusters": 487,
+ "at": "2026-12-28T12:20:05.468041+00:00",
+ "items": 628,
+ "recent": 607,
+ "clusters": 491,
  "errors": {},
  "counts": {
-  "AA": 19,
+  "AA": 18,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -106,18 +106,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "title": "Trump: ABD Küba'yı vurdu",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ekonomi Koordinasyon Kurulu'ndan \"Made in EU\" mesajı",
-   "score": 9.0
   },
   {
    "groups": [
@@ -131,6 +121,16 @@
   },
   {
    "groups": [
+    "ciner",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya yönelik hava saldırılarına İran'dan ilk tepki",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "sozcu",
     "trt"
@@ -141,14 +141,13 @@
   },
   {
    "groups": [
-    "demiroren",
+    "aa",
+    "ciner",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Cumhurbaşkanı Erdoğan: \"2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız da milletimizin hizmetinde olacak.\"",
-   "score": 3.35
+   "tips": [],
+   "title": "Ekonomi Koordinasyon Kurulu toplandı",
+   "score": 9.0
   }
  ],
  "picks": []
