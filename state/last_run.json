@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T13:20:05.764712+00:00",
- "items": 635,
+ "at": "2026-12-28T13:30:05.796432+00:00",
+ "items": 634,
  "recent": 612,
- "clusters": 481,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 24,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,33 +20,19 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 12
+  "BPT (ipucu)": 11
  },
  "top": [
   {
    "groups": [
     "aa",
-    "afad",
     "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi - [144.13 km] Datça (Muğla) 4.8 büyüklüğünde deprem",
+   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
-   "score": 9.5
   },
   {
    "groups": [
@@ -58,6 +44,18 @@
    "tips": [],
    "title": "Prof. Dr. Medaim Yanık vefat etti",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "KPSS yerleştirme sonuçları açıklandı.",
+   "score": 6.9
   },
   {
    "groups": [
@@ -88,6 +86,26 @@
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Ataköy’deki çifte cinayetin perde arkası: 150 milyonluk alacak, 10 milyonluk cinayet!",
+   "score": 7.5
   },
   {
    "groups": [
@@ -128,26 +146,6 @@
    "tips": [],
    "title": "Yapay zekalı şantaj",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muğla'da kar yağışı! Mahsur kalan 10 kişi kurtarıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Medaim Yanık için başsağlığı mesajı",
-   "score": 0
   }
  ],
  "picks": [],
