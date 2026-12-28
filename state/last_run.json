@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T03:00:05.326678+00:00",
+ "at": "2026-12-28T03:10:05.351630+00:00",
  "items": 647,
  "recent": 614,
- "clusters": 455,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -38,18 +38,6 @@
   {
    "groups": [
     "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
     "demiroren",
     "sozcu",
     "trt"
@@ -57,6 +45,17 @@
    "tips": [],
    "title": "Trump'tan çip ihracatı açıklaması: Yasa tasarısını imzalamayacağım",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Türkiye ve 5 ülkeden ortak tepki",
+   "score": 0
   },
   {
    "groups": [
@@ -77,7 +76,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump'tan olay sözler: ABD'nin en tehlikeli düşmanı Fed",
+   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
    "score": 11.5
   },
   {
@@ -88,8 +87,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Son Dakika! Ege Denizi'nde peş peşe depremler: AFAD büyüklüklerini açıkladı",
+   "title": "Trump'tan çarpıcı 'Fed' açıklaması: ABD'nin en tehlikeli düşmanı",
    "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizinde deprem hareketliği",
+   "score": 0
   },
   {
    "groups": [
@@ -99,6 +109,16 @@
    ],
    "tips": [],
    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Çıkan olaylar nedeniyle derbi ertelendi!",
    "score": 0
   },
   {
@@ -130,85 +150,7 @@
    "tips": [],
    "title": "Bakan Memişoğlu'ndan Uzaktan Hasta Değerlendirme Sistemi paylaşımı:",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İskeleden düşerek ölen sıva ustası soruşturmasında 4 tutuklama",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Isparta'nın Aksu ilçesinde kar nedeniyle bazı okullarda eğitime ara verildi",
-   "score": 9.0
   }
  ],
- "picks": [
-  {
-   "id": "20261228-0600-8408",
-   "headline": "Ege Denizi'nde 5 büyüklüğünde deprem meydana geldi",
-   "summary": "Ege Denizi'nde 5 büyüklüğünde deprem meydana geldi. AFAD bölgede yaşanan peş peşe depremlerin büyüklüklerini açıklarken, bölgedeki deprem hareketliliği devam ediyor.",
-   "x_text": "Ege Denizi'nde 5 büyüklüğünde deprem meydana geldi. AFAD bölgede peş peşe depremler yaşandığını bildirdi.\n\nKaynak: Sözcü, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "deprem",
-    "egedenizi",
-    "afad",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Aegean Sea",
-    "must": [
-     "Aegean"
-    ],
-    "alt": [
-     "Ege Denizi"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Aegean_sea_Kolymbia.jpg/1920px-Aegean_sea_Kolymbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Aegean_sea_Kolymbia.jpg",
-    "title": "File:Aegean sea Kolymbia.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "WikipedystaGA",
-    "w": 5472,
-    "h": 3080
-   },
-   "icon": "deprem",
-   "sources": [
-    "Sözcü",
-    "TRT Haber",
-    "Hürriyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": true,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.sozcu.com.tr/son-dakika-ege-denizi-nde-pes-pese-depremler-afad-buyukluklerini-acikladi-p394184",
-    "https://www.trthaber.com/haber/turkiye/ege-denizinde-5-buyuklugunde-deprem-968062.html",
-    "https://www.hurriyet.com.tr/gundem/ege-denizinde-deprem-hareketligi-43429114",
-    "https://www.aa.com.tr/tr/gundem/ege-denizinde-5-buyuklugunde-deprem/4172804"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0600-8408.jpg",
-   "ig": "18099295289181488",
-   "x": "6b31d0f1cd21efd262dcc627"
-  }
- ]
+ "picks": []
 }
