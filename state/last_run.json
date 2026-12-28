@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T21:20:05.874679+00:00",
+ "at": "2026-12-28T21:30:05.903808+00:00",
  "items": 629,
  "recent": 607,
- "clusters": 457,
+ "clusters": 464,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -23,22 +23,6 @@
   "BPT (ipucu)": 14
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -67,15 +51,15 @@
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
+    "ciner",
     "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
+    "dw",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -92,8 +76,64 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "sozcu",
     "trt"
    ],
@@ -105,54 +145,12 @@
   },
   {
    "groups": [
-    "ciner",
-    "dw",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
     "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Arda Güler'e büyük onur: 2 ödülün sahibi oldu",
+   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
    "score": 0
   },
   {
@@ -162,7 +160,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
    "score": 0
   }
  ],
