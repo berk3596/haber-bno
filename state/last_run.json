@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T05:50:27.602000+00:00",
- "items": 639,
- "recent": 606,
- "clusters": 465,
+ "at": "2026-12-28T06:00:05.369797+00:00",
+ "items": 642,
+ "recent": 610,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -53,12 +53,22 @@
     "ciner",
     "cumhuriyet",
     "dogus",
-    "sozcu",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
    "title": "Türkiye dahil altı ülkeden Sudan için ortak açıklama",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
+   "score": 10.0
   },
   {
    "groups": [
@@ -95,22 +105,23 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İstanbul'da trafik yoğunluğu",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "dogus",
     "trt"
    ],
    "tips": [],
    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İSTANBUL, ANKARA, İZMİR HAVA DURUMU: Bugün (28 Aralık) Hava Nasıl Olacak? Yılbaşında Yağış, Kar Var Mı?",
    "score": 0
   },
   {
@@ -126,11 +137,11 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "sozcu"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "İstanbul'da trafik yoğunluğu",
+   "title": "Mehmetçik 2026'da harbe hazırlık seviyesini korudu",
    "score": 7.0
   },
   {
@@ -140,19 +151,66 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump'tan olay sözler: ABD'nin en tehlikeli düşmanı Fed",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu",
+   "title": "Lübnan'ın başkenti Beyrut'ta patlama sesleri",
    "score": 9.0
   }
  ],
- "picks": []
+ "picks": [
+  {
+   "id": "20261228-0900-7813",
+   "headline": "Sırbistan'da cumhurbaşkanlığı seçimini öğrenci hareketinin adayı Saicic kazandı",
+   "summary": "Sırbistan'da Devlet Seçim Komisyonu sonuçlarına göre cumhurbaşkanlığı seçimini Öğrenci Listesi'nin adayı Saicic kazandı. Öğrenci hareketi seçimde zafer ilan etti.",
+   "x_text": "Sırbistan'da cumhurbaşkanlığı seçimini Devlet Seçim Komisyonu sonuçlarına göre Öğrenci Listesi'nin adayı Saicic kazandı.\n\nKaynak: Medyascope, BBC Türkçe",
+   "category": "Dünya",
+   "hashtags": [
+    "sırbistan",
+    "seçim",
+    "dünya"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Belgrade",
+    "must": [
+     "Belgrade"
+    ],
+    "alt": [
+     "Serbia"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg/1920px-Church_of_Saint_Sava_%28Belgrade%2C_Serbia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_(Belgrade,_Serbia).jpg",
+    "title": "File:Church of Saint Sava (Belgrade, Serbia).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Petar Milošević",
+    "w": 4608,
+    "h": 3456
+   },
+   "icon": "dunya",
+   "sources": [
+    "Medyascope",
+    "BBC Türkçe",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "bbc",
+    "cumhuriyet",
+    "medyascope"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://medyascope.tv/2026/12/28/sirbistanda-vucic-donemini-sona-erdiren-ogrenciler-cumhurbaskanligi-secimini-de-kazandi/",
+    "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o?at_medium=RSS&at_campaign=rss",
+    "https://www.cumhuriyet.com.tr/dunya/sirbistan-da-cumhurbaskanligi-secimi-ogrenci-listesi-nin-adayi-saicic-zaferini-ilan-etti-2568552",
+    "https://www.aa.com.tr/tr/dunya/sirbistanda-devlet-secim-komisyonu-sonuclarina-gore-cumhurbaskani-secimini-saicic-kazandi/4172771"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-0900-7813.jpg",
+   "ig": "18122184113605984",
+   "x": "6b31fb9fda623337d279e479"
+  }
+ ]
 }
