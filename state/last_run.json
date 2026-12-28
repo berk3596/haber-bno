@@ -1,8 +1,8 @@
 {
- "at": "2026-12-28T19:10:05.635279+00:00",
+ "at": "2026-12-28T19:20:05.639017+00:00",
  "items": 629,
  "recent": 607,
- "clusters": 472,
+ "clusters": 468,
  "errors": {},
  "counts": {
   "AA": 17,
@@ -27,9 +27,12 @@
    "groups": [
     "aa",
     "albayrak",
+    "bbc",
+    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "dw",
     "sozcu",
     "trt"
    ],
@@ -39,28 +42,15 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
+    "albayrak",
     "cumhuriyet",
-    "dw",
-    "trt",
+    "demiroren",
+    "dogus",
+    "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünyadan peş peşe tepkiler",
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -77,18 +67,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -96,7 +74,18 @@
    ],
    "tips": [],
    "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 28 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
-   "score": 9.5
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
+   "score": 0
   },
   {
    "groups": [
@@ -106,7 +95,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
    "score": 0
   },
   {
@@ -116,8 +105,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
-   "score": 0
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+   "score": 7.5
   },
   {
    "groups": [
@@ -131,22 +120,22 @@
   },
   {
    "groups": [
+    "ciner",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ziraat Türkiye Kupası'nda son 16 turu müsabakalarının programı açıklandı",
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   },
   {
@@ -158,62 +147,17 @@
    "tips": [],
    "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261228-2210-645",
-   "headline": "KPSS-2026/2 yerleştirme sonuçları açıklandı",
-   "summary": "ÖSYM, 17-24 Aralık 2026 tarihleri arasında tercihleri alınan KPSS-2026/2 yerleştirme işlemlerinin tamamlandığını açıkladı. Adaylar sonuçlara ÖSYM'nin resmi internet adresinden erişebiliyor.",
-   "x_text": "KPSS-2026/2 yerleştirme sonuçları açıklandı. Adaylar sonuçlara ÖSYM'nin internet adresinden T.C. kimlik numaraları ve aday şifreleriyle erişebiliyor.\n\nKaynak: NTV, Sözcü",
-   "category": "Eğitim",
-   "hashtags": [
-    "kpss",
-    "eğitim",
-    "ösym",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Osym binnasi Ankara",
-    "must": [
-     "Osym"
-    ],
-    "alt": [
-     "Ankara Osym binalari"
-    ]
-   },
-   "photo": null,
-   "icon": "egitim",
-   "sources": [
-    "NTV",
-    "Sözcü",
-    "Cumhuriyet",
-    "CNN Türk"
-   ],
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
+    "ciner",
+    "dogus"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1757681",
-    "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1757679",
-    "https://www.sozcu.com.tr/kpss-2026-2-yerlestirme-sonuclari-aciklandi-p394388",
-    "https://www.cumhuriyet.com.tr/turkiye/kpss-tercih-sonuclari-aciklandi-mi-kpss-2026-2-yerlestirme-sonuclari-nereden-ve-nasil-ogrenilir-2568719",
-    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-kpss-yerlestirme-sonuclari-aciklandi-2568716",
-    "https://www.cnnturk.com/ekonomi/on-numara-sonuclari-28-aralik-on-numara-sonuclari-nasil-ogrenilir-3514934"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2210-645.jpg",
-   "ig": "18057104771607425",
-   "x": "6b32b449bea3262700fb8615",
-   "story": "18082566662772065",
-   "reel": "18196517545434387"
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
