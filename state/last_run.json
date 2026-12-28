@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T16:50:05.785169+00:00",
- "items": 623,
+ "at": "2026-12-28T17:00:05.788089+00:00",
+ "items": 624,
  "recent": 603,
- "clusters": 476,
+ "clusters": 469,
  "errors": {},
  "counts": {
-  "AA": 12,
+  "AA": 13,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,6 +25,20 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "demiroren",
     "dogus",
@@ -32,28 +46,6 @@
    ],
    "tips": [],
    "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dw",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -107,6 +99,16 @@
    ],
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Trump: ABD Küba'yı vurdu",
    "score": 0
   },
   {
