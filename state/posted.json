@@ -637,5 +637,33 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1910-2353.jpg",
   "groups": 3,
   "ig": "18179624227458611"
+ },
+ {
+  "at": "2026-12-28T19:40:05.815286+03:00",
+  "at_utc": "2026-12-28T16:40:05.815286+00:00",
+  "stems": [
+   "alanı",
+   "attık",
+   "cumhu",
+   "devri",
+   "erdoğ",
+   "erişi",
+   "ettik",
+   "hak",
+   "herke",
+   "hizme",
+   "imza",
+   "kabul",
+   "sağlı",
+   "sened",
+   "yaptı"
+  ],
+  "breaking": false,
+  "id": "20261228-1940-2794",
+  "headline": "Cumhurbaşkanı Erdoğan: Sağlık alanında 24 senede devrim yaptık",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1940-2794.jpg",
+  "groups": 3,
+  "ig": "18158999626519763"
  }
 ]

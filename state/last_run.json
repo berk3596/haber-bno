@@ -1,16 +1,16 @@
 {
- "at": "2026-12-28T16:30:05.777246+00:00",
- "items": 620,
+ "at": "2026-12-28T16:40:05.815286+00:00",
+ "items": 619,
  "recent": 599,
- "clusters": 471,
+ "clusters": 474,
  "errors": {},
  "counts": {
-  "AA": 9,
+  "AA": 10,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -37,45 +37,12 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "AKP Sözcüsü Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
+   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
    "score": 0
   },
   {
@@ -88,6 +55,26 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
    "score": 0
   },
   {
@@ -122,12 +109,22 @@
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
-    "turkuvaz"
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA! Ataköy’deki çifte cinayette detaylar ortaya çıktı! Tetikçi cinayeti kabul etti:“10 milyon alacaktım ama...\"",
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
    "score": 0
   },
   {
@@ -143,14 +140,69 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "trt"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "title": "16 ilde siber suçlara yönelik operasyon: 114 şüpheli yakalandı",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261228-1940-2794",
+   "headline": "Cumhurbaşkanı Erdoğan: Sağlık alanında 24 senede devrim yaptık",
+   "summary": "Cumhurbaşkanı Erdoğan, sağlık alanında 24 senede devrim yaptıklarını söyledi. Erdoğan, herkesin sağlık hizmetine erişimini hak olarak kabul ettiklerini belirtti.",
+   "x_text": "Cumhurbaşkanı Erdoğan: Sağlık alanında 24 senede devrim yaptık. Erdoğan, herkesin sağlık hizmetine erişimini hak kabul ettiklerini ifade etti.\n\nKaynak: NTV, Hürriyet",
+   "category": "Sağlık",
+   "hashtags": [
+    "sağlık",
+    "erdoğan",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Recep Tayyip Erdoğan",
+    "must": [
+     "Erdoğan"
+    ],
+    "alt": [
+     "Recep Tayyip Erdogan"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg",
+    "title": "File:Turkish President Recep Tayyip Erdoğan in January 2024 (cropped).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Rory Arnold",
+    "w": 1527,
+    "h": 1976
+   },
+   "icon": "saglik",
+   "sources": [
+    "NTV",
+    "Hürriyet",
+    "Sözcü"
+   ],
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-insan-merkezli-siyaset-yapiyoruz-1757622",
+    "https://www.hurriyet.com.tr/gundem/saglik-araclari-filosu-gucleniyor-cumhurbaskani-erdogandan-onemli-aciklamalar-43429561",
+    "https://www.sozcu.com.tr/cumhurbaskani-erdogan-saglik-alaninda-24-senede-devrim-yaptik-p394346"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1940-2794.jpg",
+   "ig": "18158999626519763",
+   "x": "6b329139fc98c37142396df9",
+   "story": "18084800534392214"
+  }
+ ],
  "summary": null
 }
