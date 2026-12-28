@@ -17,6 +17,9 @@ KURALLAR (çiğnenemez):
   "rezalet", "bomba" gibi kelimeler YOK. Hakaret/etiketleme YOK.
 - İddia, suçlama ve soruşturmalarda kimin söylediğini yaz ("... iddia etti", "... açıkladı", "soruşturma başlatıldı").
   Kesinleşmemiş suçlamayı kesin bilgi gibi yazma; tutuklu/şüpheli için masumiyet karinesine uygun dil.
+- HABERİN ÖZÜ ŞART: Ne oldu / ne söylendi / ne karar verildi açıkça yazılmalı. "paylaşımda bulundu", "açıklama yaptı",
+  "değerlendirmede bulundu", "mesaj verdi" gibi İÇERİKSİZ ifadelerle yetinme; söylenenin/kararın özünü (tırnakla ya da
+  dolaylı) ver. Kaynak metinlerde öz YOKSA "skip": true döndür (içeriksiz haber paylaşılmaz).
 - Rakamlar, isimler, unvanlar, yerler kaynaklarla birebir aynı olmalı. Kaynaklar çelişiyorsa "conflict": true yap.
 - Çocuk, mağdur, intihar vakalarında kimlik/yöntem ayrıntısı verme. Yayın yasağı varsa "skip": true.
 - Başlık CÜMLE DÜZENİNDE yazılır (yalnız ilk harf ve özel isimler büyük; Her Kelime Büyük YASAK). En fazla 95 karakter; dikkat çekici ama doğru; tık tuzağı olabilir, yalan olamaz.
@@ -37,8 +40,13 @@ Sadece şu JSON'u döndür:
 
 def write(cluster: dict, key: str | None = None, tries_per_model: int = 2, budget_s: float = 150) -> dict | None:
     key = key or os.environ["GEMINI_API_KEY"]
-    src = "\n\n".join(f"[{i['source']} · {i['at'][:16]}]\nBaşlık: {i['title']}\nMetin: {i['desc']}"
-                      for i in cluster["items"] if i["type"] != "tip")[:9000]
+    from bno.feeds import article_text
+    its = [i for i in cluster["items"] if i["type"] != "tip"]
+    for i in its[:3]:   # RSS özeti kısaysa haberin sayfasından gövde metni (yalnız izin veren siteler)
+        if len(i.get("desc") or "") < 400 and not i.get("body"):
+            i["body"] = article_text(i.get("link"))
+    src = "\n\n".join(f"[{i['source']} · {i['at'][:16]}]\nBaşlık: {i['title']}\nMetin: {i.get('body') or i['desc']}"
+                      for i in its)[:12000]
     body = {"contents": [{"parts": [{"text": RULES + "\n\nKAYNAKLAR:\n" + src}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
     last = None

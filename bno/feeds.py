@@ -106,3 +106,19 @@ def afad(min_mag: float, hours=2, timeout=20) -> list[dict]:
 
 def fetch(src: dict) -> list[dict]:
     return telegram(src) if src.get("format") == "telegram" else rss(src)
+
+
+def article_text(url: str, limit: int = 1800, timeout: int = 15) -> str:
+    """Haberin sayfasından gövde metni (paragraflar). Site izin vermezse/okunamazsa boş döner — zorlanmaz."""
+    if not url or not url.startswith("http") or "t.me/" in url:
+        return ""
+    try:
+        r = requests.get(url, headers={**UA, "Accept": "text/html"}, timeout=timeout)
+        if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
+            return ""
+        html_ = re.sub(r"(?is)<(script|style|noscript|figure|aside|nav|footer|header)[^>]*>.*?</\1>", " ", r.text)
+        paras = [clean(p) for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", html_)]
+        paras = [p for p in paras if len(p) > 60 and not re.search(r"(çerez|cookie|abone ol|tıklayın|reklam|©)", p.lower())]
+        return " ".join(paras)[:limit]
+    except Exception:
+        return ""
