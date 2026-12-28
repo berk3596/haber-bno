@@ -77,7 +77,12 @@ def reel(card_path: Path, out: Path, secs: float = 9.0) -> Path:
     n = int(secs * fps)
     vf = (f"scale=2160:-1,zoompan=z='min(1+0.0009*on,1.08)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
           f"d={n}:s={SW}x{SH}:fps={fps},format=yuv420p")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-i", str(frame),
+    try:
+        import imageio_ffmpeg
+        ff = imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        ff = "ffmpeg"
+    subprocess.run([ff, "-loglevel", "error", "-y", "-loop", "1", "-i", str(frame),
                     "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-vf", vf, "-t", str(secs),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-b:a", "64k", "-shortest",
                     "-movflags", "+faststart", str(out)], check=True)
