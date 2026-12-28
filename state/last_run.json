@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T19:00:05.750027+00:00",
- "items": 628,
- "recent": 606,
+ "at": "2026-12-28T19:10:05.635279+00:00",
+ "items": 629,
+ "recent": 607,
  "clusters": 472,
  "errors": {},
  "counts": {
-  "AA": 16,
+  "AA": 17,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -35,6 +35,19 @@
    ],
    "tips": [],
    "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
    "score": 0
   },
   {
@@ -72,18 +85,6 @@
    ],
    "tips": [],
    "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
    "score": 0
   },
   {
@@ -150,16 +151,69 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren"
+    "cumhuriyet",
+    "demiroren",
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galatasaray, Fenerbahçe'yi 55-51 mağlup ederek 12 yıl sonra Kadınlar Türkiye Kupası şampiyonu oldu.",
+   "tips": [],
+   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261228-2210-645",
+   "headline": "KPSS-2026/2 yerleştirme sonuçları açıklandı",
+   "summary": "ÖSYM, 17-24 Aralık 2026 tarihleri arasında tercihleri alınan KPSS-2026/2 yerleştirme işlemlerinin tamamlandığını açıkladı. Adaylar sonuçlara ÖSYM'nin resmi internet adresinden erişebiliyor.",
+   "x_text": "KPSS-2026/2 yerleştirme sonuçları açıklandı. Adaylar sonuçlara ÖSYM'nin internet adresinden T.C. kimlik numaraları ve aday şifreleriyle erişebiliyor.\n\nKaynak: NTV, Sözcü",
+   "category": "Eğitim",
+   "hashtags": [
+    "kpss",
+    "eğitim",
+    "ösym",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Osym binnasi Ankara",
+    "must": [
+     "Osym"
+    ],
+    "alt": [
+     "Ankara Osym binalari"
+    ]
+   },
+   "photo": null,
+   "icon": "egitim",
+   "sources": [
+    "NTV",
+    "Sözcü",
+    "Cumhuriyet",
+    "CNN Türk"
+   ],
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1757681",
+    "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1757679",
+    "https://www.sozcu.com.tr/kpss-2026-2-yerlestirme-sonuclari-aciklandi-p394388",
+    "https://www.cumhuriyet.com.tr/turkiye/kpss-tercih-sonuclari-aciklandi-mi-kpss-2026-2-yerlestirme-sonuclari-nereden-ve-nasil-ogrenilir-2568719",
+    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-kpss-yerlestirme-sonuclari-aciklandi-2568716",
+    "https://www.cnnturk.com/ekonomi/on-numara-sonuclari-28-aralik-on-numara-sonuclari-nasil-ogrenilir-3514934"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2210-645.jpg",
+   "ig": "18057104771607425",
+   "x": "6b32b449bea3262700fb8615",
+   "story": "18082566662772065",
+   "reel": "18196517545434387"
+  }
+ ],
  "summary": null
 }

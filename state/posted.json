@@ -804,5 +804,42 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2140-6256.jpg",
   "groups": 2,
   "ig": "18112281869336293"
+ },
+ {
+  "at": "2026-12-28T22:10:05.635279+03:00",
+  "at_utc": "2026-12-28T19:10:05.635279+00:00",
+  "stems": [
+   "2026",
+   "aralı",
+   "açıkl",
+   "bilet",
+   "buldu",
+   "büyük",
+   "dev",
+   "ekran",
+   "ikram",
+   "kazan",
+   "kpss",
+   "loto",
+   "mpi",
+   "nered",
+   "numar",
+   "sahib",
+   "sayıs",
+   "sonuç",
+   "sorgu",
+   "terci",
+   "yerle",
+   "çıktı",
+   "çılgı",
+   "öğren"
+  ],
+  "breaking": false,
+  "id": "20261228-2210-645",
+  "headline": "KPSS-2026/2 yerleştirme sonuçları açıklandı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2210-645.jpg",
+  "groups": 4,
+  "ig": "18057104771607425"
  }
 ]
