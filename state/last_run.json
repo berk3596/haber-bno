@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T15:00:05.879851+00:00",
+ "at": "2026-12-28T15:10:05.776498+00:00",
  "items": 638,
- "recent": 615,
- "clusters": 486,
+ "recent": 614,
+ "clusters": 484,
  "errors": {},
  "counts": {
-  "AA": 25,
+  "AA": 24,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -17,7 +17,7 @@
   "Sözcü": 50,
   "Cumhuriyet": 100,
   "Medyascope": 12,
-  "BBC Türkçe": 15,
+  "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
   "BPT (ipucu)": 14
@@ -34,7 +34,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye Kupası'nda son 16 turu maç programı belli oldu.",
-   "score": 10.08
+   "score": 9.91
   },
   {
    "groups": [
@@ -49,24 +49,23 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "dogus",
+    "sozcu",
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "KPSS yerleştirme sonuçları açıklandı.",
-   "score": 5.4
+   "tips": [],
+   "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
+   "score": 10.0
   },
   {
    "groups": [
-    "ciner",
+    "bbc",
     "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
+   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
    "score": 0
   },
   {
@@ -81,16 +80,6 @@
   },
   {
    "groups": [
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Siber suç operasyonunda 80 tutuklama. Yatırım ve kapora tuzağı ortaya çıkarıldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "albayrak",
     "dogus",
     "trt"
@@ -98,36 +87,6 @@
    "tips": [],
    "title": "Bakan Gürlek: 903 ton arek cevizi ele geçirildi, 5 şüpheli tutuklandı",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığını Duyurdu!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | AK Parti Sözcüsü Ömer Çelik: Küba'nın egemenliğine saldırılar kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Ankara'da silah fabrikasında çıkan yangın söndürüldü",
-   "score": 7.0
   },
   {
    "groups": [
@@ -146,7 +105,47 @@
     "trt"
    ],
    "tips": [],
-   "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
+   "title": "Çöp kutusunda mahsur kalan sansar kurtarıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kayıp olarak aranırken 18 gün sonra cansız bedeni bulundu",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "KÜBA NEREDE, HANGİ KITADA? Küba'nın Komşuları Kimler, ABD'ye Kaç Kilometre Uzaklıkta? Trump Küba'ya Saldırı Başlattığını Duyurdu!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   }
  ],
