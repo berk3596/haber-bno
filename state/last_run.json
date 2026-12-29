@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T21:20:05.711619+00:00",
+ "at": "2026-12-29T21:30:05.692830+00:00",
  "items": 642,
  "recent": 615,
- "clusters": 467,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,30 +25,6 @@
  "top": [
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
@@ -56,7 +32,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
   },
   {
@@ -73,34 +49,12 @@
   {
    "groups": [
     "aa",
-    "demiroren",
+    "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dünyadan ABD’ye Küba tepkileri",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
+   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
    "score": 0
   },
   {
@@ -111,7 +65,29 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
    "score": 0
   },
   {
@@ -131,18 +107,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
-   "score": 9.0
+   "title": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu... 6 adet için daha imzalar atıldı, ülke ekonomisine toplam katkısı 35 milyarı doları aşkın",
+   "score": 0
   },
   {
    "groups": [
     "cumhuriyet",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
-   "score": 7.5
+   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
+   "score": 0
   },
   {
    "groups": [
@@ -151,8 +127,28 @@
     "trt"
    ],
    "tips": [],
-   "title": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
+   "title": "Van'da deprem yaralarını sarmak için dev seferberlik: 618 konteyner ve 1497 çadır kuruldu",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İletişim Başkanı Duran: Türkiye, barış için inisiyatiflerin oluşmasına katkı veriyor",
+   "score": 9.0
   }
  ],
  "picks": [],
