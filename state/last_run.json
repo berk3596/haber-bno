@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T00:19:18.192466+00:00",
+ "at": "2026-12-29T01:00:06.140087+00:00",
  "items": 632,
- "recent": 604,
- "clusters": 458,
+ "recent": 602,
+ "clusters": 455,
  "errors": {},
  "counts": {
   "AA": 18,
@@ -49,20 +49,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistanlı mevkidaşı ile görüştü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "dw",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
    "score": 0
   },
   {
@@ -79,18 +66,8 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Resmi Gazete’de",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "albayrak",
+    "cumhuriyet",
     "dogus",
     "sozcu",
     "turkuvaz"
@@ -101,28 +78,18 @@
   },
   {
    "groups": [
-    "ciner",
     "cumhuriyet",
     "demiroren",
-    "trt"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Türkiye Kupası Galatasaray'ın!",
-   "score": 0
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "score": 9.5
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "sozcu"
@@ -133,22 +100,25 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "demiroren",
     "trt"
    ],
-   "tips": [],
-   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yunanistan'da grip ve COVID-19 vakalarındaki artış nedeniyle hastanelerde maske takmak zorunlu oldu",
    "score": 0
   },
   {
@@ -159,6 +129,35 @@
    ],
    "tips": [],
    "title": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump, misilleme olmaması durumunda Küba'ya ilave saldırı planlanmadığını belirtti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 29 Aralık 2026",
    "score": 0
   }
  ],
