@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T09:20:05.646187+00:00",
- "items": 634,
+ "at": "2026-12-29T09:30:05.855509+00:00",
+ "items": 632,
  "recent": 613,
- "clusters": 489,
+ "clusters": 491,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 12
+  "BPT (ipucu)": 11
  },
  "top": [
   {
@@ -51,37 +51,34 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Arabuluculukta 2027 ücretleri belli oldu",
-   "score": 11.5
+   "title": "Arabuluculuğun yeni ücret tarifesi belli oldu",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
     "ciner",
-    "cumhuriyet",
     "medyascope"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği'nden yılbaşı önlemleri: Havai fişek, maytap yok 8 ilçeye ağır tonajlı araç girişi yasak",
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Yoğun bakımda akılalmaz olay! Hemşire emziği ağzına bantladı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -90,58 +87,38 @@
     "trt"
    ],
    "tips": [],
-   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
+   "title": "Bangladeş 6 ATAK helikopteri satın aldı",
    "score": 7.0
   },
   {
    "groups": [
     "albayrak",
+    "ciner",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Gıda standartlarında yeni dönem",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Devrilen otomobilin sürücüsü hayatını kaybetti",
-   "score": 0
+   "title": "Uşak'ta kaçak içki operasyonunda 1 şüpheli yakalandı",
+   "score": 7.0
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul Havalimanı'nda 2027 hedefi 90 milyon yolcu",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "395 internet sitesine erişim engeli getirildi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İzmir'de 127 parça tarihi eser ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Trump’ın saçma savaş bahanesi: İHA'sı var diyerek Küba'ya saldırdı",
-   "score": 0
+   "title": "6. sınıf öğrencisi Elif'in sır ölümü...",
+   "score": 7.0
   },
   {
    "groups": [
@@ -152,62 +129,28 @@
    "tips": [],
    "title": "Fatih'te büyük panik! Kafedeki kahve makinesi bomba gibi patladı",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261229-1220-8831",
-   "headline": "2027 arabuluculuk asgari ücret tarifesi Resmi Gazete'de yayımlandı",
-   "summary": "Adalet Bakanlığınca hazırlanan 2027 Yılı Arabuluculuk Asgari Ücret Tarifesi'ne göre, ilk iki saat için 6 bin TL, sonraki her saat için 2 bin TL ödenecek. 1 Ocak 2027'de yürürlüğe girecek yeni tarifeyle parasal uyuşmazlıklarda oranlar da belirlendi.",
-   "x_text": "2027 yılı arabuluculuk asgari ücret tarifesi Resmi Gazete'de yayımlandı. Buna göre ilk iki saat için 6 bin TL, sonraki her saat için 2 bin TL ücret alınacak.\n\nKaynak: Yeni Şafak, Cumhuriyet",
-   "category": "Ekonomi",
-   "hashtags": [
-    "ekonomi",
-    "gündem",
-    "resmigazete"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of Justice of Turkey building",
-    "must": [
-     "Ministry",
-     "Justice"
-    ],
-    "alt": [
-     "Adalet Bakanlığı",
-     "Ankara"
-    ]
-   },
-   "photo": null,
-   "icon": "ekonomi",
-   "sources": [
-    "Yeni Şafak",
-    "Cumhuriyet",
-    "TRT Haber",
-    "AA"
-   ],
    "groups": [
     "aa",
     "albayrak",
-    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.yenisafak.com/gundem/arabuluculukta-2027-ucretleri-belli-oldu-4886862",
-    "https://www.cumhuriyet.com.tr/ekonomi/2027-arabuluculuk-ucreti-ne-kadar-oldu-2027-arabuluculuk-asgari-ucret-tarifesi-ne-kadar-2568857",
-    "https://www.trthaber.com/haber/ekonomi/arabuluculugun-yeni-ucret-tarifesi-belli-oldu-968262.html",
-    "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-belli-oldu-967522.html",
-    "https://www.aa.com.tr/tr/gundem/arabuluculukta-2027-ucret-tarifesi-belirlendi/4174384"
+   "title": "İstanbul Havalimanı yılı 86 milyon yolcuyla tamamlayacak",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1220-8831.jpg",
-   "ig": "17919557259486836",
-   "x": "6b337bec540cfa9443973683",
-   "story": "18112546985368707",
-   "reel": "18161389519531998"
+   "tips": [],
+   "title": "Doğu Akdeniz için kuvvetli yağış uyarısı",
+   "score": 7.0
   }
  ],
+ "picks": [],
  "summary": null
 }
