@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T17:10:05.719472+00:00",
+ "at": "2026-12-29T17:20:05.929699+00:00",
  "items": 638,
  "recent": 614,
- "clusters": 475,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,17 +25,15 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
-    "trt",
-    "turkuvaz"
+    "dogus",
+    "dw",
+    "medyascope",
+    "sozcu"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Google’ın Gemini yapay zekası çalındı",
+   "tips": [],
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
    "score": 0
   },
   {
@@ -53,18 +51,19 @@
   },
   {
    "groups": [
+    "aa",
     "demiroren",
-    "dogus",
-    "dw",
-    "medyascope",
-    "sozcu"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Danıştay'dan kararını verdi: Şahap Kavcıoğlu ve 4 yöneticinin soruşturma izinleri kesinleşti",
+   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
    "score": 0
   },
   {
    "groups": [
+    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
@@ -81,9 +80,11 @@
     "demiroren",
     "sozcu"
    ],
-   "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
-   "score": 9.0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Arif Kocabıyık tahliye edildi.",
+   "score": 6.1
   },
   {
    "groups": [
@@ -94,8 +95,8 @@
    "tips": [
     "tip_bpt"
    ],
-   "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 4.27
+   "title": "Google’ın Gemini yapay zekası çalındı",
+   "score": 0
   },
   {
    "groups": [
@@ -110,22 +111,12 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "sozcu"
+    "ciner",
+    "trt"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı",
-   "score": 7.0
+   "title": "Gemini modellerine siber saldırı",
+   "score": 0
   },
   {
    "groups": [
@@ -149,76 +140,25 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Van'da deprem yaralarını sarmak için dev seferberlik: 618 konteyner ve 1497 çadır kuruldu",
-   "score": 9.0
-  }
- ],
- "picks": [
-  {
-   "id": "20261229-2010-7350",
-   "headline": "Bakan Kurum, Bahçelievler'de tamamlanan Yarısı Bizden projesini paylaştı",
-   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, İstanbul Bahçelievler'de Yarısı Bizden Kampanyası kapsamında dönüştürülen 72 bağımsız bölümün hak sahiplerine teslim edildiğini duyurdu. Kampanya dahilinde evini dönüştüren vatandaşlara 875 bin TL hibe, 875 bin TL kredi ve 125 bin TL taşınma desteği sağlanıyor.",
-   "x_text": "Bakan Kurum, Bahçelievler'de tamamlanan Yarısı Bizden projesini paylaştı.\n\nKampanya kapsamında Kocasinan Merkez Mahallesi'nde 72 bağımsız bölüm 18 ayda teslim edildi. Hak sahiplerine hibe, kredi ve taşınma desteği verildi.\n\nKaynak: CNN Türk, Hürriyet",
-   "category": "Gündem",
-   "hashtags": [
-    "yarısibizden",
-    "kentseldönüşüm",
-    "bahçelievler",
-    "muratkurum"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Murat Kurum",
-    "must": [
-     "Murat",
-     "Kurum"
-    ],
-    "alt": [
-     "Murat Kurum Minister"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/AK_Parti_%C4%B0stanbul_Milletvekili_Murat_Kurum_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:AK_Parti_%C4%B0stanbul_Milletvekili_Murat_Kurum_(cropped).jpg",
-    "title": "File:AK Parti İstanbul Milletvekili Murat Kurum (cropped).jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Ktpkurdu",
-    "w": 1213,
-    "h": 1424
-   },
-   "icon": "genel",
-   "sources": [
-    "CNN Türk",
-    "Hürriyet",
-    "Milliyet",
-    "Sözcü",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "demiroren",
+    "cumhuriyet",
+    "dogus",
     "sozcu"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.cnnturk.com/turkiye/bakan-kurumdan-yarisi-bizden-paylasimi-3516323",
-    "https://www.hurriyet.com.tr/gundem/bakan-kurumdan-yarisi-bizden-paylasimi-yuvalarina-18-ayda-kavusan-ailelerimizin-mutlulugu-bizim-de-mutlulugumuz-43431132",
-    "https://www.milliyet.com.tr/ekonomi/bakan-kurumdan-yarisi-bizden-paylasimi-devlet-arkamizda-oldugu-icin-rahatiz-7833569",
-    "https://www.sozcu.com.tr/bakan-kurum-dan-yarisi-bizden-paylasimi-p394726",
-    "https://www.aa.com.tr/tr/gundem/bakan-kurumdan-bahcelievlerdeki-yarisi-bizden-kampanyasina-iliskin-paylasim/4174932"
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "turkuvaz"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2010-7350.jpg",
-   "ig": "18114108263363379",
-   "x": "6b33e9ca131484acae1217c3",
-   "story": "18106021100418342"
+   "tips": [],
+   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
+   "score": 7.0
   }
  ],
+ "picks": [],
  "summary": null
 }
