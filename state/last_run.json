@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T08:30:05.873573+00:00",
- "items": 635,
- "recent": 613,
- "clusters": 482,
+ "at": "2026-12-29T08:40:05.643747+00:00",
+ "items": 633,
+ "recent": 611,
+ "clusters": 478,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,21 +28,9 @@
     "albayrak",
     "ciner",
     "cumhuriyet",
-    "demiroren",
     "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [
     "tip_bpt"
@@ -55,10 +43,36 @@
     "albayrak",
     "ciner",
     "cumhuriyet",
-    "dogus"
+    "demiroren",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD’nin Küba’ya saldırı gerekçesi gösterdiği İHA’ların hobi düzeyinde kalacak kadar ilkel olduğu ortaya çıktı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yoğun bakımda akılalmaz olay! Hemşire emziği ağzına bantladı",
    "score": 9.5
   },
   {
@@ -69,18 +83,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Kafede kahve makinası patladı",
-   "score": 9.5
+   "title": "Kafedeki kahve makinesi patladı! Büyük panik yaşandı",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "ciner",
     "cumhuriyet",
-    "demiroren"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 8 ilçeye araç kısıtlaması",
+   "title": "Demirci atölyesinden tarih çıktı: 127 eser ele geçirildi",
    "score": 0
   },
   {
@@ -95,33 +109,43 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Turizmde tüketim değeri 2025'te 5 trilyon 165 milyar lirayı aştı",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "albayrak",
-    "cumhuriyet",
-    "trt"
+    "ciner",
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "395 internet sitesine erişim engellendi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarihi eser kaçakçılığı operasyonunda 67 obje ile 60 sikke ele geçirildi",
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Adana merkezli 5 ilde sahte içki operasyonu: 31 gözaltı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Diyarbakır’da 6'ncı sınıf öğrencisi Elif, yatağında ölü bulundu",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum, Kars, Ağrı ve Ardahan'da soğuk hava etkili oluyor",
+   "score": 9.0
   },
   {
    "groups": [
@@ -130,91 +154,10 @@
     "trt"
    ],
    "tips": [],
-   "title": "Küresel piyasalar karışık seyrediyor",
+   "title": "Piyasalar jeopolitik ve ticari gerilimlerle karışık seyrediyor",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli: 2027 barış yılı olsun, ilk adıma talibiz",
-   "score": 7.5
   }
  ],
- "picks": [
-  {
-   "id": "20261229-1130-1490",
-   "headline": "Fatih'te bir kafede kahve makinesi patladı: Ölen ya da yaralanan olmadı",
-   "summary": "İstanbul Fatih'teki Kaleboyu Caddesi'nde bulunan bir kafede kahve makinesi patladı. Olayda ölen ya da yaralanan olmazken, patlamanın etkisiyle kafede maddi hasar meydana geldi. Bölgeye sevk edilen ekipler iş yerinde inceleme başlattı.",
-   "x_text": "Fatih'te bir kafede kahve makinesi patladı: Ölen ya da yaralanan olmadı. İstanbul Fatih'teki Kaleboyu Caddesi'nde meydana gelen patlamada iş yerinde maddi hasar oluşurken, ekipler olay yerinde inceleme başlattı.\n\nKaynak: TRT Haber, Sözcü",
-   "category": "Yerel",
-   "hashtags": [
-    "istanbul",
-    "fatih",
-    "gundem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Fatih Istanbul",
-    "must": [
-     "Fatih"
-    ],
-    "alt": [
-     "Fatih district",
-     "Istanbul Fatih"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Fatih_Mosque_Istanbul_b.jpg/1920px-Fatih_Mosque_Istanbul_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Fatih_Mosque_Istanbul_b.jpg",
-    "title": "File:Fatih Mosque Istanbul b.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Aktolgali",
-    "w": 3920,
-    "h": 2204
-   },
-   "icon": "genel",
-   "sources": [
-    "TRT Haber",
-    "Sözcü",
-    "CNN Türk",
-    "Cumhuriyet"
-   ],
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.trthaber.com/haber/turkiye/kafede-kahve-makinasi-patladi-968232.html",
-    "https://www.sozcu.com.tr/fatih-te-buyuk-panik-kafedeki-kahve-makinesi-bomba-gibi-patladi-p394567",
-    "https://www.cnnturk.com/turkiye/kafedeki-kahve-makinesi-patladi-buyuk-panik-yasandi-3515953",
-    "https://www.cnnturk.com/yerel-haberler/istanbul/fatihte-bir-kafede-kahve-makinesinin-patlamasi-sonucu-hasar-olustu-3515946",
-    "https://www.cumhuriyet.com.tr/turkiye/fatih-te-buyuk-panik-kafedeki-kahve-makinesi-patladi-2568878"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1130-1490.jpg",
-   "ig": "18138719830771010",
-   "x": "6b336fe42e0f5d2fa0686c84",
-   "story": "18135959183489795",
-   "reel": "18004666743106369"
-  }
- ],
+ "picks": [],
  "summary": null
 }
