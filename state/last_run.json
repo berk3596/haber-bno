@@ -1,7 +1,7 @@
 {
- "at": "2026-12-29T09:30:05.855509+00:00",
- "items": 632,
- "recent": 613,
+ "at": "2026-12-29T09:40:05.863753+00:00",
+ "items": 634,
+ "recent": 614,
  "clusters": 491,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -39,8 +39,19 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
     "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Arabuluculuğun yeni ücret tarifesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
     "dogus",
     "sozcu"
@@ -51,14 +62,23 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
+    "ciner",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Arabuluculuğun yeni ücret tarifesi belli oldu",
-   "score": 0
+   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -69,26 +89,6 @@
    "tips": [],
    "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Yoğun bakımda akılalmaz olay! Hemşire emziği ağzına bantladı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bangladeş 6 ATAK helikopteri satın aldı",
-   "score": 7.0
   },
   {
    "groups": [
@@ -113,22 +113,22 @@
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "6. sınıf öğrencisi Elif'in sır ölümü...",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "Fatih'te büyük panik! Kafedeki kahve makinesi bomba gibi patladı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Mardinde 4 yaşındaki çocuk kalp krizi geçirdi",
+   "score": 7.0
   },
   {
    "groups": [
@@ -143,12 +143,12 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Doğu Akdeniz için kuvvetli yağış uyarısı",
-   "score": 7.0
+   "title": "395 internet sitesine erişim engellendi",
+   "score": 7.5
   }
  ],
  "picks": [],
