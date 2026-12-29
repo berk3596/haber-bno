@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T05:40:05.882224+00:00",
+ "at": "2026-12-29T05:50:05.890620+00:00",
  "items": 625,
  "recent": 594,
- "clusters": 456,
+ "clusters": 459,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -25,53 +25,38 @@
  "top": [
   {
    "groups": [
-    "bbc",
-    "ciner",
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA... Adıyaman'da 3.9 büyüklüğünde deprem!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
     "dw",
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump’ın saçma savaş bahanesi: İHA'sı var diyerek Küba'ya saldırdı",
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
    "score": 0
   },
   {
@@ -88,6 +73,28 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Yer: İstanbul, Fatih! Denizde ceset bulundu: Kimliği belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ankara'da vize zirvesi",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu",
@@ -99,25 +106,23 @@
   },
   {
    "groups": [
+    "albayrak",
     "ciner",
-    "dogus",
-    "sozcu",
-    "trt"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
-   "score": 0
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 7.0
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "demiroren",
+    "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Yer: İstanbul, Fatih! Denizde ceset bulundu: Kimliği belli oldu",
-   "score": 9.0
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "score": 0
   },
   {
    "groups": [
@@ -131,39 +136,77 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
+    "aa",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Akım videosu çığlık çığlığa bitti",
+   "title": "Küba Devlet Başkanı DiazCanel, ABD'de yaşayan Kübalılara seslendi",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
+    "aa",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Adıyaman'da 3.9 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AK Parti Sözcüsü Çelik ABD'nin Küba'ya saldırısı hakkında konuştu: Kabul edilemez",
+   "title": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba saldırısı nedeniyle BMGK'yi acil toplantıya çağırdı",
    "score": 0
   }
  ],
  "picks": [
   {
-   "title": "Yer: İstanbul, Fatih! Denizde ceset bulundu: Kimliği belli oldu",
-   "skipped": "skip"
+   "id": "20261229-0850-9790",
+   "headline": "Cristiano Ronaldo, Arda Güler'i futbolun gelecekteki yıldızları arasında gösterdi",
+   "summary": "2026 Globe Soccer Awards töreninde konuşan Cristiano Ronaldo, Lionel Messi ile kendi jenerasyonunun yakında futbolu bırakacağını belirterek Arda Güler'in geleceğin en büyük yıldızları arasında yer aldığını söyledi. Törende \"Maradona Ödülü\"nü kazanan Güler'in yaklaşık 70 metreden attığı gol de LaLiga'da yılın golü seçildi.",
+   "x_text": "Cristiano Ronaldo, Globe Soccer Awards töreninde Arda Güler'i geleceğin en büyük yıldızları arasında gösterdi. Törende Arda Güler, \"Maradona Ödülü\"nün sahibi oldu.\n\nKaynak: Cumhuriyet, AA",
+   "category": "Spor",
+   "hashtags": [
+    "futbol",
+    "cristianoronaldo",
+    "ardagüler"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Cristiano Ronaldo",
+    "must": [
+     "Cristiano",
+     "Ronaldo"
+    ],
+    "alt": [
+     "Arda Güler"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg/1920px-Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg",
+    "title": "File:Argentine - Portugal - Cristiano Ronaldo.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ludovic Péron",
+    "w": 5616,
+    "h": 3744
+   },
+   "icon": "spor",
+   "sources": [
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://www.cumhuriyet.com.tr/spor/cristiano-ronaldo-dan-arda-guler-e-buyuk-ovgu-bu-oyuncular-futbolun-gelecegi-2568765",
+    "https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0850-9790.jpg",
+   "ig": "17926732428270772",
+   "x": "6b334a4a7cf40506c87b61d2",
+   "story": "17987369697134561"
   }
  ],
  "summary": null
