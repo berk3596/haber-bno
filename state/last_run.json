@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T11:20:05.672609+00:00",
+ "at": "2026-12-29T11:30:05.673601+00:00",
  "items": 633,
  "recent": 609,
- "clusters": 499,
+ "clusters": 501,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,29 +25,21 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "cumhuriyet",
+    "demiroren",
     "dogus",
     "sozcu"
    ],
    "tips": [],
    "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
-   "score": 7.0
+   "score": 9.5
   },
   {
    "groups": [
     "ciner",
     "dogus",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
    "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
@@ -56,12 +48,33 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
     "cumhuriyet",
     "dogus"
    ],
    "tips": [],
    "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 7.5
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
+   "score": 9.0
   },
   {
    "groups": [
@@ -75,52 +88,12 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Akaryakıtta ÖTV zammı yapılmayacak",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Gıda standartlarında yeni dönem",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yapay zeka 2026'ya damga vurdu",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
+   "title": "Gıda standartlarında yeni dönem! Bakan Yumaklı tek tek anlattı: İşte market raflarındaki düzenlemenin detayları",
    "score": 7.0
   },
   {
@@ -130,7 +103,27 @@
     "trt"
    ],
    "tips": [],
-   "title": "Milyonlarca televizyon aynı anda bozulacak: Kritik tarih belli oldu",
+   "title": "Kabus geri dönüyor, tarih verildi! Milyonlarca televizyon aynı anda bozulacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Antalya'da 2 turistin öldüğü otel yangını davasında karar çıktı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump'ın bir gecede vurduğu Küba, Türkiye'deki nükleer füzeleri nasıl etkisiz hale getirdi?",
    "score": 0
   },
   {
@@ -142,58 +135,18 @@
    "tips": [],
    "title": "Arabuluculuğun yeni ücret tarifesi belli oldu",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261229-1420-4319",
-   "headline": "Türkiye'nin diplomatik misyon sayısı 267'ye ulaştı",
-   "summary": "Dışişleri Bakanlığı bütçe teklifi kapsamında hazırlanan kitapçığa göre, Türkiye 267 misyonuyla dünyada en geniş temsil ağına sahip ilk üç ülke arasında yer alıyor. Yıl içinde üç yeni temsilcilik faaliyete başlarken, konsolosluklar ilk 10 ayda 2,5 milyondan fazla işlem gerçekleştirdi.",
-   "x_text": "Türkiye, 267 diplomatik misyonuyla dünyada en geniş temsil ağına sahip ilk üç ülke arasında yer alıyor. Dışişleri Bakanlığı verilerine göre yıl içinde üç yeni temsilcilik faaliyete başladı.\n\nKaynak: Habertürk, TRT Haber",
-   "category": "Siyaset",
-   "hashtags": [
-    "gündem",
-    "siyaset",
-    "türkiye",
-    "dışişleri"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of Foreign Affairs Turkey building Ankara",
-    "must": [
-     "Foreign Affairs",
-     "Ankara"
-    ],
-    "alt": [
-     "Turkish Ministry of Foreign Affairs",
-     "Ankara Ministry building"
-    ]
-   },
-   "photo": null,
-   "icon": "siyaset",
-   "sources": [
-    "Habertürk",
-    "TRT Haber",
-    "AA"
-   ],
    "groups": [
-    "aa",
-    "ciner",
+    "albayrak",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.haberturk.com/ekonomi/yapay-zeka-bu-yil-sinirlari-zorladi-3938580",
-    "https://www.trthaber.com/haber/gundem/turk-dis-politikasi-2026ya-damga-vurdu-968238.html",
-    "https://www.aa.com.tr/tr/gundem/sayilarla-2026da-turk-dis-politikasi/4174289"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1420-4319.jpg",
-   "ig": "18387396160209139",
-   "x": "6b3397b17e0aa6b99b22451a",
-   "story": "17886250935545956"
+   "title": "Mardinde 4 yaşındaki çocuk kalp krizi geçirdi",
+   "score": 7.0
   }
  ],
+ "picks": [],
  "summary": null
 }
