@@ -1,7 +1,7 @@
 {
- "at": "2026-12-29T16:30:05.776310+00:00",
- "items": 638,
- "recent": 615,
+ "at": "2026-12-29T16:40:05.824531+00:00",
+ "items": 637,
+ "recent": 614,
  "clusters": 481,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -33,7 +33,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
   },
   {
@@ -51,18 +51,6 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Gemini modellerine siber saldırı",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -70,7 +58,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "ÖSYM SAĞLIK BAKANLIĞI KILAVUZ 2026| SAĞLIK BAKANLIĞI PERSONEL ALIMI TERCİH EKRANI: ÖSYM Sağlık Bakanlığı Sözleşmeli Personel Alımı Tercihi Nasıl Yapılır, Nereden? KPSS-2026/3 Tercih Kılavuzu",
+   "title": "Sağlık Bakanlığı sözleşmeli personel alımı için tercihler yarın başlıyor",
    "score": 0
   },
   {
@@ -84,36 +72,37 @@
     "tip_bpt"
    ],
    "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 6.93
+   "score": 6.76
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Gemini modellerine siber saldırı",
+   "score": 0
   },
   {
    "groups": [
     "aa",
     "demiroren",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
-   "score": 9.0
+   "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
+   "score": 0
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "CANLI ALTIN FİYATLARI 29 ARALIK: Bugün Gram, Çeyrek, Cumhuriyet Ne Kadar? Kapalıçarşı Altın Fiyatları Ne Durumda? 29 Aralık 2026 Kapalıçarşı Altın Piyasası",
-   "score": 9.5
-  },
-  {
-   "groups": [
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "demiroren"
    ],
    "tips": [],
-   "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
    "score": 7.0
   },
   {
@@ -128,6 +117,16 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Borsa günü yükselişle tamamladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "dw",
     "sozcu",
     "trt"
@@ -139,22 +138,22 @@
   {
    "groups": [
     "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İran, ABD'nin ablukası nedeniyle düşen petrol ihracatını halka açıyor",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
     "cumhuriyet",
     "trt"
    ],
    "tips": [],
    "title": "Yeni yılda hava nasıl olacak?",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
-   "score": 0
   }
  ],
  "picks": [],
