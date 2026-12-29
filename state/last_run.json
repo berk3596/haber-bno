@@ -1,7 +1,7 @@
 {
- "at": "2026-12-29T10:10:05.668534+00:00",
- "items": 633,
- "recent": 611,
+ "at": "2026-12-29T10:20:05.881802+00:00",
+ "items": 634,
+ "recent": 612,
  "clusters": 491,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -65,10 +65,20 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "6. sınıf öğrencisi Elif'in sır ölümü...",
+   "title": "Mardinde 4 yaşındaki çocuk kalp krizi geçirdi",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
    "score": 9.0
   },
   {
@@ -123,22 +133,12 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Sivas merkezli dolandırıcılık operasyonunda 4 zanlı tutuklandı",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Milyonlarca televizyon aynı anda bozulacak: Kritik tarih belli oldu",
+   "title": "Milyonlarca televizyon 2038'de bozulabilir",
    "score": 0
   },
   {
@@ -148,7 +148,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Fatih'te büyük panik! Kafedeki kahve makinesi bomba gibi patladı",
+   "title": "Kafede kahve makinası patladı",
    "score": 0
   }
  ],
