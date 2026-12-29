@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T22:40:05.773460+00:00",
- "items": 643,
- "recent": 617,
- "clusters": 462,
+ "at": "2026-12-29T22:50:05.858917+00:00",
+ "items": 644,
+ "recent": 618,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 16
+  "BPT (ipucu)": 17
  },
  "top": [
   {
@@ -41,11 +41,26 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dogus",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "2027'nin ilk gününde ücretsiz olacak toplu ulaşım hatları: — Marmaray — Başkentray — İZBAN — Sirkeci-Kazlıçeşme Raylı Sistem Hattı — Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı — Ümraniye-Ataşehir-Göztepe Metro Ha",
+   "score": 11.87
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
    "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
-   "score": 9.5
+   "score": 11.5
   },
   {
    "groups": [
@@ -84,6 +99,17 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
     "sozcu",
     "trt"
    ],
@@ -103,16 +129,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "dogus",
     "dw",
     "medyascope"
@@ -123,23 +139,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "title": "Hasta ve çalışan hakları için yeni düzenleme",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
-   "score": 0
   },
   {
    "groups": [
