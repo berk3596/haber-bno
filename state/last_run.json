@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T22:00:05.645231+00:00",
+ "at": "2026-12-29T22:10:05.774138+00:00",
  "items": 642,
- "recent": 616,
- "clusters": 457,
+ "recent": 617,
+ "clusters": 462,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,18 +25,6 @@
  "top": [
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "dogus",
     "sozcu",
@@ -48,46 +36,35 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım",
+   "title": "Dünyadan ABD’ye Küba tepkileri",
    "score": 0
   },
   {
@@ -105,32 +82,21 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
     "dogus"
-   ],
-   "tips": [],
-   "title": "1 Ocak'ta Marmaray, İZBAN ve Başkentray ücretsiz olacak",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "turkuvaz"
    ],
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -144,13 +110,43 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran: Türkiye, barış için inisiyatiflerin oluşmasına katkı veriyor",
-   "score": 9.0
+   "title": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu... 6 adet için daha imzalar atıldı, ülke ekonomisine toplam katkısı 35 milyarı doları aşkın",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
+   "score": 0
   }
  ],
  "picks": [],
