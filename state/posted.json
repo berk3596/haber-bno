@@ -1217,5 +1217,31 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1220-8831.jpg",
   "groups": 4,
   "ig": "17919557259486836"
+ },
+ {
+  "at": "2026-12-29T13:00:05.666390+03:00",
+  "at_utc": "2026-12-29T10:00:05.666390+00:00",
+  "stems": [
+   "2038",
+   "anda",
+   "aynı",
+   "belli",
+   "bozul",
+   "dönüy",
+   "geri",
+   "kabus",
+   "kriti",
+   "milyo",
+   "tarih",
+   "telev",
+   "veril"
+  ],
+  "breaking": false,
+  "id": "20261229-1300-3232",
+  "headline": "Yazılım hatası milyonlarca televizyonu etkileyebilir",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1300-3232.jpg",
+  "groups": 3,
+  "ig": "18369421273217256"
  }
 ]

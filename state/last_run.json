@@ -1,7 +1,7 @@
 {
- "at": "2026-12-29T09:50:05.854652+00:00",
- "items": 636,
- "recent": 616,
+ "at": "2026-12-29T10:00:05.666390+00:00",
+ "items": 634,
+ "recent": 613,
  "clusters": 492,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,20 @@
   "BPT (ipucu)": 12
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "6 Şubat depremlerinde Hatay’da 56 kişinin yaşamını yitirdiği Nilüfer Apartmanı davasında, kırmızı bültenle aranan firari şüpheli S.S",
+   "score": 0
+  },
   {
    "groups": [
     "aa",
@@ -38,19 +52,6 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "6 Şubat depremlerinde Hatay’da 56 kişinin yaşamını yitirdiği Nilüfer Apartmanı davasında, kırmızı bültenle aranan firari şüpheli S.S",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "dogus",
     "sozcu"
@@ -58,17 +59,6 @@
    "tips": [],
    "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 9.5
   },
   {
    "groups": [
@@ -84,10 +74,30 @@
    "groups": [
     "albayrak",
     "ciner",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Yoğun bakımda akılalmaz olay! Hemşire emziği ağzına bantladı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Gıda standartlarında yeni dönem! Bakan Yumaklı tek tek anlattı: İşte market raflarındaki düzenlemenin detayları",
+   "title": "Gıda standartlarında yeni dönem",
    "score": 7.0
   },
   {
@@ -112,16 +122,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "6. sınıf öğrencisi Elif'in sır ölümü...",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "sozcu",
     "trt"
@@ -133,11 +133,11 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "trt"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Mardinde 4 yaşındaki çocuk kalp krizi geçirdi",
+   "title": "6. sınıf öğrencisi yatağında ölü bulundu",
    "score": 7.0
   },
   {
@@ -147,10 +147,55 @@
     "trt"
    ],
    "tips": [],
-   "title": "395 internet sitesine erişim engellendi",
+   "title": "395 internet sitesine erişim engeli getirildi",
    "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261229-1300-3232",
+   "headline": "Yazılım hatası milyonlarca televizyonu etkileyebilir",
+   "summary": "Televizyonların tarih ve saati hesaplama biçiminden kaynaklanan yazılım hatalarının, 2038 yılında elektronik program rehberlerini devre dışı bırakabileceği bildirildi. Sorunun özellikle dijital karasal yayın kullanan internet erişimsiz cihazları etkilemesi beklenirken, çözüm için 2034 yılı veya yazılım güncellemesi seçenekleri tartışılıyor.",
+   "x_text": "Televizyonların tarih ve saati hesaplama biçiminden kaynaklanan iki ayrı yazılım hatasının, 2038 yılında elektronik program rehberlerinin çalışmasını durdurabileceği açıklandı. Sorunun dijital karasal yayın kullanan cihazları etkilemesi bekleniyor.\n\nKaynak: Sözcü, Milliyet",
+   "category": "Teknoloji",
+   "hashtags": [
+    "teknoloji",
+    "televizyon",
+    "dunya",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "teknoloji",
+   "sources": [
+    "Sözcü",
+    "Milliyet",
+    "TRT Haber"
+   ],
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.sozcu.com.tr/milyonlarca-televizyon-ayni-anda-bozulacak-kritik-tarih-belli-oldu-p394616",
+    "https://www.milliyet.com.tr/dunya/kabus-geri-donuyor-tarih-verildi-milyonlarca-televizyon-ayni-anda-bozulacak-7833231",
+    "https://www.trthaber.com/haber/dunya/milyonlarca-televizyon-2038de-bozulabilir-968243.html",
+    "https://www.trthaber.com/haber/dunya/milyonlarca-televizyon-2038de-bozulabilir-968243.html"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1300-3232.jpg",
+   "ig": "18369421273217256",
+   "x": "6b3385055a6ad1030a3c11c6",
+   "story": "18124643414051580"
+  }
+ ],
  "summary": null
 }
