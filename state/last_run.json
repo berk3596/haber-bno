@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T06:40:05.672956+00:00",
- "items": 629,
+ "at": "2026-12-29T06:50:05.863953+00:00",
+ "items": 627,
  "recent": 600,
- "clusters": 458,
+ "clusters": 462,
  "errors": {},
  "counts": {
   "AA": 22,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,20 +20,22 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 14
  },
  "top": [
   {
    "groups": [
     "aa",
+    "bbc",
     "ciner",
     "cumhuriyet",
     "demiroren",
-    "trt",
-    "turkuvaz"
+    "dw",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği, yılbaşı tedbirlerini duyurdu:",
+   "title": "Küba'da ABD'nin saldırısı protesto edildi",
    "score": 0
   },
   {
@@ -50,64 +52,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Latin Amerika ABD saldırganlığına karşı ayakta",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "dogus",
@@ -120,32 +64,64 @@
   {
    "groups": [
     "aa",
+    "ciner",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Yunanistan'da grip ve Covid-19 alarmı: Maske zorunluluğu geri döndü!",
+   "title": "Yunanistan'da Kovid-19 alarmı! Maske zorunluluğu başladı",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kırşehir'de feci kaza... TIR otomobile çarptı: Aynı aileden 4 kişi öldü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da yılbaşı önlemleri! 8 ilçeye ağır tonajlı araç girişi yasaklandı",
+   "title": "İstanbul Valiliği, yılbaşı önlemlerini duyurdu: 8 ilçeye yasaklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ömer Çelik: Küba’ya saldırı kabul edilemez",
    "score": 0
   },
   {
@@ -157,6 +133,25 @@
    "tips": [],
    "title": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba saldırısı nedeniyle BMGK'yi acil toplantıya çağırdı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kırşehir'de otomobil ile tırın çarpışması sonucu 4 kişi öldü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Başvurusu reddedilmişti: Mahkemeden yeşil pasaport kararı",
+   "score": 5.0
   }
  ],
  "picks": [],
