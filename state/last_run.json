@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T07:10:05.672032+00:00",
- "items": 627,
- "recent": 603,
- "clusters": 458,
+ "at": "2026-12-29T07:20:05.619797+00:00",
+ "items": 631,
+ "recent": 607,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 25,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,17 +25,29 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Yılbaşında İstanbul'a geniş güvenlik önlemi: Valilik tek tek açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "6 Şubat depremlerinde Hatay’da 56 kişinin yaşamını yitirdiği Nilüfer Apartmanı davasında, kırmızı bültenle aranan firari şüpheli S.S",
-   "score": 11.4
+   "tips": [],
+   "title": "Kırmızı bültenle aranıyordu! Nilüfer Apartmanı davasının firarisi Irak’tan Türkiye'ye getirildi",
+   "score": 15.5
   },
   {
    "groups": [
@@ -51,18 +63,6 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
@@ -70,18 +70,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Tarihi eser kaçakçılığı operasyonunda 67 obje ile 60 sikke ele geçirildi",
-   "score": 11.5
+   "title": "Demirci atölyesinden tarih çıktı: 127 eser ele geçirildi",
+   "score": 0
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
     "ciner",
-    "dogus",
-    "trt"
+    "demiroren",
+    "dw"
    ],
-   "tips": [],
-   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD’nin Küba’ya saldırı gerekçesi gösterdiği İHA’ların hobi düzeyinde kalacak kadar ilkel olduğu ortaya çıktı",
    "score": 0
   },
   {
@@ -92,30 +94,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Küresel piyasalar karışık seyrediyor",
+   "title": "Küresel piyasalar karışık seyirde! Jeopolitik gerilimler ve ticari riskler gündemde",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
-   "score": 0
   },
   {
    "groups": [
@@ -140,12 +120,32 @@
   {
    "groups": [
     "aa",
-    "sozcu",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Haksız fiyat artışına yönelik 11 bin 289 işletme denetlendi",
+   "title": "2027 kamu lojmanlarının kira bedelleri belli oldu! İşte metrekare ücretleri",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yunanistan'da Kovid-19 alarmı! Maske zorunluluğu başladı",
+   "score": 0
   },
   {
    "groups": [
@@ -154,73 +154,10 @@
     "trt"
    ],
    "tips": [],
-   "title": "Kamu konutlarının 2027 aylık kira bedelleri belirlendi",
-   "score": 9.0
+   "title": "Amerika’nın bitmeyen Küba meselesi",
+   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261229-1010-5127",
-   "headline": "İzmir'de tarihi eser operasyonunda 127 parça ele geçirildi",
-   "summary": "İzmir'in Karabağlar ilçesindeki bir adrese düzenlenen operasyonda, farklı dönemlere ait 67 obje ile 60 sikke ele geçirildi. Olayla ilgili 1 şüpheli hakkında adli işlem başlatıldı.",
-   "x_text": "İzmir'in Karabağlar ilçesinde düzenlenen tarihi eser operasyonunda 67 obje ve 60 sikke ele geçirildi, 1 şüpheli hakkında adli işlem yapıldı.\n\nKaynak: TRT Haber, Milliyet",
-   "category": "Gündem",
-   "hashtags": [
-    "izmir",
-    "operasyon",
-    "gündem",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "İzmir",
-    "must": [
-     "İzmir"
-    ],
-    "alt": [
-     "Karabağlar İzmir"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Skyscrapers_in_Izmir_-_Turkey.jpg/1920px-Skyscrapers_in_Izmir_-_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Skyscrapers_in_Izmir_-_Turkey.jpg",
-    "title": "File:Skyscrapers in Izmir - Turkey.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "BerkeKayalarr",
-    "w": 4068,
-    "h": 2019
-   },
-   "icon": "yargi",
-   "sources": [
-    "TRT Haber",
-    "Milliyet",
-    "Sözcü",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.trthaber.com/haber/turkiye/tarihi-eser-kacakciligi-operasyonunda-67-obje-ile-60-sikke-ele-gecirildi-968214.html",
-    "https://www.milliyet.com.tr/gundem/izmirde-tarihi-eser-operasyonu-roma-bizans-ve-osmanli-donemlerine-ait-127-parca-ele-gecirildi-7832961",
-    "https://www.sozcu.com.tr/demirci-atolyesinden-tarih-cikti-127-eser-ele-gecirildi-p394541",
-    "https://www.cumhuriyet.com.tr/turkiye/izmir-de-demirci-atolyesine-operasyon-tarihi-obje-ve-sikkeler-ele-gecirildi-2568837",
-    "https://www.yenisafak.com/video/gundem/izmirde-127-parca-tarihi-eser-ele-gecirildi-4886835"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1010-5127.jpg",
-   "ig": "18354190915253270",
-   "x": "6b335d1e13c76ae062285410",
-   "story": "18120891197125645",
-   "reel": "18404486146224422"
-  }
- ],
+ "picks": [],
  "summary": null
 }
