@@ -1392,5 +1392,33 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2230-972.jpg",
   "groups": 4,
   "ig": "17903976555394216"
+ },
+ {
+  "at": "2026-12-30T00:00:05.726963+03:00",
+  "at_utc": "2026-12-29T21:00:05.726963+00:00",
+  "stems": [
+   "ceza",
+   "dan",
+   "deki",
+   "filis",
+   "gazze",
+   "hazır",
+   "israi",
+   "mahcu",
+   "mahçu",
+   "rap",
+   "sanat",
+   "soykı",
+   "tepki",
+   "yayın",
+   "şarkı"
+  ],
+  "breaking": false,
+  "id": "20261230-0000-2880",
+  "headline": "Ceza'dan Filistin için 'Mahcup' şarkısı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0000-2880.jpg",
+  "groups": 5,
+  "ig": "17925711855502580"
  }
 ]

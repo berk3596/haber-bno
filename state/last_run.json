@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T20:50:05.675041+00:00",
+ "at": "2026-12-29T21:00:05.726963+00:00",
  "items": 642,
  "recent": 615,
- "clusters": 480,
+ "clusters": 485,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -38,14 +38,14 @@
   {
    "groups": [
     "aa",
+    "albayrak",
     "demiroren",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
-   "score": 0
+   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
+   "score": 13.5
   },
   {
    "groups": [
@@ -58,17 +58,6 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
-   "score": 11.5
   },
   {
    "groups": [
@@ -96,18 +85,6 @@
    "groups": [
     "cumhuriyet",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Isparta merkezli kaçak malzeme ve rüşvet soruşturmasında 8 beyin cerrahı ile 1 medikal firma yetkilisi tutuklandı.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
     "dogus"
    ],
    "tips": [],
@@ -116,9 +93,9 @@
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
-    "dogus",
-    "turkuvaz"
+    "dogus"
    ],
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
@@ -146,15 +123,99 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı",
-   "score": 7.0
+   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-0000-2880",
+   "headline": "Ceza'dan Filistin için 'Mahcup' şarkısı",
+   "summary": "Rap sanatçısı Ceza, Filistin'deki insanlık dramına dikkat çekmek amacıyla \"Mahcup\" adlı yeni şarkısını hazırladı. Sanatçı, şarkısını duyurarak vatandaşları 1 Ocak 2027'de Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşüne davet etti.",
+   "x_text": "Rap sanatçısı Ceza, Filistin'deki insanlık dramına dikkat çekmek için 'Mahcup' adlı yeni şarkısını çıkardı. Sanatçı, vatandaşları 1 Ocak 2027'de Galata Köprüsü'ndeki yürüyüşe çağırdı.\n\nKaynak: CNN Türk, Yeni Şafak",
+   "category": "Kültür",
+   "hashtags": [
+    "ceza",
+    "filistin",
+    "galataköprüsü",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Galata Bridge Istanbul",
+    "must": [
+     "Galata",
+     "Istanbul"
+    ],
+    "alt": [
+     "Galata Bridge"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg/1920px-Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Istanbul-_Yeni_Cami_(The_New_Mosque),_Galata_Bridge._Turkey,_Southeastern_Europe.jpg",
+    "title": "File:Panoramic view of Istanbul- Yeni Cami (The New Mosque), Galata Bridge. Turkey, Southeastern Europe.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Mstyslav Chernov",
+    "w": 4000,
+    "h": 1784
+   },
+   "icon": "genel",
+   "sources": [
+    "CNN Türk",
+    "Yeni Şafak",
+    "TRT Haber",
+    "Sözcü",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.cnnturk.com/turkiye/cezadan-filistin-mahcup-sarkisi-3516360",
+    "https://www.yenisafak.com/gundem/cezadan-israilin-gazzedeki-soykirimina-rapli-tepki-mahcup-yayinda-4887048",
+    "https://www.trthaber.com/haber/gundem/rap-sanatcisi-cezadan-filistin-icin-mahcup-sarkisi-968340.html",
+    "https://www.sozcu.com.tr/ceza-filistin-icin-sarki-yapti-p394749",
+    "https://www.aa.com.tr/tr/kultur/rap-sanatcisi-ceza-filistin-icin-mahcup-sarkisini-hazirladi/4175041"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0000-2880.jpg",
+   "ig": "17925711855502580",
+   "x": "6b341f968c7ad6599ff30310",
+   "story": "18097219661218108",
+   "reel": "18091113239706730"
+  }
+ ],
  "summary": null
 }
