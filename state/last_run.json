@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T11:00:05.631341+00:00",
- "items": 632,
- "recent": 608,
- "clusters": 489,
+ "at": "2026-12-29T11:10:05.890943+00:00",
+ "items": 634,
+ "recent": 610,
+ "clusters": 497,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,32 +10,19 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
   "Medyascope": 12,
-  "BBC Türkçe": 15,
+  "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
   "BPT (ipucu)": 12
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "6 Şubat depremlerinde Hatay’da 56 kişinin yaşamını yitirdiği Nilüfer Apartmanı davasında, kırmızı bültenle aranan firari şüpheli S.S",
-   "score": 0
-  },
   {
    "groups": [
     "albayrak",
@@ -49,13 +36,13 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "trt"
+    "ciner",
+    "dogus",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Arabuluculuğun yeni ücret tarifesi belli oldu",
+   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
    "score": 0
   },
   {
@@ -80,16 +67,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus"
@@ -100,12 +77,22 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Kırmızı bültenle aranan deprem davası sanığı yakalandı",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "demiroren",
     "medyascope"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
    "score": 0
   },
   {
@@ -115,7 +102,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Akaryakıta otomatik ÖTV artışı yapılmayacak mı?",
+   "title": "SON DAKİKA | Akaryakıtta ÖTV zammı yapılmayacak",
    "score": 7.5
   },
   {
@@ -125,7 +112,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Gıda standartlarında yeni dönem",
+   "title": "Gıda standartlarında yeni dönem! Bakan Yumaklı tek tek anlattı: İşte market raflarındaki düzenlemenin detayları",
    "score": 7.0
   },
   {
@@ -140,13 +127,23 @@
   },
   {
    "groups": [
-    "albayrak",
     "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Mardinde 4 yaşındaki çocuk kalp krizi geçirdi",
-   "score": 7.0
+   "title": "Trump'ın bir gecede vurduğu Küba, Türkiye'deki nükleer füzeleri nasıl etkisiz hale getirdi?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Milyonlarca televizyon aynı anda bozulacak: Kritik tarih belli oldu",
+   "score": 0
   }
  ],
  "picks": [],
