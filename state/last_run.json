@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T11:50:05.682536+00:00",
+ "at": "2026-12-29T11:50:36.460989+00:00",
  "items": 632,
  "recent": 608,
- "clusters": 501,
+ "clusters": 503,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -23,6 +23,17 @@
   "BPT (ipucu)": 12
  },
  "top": [
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan açıklamalar",
+   "score": 0
+  },
   {
    "groups": [
     "aa",
@@ -47,24 +58,43 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
+    "albayrak",
+    "ciner",
+    "dogus"
    ],
    "tips": [],
-   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
-   "score": 9.5
+   "title": "Deprem davası firarisi Irak'ta yakalandı",
+   "score": 0
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
+    "ciner",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
     "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Dünya bir hakikat krizi yaşıyor",
+   "title": "Bangladeş 6 ATAK helikopteri satın aldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Gıda standartlarında yeni dönem",
+   "score": 7.0
   },
   {
    "groups": [
@@ -78,13 +108,13 @@
   },
   {
    "groups": [
-    "ciner",
+    "demiroren",
     "dogus",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
-   "score": 0
+   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -98,52 +128,22 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Kırmızı bültenle aranan deprem davası sanığı yakalandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Gıda standartlarında yeni dönem! Bakan Yumaklı tek tek anlattı: İşte market raflarındaki düzenlemenin detayları",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Telefon numarası taşıma sayısı Türkiye nüfusunun 2,5 katını geçti",
+   "title": "Türkiye'de cep telefonu numarası taşıma sayısı 216 milyonu aştı",
    "score": 9.0
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Milyonlarca televizyon 2038'de bozulabilir",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
+   "title": "2 turistin öldüğü otel yangınında 2 sanığa hapis",
    "score": 7.0
   }
  ],
