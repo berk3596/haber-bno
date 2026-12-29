@@ -104,9 +104,10 @@ def instagram_carousel(image_urls: list[str], caption: str) -> str:
     return _ig_publish(_ig_container({"media_type": "CAROUSEL", "children": ",".join(kids), "caption": caption[:2200]}))
 
 
-def instagram_reel(video_url: str, caption: str) -> str:
+def instagram_reel(video_url: str, caption: str, feed: bool = True) -> str:
+    """OWNER 2026-12-29: haberler Reels olarak ana akışta (share_to_feed=true)."""
     return _ig_publish(_ig_container({"media_type": "REELS", "video_url": video_url, "caption": caption[:2200],
-                                      "share_to_feed": "false", "thumb_offset": "1500"}, wait_s=420))
+                                      "share_to_feed": "true" if feed else "false", "thumb_offset": "1500"}, wait_s=420))
 
 
 BUFFER_ORG = "6b313a6b756b15cfa3c0d109"

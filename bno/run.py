@@ -251,30 +251,30 @@ def main():
             if not DRY:
                 url = publish.host_image(img, f"{pid}.jpg")
                 rec["image"] = url
+                # OWNER 2026-12-29: IG'de fotoğraf gönderisi yok → her haber ana akışta Reels (aynı 9 sn kart videosu);
+                # Reels olmazsa haber kaybolmasın diye fotoğraf gönderisine düşülür. Hikâye: yalnız son dakika ya da 4+ kaynak.
                 try:
-                    rec["ig"] = publish.instagram(url, ig_cap)
+                    rv = extras.reel(img, OUT / f"{pid}.mp4")
+                    rec["reel"] = rec["ig"] = publish.instagram_reel(publish.host_image(rv, f"{pid}.mp4"), ig_cap)
                 except Exception as e:
-                    rec["ig_error"] = repr(e)[:300]
+                    rec["reel_error"] = repr(e)[:300]
+                    try:
+                        rec["ig"] = publish.instagram(url, ig_cap)
+                    except Exception as e2:
+                        rec["ig_error"] = repr(e2)[:300]
                 try:
                     rec["x"] = publish.x_via_buffer(x_txt, CFG["buffer_x_channel"], now=True, image_path=img)
                 except Exception as e:
                     rec["x_error"] = repr(e)[:300]
-                if rec.get("ig"):   # hikâye: her haber; Reels: son dakika ya da 4+ kaynaklı önemli haber
+                if rec.get("ig") and (rec["breaking"] or len(c["groups"]) >= 4):
                     try:
                         st = extras.story(img, OUT / f"{pid}-story.jpg", breaking=rec["breaking"])
                         rec["story"] = publish.instagram_story(publish.host_image(st, f"{pid}-story.jpg"))
                     except Exception as e:
                         rec["story_error"] = repr(e)[:200]
-                    if rec["breaking"] or len(c["groups"]) >= 4:
-                        try:
-                            rv = extras.reel(img, OUT / f"{pid}.mp4")
-                            rec["reel"] = publish.instagram_reel(publish.host_image(rv, f"{pid}.mp4"), ig_cap)
-                        except Exception as e:
-                            rec["reel_error"] = repr(e)[:200]
                 body = (f"**{d['headline']}**{'  · 🔴 SON DAKİKA' if rec['breaking'] else ''}\n\n![kart]({url})\n\n{d['summary']}\n\n"
                         f"X: {x_txt}\n\nKaynaklar:\n" + "\n".join(f"- [{i['source']}]({i['link']})" for i in c["items"][:8]) +
-                        f"\n\nIG: {rec.get('ig') or rec.get('ig_error')} · hikâye: {rec.get('story') or rec.get('story_error')}"
-                        f"{' · Reels: ' + str(rec.get('reel') or rec.get('reel_error')) if ('reel' in rec or 'reel_error' in rec) else ''}"
+                        f"\n\nIG Reels: {rec.get('reel') or rec.get('reel_error')}{' (yedek fotoğraf: ' + str(rec.get('ig') or rec.get('ig_error')) + ')' if 'reel_error' in rec else ''} · hikâye: {rec.get('story') or rec.get('story_error') or 'yok'}"
                         f" · X: {rec.get('x') or rec.get('x_error')}")
                 try:
                     publish.log_issue(now.astimezone(TR).strftime("%d.%m.%Y"), body)
