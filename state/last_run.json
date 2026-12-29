@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T04:00:05.771129+00:00",
- "items": 633,
- "recent": 599,
- "clusters": 455,
+ "at": "2026-12-29T04:10:05.900437+00:00",
+ "items": 618,
+ "recent": 584,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 58,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -54,8 +54,18 @@
   },
   {
    "groups": [
-    "ciner",
+    "cumhuriyet",
     "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
     "dogus",
     "sozcu",
     "trt"
@@ -66,36 +76,24 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
-    "dw",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
     "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
-   "score": 9.5
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu",
-    "turkuvaz"
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "dw"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -111,7 +109,7 @@
   },
   {
    "groups": [
-    "demiroren",
+    "cumhuriyet",
     "dogus",
     "sozcu"
    ],
@@ -121,13 +119,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "dogus"
+    "aa",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "ABD'den Küba'ya saldırı: \"Her saldırıyı püskürtmeye hazırız\"",
-   "score": 0
+   "title": "Küba Devlet Başkanı DiazCanel: ABD'nin diyalog iddiaları tamamen asılsız",
+   "score": 9.0
   },
   {
    "groups": [
@@ -151,71 +149,15 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261229-0700-9148",
-   "headline": "Sağlık turizmi ve turist sağlığı yönetmeliğinde değişiklik yapıldı",
-   "summary": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Değişiklik Yapılmasına Dair Yönetmelik Resmi Gazete’de yayımlanarak yürürlüğe girdi. Düzenlemeyle USHAŞ'ın stratejik yapısı güçlendirilirken, hasta güvenliği, denetim süreçleri ve aracı kuruluşların yetkilendirme esasları yeniden düzenlendi.",
-   "x_text": "Sağlık turizmi ve turist sağlığı yönetmeliğinde değişiklik yapıldı. Resmi Gazete'de yayımlanan düzenlemeyle USHAŞ'ın yapısı güçlendirildi, denetim ve yetkilendirme süreçleri yeniden düzenlendi.\n\nKaynak: NTV, CNN Türk",
-   "category": "Sağlık",
-   "hashtags": [
-    "sağlık",
-    "resmigazete",
-    "sağlıkturizmi",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of Health of Turkey building Ankara",
-    "must": [
-     "Ministry",
-     "Health",
-     "Ankara"
-    ],
-    "alt": [
-     "Ankara Health Ministry building"
-    ]
-   },
-   "photo": null,
-   "icon": "saglik",
-   "sources": [
-    "NTV",
-    "CNN Türk",
-    "Hürriyet",
-    "Cumhuriyet",
-    "Sözcü"
-   ],
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/uluslararasi-saglik-turizmi-ve-turistin-sagligi-yonetmeliginden-degisiklik-1757692",
-    "https://www.cnnturk.com/yerel-haberler/ankara/uluslararasi-saglik-turizmi-ve-turistin-sagligi-hakkinda-yonetmelikte-resmi-gazetede-3515257",
-    "https://www.hurriyet.com.tr/gundem/saglik-turizminde-yonetmelik-degisikligi-resmi-gazetede-yayimlandi-43430119",
-    "https://www.cumhuriyet.com.tr/turkiye/saglik-turizminde-yonetmelik-degisikligi-resmi-gazete-de-yayimlandi-2568799",
-    "https://www.sozcu.com.tr/saglik-turizmi-yonetmeliginde-degisiklik-yapildi-p394475"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0700-9148.jpg",
-   "ig": "17997952770074507",
-   "x": "6b3330d54d86a6890eb5e6c0",
-   "story": "17899402944685195",
-   "reel": "18024851156966484"
-  }
- ],
+ "picks": [],
  "summary": null
 }
