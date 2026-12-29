@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T06:00:06.042363+00:00",
+ "at": "2026-12-29T06:00:48.693987+00:00",
  "items": 625,
  "recent": 596,
- "clusters": 452,
+ "clusters": 453,
  "errors": {},
  "counts": {
   "AA": 20,
@@ -23,6 +23,19 @@
   "BPT (ipucu)": 14
  },
  "top": [
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "score": 0
+  },
   {
    "groups": [
     "albayrak",
@@ -51,24 +64,12 @@
    "groups": [
     "bbc",
     "ciner",
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "trt"
+    "dw"
    ],
    "tips": [],
-   "title": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
+   "title": "Küba'da ABD'nin saldırısı protesto edildi",
    "score": 0
   },
   {
@@ -84,13 +85,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "dogus",
+    "aa",
+    "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "title": "Latin Amerika ülkelerinden ABD'nin Küba saldırısına farklı tepkiler",
    "score": 0
   },
   {
@@ -105,33 +106,33 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
     "ciner",
-    "cumhuriyet"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
+   "title": "İstanbul Valiliği, yılbaşı tedbirlerini duyurdu:",
+   "score": 7.5
   },
   {
    "groups": [
-    "aa",
-    "sozcu",
+    "ciner",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Küba Devlet Başkanı DiazCanel, ABD'de yaşayan Kübalılara seslendi",
+   "title": "Türkiye Kupası Galatasaray'ın!",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Son dakika... İstanbul'da yılbaşı önlemleri açıklandı: 8 ilçeye araç yasağı getirildi",
+   "score": 7.0
   },
   {
    "groups": [
@@ -146,11 +147,11 @@
   {
    "groups": [
     "aa",
-    "albayrak",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
+   "title": "Küba Devlet Başkanı Diaz-Canel'den ABD iddialarına yanıt: Tamamen asılsız",
    "score": 0
   }
  ],
