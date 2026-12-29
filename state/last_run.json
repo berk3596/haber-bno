@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T10:20:05.881802+00:00",
- "items": 634,
- "recent": 612,
- "clusters": 491,
+ "at": "2026-12-29T10:30:05.913125+00:00",
+ "items": 631,
+ "recent": 609,
+ "clusters": 489,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -46,7 +46,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Arabuluculuğun yeni ücret tarifesi belli oldu",
+   "title": "2027 arabuluculuk ücreti ne kadar oldu? 2027 arabuluculuk asgari ücret tarifesi ne kadar?",
    "score": 0
   },
   {
@@ -65,11 +65,11 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Mardinde 4 yaşındaki çocuk kalp krizi geçirdi",
-   "score": 9.5
+   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
+   "score": 9.0
   },
   {
    "groups": [
@@ -138,7 +138,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Milyonlarca televizyon 2038'de bozulabilir",
+   "title": "Kabus geri dönüyor, tarih verildi! Milyonlarca televizyon aynı anda bozulacak",
    "score": 0
   },
   {
@@ -148,7 +148,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Kafede kahve makinası patladı",
+   "title": "Fatih'te büyük panik: Kafedeki kahve makinesi patladı",
    "score": 0
   }
  ],
