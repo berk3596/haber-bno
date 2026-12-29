@@ -1388,5 +1388,30 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1620-6988.jpg",
   "groups": 6,
   "ig": "18124516687984075"
+ },
+ {
+  "at": "2026-12-29T17:00:05.743806+03:00",
+  "at_utc": "2026-12-29T14:00:05.743806+00:00",
+  "stems": [
+   "bilim",
+   "edild",
+   "erdoğ",
+   "konuş",
+   "nde",
+   "sahip",
+   "takdi",
+   "tören",
+   "tüba",
+   "tübit",
+   "yapıl",
+   "ödüll"
+  ],
+  "breaking": false,
+  "id": "20261229-1700-9165",
+  "headline": "TÜBA ve TÜBİTAK bilim ödülleri sahiplerini buldu",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1700-9165.jpg",
+  "groups": 3,
+  "ig": "18116459861213974"
  }
 ]

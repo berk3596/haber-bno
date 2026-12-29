@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T13:50:05.718129+00:00",
- "items": 632,
- "recent": 608,
- "clusters": 490,
+ "at": "2026-12-29T14:00:05.743806+00:00",
+ "items": 634,
+ "recent": 611,
+ "clusters": 491,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,7 @@
  "top": [
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -56,6 +57,16 @@
    ],
    "tips": [],
    "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
    "score": 0
   },
   {
@@ -100,13 +111,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "medyascope"
+    "cumhuriyet",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-   "score": 0
+   "title": "YILBAŞINDA HAVA NASIL OLACAK? İstanbul'a Yağmur, Kar Yağacak Mı? Meteoroloji'den Yılbaşı Uyarısı - Uzmanlar Kar İçin Tarih Verdi",
+   "score": 7.5
   },
   {
    "groups": [
@@ -117,16 +128,6 @@
    "tips": [],
    "title": "TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerine takdim edildi",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yeni yılda hava nasıl olacak?",
-   "score": 7.5
   },
   {
    "groups": [
@@ -149,6 +150,63 @@
    "score": 7.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261229-1700-9165",
+   "headline": "TÜBA ve TÜBİTAK bilim ödülleri sahiplerini buldu",
+   "summary": "Cumhurbaşkanlığı Külliyesi'nde düzenlenen törende, TÜBA ve TÜBİTAK tarafından toplam 57 bilim ödülü sahiplerine takdim edildi. Cumhurbaşkanı Recep Tayyip Erdoğan, törende yaptığı konuşmada yapay zeka sınırlarının ele alınması gerektiğini belirtti.",
+   "x_text": "TÜBA ve TÜBİTAK bilim ödülleri, Cumhurbaşkanlığı Külliyesi'ndeki törenle sahiplerini buldu. Toplam 57 ödül sahiplerine takdim edildi.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Teknoloji",
+   "hashtags": [
+    "tübitak",
+    "tüba",
+    "bilim",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Presidential Complex Ankara",
+    "must": [
+     "Complex",
+     "Ankara"
+    ],
+    "alt": [
+     "Beştepe Millet Kongre ve Kültür Merkezi"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Presidential_Complex_Ankara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Presidential_Complex_Ankara.jpg",
+    "title": "File:Presidential Complex Ankara.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Ex13",
+    "w": 1598,
+    "h": 1196
+   },
+   "icon": "genel",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/gundem/tuba-ve-tubitak-bilim-odulleri-sahiplerine-takdim-edildi-968301.html",
+    "https://www.sozcu.com.tr/cumhurbaskani-erdogan-bilim-odulleri-nde-konusuyor-p394667",
+    "https://www.aa.com.tr/tr/bilim-teknoloji/tuba-ve-tubitak-bilim-odulleri-toreni-yapildi/4174667"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1700-9165.jpg",
+   "ig": "18116459861213974",
+   "x": "6b33bd41f825697b22424dd0",
+   "story": "18024828518960938"
+  }
+ ],
  "summary": null
 }
