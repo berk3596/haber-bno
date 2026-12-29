@@ -1438,5 +1438,35 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2200-6856.jpg",
   "groups": 4,
   "ig": "18134523671298227"
+ },
+ {
+  "at": "2026-12-29T22:30:05.670649+03:00",
+  "at_utc": "2026-12-29T19:30:05.670649+00:00",
+  "stems": [
+   "aktı",
+   "antal",
+   "boru",
+   "delin",
+   "hasta",
+   "hattı",
+   "jet",
+   "kabus",
+   "kaldı",
+   "kişi",
+   "mahal",
+   "nato",
+   "nun",
+   "patla",
+   "yakıt",
+   "yayıl",
+   "yaşad"
+  ],
+  "breaking": false,
+  "id": "20261229-2230-972",
+  "headline": "Antalya'da NATO'nun jet yakıtı boru hattı delindi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2230-972.jpg",
+  "groups": 4,
+  "ig": "17903976555394216"
  }
 ]
