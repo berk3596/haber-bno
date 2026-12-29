@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T05:10:05.900993+00:00",
- "items": 621,
- "recent": 587,
- "clusters": 455,
+ "at": "2026-12-29T05:20:05.882074+00:00",
+ "items": 625,
+ "recent": 593,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 61,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 16
+  "BPT (ipucu)": 15
  },
  "top": [
   {
@@ -35,7 +35,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
    "score": 0
   },
   {
@@ -47,41 +60,28 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
    "score": 0
   },
   {
    "groups": [
     "aa",
     "cumhuriyet",
-    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "title": "Latin Amerika ülkelerinden ABD'nin Küba saldırısına farklı tepkiler",
    "score": 0
   },
   {
    "groups": [
     "ciner",
-    "dogus",
-    "sozcu",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "title": "Türkiye Kupası Galatasaray'ın!",
    "score": 0
   },
   {
@@ -91,7 +91,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
    "score": 0
   },
   {
@@ -116,26 +116,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde deprem hareketliği",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Küba Devlet Başkanı DiazCanel: ABD'nin diyalog iddiaları tamamen asılsız",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "sozcu",
     "trt"
@@ -147,11 +127,30 @@
   {
    "groups": [
     "aa",
-    "albayrak",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
+   "title": "Küba Devlet Başkanı Diaz-Canel'den ABD iddialarına yanıt: Tamamen asılsız",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dw",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'li Senatör Sanders'tan ABD'nin Küba'ya yönelik saldırısına tepki",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
    "score": 0
   }
  ],
