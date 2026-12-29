@@ -1357,5 +1357,36 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1540-1431.jpg",
   "groups": 3,
   "ig": "18000650277054790"
+ },
+ {
+  "at": "2026-12-29T16:20:05.703049+03:00",
+  "at_utc": "2026-12-29T13:20:05.703049+00:00",
+  "stems": [
+   "başka",
+   "bbdk",
+   "bddk",
+   "dan",
+   "danış",
+   "dört",
+   "eski",
+   "fon",
+   "geliş",
+   "izni",
+   "iznin",
+   "karar",
+   "kavcı",
+   "kesin",
+   "onay",
+   "soruş",
+   "yönet",
+   "şahap"
+  ],
+  "breaking": false,
+  "id": "20261229-1620-6988",
+  "headline": "Danıştay, eski BDDK Başkanı Şahap Kavcıoğlu hakkındaki soruşturma iznini kesinleştirdi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1620-6988.jpg",
+  "groups": 6,
+  "ig": "18124516687984075"
  }
 ]
