@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T18:00:05.663818+00:00",
+ "at": "2026-12-29T18:10:05.698616+00:00",
  "items": 639,
  "recent": 613,
- "clusters": 479,
+ "clusters": 477,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -65,6 +65,7 @@
   },
   {
    "groups": [
+    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
@@ -94,7 +95,7 @@
    ],
    "tips": [],
    "title": "Market çalışanından skandal hareket: O anlar kamerada",
-   "score": 9.0
+   "score": 0
   },
   {
    "groups": [
@@ -110,6 +111,46 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "trt"
@@ -117,106 +158,8 @@
    "tips": [],
    "title": "Van'da deprem yaralarını sarmak için dev seferberlik: 618 konteyner ve 1497 çadır kuruldu",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İstanbul'da trafik alarm veriyor: En yoğun bölgeler açıklandı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Samsun Terme açıklarında gemi karaya oturdu",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Psikiyatri camiasının önde gelen isimi Prof. Dr. Medaim Yanık Yalova’da son yolculuğuna uğurlandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu",
-   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261229-2100-5079",
-   "headline": "Adana'da market çalışanı reyondaki ürünleri deviren kediyi tekmeledi",
-   "summary": "Adana'nın Yüreğir ilçesinde bir market çalışanının sokak kedisini tekmelediği anlar güvenlik kamerasına yansıdı. Reyondaki ürünleri deviren kediye saldıran çalışan, hayvana tekme attıktan sonra kedi marketten uzaklaştı.",
-   "x_text": "Adana'da market çalışanı reyondaki ürünleri deviren kediyi tekmeledi. Yüreğir ilçesinde yaşanan olay güvenlik kamerasına yansıdı.\n\nKaynak: Hürriyet, Yeni Şafak",
-   "category": "Yaşam",
-   "hashtags": [
-    "adana",
-    "gündem",
-    "haber"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Yüreğir Adana",
-    "must": [
-     "Yüreğir",
-     "Adana"
-    ],
-    "alt": [
-     "Adana vilayet binası",
-     "Adana Merkez"
-    ]
-   },
-   "photo": null,
-   "icon": "genel",
-   "sources": [
-    "Hürriyet",
-    "Yeni Şafak",
-    "Cumhuriyet",
-    "Sözcü"
-   ],
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.hurriyet.com.tr/gundem/market-calisanindan-skandal-hareket-o-anlar-kamerada-43431058",
-    "https://www.yenisafak.com/video/gundem/adanada-market-calisani-kediyi-tekmeledi-o-anlar-kamerad-4887024",
-    "https://www.cumhuriyet.com.tr/turkiye/o-anlar-kamerada-market-calisani-kediyi-tekmeledi-2569051",
-    "https://www.sozcu.com.tr/market-calisaninin-kediyi-tekmeledigi-anlar-kamerada-p394710"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2100-5079.jpg",
-   "ig": "18124296551060557",
-   "x": "6b33f5ff2a68e87cc672ecbf",
-   "story": "17998172268022861",
-   "reel": "18085010444401846"
-  }
- ],
- "summary": {
-  "kind": "aksam",
-  "count": 7,
-  "ig": "18357236200248655",
-  "x": "6b33f679131484acae185d61"
- }
+ "picks": [],
+ "summary": null
 }
