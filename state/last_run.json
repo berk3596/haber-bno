@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T19:10:05.695039+00:00",
- "items": 641,
- "recent": 615,
- "clusters": 474,
+ "at": "2026-12-29T19:20:05.687392+00:00",
+ "items": 639,
+ "recent": 613,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,17 +28,39 @@
     "aa",
     "ciner",
     "demiroren",
-    "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "title": "Bakan Kurum'dan dönüşüm çağrısı",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sağlık Bakanlığı sözleşmeli personel alımı için tercihler yarın başlıyor",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "dw",
@@ -46,31 +68,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ÖSYM SAĞLIK BAKANLIĞI KILAVUZ 2026| SAĞLIK BAKANLIĞI PERSONEL ALIMI TERCİH EKRANI: ÖSYM Sağlık Bakanlığı Sözleşmeli Personel Alımı Tercihi Nasıl Yapılır, Nereden? KPSS-2026/3 Tercih Kılavuzu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+   "title": "Danıştay'dan kararını verdi: Şahap Kavcıoğlu ve 4 yöneticinin soruşturma izinleri kesinleşti",
    "score": 0
   },
   {
@@ -81,19 +79,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dünyadan ABD’ye Küba tepkileri",
+   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "dogus",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 9.5
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
   },
   {
    "groups": [
@@ -105,6 +103,17 @@
    "tips": [],
    "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Antalya'da NATO'nun yakıt hattı patladı: Üç kişi hastanelik oldu",
+   "score": 9.5
   },
   {
    "groups": [
@@ -120,43 +129,33 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
+   "title": "Alman eposta platformu CleverReach'e siber saldırı düzenlendi",
    "score": 9.0
   },
   {
    "groups": [
     "cumhuriyet",
-    "dogus",
-    "turkuvaz"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
+   "title": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri deniz mayınına çarparak alev aldı",
    "score": 7.5
   },
   {
    "groups": [
+    "aa",
     "albayrak",
-    "dogus",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
-   "score": 7.0
+   "title": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
+   "score": 0
   }
  ],
  "picks": [],
