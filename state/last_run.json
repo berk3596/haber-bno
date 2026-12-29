@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T21:40:05.663801+00:00",
+ "at": "2026-12-29T21:50:05.644094+00:00",
  "items": 641,
- "recent": 614,
- "clusters": 461,
+ "recent": 615,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -32,7 +32,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
   },
   {
@@ -48,13 +48,13 @@
   },
   {
    "groups": [
-    "aa",
     "demiroren",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
+   "title": "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
    "score": 0
   },
   {
@@ -65,8 +65,51 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dünyadan ABD’ye Küba tepkileri",
+   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Isparta merkezli kaçak malzeme ve rüşvet soruşturmasında 8 beyin cerrahı ile 1 medikal firma yetkilisi tutuklandı.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "4 Büyükler'de sözleşmesi bitecekler!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "1 Ocak'ta Marmaray, İZBAN ve Başkentray ücretsiz olacak",
+   "score": 7.5
   },
   {
    "groups": [
@@ -80,16 +123,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "dogus",
     "dw",
     "medyascope"
@@ -100,42 +133,12 @@
   },
   {
    "groups": [
-    "aa",
     "demiroren",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
+   "title": "Google skandalı duyurdu! Gemini modellerine ait kodlar ele geçirildi!",
    "score": 0
   },
   {
