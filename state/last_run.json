@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T19:30:05.670649+00:00",
- "items": 639,
- "recent": 612,
- "clusters": 473,
+ "at": "2026-12-29T19:40:05.658904+00:00",
+ "items": 640,
+ "recent": 613,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -57,7 +57,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "title": "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım",
    "score": 0
   },
   {
@@ -81,7 +81,7 @@
    ],
    "tips": [],
    "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 9.5
+   "score": 0
   },
   {
    "groups": [
@@ -91,7 +91,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dünyadan ABD’ye Küba tepkileri",
+   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
    "score": 0
   },
   {
@@ -119,6 +119,16 @@
   },
   {
    "groups": [
+    "ciner",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "TAYFUN Blok-3 füze, TSK envanterine girdi",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "dogus",
     "turkuvaz"
@@ -139,86 +149,15 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
+   "title": "Alman eposta platformu CleverReach'e siber saldırı düzenlendi",
    "score": 9.0
   }
  ],
- "picks": [
-  {
-   "id": "20261229-2230-972",
-   "headline": "Antalya'da NATO'nun jet yakıtı boru hattı delindi",
-   "summary": "Antalya'nın Kepez ilçesinde iş makinesinin çalışması sırasında NATO'ya ait uçak yakıtı nakil hattı delindi. Sızan yakıt sokaklara yayılırken, yoğun kokudan etkilenen 3 kişi hastaneye kaldırıldı.",
-   "x_text": "Antalya'nın Kepez ilçesinde iş makinesinin çalışması sırasında NATO'ya ait jet yakıtı boru hattı delindi. Sızan yakıt sokaklara yayılırken, yoğun kokudan etkilenen 3 kişi hastaneye kaldırıldı.\n\nKaynak: NTV, Sözcü",
-   "category": "Gündem",
-   "hashtags": [
-    "antalya",
-    "kepez",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Kepez Antalya",
-    "must": [
-     "Antalya",
-     "Kepez"
-    ],
-    "alt": [
-     "Antalya city",
-     "Kepez district"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Duraliler%2C_Kepez-Antalya%2C_Turkey_-_panoramio_%283%29.jpg/1920px-Duraliler%2C_Kepez-Antalya%2C_Turkey_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Duraliler,_Kepez-Antalya,_Turkey_-_panoramio_(3).jpg",
-    "title": "File:Duraliler, Kepez-Antalya, Turkey - panoramio (3).jpg",
-    "license": "CC BY-SA 3.0",
-    "artist": "alonefanky",
-    "w": 2560,
-    "h": 1920
-   },
-   "icon": "genel",
-   "sources": [
-    "NTV",
-    "Sözcü",
-    "Yeni Şafak",
-    "Cumhuriyet"
-   ],
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/galeri-nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-uc-kisi-hastaneye-kaldirildi-1757840",
-    "https://www.sozcu.com.tr/antalya-nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-p394712",
-    "https://www.yenisafak.com/gundem/antalyada-natonun-yakit-hatti-patladi-uc-kisi-hastanelik-oldu-4887043",
-    "https://www.cumhuriyet.com.tr/turkiye/antalya-da-nato-boru-hatti-delindi-jet-yakiti-mahalleye-akti-2569029"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2230-972.jpg",
-   "ig": "17903976555394216",
-   "x": "6b340aecee76f8b08e1c3017",
-   "story": "18039194891674110",
-   "reel": "18121599263273125"
-  }
- ],
+ "picks": [],
  "summary": null
 }
