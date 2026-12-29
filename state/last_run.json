@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T06:10:06.997278+00:00",
+ "at": "2026-12-29T06:20:06.328473+00:00",
  "items": 629,
  "recent": 600,
  "clusters": 452,
@@ -35,12 +35,13 @@
     "trt"
    ],
    "tips": [],
-   "title": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
+   "title": "Küba'da ABD'nin saldırısı protesto edildi",
    "score": 0
   },
   {
    "groups": [
     "aa",
+    "albayrak",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -48,8 +49,8 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
-   "score": 16.0
+   "title": "İstanbul Valiliği, yılbaşı tedbirlerini duyurdu:",
+   "score": 18.0
   },
   {
    "groups": [
@@ -66,13 +67,13 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
+    "cumhuriyet",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
    "score": 0
   },
   {
@@ -88,13 +89,13 @@
   },
   {
    "groups": [
+    "albayrak",
     "ciner",
     "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
    "score": 0
   },
   {
@@ -109,36 +110,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Küba Devlet Başkanı DiazCanel, ABD'de yaşayan Kübalılara seslendi",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "sozcu",
     "trt"
@@ -149,12 +120,42 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2027 arabuluculuk ücret tarifesi açıklandı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Küba Devlet Başkanı Diaz-Canel'den ABD iddialarına yanıt: Tamamen asılsız",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
+   "title": "Yunanistan'da grip ve Covid-19 alarmı: Maske zorunluluğu geri döndü!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kırşehir'de feci kaza... TIR otomobile çarptı: Aynı aileden 4 kişi öldü",
    "score": 0
   }
  ],
