@@ -69,8 +69,12 @@ def summary_cover(out: Path, title: str, subtitle: str, headlines: list[str], wh
     return out
 
 
-def reel(card_path: Path, out: Path, secs: float = 9.0) -> Path:
-    """Kartı 9:16 çerçevede yavaş yakınlaşmayla (Ken Burns) kısa videoya çevir; sessiz ses izi (IG için)."""
+MUSIC = Path(__file__).resolve().parent.parent / "assets" / "music"
+
+
+def reel(card_path: Path, out: Path, secs: float = 9.0, mood: str = "normal") -> Path:
+    """Kartı 9:16 çerçevede yavaş yakınlaşmayla (Ken Burns) kısa videoya çevir.
+    Müzik (OWNER 2026-12-29, sabit 4 parça, bno/music.py *_a seed 7): sondakika | iyi | kotu | normal; dosya yoksa sessiz."""
     frame = out.with_suffix(".frame.jpg")
     story(card_path, frame)
     fps = 30
@@ -82,9 +86,11 @@ def reel(card_path: Path, out: Path, secs: float = 9.0) -> Path:
         ff = imageio_ffmpeg.get_ffmpeg_exe()
     except Exception:
         ff = "ffmpeg"
+    track = MUSIC / f"{mood if mood in ('sondakika', 'iyi', 'kotu') else 'normal'}.m4a"
+    audio_in = ["-i", str(track)] if track.exists() else ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
     subprocess.run([ff, "-loglevel", "error", "-y", "-loop", "1", "-i", str(frame),
-                    "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-vf", vf, "-t", str(secs),
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-b:a", "64k", "-shortest",
+                    *audio_in, "-vf", vf, "-t", str(secs),
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-b:a", "128k", "-shortest",
                     "-movflags", "+faststart", str(out)], check=True)
     frame.unlink(missing_ok=True)
     return out

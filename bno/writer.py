@@ -32,10 +32,13 @@ KURALLAR (çiğnenemez):
   ifadesi (ör. "Muradiye Van", "Grand National Assembly of Turkey building", "Mehmet Akif Ersoy"). must: dosyada geçmesi
   ZORUNLU kelimeler (kişide ad ve soyad, yerde yer adı). alt: en fazla 2 yedek sorgu. Mağdur, çocuk, şüpheli, sıradan
   vatandaş için ASLA kişi fotoğrafı önerme (kind: "none"). Emin değilsen "none".
+- mood: Reels müziği için haberin tonu: iyi | kotu | normal. iyi = açıkça sevindirici (kurtarma, rekor, başarı, olumlu sağlık/bilim gelişmesi);
+  kotu = can kaybı, afet, kaza, şiddet, ağır trajedi. Siyaset, yargı, ekonomi, seçim, parti/kişi haberleri HER ZAMAN normal (tarafsızlık).
+  Emin değilsen normal.
 - icon: görsel bulunamazsa çizilecek simge: deprem | ekonomi | yargi | siyaset | dunya | hava | spor | saglik | egitim | trafik | genel
 Sadece şu JSON'u döndür:
 {"skip": false, "conflict": false, "headline": "...", "summary": "...", "x_text": "...", "category": "...", "hashtags": ["..."],
- "image": {"kind": "place", "query": "...", "must": ["..."], "alt": ["..."]}, "icon": "genel"}"""
+ "image": {"kind": "place", "query": "...", "must": ["..."], "alt": ["..."]}, "icon": "genel", "mood": "normal"}"""
 
 
 def write(cluster: dict, key: str | None = None, tries_per_model: int = 2, budget_s: float = 150) -> dict | None:
@@ -85,5 +88,6 @@ def validate(d: dict) -> dict | None:
         if bad in (h + " " + s).lower():
             return None
     d["headline"], d["summary"], d["x_text"] = h, s, x
+    d["mood"] = d.get("mood") if d.get("mood") in ("iyi", "kotu") else "normal"   # atamasız haber kalmaz
     d["hashtags"] = [t.strip("# ").replace(" ", "") for t in (d.get("hashtags") or [])][:5]
     return d

@@ -254,7 +254,7 @@ def main():
                 # OWNER 2026-12-29: IG'de fotoğraf gönderisi yok → her haber ana akışta Reels (aynı 9 sn kart videosu);
                 # Reels olmazsa haber kaybolmasın diye fotoğraf gönderisine düşülür. Hikâye: yalnız son dakika ya da 4+ kaynak.
                 try:
-                    rv = extras.reel(img, OUT / f"{pid}.mp4")
+                    rv = extras.reel(img, OUT / f"{pid}.mp4", mood="sondakika" if rec["breaking"] else d.get("mood", "normal"))
                     rec["reel"] = rec["ig"] = publish.instagram_reel(publish.host_image(rv, f"{pid}.mp4"), ig_cap)
                 except Exception as e:
                     rec["reel_error"] = repr(e)[:300]
