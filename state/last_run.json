@@ -1,7 +1,7 @@
 {
- "at": "2026-12-29T21:50:05.644094+00:00",
- "items": 641,
- "recent": 615,
+ "at": "2026-12-29T22:00:05.645231+00:00",
+ "items": 642,
+ "recent": 616,
  "clusters": 457,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,14 +25,14 @@
  "top": [
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
    "score": 0
   },
   {
@@ -49,23 +49,56 @@
   {
    "groups": [
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
     "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
+   "title": "Trump: ABD Küba'yı vurdu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
   },
   {
@@ -76,29 +109,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Isparta merkezli kaçak malzeme ve rüşvet soruşturmasında 8 beyin cerrahı ile 1 medikal firma yetkilisi tutuklandı.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "4 Büyükler'de sözleşmesi bitecekler!",
+   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
    "score": 0
   },
   {
@@ -133,23 +144,13 @@
   },
   {
    "groups": [
+    "aa",
     "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Google skandalı duyurdu! Gemini modellerine ait kodlar ele geçirildi!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Adana'da kaçak sigara üretilen fabrikaya operasyon: 32 gözaltı",
-   "score": 7.0
+   "title": "İletişim Başkanı Duran: Türkiye, barış için inisiyatiflerin oluşmasına katkı veriyor",
+   "score": 9.0
   }
  ],
  "picks": [],
