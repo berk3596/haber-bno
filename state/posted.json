@@ -1290,5 +1290,39 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1420-4319.jpg",
   "groups": 3,
   "ig": "18387396160209139"
+ },
+ {
+  "at": "2026-12-29T15:00:05.760352+03:00",
+  "at_utc": "2026-12-29T12:00:05.760352+00:00",
+  "stems": [
+   "2026",
+   "alımı",
+   "bakan",
+   "başla",
+   "başlı",
+   "belli",
+   "den",
+   "duyur",
+   "ekran",
+   "kpss",
+   "kılav",
+   "nered",
+   "perso",
+   "sağlı",
+   "sözle",
+   "sürec",
+   "tarih",
+   "terci",
+   "yapıl",
+   "yayım",
+   "ösym"
+  ],
+  "breaking": false,
+  "id": "20261229-1500-6279",
+  "headline": "KPSS 2026/3 tercih kılavuzu yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1500-6279.jpg",
+  "groups": 4,
+  "ig": "17944837035123832"
  }
 ]

@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T11:50:36.460989+00:00",
+ "at": "2026-12-29T12:00:05.760352+00:00",
  "items": 632,
  "recent": 608,
- "clusters": 503,
+ "clusters": 502,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -23,17 +23,6 @@
   "BPT (ipucu)": 12
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan açıklamalar",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -59,42 +48,12 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Deprem davası firarisi Irak'ta yakalandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
     "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Bangladeş 6 ATAK helikopteri satın aldı",
+   "title": "Cumhurbaşkanı Erdoğan: Yapay zekanın sınırları ele alınmalı",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Gıda standartlarında yeni dönem",
-   "score": 7.0
   },
   {
    "groups": [
@@ -118,6 +77,16 @@
   },
   {
    "groups": [
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus"
@@ -125,6 +94,36 @@
    "tips": [],
    "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Kırmızı bültenle aranan deprem davası sanığı yakalandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Gıda standartlarında yeni dönem",
+   "score": 7.0
   },
   {
    "groups": [
@@ -147,6 +146,64 @@
    "score": 7.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261229-1500-6279",
+   "headline": "KPSS 2026/3 tercih kılavuzu yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
+   "summary": "Sağlık Bakanlığının sözleşmeli personel pozisyonları için KPSS 2026/3 tercih kılavuzu yayımlandı. Adaylar tercihlerini 30 Aralık 2026 ile 7 Ocak 2027 tarihleri arasında ÖSYM'nin internet adresi üzerinden yapabilecek.",
+   "x_text": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı, toplam 29 bin 61 sözleşmeli personel alımı için tercihleri 30 Aralık 2026 - 7 Ocak 2027 tarihleri arasında alacak.\n\nKaynak: NTV, CNN Türk",
+   "category": "Sağlık",
+   "hashtags": [
+    "sağlıkbakanlığı",
+    "kpss",
+    "personellalımı",
+    "memur",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Ministry of Health of Turkey building Ankara",
+    "must": [
+     "Ministry",
+     "Health",
+     "Ankara"
+    ],
+    "alt": [
+     "Sağlık Bakanlığı Ankara",
+     "Turkish Ministry of Health"
+    ]
+   },
+   "photo": null,
+   "icon": "saglik",
+   "sources": [
+    "NTV",
+    "CNN Türk",
+    "TRT Haber",
+    "Milliyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-tercihleri-nasil-yapilir-1757816",
+    "https://www.cnnturk.com/turkiye/saglik-bakanligi-personel-alimi-tercih-ekrani-osym-saglik-bakanligi-sozlesmeli-personel-alimi-tercihi-nasil-yapilir-nereden-3516118",
+    "https://www.trthaber.com/haber/egitim/saglik-bakanligi-sozlesmeli-personel-alimi-icin-tercihler-yarin-basliyor-968289.html",
+    "https://www.milliyet.com.tr/gundem/osymden-saglik-bakanligi-personel-alimi-duyurusu-tercih-tarihleri-belli-oldu-7833317",
+    "https://www.aa.com.tr/tr/gundem/osym-sozlesmeli-saglik-personeli-alimi-icin-tercih-surecini-yarin-baslatacak/4174555"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1500-6279.jpg",
+   "ig": "17944837035123832",
+   "x": "6b33a136915474806abebb4e",
+   "story": "18011449406794564",
+   "reel": "18150766987502062"
+  }
+ ],
  "summary": null
 }
