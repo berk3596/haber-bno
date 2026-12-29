@@ -1,6 +1,6 @@
 {
- "at": "2026-12-29T13:40:05.741294+00:00",
- "items": 631,
+ "at": "2026-12-29T13:50:05.718129+00:00",
+ "items": 632,
  "recent": 608,
  "clusters": 490,
  "errors": {},
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,15 +25,15 @@
  "top": [
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "dw",
     "medyascope",
     "sozcu"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Danıştay'dan Şahap Kavcıoğlu ve 4 yönetici hakkında soruşturma kararı",
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
    "score": 0
   },
   {
@@ -57,16 +57,6 @@
    "tips": [],
    "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "YILBAŞINDA HAVA NASIL OLACAK? İstanbul'a Yağmur, Kar Yağacak Mı? Meteoroloji'den Yılbaşı Uyarısı - Uzmanlar Kar İçin Tarih Verdi",
-   "score": 7.5
   },
   {
    "groups": [
@@ -112,16 +102,6 @@
    "groups": [
     "albayrak",
     "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Kırmızı bültenle aranan deprem davası sanığı yakalandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
     "medyascope"
    ],
    "tips": [],
@@ -140,6 +120,16 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yeni yılda hava nasıl olacak?",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "demiroren"
@@ -147,6 +137,16 @@
    "tips": [],
    "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! Kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
+   "score": 7.0
   }
  ],
  "picks": [],
