@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T20:00:05.669246+00:00",
- "items": 641,
- "recent": 614,
- "clusters": 482,
+ "at": "2026-12-29T20:10:05.860569+00:00",
+ "items": 642,
+ "recent": 615,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -40,6 +40,7 @@
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
     "dogus",
     "dw",
@@ -64,6 +65,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dw",
     "sozcu",
@@ -71,17 +83,6 @@
    ],
    "tips": [],
    "title": "Dünyadan ABD’ye Küba tepkileri",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
    "score": 0
   },
   {
@@ -117,23 +118,13 @@
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "dogus"
+    "dogus",
+    "turkuvaz"
    ],
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 0
   },
   {
    "groups": [
@@ -154,6 +145,16 @@
    "tips": [],
    "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
+   "score": 9.0
   }
  ],
  "picks": [],
