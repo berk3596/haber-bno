@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T21:30:05.692830+00:00",
- "items": 642,
- "recent": 615,
- "clusters": 465,
+ "at": "2026-12-29T21:40:05.663801+00:00",
+ "items": 641,
+ "recent": 614,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -37,7 +37,59 @@
   },
   {
    "groups": [
+    "aa",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dünyadan ABD’ye Küba tepkileri",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "dogus",
     "dw",
     "medyascope"
@@ -49,65 +101,31 @@
   {
    "groups": [
     "aa",
-    "dogus",
-    "sozcu",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
-   "score": 0
+   "title": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
+   "score": 9.0
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
+   "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
    "score": 7.5
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu... 6 adet için daha imzalar atıldı, ülke ekonomisine toplam katkısı 35 milyarı doları aşkın",
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
    "score": 0
   },
   {
@@ -122,33 +140,13 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Van'da deprem yaralarını sarmak için dev seferberlik: 618 konteyner ve 1497 çadır kuruldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
+    "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İletişim Başkanı Duran: Türkiye, barış için inisiyatiflerin oluşmasına katkı veriyor",
-   "score": 9.0
+   "title": "Adana'da kaçak sigara üretilen fabrikaya operasyon: 32 gözaltı",
+   "score": 7.0
   }
  ],
  "picks": [],
