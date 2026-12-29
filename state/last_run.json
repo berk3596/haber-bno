@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T15:20:05.751537+00:00",
+ "at": "2026-12-29T15:30:05.806022+00:00",
  "items": 633,
- "recent": 609,
- "clusters": 478,
+ "recent": 610,
+ "clusters": 481,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -44,8 +44,7 @@
     "cumhuriyet",
     "demiroren",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
@@ -53,7 +52,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
@@ -95,7 +93,7 @@
     "tip_bpt"
    ],
    "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 6.1
+   "score": 5.93
   },
   {
    "groups": [
@@ -106,6 +104,16 @@
    "tips": [],
    "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, jet yakıtı mahalleye aktı. Üç kişi hastaneye kaldırıldı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -129,16 +137,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "sozcu"
@@ -158,6 +156,11 @@
    "score": 7.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "title": "Market çalışanının kediyi tekmelediği anlar kamerada",
+   "skipped": "writer"
+  }
+ ],
  "summary": null
 }
