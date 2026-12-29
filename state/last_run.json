@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T10:50:05.642839+00:00",
- "items": 633,
- "recent": 610,
- "clusters": 491,
+ "at": "2026-12-29T11:00:05.631341+00:00",
+ "items": 632,
+ "recent": 608,
+ "clusters": 489,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -49,17 +49,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "cumhuriyet",
@@ -91,6 +80,16 @@
   },
   {
    "groups": [
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus"
@@ -101,18 +100,8 @@
   },
   {
    "groups": [
-    "albayrak",
     "ciner",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Gıda standartlarında yeni dönem! Bakan Yumaklı tek tek anlattı: İşte market raflarındaki düzenlemenin detayları",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
+    "demiroren",
     "medyascope"
    ],
    "tips": [],
@@ -131,23 +120,33 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
+    "albayrak",
+    "ciner",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Gıda standartlarında yeni dönem",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
     "trt"
    ],
    "tips": [],
-   "title": "Kabus geri dönüyor, tarih verildi! Milyonlarca televizyon aynı anda bozulacak",
-   "score": 0
+   "title": "Yapay zeka 2026'ya damga vurdu",
+   "score": 9.0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "395 internet sitesine erişim engellendi",
-   "score": 7.5
+   "title": "Mardinde 4 yaşındaki çocuk kalp krizi geçirdi",
+   "score": 7.0
   }
  ],
  "picks": [],
