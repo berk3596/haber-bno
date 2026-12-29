@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T17:40:05.705774+00:00",
+ "at": "2026-12-29T17:40:33.263238+00:00",
  "items": 639,
  "recent": 614,
  "clusters": 477,
@@ -23,19 +23,6 @@
   "BPT (ipucu)": 13
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bakan Kurum'dan dönüşüm çağrısı",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -63,6 +50,7 @@
   },
   {
    "groups": [
+    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
@@ -74,13 +62,24 @@
   },
   {
    "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
    "score": 9.0
   },
   {
@@ -119,43 +118,43 @@
   },
   {
    "groups": [
-    "albayrak",
+    "cumhuriyet",
     "dogus",
-    "turkuvaz"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
    "score": 7.0
   },
   {
    "groups": [
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Google skandalı duyurdu! Gemini modellerine ait kodlar ele geçirildi!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
+   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
+   "score": 7.0
   }
  ],
  "picks": [],
