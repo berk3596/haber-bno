@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T05:50:05.890620+00:00",
+ "at": "2026-12-29T06:00:06.042363+00:00",
  "items": 625,
- "recent": 594,
- "clusters": 459,
+ "recent": 596,
+ "clusters": 452,
  "errors": {},
  "counts": {
-  "AA": 19,
+  "AA": 20,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -20,19 +20,19 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 14
  },
  "top": [
   {
    "groups": [
     "albayrak",
+    "ciner",
     "cumhuriyet",
     "demiroren",
-    "dogus",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "SON DAKİKA... Adıyaman'da 3.9 büyüklüğünde deprem!",
+   "title": "Son dakika Adıyaman'da deprem mi oldu? Az önce deprem Adıyaman'da nerede oldu? Adıyaman deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
    "score": 0
   },
   {
@@ -44,7 +44,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
    "score": 0
   },
   {
@@ -73,28 +73,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Yer: İstanbul, Fatih! Denizde ceset bulundu: Kimliği belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ankara'da vize zirvesi",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu",
@@ -106,13 +84,24 @@
   },
   {
    "groups": [
-    "albayrak",
     "ciner",
-    "demiroren"
+    "dogus",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-   "score": 7.0
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı",
+   "score": 0
   },
   {
    "groups": [
@@ -126,12 +115,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
+    "bbc",
+    "ciner",
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -153,61 +142,18 @@
    "tips": [],
    "title": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba saldırısı nedeniyle BMGK'yi acil toplantıya çağırdı",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261229-0850-9790",
-   "headline": "Cristiano Ronaldo, Arda Güler'i futbolun gelecekteki yıldızları arasında gösterdi",
-   "summary": "2026 Globe Soccer Awards töreninde konuşan Cristiano Ronaldo, Lionel Messi ile kendi jenerasyonunun yakında futbolu bırakacağını belirterek Arda Güler'in geleceğin en büyük yıldızları arasında yer aldığını söyledi. Törende \"Maradona Ödülü\"nü kazanan Güler'in yaklaşık 70 metreden attığı gol de LaLiga'da yılın golü seçildi.",
-   "x_text": "Cristiano Ronaldo, Globe Soccer Awards töreninde Arda Güler'i geleceğin en büyük yıldızları arasında gösterdi. Törende Arda Güler, \"Maradona Ödülü\"nün sahibi oldu.\n\nKaynak: Cumhuriyet, AA",
-   "category": "Spor",
-   "hashtags": [
-    "futbol",
-    "cristianoronaldo",
-    "ardagüler"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Cristiano Ronaldo",
-    "must": [
-     "Cristiano",
-     "Ronaldo"
-    ],
-    "alt": [
-     "Arda Güler"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg/1920px-Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg",
-    "title": "File:Argentine - Portugal - Cristiano Ronaldo.jpg",
-    "license": "CC BY-SA 3.0",
-    "artist": "Ludovic Péron",
-    "w": 5616,
-    "h": 3744
-   },
-   "icon": "spor",
-   "sources": [
-    "Cumhuriyet",
-    "AA"
-   ],
    "groups": [
     "aa",
-    "cumhuriyet"
+    "albayrak",
+    "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.cumhuriyet.com.tr/spor/cristiano-ronaldo-dan-arda-guler-e-buyuk-ovgu-bu-oyuncular-futbolun-gelecegi-2568765",
-    "https://www.aa.com.tr/tr/spor/cristiano-ronaldodan-arda-gulere-ovgu/4174000"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0850-9790.jpg",
-   "ig": "17926732428270772",
-   "x": "6b334a4a7cf40506c87b61d2",
-   "story": "17987369697134561"
+   "title": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
