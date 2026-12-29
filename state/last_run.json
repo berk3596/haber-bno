@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T03:00:05.669767+00:00",
+ "at": "2026-12-29T03:10:05.665758+00:00",
  "items": 633,
  "recent": 599,
  "clusters": 454,
@@ -36,7 +36,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
    "score": 0
   },
   {
@@ -49,7 +49,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -61,7 +74,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "title": "Ankara'da vize zirvesi",
    "score": 0
   },
   {
@@ -100,18 +113,8 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
-    "demiroren",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
@@ -120,22 +123,12 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
-    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
+   "title": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
    "score": 0
   },
   {
@@ -145,17 +138,27 @@
     "trt"
    ],
    "tips": [],
-   "title": "Yunanistan'da Kovid-19 alarmı! Maske zorunluluğu başladı",
+   "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
    "score": 0
   },
   {
    "groups": [
-    "dw",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
+   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   }
  ],
