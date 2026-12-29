@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T03:30:05.729410+00:00",
+ "at": "2026-12-29T03:40:05.891037+00:00",
  "items": 633,
  "recent": 599,
- "clusters": 452,
+ "clusters": 447,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -29,39 +29,28 @@
     "bbc",
     "ciner",
     "cumhuriyet",
+    "demiroren",
     "dogus",
     "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
+   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
-    "cumhuriyet",
+    "ciner",
     "demiroren",
     "dogus",
     "sozcu",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
    "score": 0
   },
   {
@@ -73,7 +62,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
+   "title": "Ankara'da vize zirvesi",
    "score": 0
   },
   {
@@ -90,13 +79,25 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Resmi Gazete’de",
    "score": 9.5
   },
   {
@@ -108,6 +109,26 @@
    ],
    "tips": [],
    "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye Kupası Galatasaray'ın!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba saldırısı nedeniyle BMGK'yi acil toplantıya çağırdı",
    "score": 0
   },
   {
@@ -138,26 +159,6 @@
    ],
    "tips": [],
    "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Meksika, ABD'nin Küba'ya saldırısının ardından askeri faaliyetlerin derhal durdurulmasını istedi",
    "score": 0
   }
  ],
