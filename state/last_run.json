@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T15:40:05.762073+00:00",
- "items": 638,
- "recent": 615,
- "clusters": 484,
+ "at": "2026-12-29T15:50:05.726235+00:00",
+ "items": 637,
+ "recent": 614,
+ "clusters": 481,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -47,7 +47,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
   },
   {
@@ -73,18 +73,7 @@
     "tip_bpt"
    ],
    "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 7.77
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
-   "score": 0
+   "score": 7.6
   },
   {
    "groups": [
@@ -96,6 +85,17 @@
    "tips": [],
    "title": "Market çalışanından skandal hareket: O anlar kamerada",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
+   "score": 0
   },
   {
    "groups": [
@@ -144,78 +144,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu",
+   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
    "score": 9.0
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
-   "score": 9.0
+   "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
+   "score": 7.0
   }
  ],
- "picks": [
-  {
-   "id": "20261229-1840-6851",
-   "headline": "Trump, İran'ın ABD ile anlaşma yapmaya muhtaç olduğunu savundu",
-   "summary": "ABD Başkanı Donald Trump, İran'ın ABD ile efsanevi bir anlaşma yapmaya muhtaç olduğunu ancak ABD içindeki siyasi bölünmeye güvendiğini öne sürdü. İran'ın ordusu ve ekonomisinin tükendiğini iddia eden Trump, Demokratlar ile Cumhuriyetçiler arasındaki birliğin savaşı derhal bitireceğini ifade etti.",
-   "x_text": "Trump, İran'ın ABD ile anlaşma yapmaya muhtaç olduğunu savundu. Trump, İran'ın ekonomisi ve ordusunun tükendiğini öne sürerek ABD içindeki birlik işaretinin savaşı derhal bitireceğini kaydetti.\n\nKaynak: TRT Haber, Milliyet",
-   "category": "Dünya",
-   "hashtags": [
-    "dunya",
-    "trump",
-    "abd",
-    "iran"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Donald Trump",
-    "must": [
-     "Donald",
-     "Trump"
-    ],
-    "alt": [
-     "Donald J. Trump",
-     "Trump"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1920px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
-    "title": "File:Donald Trump official portrait.jpg",
-    "license": "Public domain",
-    "artist": "Shealeah Craighead",
-    "w": 2250,
-    "h": 2850
-   },
-   "icon": "dunya",
-   "sources": [
-    "TRT Haber",
-    "Milliyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.trthaber.com/haber/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu-968323.html",
-    "https://www.milliyet.com.tr/dunya/trump-iranin-abd-ile-anlasmaya-muhtac-oldugunu-savundu-7833547",
-    "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-iranin-anlasmaya-muhtac-oldugunu-savundu/4174874"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1840-6851.jpg",
-   "ig": "17955204006364520",
-   "x": "6b33d4a683506ddaddcb163d",
-   "story": "17999918337082306"
-  }
- ],
+ "picks": [],
  "summary": null
 }
