@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T14:20:05.757373+00:00",
- "items": 634,
- "recent": 611,
- "clusters": 491,
+ "at": "2026-12-29T14:30:05.754051+00:00",
+ "items": 635,
+ "recent": 612,
+ "clusters": 489,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,12 +20,11 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 11
+  "BPT (ipucu)": 12
  },
  "top": [
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -34,7 +33,18 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Danıştay'dan Şahap Kavcıoğlu ve 4 yönetici hakkında soruşturma kararı",
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
    "score": 0
   },
   {
@@ -50,17 +60,6 @@
   },
   {
    "groups": [
-    "aa",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sağlık Bakanlığı sözleşmeli personel alımı için tercihler yarın başlıyor",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "sozcu",
     "trt"
@@ -69,47 +68,7 @@
     "tip_bpt"
    ],
    "title": "Mardin’de 2022 doğumlu bir çocuk, kalp krizi geçirerek hayatını kaybetti.",
-   "score": 6.57
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerine takdim edildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yeni yılda hava nasıl olacak?",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! Kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
-   "score": 0
+   "score": 6.4
   },
   {
    "groups": [
@@ -117,9 +76,11 @@
     "demiroren",
     "sozcu"
    ],
-   "tips": [],
-   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
-   "score": 7.0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Arif Kocabıyık tahliye edildi.",
+   "score": 6.93
   },
   {
    "groups": [
@@ -150,6 +111,46 @@
    "tips": [],
    "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! Kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Konya'da çöken binanın ardından 3 şüpheli daha gözaltında",
+   "score": 7.5
   }
  ],
  "picks": [],
