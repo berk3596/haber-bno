@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T10:30:05.913125+00:00",
- "items": 631,
- "recent": 609,
- "clusters": 489,
+ "at": "2026-12-29T10:40:05.669903+00:00",
+ "items": 632,
+ "recent": 610,
+ "clusters": 487,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -46,7 +46,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "2027 arabuluculuk ücreti ne kadar oldu? 2027 arabuluculuk asgari ücret tarifesi ne kadar?",
+   "title": "Arabuluculuğun yeni ücret tarifesi belli oldu",
    "score": 0
   },
   {
@@ -62,53 +62,34 @@
   },
   {
    "groups": [
+    "ciner",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bangladeş 6 ATAK helikopteri satın aldı",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
+   "title": "6. sınıf öğrencisi Elif'in sır ölümü...",
    "score": 9.0
   },
   {
    "groups": [
     "ciner",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
+    "demiroren",
     "medyascope"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
    "score": 0
   },
   {
@@ -118,7 +99,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Akaryakıta otomatik ÖTV artışı yapılmayacak mı?",
+   "title": "SON DAKİKA | Akaryakıtta ÖTV zammı yapılmayacak",
    "score": 7.5
   },
   {
@@ -133,25 +114,99 @@
   },
   {
    "groups": [
+    "aa",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Kabus geri dönüyor, tarih verildi! Milyonlarca televizyon aynı anda bozulacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Fatih'te büyük panik: Kafedeki kahve makinesi patladı",
+   "title": "Milyonlarca televizyon aynı anda bozulacak: Kritik tarih belli oldu",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261229-1340-7296",
+   "headline": "Bangladeş'e 6 ATAK helikopteri satışı için sözleşme imzalandı",
+   "summary": "TUSAŞ tarafından geliştirilen T129 ATAK Taktik Keşif ve Taarruz Helikopteri'nin Bangladeş'e ihracı için sözleşme imzalandı. Anlaşma kapsamında Bangladeş Hava Kuvvetleri'ne 6 helikopter teslim edilecek ve teslimatların gelecek yıl başlaması planlanıyor.",
+   "x_text": "Bangladeş'e 6 ATAK helikopteri satışı için sözleşme imzalandı. TUSAŞ tarafından üretilen helikopterlerin teslimatlarının gelecek yıl başlaması planlanıyor.\n\nKaynak: Habertürk, Sabah",
+   "category": "Ekonomi",
+   "hashtags": [
+    "savunmasanayii",
+    "tusaş",
+    "atak",
+    "bangladeş"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Dhaka Bangladesh",
+    "must": [
+     "Dhaka"
+    ],
+    "alt": [
+     "Bangladesh Air Force",
+     "T129 ATAK helicopter"
+    ]
+   },
+   "photo": null,
+   "icon": "ekonomi",
+   "sources": [
+    "Habertürk",
+    "Sabah",
+    "NTV",
+    "TRT Haber"
+   ],
+   "groups": [
+    "ciner",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.haberturk.com/ekonomi/banglades-e-atak-ihracati-3938612",
+    "https://www.sabah.com.tr/gundem/2026/12/29/atak-helikopterinden-yeni-basari-bangladese-6-atak-helikopteri-teslim-edecek",
+    "https://www.ntv.com.tr/turkiye/tusas-bangladese-atak-helikopteri-satacak-1757789",
+    "https://www.trthaber.com/haber/ekonomi/6-atak-helikopteri-icin-banglades-ile-imzalar-atildi-968242.html",
+    "https://www.trthaber.com/haber/ekonomi/6-atak-helikopteri-icin-banglades-ile-imzalar-atildi-968242.html"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1340-7296.jpg",
+   "ig": "18125445926061604",
+   "x": "6b338eb9b7d19f5a76e6ea9a",
+   "story": "18123847025098925",
+   "reel": "17882696403573891"
+  }
+ ],
  "summary": null
 }

@@ -1243,5 +1243,30 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1300-3232.jpg",
   "groups": 3,
   "ig": "18369421273217256"
+ },
+ {
+  "at": "2026-12-29T13:40:05.669903+03:00",
+  "at_utc": "2026-12-29T10:40:05.669903+00:00",
+  "stems": [
+   "aldı",
+   "atak",
+   "atıld",
+   "bangl",
+   "başar",
+   "edile",
+   "helik",
+   "imzal",
+   "satac",
+   "satın",
+   "tesli",
+   "tusaş"
+  ],
+  "breaking": false,
+  "id": "20261229-1340-7296",
+  "headline": "Bangladeş'e 6 ATAK helikopteri satışı için sözleşme imzalandı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1340-7296.jpg",
+  "groups": 4,
+  "ig": "18125445926061604"
  }
 ]
