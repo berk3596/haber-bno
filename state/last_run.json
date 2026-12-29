@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T20:10:05.860569+00:00",
- "items": 642,
- "recent": 615,
- "clusters": 483,
+ "at": "2026-12-29T20:20:05.697851+00:00",
+ "items": 643,
+ "recent": 616,
+ "clusters": 484,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,37 +20,9 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 15
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Google’ın Gemini yapay zekası çalındı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "dw",
-    "medyascope",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "score": 0
-  },
   {
    "groups": [
     "albayrak",
@@ -60,18 +32,29 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "demiroren",
     "dogus",
-    "sozcu"
+    "dw",
+    "medyascope"
    ],
    "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
    "score": 0
   },
   {
@@ -87,13 +70,58 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: ABD Küba'yı vurdu",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
+   "title": "Yurt dışına kaçarken TIR dorsesinde yakalanmıştı: Provokatör Arif Kocabıyık hakkında yeni karar",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Google’ın Gemini yapay zekası çalındı",
    "score": 0
   },
   {
@@ -108,16 +136,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "TAYFUN Blok-3 füze, TSK envanterine girdi",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "turkuvaz"
@@ -129,32 +147,12 @@
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
+    "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
-   "score": 9.0
   }
  ],
  "picks": [],
