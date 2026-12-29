@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T06:20:06.328473+00:00",
- "items": 629,
- "recent": 600,
- "clusters": 452,
+ "at": "2026-12-29T06:30:06.407782+00:00",
+ "items": 628,
+ "recent": 599,
+ "clusters": 451,
  "errors": {},
  "counts": {
   "AA": 21,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -35,13 +35,12 @@
     "trt"
    ],
    "tips": [],
-   "title": "Küba'da ABD'nin saldırısı protesto edildi",
+   "title": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "albayrak",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -49,8 +48,8 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği, yılbaşı tedbirlerini duyurdu:",
-   "score": 18.0
+   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
+   "score": 16.0
   },
   {
    "groups": [
@@ -68,12 +67,11 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "title": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı",
    "score": 0
   },
   {
@@ -100,12 +98,44 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "cumhuriyet",
-    "dogus"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı",
+   "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: ABD Küba'yı vurdu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İstanbul'da yılbaşı önlemleri! 8 ilçeye ağır tonajlı araç girişi yasaklandı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Küba Devlet Başkanı DiazCanel, ABD'de yaşayan Kübalılara seslendi",
    "score": 0
   },
   {
@@ -120,45 +150,81 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2027 arabuluculuk ücret tarifesi açıklandı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Küba Devlet Başkanı Diaz-Canel'den ABD iddialarına yanıt: Tamamen asılsız",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yunanistan'da grip ve Covid-19 alarmı: Maske zorunluluğu geri döndü!",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Kırşehir'de feci kaza... TIR otomobile çarptı: Aynı aileden 4 kişi öldü",
+   "title": "AB, ABD'nin Küba saldırısı sonrası uluslararası hukuka uyulması çağrısı yaptı",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261229-0930-3715",
+   "headline": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "summary": "İstanbul Valiliği, yeni yıl tedbirleri kapsamında kent genelinde 52 bin 239 güvenlik personelinin görev yapacağını bildirdi. Açıklamada, denetimlerin 1667 noktada sürdürüleceği ve sağlık, itfaiye ile AFAD ekiplerinin teyakkuzda olacağı belirtildi.",
+   "x_text": "İstanbul Valiliği, yılbaşı tedbirleri kapsamında kent genelinde 52 bin 239 güvenlik personelinin görev yapacağını açıkladı.\n\nKaynak: Sabah, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "istanbul",
+    "gündem",
+    "yılbaşı"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Istanbul Valiligi",
+    "must": [
+     "İstanbul"
+    ],
+    "alt": [
+     "Istanbul",
+     "Governorate of Istanbul"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/TC_%C4%B0stanbul_Valili%C4%9Fi%2C_2022.jpg/1920px-TC_%C4%B0stanbul_Valili%C4%9Fi%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:TC_%C4%B0stanbul_Valili%C4%9Fi,_2022.jpg",
+    "title": "File:TC İstanbul Valiliği, 2022.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Modern primat",
+    "w": 4000,
+    "h": 3000
+   },
+   "icon": "genel",
+   "sources": [
+    "Sabah",
+    "TRT Haber",
+    "Cumhuriyet",
+    "CNN Türk",
+    "AA",
+    "Habertürk"
+   ],
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.sabah.com.tr/gundem/2026/12/29/son-dakika-istanbul-valiligi-yilbasi-tedbirlerini-acikladi-52-bin-guvenlik-personeli-gorev-yapacak",
+    "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html",
+    "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html",
+    "https://www.cumhuriyet.com.tr/turkiye/istanbul-valiligi-yilbasi-tedbirlerini-acikladi-8-ilceye-arac-kisitlamasi-2568822",
+    "https://www.cnnturk.com/yerel-haberler/istanbul/istanbul-valiligi-yilbasi-tedbirlerini-duyurdu-3515796",
+    "https://www.aa.com.tr/tr/gundem/istanbulda-yilbasi-tedbirleri-kapsaminda-52-bin-239-kolluk-kuvveti-gorev-yapacak/4174133"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0930-3715.jpg",
+   "ig": "18202326337349718",
+   "x": "6b3353f85a6ad1030a28e64b",
+   "story": "18002617545110118",
+   "reel": "18065949011549174"
+  }
+ ],
  "summary": null
 }
