@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T10:00:05.666390+00:00",
- "items": 634,
- "recent": 613,
- "clusters": 492,
+ "at": "2026-12-29T10:10:05.668534+00:00",
+ "items": 633,
+ "recent": 611,
+ "clusters": 491,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -62,6 +62,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "6. sınıf öğrencisi Elif'in sır ölümü...",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "ciner",
     "dogus",
     "trt"
@@ -69,6 +80,16 @@
    "tips": [],
    "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -82,13 +103,13 @@
   },
   {
    "groups": [
-    "albayrak",
     "ciner",
-    "demiroren"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Yoğun bakımda akılalmaz olay! Hemşire emziği ağzına bantladı",
-   "score": 7.0
+   "title": "Akaryakıta otomatik ÖTV artışı yapılmayacak mı?",
+   "score": 7.5
   },
   {
    "groups": [
@@ -118,7 +139,7 @@
    ],
    "tips": [],
    "title": "Milyonlarca televizyon aynı anda bozulacak: Kritik tarih belli oldu",
-   "score": 7.5
+   "score": 0
   },
   {
    "groups": [
@@ -129,73 +150,8 @@
    "tips": [],
    "title": "Fatih'te büyük panik! Kafedeki kahve makinesi bomba gibi patladı",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "6. sınıf öğrencisi yatağında ölü bulundu",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "395 internet sitesine erişim engeli getirildi",
-   "score": 7.5
   }
  ],
- "picks": [
-  {
-   "id": "20261229-1300-3232",
-   "headline": "Yazılım hatası milyonlarca televizyonu etkileyebilir",
-   "summary": "Televizyonların tarih ve saati hesaplama biçiminden kaynaklanan yazılım hatalarının, 2038 yılında elektronik program rehberlerini devre dışı bırakabileceği bildirildi. Sorunun özellikle dijital karasal yayın kullanan internet erişimsiz cihazları etkilemesi beklenirken, çözüm için 2034 yılı veya yazılım güncellemesi seçenekleri tartışılıyor.",
-   "x_text": "Televizyonların tarih ve saati hesaplama biçiminden kaynaklanan iki ayrı yazılım hatasının, 2038 yılında elektronik program rehberlerinin çalışmasını durdurabileceği açıklandı. Sorunun dijital karasal yayın kullanan cihazları etkilemesi bekleniyor.\n\nKaynak: Sözcü, Milliyet",
-   "category": "Teknoloji",
-   "hashtags": [
-    "teknoloji",
-    "televizyon",
-    "dunya",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "teknoloji",
-   "sources": [
-    "Sözcü",
-    "Milliyet",
-    "TRT Haber"
-   ],
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.sozcu.com.tr/milyonlarca-televizyon-ayni-anda-bozulacak-kritik-tarih-belli-oldu-p394616",
-    "https://www.milliyet.com.tr/dunya/kabus-geri-donuyor-tarih-verildi-milyonlarca-televizyon-ayni-anda-bozulacak-7833231",
-    "https://www.trthaber.com/haber/dunya/milyonlarca-televizyon-2038de-bozulabilir-968243.html",
-    "https://www.trthaber.com/haber/dunya/milyonlarca-televizyon-2038de-bozulabilir-968243.html"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1300-3232.jpg",
-   "ig": "18369421273217256",
-   "x": "6b3385055a6ad1030a3c11c6",
-   "story": "18124643414051580"
-  }
- ],
+ "picks": [],
  "summary": null
 }
