@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T19:00:05.669466+00:00",
+ "at": "2026-12-29T19:10:05.695039+00:00",
  "items": 641,
  "recent": 615,
- "clusters": 477,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,11 +33,12 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Kurum'dan dönüşüm çağrısı",
+   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
    "score": 0
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
     "dogus",
     "dw",
@@ -57,7 +58,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
+   "title": "ÖSYM SAĞLIK BAKANLIĞI KILAVUZ 2026| SAĞLIK BAKANLIĞI PERSONEL ALIMI TERCİH EKRANI: ÖSYM Sağlık Bakanlığı Sözleşmeli Personel Alımı Tercihi Nasıl Yapılır, Nereden? KPSS-2026/3 Tercih Kılavuzu",
    "score": 0
   },
   {
@@ -74,35 +75,35 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Yurt dışına kaçarken TIR dorsesinde yakalanmıştı: Provokatör Arif Kocabıyık hakkında yeni karar",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
+   "title": "Dünyadan ABD’ye Küba tepkileri",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
    "score": 0
   },
   {
@@ -119,9 +120,29 @@
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "dogus"
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "turkuvaz"
    ],
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
@@ -129,83 +150,15 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "albayrak",
     "dogus",
-    "sozcu"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Van'da deprem yaralarını sarmak için dev seferberlik: 618 konteyner ve 1497 çadır kuruldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İstanbul'da trafik alarm veriyor: En yoğun bölgeler açıklandı",
+   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
    "score": 7.0
   }
  ],
- "picks": [
-  {
-   "id": "20261229-2200-6856",
-   "headline": "TIR dorsesinde yakalanan Arif Kocabıyık'a tahliye kararı",
-   "summary": "Yargıtay'ın bozma kararının ardından yeniden görülen davada, yaklaşık 6 aydır tutuklu bulunan Arif Kocabıyık hakkında yurt dışına çıkış yasağıyla tahliye kararı verildi. Kocabıyık, Edirne'de bir TIR dorsesinin altında gizlenirken yakalanmıştı.",
-   "x_text": "TIR dorsesinde yakalanan Arif Kocabıyık'a tahliye kararı. Yargıtay'ın bozma kararının ardından yeniden görülen davada Kocabıyık, yurt dışına çıkış yasağı uygulanarak serbest bırakıldı.\n\nKaynak: Yeni Şafak, Hürriyet",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "arifkocabıyık",
-    "edirne",
-    "haber"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "yargi",
-   "sources": [
-    "Yeni Şafak",
-    "Hürriyet",
-    "Sözcü",
-    "Cumhuriyet"
-   ],
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.yenisafak.com/galeri/gundem/yurt-disina-kacarken-tir-dorsesinde-yakalanmisti-provokator-arif-kocabiyik-hakkinda-yeni-karar-4887028",
-    "https://www.hurriyet.com.tr/gundem/tirin-altinda-yakalanip-tutuklanmisti-arif-kocabiyika-tahliye-karari-43430954",
-    "https://www.sozcu.com.tr/tir-dorsesinin-altinda-yakalanmisti-arif-kocabiyik-a-tahliye-p394684",
-    "https://www.cumhuriyet.com.tr/turkiye/tir-dorsesinin-altinda-yakalanmisti-sosyal-medya-unlusu-arif-kocabiyik-hakkinda-tahliye-karari-2569010"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2200-6856.jpg",
-   "ig": "18134523671298227",
-   "x": "6b340377f825697b2262bbc8",
-   "story": "18151209361589463",
-   "reel": "17974191525228273"
-  }
- ],
+ "picks": [],
  "summary": null
 }
