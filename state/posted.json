@@ -1482,5 +1482,37 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1920-2564.jpg",
   "groups": 5,
   "ig": "18447643846196570"
+ },
+ {
+  "at": "2026-12-29T20:10:05.719472+03:00",
+  "at_utc": "2026-12-29T17:10:05.719472+00:00",
+  "stems": [
+   "ailel",
+   "arkam",
+   "ayda",
+   "bahçe",
+   "bakan",
+   "bizde",
+   "bizim",
+   "dan",
+   "deki",
+   "devle",
+   "ilişk",
+   "kampa",
+   "kavuş",
+   "kurum",
+   "mutlu",
+   "payla",
+   "rahat",
+   "yarıs",
+   "yuval"
+  ],
+  "breaking": false,
+  "id": "20261229-2010-7350",
+  "headline": "Bakan Kurum, Bahçelievler'de tamamlanan Yarısı Bizden projesini paylaştı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2010-7350.jpg",
+  "groups": 3,
+  "ig": "18114108263363379"
  }
 ]
