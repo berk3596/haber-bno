@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T14:10:05.775234+00:00",
- "items": 635,
- "recent": 612,
- "clusters": 492,
+ "at": "2026-12-29T14:20:05.757373+00:00",
+ "items": 634,
+ "recent": 611,
+ "clusters": 491,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -34,30 +34,8 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "title": "SON DAKİKA | Danıştay'dan Şahap Kavcıoğlu ve 4 yönetici hakkında soruşturma kararı",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "YILBAŞINDA HAVA NASIL OLACAK? İstanbul'a Yağmur, Kar Yağacak Mı? Meteoroloji'den Yılbaşı Uyarısı - Uzmanlar Kar İçin Tarih Verdi",
-   "score": 11.5
   },
   {
    "groups": [
@@ -69,6 +47,79 @@
    "tips": [],
    "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sağlık Bakanlığı sözleşmeli personel alımı için tercihler yarın başlıyor",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Mardin’de 2022 doğumlu bir çocuk, kalp krizi geçirerek hayatını kaybetti.",
+   "score": 6.57
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerine takdim edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yeni yılda hava nasıl olacak?",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! Kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -98,56 +149,6 @@
    ],
    "tips": [],
    "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerine takdim edildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! Kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
    "score": 7.0
   }
  ],
