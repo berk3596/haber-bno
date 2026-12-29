@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T19:40:05.658904+00:00",
- "items": 640,
- "recent": 613,
- "clusters": 475,
+ "at": "2026-12-29T19:50:05.667443+00:00",
+ "items": 641,
+ "recent": 614,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,7 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
     "demiroren",
     "dogus",
     "dw",
@@ -34,18 +33,6 @@
    ],
    "tips": [],
    "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
    "score": 0
   },
   {
@@ -74,17 +61,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dw",
     "sozcu",
@@ -92,6 +68,17 @@
    ],
    "tips": [],
    "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
    "score": 0
   },
   {
@@ -119,6 +106,16 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Süper Loto çekiliş sonuçları belli oldu: 29 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "ciner",
     "demiroren",
     "dogus"
@@ -139,13 +136,13 @@
   },
   {
    "groups": [
-    "albayrak",
+    "demiroren",
     "dogus",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
-   "score": 7.0
+   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
+   "score": 0
   },
   {
    "groups": [
