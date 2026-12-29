@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T14:30:05.754051+00:00",
- "items": 635,
- "recent": 612,
- "clusters": 489,
+ "at": "2026-12-29T14:40:05.756220+00:00",
+ "items": 636,
+ "recent": 613,
+ "clusters": 488,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,7 @@
  "top": [
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -35,6 +36,18 @@
    "tips": [],
    "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "score": 11.5
   },
   {
    "groups": [
@@ -61,18 +74,6 @@
   {
    "groups": [
     "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Mardin’de 2022 doğumlu bir çocuk, kalp krizi geçirerek hayatını kaybetti.",
-   "score": 6.4
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
@@ -80,7 +81,7 @@
     "tip_bpt"
    ],
    "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 6.93
+   "score": 6.77
   },
   {
    "groups": [
@@ -115,44 +116,49 @@
   {
    "groups": [
     "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! Kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
    "title": "Konya'da çöken binanın ardından 3 şüpheli daha gözaltında",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerine takdim edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yeni yılda hava nasıl olacak?",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Aralık ayı enflasyon beklentisi açıklandı! Ekonomistlerin tahmini yüzde 0,75",
+   "score": 9.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "title": "Başkan Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "skipped": "writer"
+  }
+ ],
  "summary": null
 }
