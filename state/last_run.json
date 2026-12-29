@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T17:40:33.263238+00:00",
- "items": 639,
- "recent": 614,
- "clusters": 477,
+ "at": "2026-12-29T17:50:05.652179+00:00",
+ "items": 640,
+ "recent": 615,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,9 +20,22 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 14
  },
  "top": [
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum'dan dönüşüm çağrısı",
+   "score": 0
+  },
   {
    "groups": [
     "aa",
@@ -50,7 +63,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
@@ -58,17 +70,6 @@
    ],
    "tips": [],
    "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
    "score": 0
   },
   {
@@ -118,23 +119,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 7.0
-  },
-  {
-   "groups": [
+    "aa",
     "albayrak",
-    "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı",
-   "score": 7.0
+   "title": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
+   "score": 9.0
   },
   {
    "groups": [
@@ -143,20 +134,35 @@
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
-   "score": 9.0
+   "title": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu",
+   "score": 0
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "aa",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
-   "score": 7.0
+   "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Borsa günü yükselişle tamamladı",
+   "score": 9.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "title": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
+   "skipped": "writer"
+  }
+ ],
  "summary": null
 }
