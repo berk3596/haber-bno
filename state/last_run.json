@@ -1,16 +1,16 @@
 {
- "at": "2026-12-29T06:00:48.693987+00:00",
- "items": 625,
- "recent": 596,
- "clusters": 453,
+ "at": "2026-12-29T06:10:06.997278+00:00",
+ "items": 629,
+ "recent": 600,
+ "clusters": 452,
  "errors": {},
  "counts": {
-  "AA": 20,
+  "AA": 21,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,21 +20,36 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 15
  },
  "top": [
   {
    "groups": [
     "aa",
-    "albayrak",
+    "bbc",
+    "ciner",
     "cumhuriyet",
-    "dogus",
+    "demiroren",
+    "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "title": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
+   "score": 16.0
   },
   {
    "groups": [
@@ -62,18 +77,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Küba'da ABD'nin saldırısı protesto edildi",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu",
@@ -85,13 +88,13 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
+    "ciner",
+    "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Latin Amerika ülkelerinden ABD'nin Küba saldırısına farklı tepkiler",
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
    "score": 0
   },
   {
@@ -106,13 +109,13 @@
   },
   {
    "groups": [
-    "ciner",
     "cumhuriyet",
-    "demiroren"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği, yılbaşı tedbirlerini duyurdu:",
-   "score": 7.5
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "score": 0
   },
   {
    "groups": [
@@ -121,18 +124,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Türkiye Kupası Galatasaray'ın!",
+   "title": "Kadınlar basketbolu Türkiye Kupası finali olaylar nedeniyle ertelendi",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
+    "aa",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Son dakika... İstanbul'da yılbaşı önlemleri açıklandı: 8 ilçeye araç yasağı getirildi",
-   "score": 7.0
+   "title": "Küba Devlet Başkanı DiazCanel, ABD'de yaşayan Kübalılara seslendi",
+   "score": 0
   },
   {
    "groups": [
@@ -147,11 +150,11 @@
   {
    "groups": [
     "aa",
-    "sozcu",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Küba Devlet Başkanı Diaz-Canel'den ABD iddialarına yanıt: Tamamen asılsız",
+   "title": "Yunanistan'da hastanelerde maske zorunluluğu başladı",
    "score": 0
   }
  ],
