@@ -13,5 +13,4 @@
 - Hashtag: Instagram'da 4 konu etiketi + #haberbno (IG sınırı 5); X'te hashtag YOK (OWNER 2026-12-27).
 - IG biçimi (OWNER 2026-12-29): fotoğraf gönderisi YOK; her haber ana akışta Reels (9 sn kart videosu, share_to_feed=true), Reels olmazsa yedek fotoğraf. Hikâye yalnız son dakika / 4+ kaynak.
   21:00 "Bugün Ne Oldu" (5-7 haber, kaydırmalı + X), 08:00 "Güne Başlarken" (son 11 saatten 3+ haber) kaydırmalı gönderi olarak kalır. state/summaries.json.
-  21:00 "Bugün Ne Oldu" (5-7 haber, kaydırmalı + X), 08:00 "Güne Başlarken" (son 11 saatten 3+ haber). state/summaries.json.
 - Tanıtım gönderisi: şimdilik YOK (OWNER). X'te gelişmeleri aynı zincire ekleme: henüz yapılmadı.
