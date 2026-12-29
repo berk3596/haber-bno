@@ -1268,5 +1268,27 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1340-7296.jpg",
   "groups": 4,
   "ig": "18125445926061604"
+ },
+ {
+  "at": "2026-12-29T14:20:05.672609+03:00",
+  "at_utc": "2026-12-29T11:20:05.672609+00:00",
+  "stems": [
+   "2026",
+   "damga",
+   "dış",
+   "polit",
+   "sayıl",
+   "türk",
+   "vurdu",
+   "yapay",
+   "zeka"
+  ],
+  "breaking": false,
+  "id": "20261229-1420-4319",
+  "headline": "Türkiye'nin diplomatik misyon sayısı 267'ye ulaştı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1420-4319.jpg",
+  "groups": 3,
+  "ig": "18387396160209139"
  }
 ]
