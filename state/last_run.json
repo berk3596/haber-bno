@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T23:00:05.661441+00:00",
+ "at": "2026-12-29T23:36:12.986223+00:00",
  "items": 644,
- "recent": 618,
- "clusters": 461,
+ "recent": 617,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -38,39 +38,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "sozcu",
@@ -93,14 +60,58 @@
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
+    "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
+   "score": 11.5
   },
   {
    "groups": [
@@ -112,37 +123,17 @@
     "tip_bpt"
    ],
    "title": "2027'nin ilk gününde ücretsiz olacak toplu ulaşım hatları: — Marmaray — Başkentray — İZBAN — Sirkeci-Kazlıçeşme Raylı Sistem Hattı — Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı — Ümraniye-Ataşehir-Göztepe Metro Ha",
-   "score": 6.7
+   "score": 6.1
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "dogus",
-    "dw",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
-   "score": 0
+   "title": "Hasta ve çalışan hakları için yeni düzenleme",
+   "score": 7.5
   },
   {
    "groups": [
@@ -151,7 +142,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "1 Ocak'ta 'ücretsiz taşıma' kararı Resmi Gazete'de",
+   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
    "score": 7.5
   }
  ],
