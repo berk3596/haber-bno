@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T12:10:05.745838+00:00",
- "items": 633,
- "recent": 608,
- "clusters": 502,
+ "at": "2026-12-29T12:20:05.763760+00:00",
+ "items": 634,
+ "recent": 609,
+ "clusters": 498,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,11 +28,22 @@
     "aa",
     "demiroren",
     "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
+   "title": "ÖSYM SAĞLIK BAKANLIĞI KILAVUZ 2026| SAĞLIK BAKANLIĞI PERSONEL ALIMI TERCİH EKRANI: ÖSYM Sağlık Bakanlığı Sözleşmeli Personel Alımı Tercihi Nasıl Yapılır, Nereden? KPSS-2026/3 Tercih Kılavuzu",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'de cep telefonu numarası taşıma sayısı 216 milyonu aştı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -56,23 +67,13 @@
   },
   {
    "groups": [
-    "aa",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "demiroren",
+    "cumhuriyet",
     "dogus",
     "sozcu"
    ],
    "tips": [],
    "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
-   "score": 7.5
+   "score": 7.0
   },
   {
    "groups": [
@@ -126,13 +127,13 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Telefon numarası taşıma sayısı Türkiye nüfusunun 2,5 katını geçti",
-   "score": 9.0
+   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
+   "score": 7.0
   },
   {
    "groups": [
