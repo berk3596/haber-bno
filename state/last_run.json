@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T15:00:05.711668+00:00",
- "items": 633,
+ "at": "2026-12-29T15:10:05.722530+00:00",
+ "items": 634,
  "recent": 610,
- "clusters": 479,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,20 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "dw",
+    "medyascope",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "cumhuriyet",
@@ -35,19 +49,6 @@
    ],
    "tips": [],
    "title": "Başkan Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "dw",
-    "medyascope",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
    "score": 0
   },
   {
@@ -94,7 +95,7 @@
     "tip_bpt"
    ],
    "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 6.43
+   "score": 6.27
   },
   {
    "groups": [
