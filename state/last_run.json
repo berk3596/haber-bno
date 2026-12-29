@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T20:20:05.697851+00:00",
+ "at": "2026-12-29T20:30:05.681879+00:00",
  "items": 643,
  "recent": 616,
- "clusters": 484,
+ "clusters": 482,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -81,6 +81,17 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
+   "score": 11.5
+  },
+  {
+   "groups": [
     "demiroren",
     "dw",
     "sozcu",
@@ -143,16 +154,6 @@
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 0
   }
  ],
  "picks": [],
