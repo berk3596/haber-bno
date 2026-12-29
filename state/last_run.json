@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T15:50:05.726235+00:00",
+ "at": "2026-12-29T16:00:05.741049+00:00",
  "items": 637,
  "recent": 614,
- "clusters": 481,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -52,7 +52,19 @@
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Arif Kocabıyık tahliye edildi.",
+   "score": 7.43
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu",
@@ -64,16 +76,14 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 7.6
+   "tips": [],
+   "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
+   "score": 0
   },
   {
    "groups": [
@@ -89,33 +99,12 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "demiroren",
     "dogus"
    ],
    "tips": [],
    "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 7.0
   },
   {
    "groups": [
@@ -156,6 +145,16 @@
    "tips": [],
    "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu",
+   "score": 0
   }
  ],
  "picks": [],
