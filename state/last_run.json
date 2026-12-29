@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T11:30:05.673601+00:00",
+ "at": "2026-12-29T11:40:05.870472+00:00",
  "items": 633,
  "recent": 609,
- "clusters": 501,
+ "clusters": 505,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,14 +25,15 @@
  "top": [
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
+    "albayrak",
+    "ciner",
     "demiroren",
-    "dogus",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
-   "score": 9.5
+   "title": "Cumhurbaşkanı Erdoğan'dan açıklamalar",
+   "score": 0
   },
   {
    "groups": [
@@ -47,13 +48,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
+    "aa",
+    "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
    "score": 9.5
   },
   {
@@ -78,6 +78,26 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "dogus"
@@ -85,6 +105,16 @@
    "tips": [],
    "title": "Kırmızı bültenle aranan deprem davası sanığı yakalandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "2 turistin öldüğü otel yangınında 2 sanığa hapis",
+   "score": 7.0
   },
   {
    "groups": [
@@ -98,22 +128,12 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kabus geri dönüyor, tarih verildi! Milyonlarca televizyon aynı anda bozulacak",
-   "score": 0
-  },
-  {
-   "groups": [
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Antalya'da 2 turistin öldüğü otel yangını davasında karar çıktı",
+   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
    "score": 7.0
   },
   {
@@ -123,28 +143,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump'ın bir gecede vurduğu Küba, Türkiye'deki nükleer füzeleri nasıl etkisiz hale getirdi?",
+   "title": "Milyonlarca televizyon aynı anda bozulacak: Kritik tarih belli oldu",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Arabuluculuğun yeni ücret tarifesi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Mardinde 4 yaşındaki çocuk kalp krizi geçirdi",
-   "score": 7.0
   }
  ],
  "picks": [],
