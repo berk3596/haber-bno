@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T05:30:05.654535+00:00",
- "items": 626,
+ "at": "2026-12-29T05:40:05.882224+00:00",
+ "items": 625,
  "recent": 594,
- "clusters": 460,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,7 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
     "bbc",
     "ciner",
     "cumhuriyet",
@@ -40,14 +39,15 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
    "score": 0
   },
   {
@@ -64,6 +64,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump’ın saçma savaş bahanesi: İHA'sı var diyerek Küba'ya saldırdı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -72,6 +84,17 @@
    ],
    "tips": [],
    "title": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
    "score": 0
   },
   {
@@ -87,13 +110,14 @@
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
-    "dogus",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 0
+   "title": "Yer: İstanbul, Fatih! Denizde ceset bulundu: Kimliği belli oldu",
+   "score": 9.0
   },
   {
    "groups": [
@@ -107,42 +131,12 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye Kupası Galatasaray'ın!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Küba Devlet Başkanı DiazCanel, ABD'de yaşayan Kübalılara seslendi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba saldırısı nedeniyle BMGK'yi acil toplantıya çağırdı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
+   "title": "Akım videosu çığlık çığlığa bitti",
    "score": 0
   },
   {
@@ -152,10 +146,25 @@
     "trt"
    ],
    "tips": [],
-   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
+   "title": "Adıyaman'da 3.9 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AK Parti Sözcüsü Çelik ABD'nin Küba'ya saldırısı hakkında konuştu: Kabul edilemez",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "title": "Yer: İstanbul, Fatih! Denizde ceset bulundu: Kimliği belli oldu",
+   "skipped": "skip"
+  }
+ ],
  "summary": null
 }
