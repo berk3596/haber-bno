@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T21:10:05.647752+00:00",
- "items": 641,
- "recent": 614,
- "clusters": 474,
+ "at": "2026-12-29T21:20:05.711619+00:00",
+ "items": 642,
+ "recent": 615,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,9 +20,33 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 16
  },
  "top": [
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım",
+   "score": 0
+  },
   {
    "groups": [
     "albayrak",
@@ -32,18 +56,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
   },
   {
@@ -81,13 +94,45 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: ABD Küba'yı vurdu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
-    "dogus",
-    "turkuvaz"
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
+   "score": 9.0
   },
   {
    "groups": [
@@ -101,52 +146,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bakan Kurum’dan Yarısı Bizden paylaşımı: Yuvalarına 18 ayda kavuşan ailelerimizin mutluluğu bizim de mutluluğumuz",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
+   "title": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
    "score": 0
   }
  ],
