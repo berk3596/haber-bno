@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T22:30:05.685349+00:00",
- "items": 642,
- "recent": 616,
- "clusters": 457,
+ "at": "2026-12-29T22:40:05.773460+00:00",
+ "items": 643,
+ "recent": 617,
+ "clusters": 462,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -38,27 +38,25 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
-   "score": 0
+   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
+   "score": 9.5
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "sozcu",
-    "trt",
+    "dogus",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları ele geçirildi",
-   "score": 0
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "score": 11.5
   },
   {
    "groups": [
@@ -75,44 +73,52 @@
    "groups": [
     "aa",
     "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
     "dogus",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 11.5
+   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
+   "score": 7.5
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
+    "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
+    "dogus",
     "dw",
-    "sozcu",
-    "trt"
+    "medyascope"
    ],
    "tips": [],
-   "title": "Trump’ın Küba saldırısının perde arkası: Uzman isim ABD’nin asıl hedefini açıkladı",
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
    "score": 0
   },
   {
@@ -127,32 +133,22 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "dogus",
-    "dw",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "title": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu... 6 adet için daha imzalar atıldı, ülke ekonomisine toplam katkısı 35 milyarı doları aşkın",
    "score": 0
   }
  ],
