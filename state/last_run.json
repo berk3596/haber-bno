@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T08:20:05.674908+00:00",
+ "at": "2026-12-29T08:30:05.873573+00:00",
  "items": 635,
- "recent": 612,
- "clusters": 472,
+ "recent": 613,
+ "clusters": 482,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,23 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "6 Şubat depremlerinde Hatay’da 56 kişinin yaşamını yitirdiği Nilüfer Apartmanı davasında, kırmızı bültenle aranan firari şüpheli S.S",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "cumhuriyet",
@@ -57,13 +40,37 @@
    "groups": [
     "albayrak",
     "ciner",
-    "demiroren",
+    "cumhuriyet",
     "dogus",
-    "trt"
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "6 Şubat depremlerinde Hatay’da 56 kişinin yaşamını yitirdiği Nilüfer Apartmanı davasında, kırmızı bültenle aranan firari şüpheli S.S",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
    "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 11.5
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kafede kahve makinası patladı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -73,41 +80,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği, yılbaşı önlemlerini duyurdu: 8 ilçeye yasaklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Demirci atölyesinden tarih çıktı: 127 eser ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "395 internet sitesine erişim engeli getirildi",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "dw"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD’nin Küba’ya saldırı gerekçesi gösterdiği İHA’ların hobi düzeyinde kalacak kadar ilkel olduğu ortaya çıktı",
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 8 ilçeye araç kısıtlaması",
    "score": 0
   },
   {
@@ -127,40 +100,121 @@
     "trt"
    ],
    "tips": [],
-   "title": "Türkiye'nin turizm tüketimi 5,1 trilyon lirayı aştı",
+   "title": "Turizmde tüketim değeri 2025'te 5 trilyon 165 milyar lirayı aştı",
    "score": 9.0
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Yunanistan'da Kovid-19 alarmı! Maske zorunluluğu başladı",
-   "score": 0
+   "title": "395 internet sitesine erişim engellendi",
+   "score": 7.5
   },
   {
    "groups": [
     "albayrak",
-    "demiroren",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! 15 ilde kuvvetli yağış, sel, rüzgar ve don bekleniyor",
-   "score": 7.0
+   "title": "Tarihi eser kaçakçılığı operasyonunda 67 obje ile 60 sikke ele geçirildi",
+   "score": 0
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Fatih'te büyük panik! Kafedeki kahve makinesi bomba gibi patladı",
-   "score": 7.0
+   "title": "Küresel piyasalar karışık seyrediyor",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: ABD Küba'yı vurdu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli: 2027 barış yılı olsun, ilk adıma talibiz",
+   "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261229-1130-1490",
+   "headline": "Fatih'te bir kafede kahve makinesi patladı: Ölen ya da yaralanan olmadı",
+   "summary": "İstanbul Fatih'teki Kaleboyu Caddesi'nde bulunan bir kafede kahve makinesi patladı. Olayda ölen ya da yaralanan olmazken, patlamanın etkisiyle kafede maddi hasar meydana geldi. Bölgeye sevk edilen ekipler iş yerinde inceleme başlattı.",
+   "x_text": "Fatih'te bir kafede kahve makinesi patladı: Ölen ya da yaralanan olmadı. İstanbul Fatih'teki Kaleboyu Caddesi'nde meydana gelen patlamada iş yerinde maddi hasar oluşurken, ekipler olay yerinde inceleme başlattı.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Yerel",
+   "hashtags": [
+    "istanbul",
+    "fatih",
+    "gundem"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Fatih Istanbul",
+    "must": [
+     "Fatih"
+    ],
+    "alt": [
+     "Fatih district",
+     "Istanbul Fatih"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Fatih_Mosque_Istanbul_b.jpg/1920px-Fatih_Mosque_Istanbul_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fatih_Mosque_Istanbul_b.jpg",
+    "title": "File:Fatih Mosque Istanbul b.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Aktolgali",
+    "w": 3920,
+    "h": 2204
+   },
+   "icon": "genel",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "CNN Türk",
+    "Cumhuriyet"
+   ],
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.trthaber.com/haber/turkiye/kafede-kahve-makinasi-patladi-968232.html",
+    "https://www.sozcu.com.tr/fatih-te-buyuk-panik-kafedeki-kahve-makinesi-bomba-gibi-patladi-p394567",
+    "https://www.cnnturk.com/turkiye/kafedeki-kahve-makinesi-patladi-buyuk-panik-yasandi-3515953",
+    "https://www.cnnturk.com/yerel-haberler/istanbul/fatihte-bir-kafede-kahve-makinesinin-patlamasi-sonucu-hasar-olustu-3515946",
+    "https://www.cumhuriyet.com.tr/turkiye/fatih-te-buyuk-panik-kafedeki-kahve-makinesi-patladi-2568878"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1130-1490.jpg",
+   "ig": "18138719830771010",
+   "x": "6b336fe42e0f5d2fa0686c84",
+   "story": "18135959183489795",
+   "reel": "18004666743106369"
+  }
+ ],
  "summary": null
 }
