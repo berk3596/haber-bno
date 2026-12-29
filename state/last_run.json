@@ -1,16 +1,16 @@
 {
- "at": "2026-12-29T08:10:05.876859+00:00",
+ "at": "2026-12-29T08:20:05.674908+00:00",
  "items": 635,
  "recent": 612,
- "clusters": 470,
+ "clusters": 472,
  "errors": {},
  "counts": {
-  "AA": 29,
+  "AA": 30,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -55,37 +55,37 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "ciner",
-    "cumhuriyet",
-    "trt",
-    "turkuvaz"
+    "demiroren",
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
+   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği, yılbaşı önlemlerini duyurdu: 8 ilçeye yasaklandı",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "ciner",
     "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Fatih'te büyük panik! Kafedeki kahve makinesi bomba gibi patladı",
-   "score": 9.5
+   "title": "Demirci atölyesinden tarih çıktı: 127 eser ele geçirildi",
+   "score": 0
   },
   {
    "groups": [
@@ -95,8 +95,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "395 internet sitesine erişim engellendi",
+   "title": "395 internet sitesine erişim engeli getirildi",
    "score": 11.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "dw"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD’nin Küba’ya saldırı gerekçesi gösterdiği İHA’ların hobi düzeyinde kalacak kadar ilkel olduğu ortaya çıktı",
+   "score": 0
   },
   {
    "groups": [
@@ -120,26 +132,6 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Ankara'da uyuşturucu operasyonları: 21 şüpheli yakalandı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Piyasalar jeopolitik ve ticari gerilimlerle karışık seyrediyor",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -156,6 +148,16 @@
    ],
    "tips": [],
    "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! 15 ilde kuvvetli yağış, sel, rüzgar ve don bekleniyor",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Fatih'te büyük panik! Kafedeki kahve makinesi bomba gibi patladı",
    "score": 7.0
   }
  ],
