@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T13:30:05.758977+00:00",
- "items": 633,
- "recent": 609,
- "clusters": 486,
+ "at": "2026-12-29T13:40:05.741294+00:00",
+ "items": 631,
+ "recent": 608,
+ "clusters": 490,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -33,7 +33,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "title": "SON DAKİKA | Danıştay'dan Şahap Kavcıoğlu ve 4 yönetici hakkında soruşturma kararı",
    "score": 0
   },
   {
@@ -57,6 +57,16 @@
    "tips": [],
    "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "YILBAŞINDA HAVA NASIL OLACAK? İstanbul'a Yağmur, Kar Yağacak Mı? Meteoroloji'den Yılbaşı Uyarısı - Uzmanlar Kar İçin Tarih Verdi",
+   "score": 7.5
   },
   {
    "groups": [
@@ -100,16 +110,6 @@
   },
   {
    "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "dogus"
@@ -140,13 +140,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
+    "aa",
+    "albayrak",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Yeni yılda hava nasıl olacak?",
-   "score": 7.5
+   "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! Kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
+   "score": 0
   }
  ],
  "picks": [],
