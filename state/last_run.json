@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T17:30:05.724878+00:00",
+ "at": "2026-12-29T17:40:05.705774+00:00",
  "items": 639,
- "recent": 615,
- "clusters": 473,
+ "recent": 614,
+ "clusters": 477,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -23,19 +23,6 @@
   "BPT (ipucu)": 13
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "dw",
-    "medyascope",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -64,7 +51,18 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "dw",
+    "medyascope",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu",
@@ -81,22 +79,21 @@
     "demiroren",
     "sozcu"
    ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Arif Kocabıyık tahliye edildi.",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 9.5
   },
   {
    "groups": [
@@ -132,6 +129,16 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: ABD Küba'yı vurdu",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "trt",
     "turkuvaz"
@@ -143,22 +150,12 @@
   {
    "groups": [
     "aa",
-    "demiroren",
+    "albayrak",
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
+   "title": "Muradiye'ye 618 konteyner ve 1497 çadır kuruldu",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
-   "score": 7.0
   }
  ],
  "picks": [],
