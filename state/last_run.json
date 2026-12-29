@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T12:20:05.763760+00:00",
- "items": 634,
- "recent": 609,
- "clusters": 498,
+ "at": "2026-12-29T12:30:05.780459+00:00",
+ "items": 632,
+ "recent": 607,
+ "clusters": 493,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -32,18 +32,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "ÖSYM SAĞLIK BAKANLIĞI KILAVUZ 2026| SAĞLIK BAKANLIĞI PERSONEL ALIMI TERCİH EKRANI: ÖSYM Sağlık Bakanlığı Sözleşmeli Personel Alımı Tercihi Nasıl Yapılır, Nereden? KPSS-2026/3 Tercih Kılavuzu",
+   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye'de cep telefonu numarası taşıma sayısı 216 milyonu aştı",
-   "score": 9.0
   },
   {
    "groups": [
@@ -88,21 +78,41 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
     "ciner",
     "dogus"
    ],
    "tips": [],
    "title": "Kırmızı bültenle aranan deprem davası sanığı yakalandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Gıda standartlarında yeni dönem! Bakan Yumaklı tek tek anlattı: İşte market raflarındaki düzenlemenin detayları",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Milyonlarca televizyon 2038'de bozulabilir",
    "score": 0
   },
   {
@@ -118,32 +128,20 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "turkuvaz"
+    "dogus"
    ],
    "tips": [],
-   "title": "Gıda standartlarında yeni dönem",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Milyonlarca televizyon 2038'de bozulabilir",
+   "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Murat Ongun ve Hüseyin Köksal hakkında yeni iddianame. 33 yıl hapis cezası talebi",
+   "score": 5.0
   }
  ],
  "picks": [],
