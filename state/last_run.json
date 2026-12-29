@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T20:30:05.681879+00:00",
+ "at": "2026-12-29T20:40:05.697585+00:00",
  "items": 643,
- "recent": 616,
- "clusters": 482,
+ "recent": 615,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,22 +25,11 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "dw",
-    "medyascope"
+    "medyascope",
+    "sozcu"
    ],
    "tips": [],
    "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
@@ -50,33 +39,35 @@
    "groups": [
     "aa",
     "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
     "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dünyadan ABD’ye Küba tepkileri",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "title": "Bakan Kurum’dan Yarısı Bizden paylaşımı: Yuvalarına 18 ayda kavuşan ailelerimizin mutluluğu bizim de mutluluğumuz",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
    "score": 0
   },
   {
@@ -87,7 +78,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
+   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
    "score": 11.5
   },
   {
@@ -98,41 +89,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Yurt dışına kaçarken TIR dorsesinde yakalanmıştı: Provokatör Arif Kocabıyık hakkında yeni karar",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Google’ın Gemini yapay zekası çalındı",
+   "title": "Dünyadan ABD’ye Küba tepkileri",
    "score": 0
   },
   {
@@ -154,6 +111,46 @@
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu... 6 adet için daha imzalar atıldı, ülke ekonomisine toplam katkısı 35 milyarı doları aşkın",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
+   "score": 0
   }
  ],
  "picks": [],
