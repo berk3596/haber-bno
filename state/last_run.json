@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T18:40:05.666019+00:00",
+ "at": "2026-12-29T18:50:05.669373+00:00",
  "items": 640,
  "recent": 614,
- "clusters": 474,
+ "clusters": 476,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -40,19 +40,7 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "dw",
@@ -77,14 +65,37 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Dünyadan ABD’ye Küba tepkileri",
+   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -94,18 +105,18 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "title": "Bakan Kurum'dan dönüşüm çağrısı",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "dw",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "title": "Dünyadan ABD’ye Küba tepkileri",
    "score": 0
   },
   {
@@ -122,42 +133,32 @@
   {
    "groups": [
     "cumhuriyet",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
    "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
   }
  ],
  "picks": [],
