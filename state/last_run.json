@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T02:00:05.898948+00:00",
- "items": 632,
- "recent": 601,
- "clusters": 455,
+ "at": "2026-12-29T03:00:05.669767+00:00",
+ "items": 633,
+ "recent": 599,
+ "clusters": 454,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -36,7 +36,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
    "score": 0
   },
   {
@@ -49,7 +49,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
    "score": 0
   },
   {
@@ -61,7 +73,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Kırşehir-Kayseri yolunda feci kaza! 4 kişi hayatını kaybetti",
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -72,29 +84,58 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Resmi Gazete’de",
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
    "score": 9.5
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "trt"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
    "score": 0
   },
   {
    "groups": [
     "demiroren",
     "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakanlar Çiftçi ve Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını değerlendirdi",
+   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye Kupası Galatasaray'ın!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'ndeki deprem hareketliliği! Prof. Dr. Hasan Sözbilir'den açıklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "‘Sorunlar müzakereyle çözülmeli’ AK Parti Sözcüsü Çelik: Küba’nın egemenliğine saldırı kabul edilemez",
    "score": 0
   },
   {
@@ -103,20 +144,8 @@
     "demiroren",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yunanistan'da grip ve COVID-19 vakalarındaki artış nedeniyle hastanelerde maske takmak zorunlu oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
    "tips": [],
-   "title": "Türkiye Kupası Galatasaray'ın!",
+   "title": "Yunanistan'da Kovid-19 alarmı! Maske zorunluluğu başladı",
    "score": 0
   },
   {
@@ -127,36 +156,6 @@
    ],
    "tips": [],
    "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Esenyurt'ta yıkımı yapılan bina çöktü: O anlar kamerada",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   }
  ],
