@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T18:30:05.650821+00:00",
+ "at": "2026-12-29T18:40:05.666019+00:00",
  "items": 640,
  "recent": 614,
- "clusters": 476,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,6 +26,21 @@
   {
    "groups": [
     "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Google’ın Gemini yapay zekası çalındı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
@@ -34,6 +49,18 @@
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "dw",
+    "medyascope",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
    "score": 0
   },
   {
@@ -51,28 +78,6 @@
   {
    "groups": [
     "demiroren",
-    "dogus",
-    "dw",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bakan Kurum'dan dönüşüm çağrısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
     "dw",
     "sozcu",
     "trt"
@@ -83,53 +88,42 @@
   },
   {
    "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Yurt dışına kaçarken TIR dorsesinde yakalanmıştı: Provokatör Arif Kocabıyık hakkında yeni karar",
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
    "score": 9.0
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Adana'da market çalışanı kediyi tekmeledi: O anlar kamerad",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt",
+    "dogus",
     "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
    ],
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
@@ -148,71 +142,24 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "sozcu"
+    "dogus",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı",
+   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
    "score": 7.0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261229-2130-4041",
-   "headline": "Van Muradiye'de depremlerin ardından 618 konteyner ve 1497 çadır kuruldu",
-   "summary": "Muradiye'de 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından barınma çalışmaları sürüyor. Van Valiliği koordinasyonunda vatandaşlar için 618 konteyner kurulurken, hayvancılığın devamlılığı için 1497 barınma çadırı ve 680 sıvat dağıtıldı.",
-   "x_text": "Van'ın Muradiye ilçesinde meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından yürütülen çalışmalarda vatandaşlar için 618 konteyner, hayvancılıkla uğraşanlar için 1497 barınma çadırı kuruldu.\n\nKaynak: Yeni Şafak, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "van",
-    "muradiye",
-    "deprem",
-    "afad"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Muradiye Van",
-    "must": [
-     "Muradiye"
-    ],
-    "alt": [
-     "Van Turkey",
-     "Muradiye Waterfall"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Muradiye-Waterfall_02.JPG/1920px-Muradiye-Waterfall_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Muradiye-Waterfall_02.JPG",
-    "title": "File:Muradiye-Waterfall 02.JPG",
-    "license": "CC BY-SA 3.0",
-    "artist": "TobiasGr",
-    "w": 2592,
-    "h": 1944
-   },
-   "icon": "deprem",
-   "sources": [
-    "Yeni Şafak",
-    "TRT Haber",
-    "AA"
-   ],
    "groups": [
-    "aa",
-    "albayrak",
+    "cumhuriyet",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.yenisafak.com/galeri/gundem/vanda-depremzedeler-icin-kac-konteyner-kuruldu-iste-son-durum-4887035",
-    "https://www.trthaber.com/haber/turkiye/muradiyeye-618-konteyner-ve-1497-cadir-kuruldu-968328.html",
-    "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-618-konteyner-ve-1497-cadir-kuruldu/4174940"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2130-4041.jpg",
-   "ig": "18138259075689125",
-   "x": "6b33fce8929979eff76177a8",
-   "story": "18140817667736187"
+   "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
+   "score": 7.5
   }
  ],
+ "picks": [],
  "summary": null
 }
