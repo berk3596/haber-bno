@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T08:40:05.643747+00:00",
- "items": 633,
- "recent": 611,
- "clusters": 478,
+ "at": "2026-12-29T08:50:05.651833+00:00",
+ "items": 634,
+ "recent": 612,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -41,7 +41,6 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -53,58 +52,65 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD’nin Küba’ya saldırı gerekçesi gösterdiği İHA’ların hobi düzeyinde kalacak kadar ilkel olduğu ortaya çıktı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yoğun bakımda akılalmaz olay! Hemşire emziği ağzına bantladı",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kafedeki kahve makinesi patladı! Büyük panik yaşandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Demirci atölyesinden tarih çıktı: 127 eser ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
     "dogus"
    ],
    "tips": [],
-   "title": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı",
+   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Fatih'te büyük panik! Kafedeki kahve makinesi bomba gibi patladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul Havalimanı'nda 2027 hedefi 90 milyon yolcu",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Arabuluculukta 2027 ücretleri belli oldu",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "395 internet sitesine erişim engeli getirildi",
    "score": 7.5
   },
   {
@@ -114,7 +120,17 @@
     "cumhuriyet"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "title": "İstanbul Valiliği'nden yılbaşı önlemleri: Havai fişek, maytap yok 8 ilçeye ağır tonajlı araç girişi yasak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump’ın saçma savaş bahanesi: İHA'sı var diyerek Küba'ya saldırdı",
    "score": 0
   },
   {
@@ -126,26 +142,6 @@
    "tips": [],
    "title": "Adana merkezli 5 ilde sahte içki operasyonu: 31 gözaltı",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Diyarbakır’da 6'ncı sınıf öğrencisi Elif, yatağında ölü bulundu",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum, Kars, Ağrı ve Ardahan'da soğuk hava etkili oluyor",
-   "score": 9.0
   },
   {
    "groups": [
