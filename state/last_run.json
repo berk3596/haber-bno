@@ -1,16 +1,16 @@
 {
- "at": "2026-12-29T06:50:05.863953+00:00",
+ "at": "2026-12-29T07:00:05.904820+00:00",
  "items": 627,
  "recent": 600,
- "clusters": 462,
+ "clusters": 463,
  "errors": {},
  "counts": {
-  "AA": 22,
+  "AA": 24,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -64,17 +64,6 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -85,14 +74,25 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği, yılbaşı önlemlerini duyurdu: 8 ilçeye yasaklandı",
-   "score": 0
+   "title": "Küresel piyasalar karışık seyirde! Jeopolitik gerilimler ve ticari riskler gündemde",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Nilüfer Apartmanı davasının firari şüphelisi Irak'tan Türkiye'ye getirildi",
+   "score": 11.0
   },
   {
    "groups": [
@@ -106,12 +106,12 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "dogus",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "title": "Sağlık hizmetlerinde yeni denetim modeli Resmi Gazete’de",
    "score": 0
   },
   {
@@ -126,32 +126,33 @@
   },
   {
    "groups": [
-    "aa",
-    "sozcu",
-    "trt"
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Brezilya Devlet Başkanı Lula da Silva, ABD'nin Küba saldırısı nedeniyle BMGK'yi acil toplantıya çağırdı",
+   "title": "İstanbul Valiliği, yılbaşı önlemlerini duyurdu: 8 ilçeye yasaklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kırşehir'de otomobil ile tırın çarpışması sonucu 4 kişi öldü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Başvurusu reddedilmişti: Mahkemeden yeşil pasaport kararı",
-   "score": 5.0
+   "title": "Demirci atölyesinden tarih çıktı: 127 eser ele geçirildi",
+   "score": 7.0
   }
  ],
  "picks": [],
