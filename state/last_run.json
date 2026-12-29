@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T22:10:05.774138+00:00",
+ "at": "2026-12-29T22:20:05.686349+00:00",
  "items": 642,
- "recent": 617,
- "clusters": 462,
+ "recent": 616,
+ "clusters": 459,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,9 +26,11 @@
   {
    "groups": [
     "aa",
+    "demiroren",
     "dogus",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
    "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
@@ -38,11 +40,22 @@
    "groups": [
     "aa",
     "demiroren",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
    "score": 0
   },
   {
@@ -53,18 +66,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dünyadan ABD’ye Küba tepkileri",
+   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
    "score": 0
   },
   {
@@ -80,9 +82,9 @@
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "dogus"
+    "dogus",
+    "turkuvaz"
    ],
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
@@ -107,16 +109,6 @@
    "tips": [],
    "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
-   "score": 7.5
   },
   {
    "groups": [
@@ -147,6 +139,16 @@
    "tips": [],
    "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Adana'da kaçak sigara üretilen fabrikaya operasyon: 32 gözaltı",
+   "score": 7.0
   }
  ],
  "picks": [],
