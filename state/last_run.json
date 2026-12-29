@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T13:20:05.703049+00:00",
- "items": 632,
+ "at": "2026-12-29T13:30:05.758977+00:00",
+ "items": 633,
  "recent": 609,
- "clusters": 488,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -34,7 +34,7 @@
    ],
    "tips": [],
    "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "score": 13.5
+   "score": 0
   },
   {
    "groups": [
@@ -45,17 +45,6 @@
    ],
    "tips": [],
    "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sakarya'da yılbaşı tedbirleri kapsamında 2 bin 993 personel görev yapacak",
    "score": 0
   },
   {
@@ -131,84 +120,35 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
+    "albayrak",
+    "ciner",
+    "medyascope"
    ],
    "tips": [],
-   "title": "YILBAŞINDA HAVA NASIL OLACAK? İstanbul'a Yağmur, Kar Yağacak Mı? Meteoroloji'den Yılbaşı Uyarısı - Uzmanlar Kar İçin Tarih Verdi",
-   "score": 7.5
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 0
   },
   {
    "groups": [
-    "demiroren",
+    "aa",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
-  }
- ],
- "picks": [
+   "title": "TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerine takdim edildi",
+   "score": 9.0
+  },
   {
-   "id": "20261229-1620-6988",
-   "headline": "Danıştay, eski BDDK Başkanı Şahap Kavcıoğlu hakkındaki soruşturma iznini kesinleştirdi",
-   "summary": "Danıştay 1. Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ve 4 kurum yöneticisi hakkında verilen soruşturma iznine yapılan itirazı oy birliğiyle reddetti. Kararla birlikte fon soruşturması kapsamında verilen soruşturma izinleri kesinleşmiş oldu.",
-   "x_text": "Danıştay, eski BDDK Başkanı Şahap Kavcıoğlu ve 4 kurum yöneticisi hakkında verilen soruşturma iznine yönelik itirazı oy birliğiyle reddetti. Kararla birlikte soruşturma izinleri kesinleşti.\n\nKaynak: NTV, CNN Türk",
-   "category": "Gündem",
-   "hashtags": [
-    "danıştay",
-    "şahapkavcıoğlu",
-    "bddk",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Sahap Kavcioglu",
-    "must": [
-     "Sahap",
-     "Kavcioglu"
-    ],
-    "alt": [
-     "Şahap Kavcıoğlu"
-    ]
-   },
-   "photo": null,
-   "icon": "yargi",
-   "sources": [
-    "NTV",
-    "CNN Türk",
-    "Sözcü",
-    "Medyascope",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
    "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus",
-    "medyascope",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/danistaydan-sahap-kavcioglu-karari-1757830",
-    "https://www.cnnturk.com/ekonomi/son-dakika-danistaydan-sahap-kavcioglu-ve-4-yonetici-hakkinda-sorusturma-karari-3516206",
-    "https://www.sozcu.com.tr/sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-p394683",
-    "https://medyascope.tv/2026/12/29/danistaydan-sahap-kavcioglu-ve-dort-bddk-yoneticisi-hakkinda-sorusturma-iznine-onay/",
-    "https://www.cumhuriyet.com.tr/turkiye/fon-sorusturmasinda-yeni-gelisme-danistay-dan-sahap-kavcioglu-karari-sorusturma-izni-kesinlesti-2568970",
-    "https://www.yenisafak.com/gundem/eski-bbdk-baskani-sahap-kavcioglu-hakkinda-sorusturma-izni-4886976"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1620-6988.jpg",
-   "ig": "18124516687984075",
-   "x": "6b33b3cd131484acaef90fe3",
-   "story": "18084174728414137",
-   "reel": "18119167006857671"
+   "title": "Yeni yılda hava nasıl olacak?",
+   "score": 7.5
   }
  ],
+ "picks": [],
  "summary": null
 }
