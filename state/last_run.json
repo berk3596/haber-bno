@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T04:30:05.715168+00:00",
- "items": 616,
- "recent": 582,
- "clusters": 452,
+ "at": "2026-12-29T04:40:05.919919+00:00",
+ "items": 629,
+ "recent": 595,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 56,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -41,6 +41,19 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "dogus",
@@ -60,7 +73,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Amerika’nın bitmeyen Küba meselesi",
+   "title": "Latin Amerika ülkelerinden ABD'nin Küba saldırısına farklı tepkiler",
    "score": 0
   },
   {
@@ -76,17 +89,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus",
@@ -98,33 +100,14 @@
   },
   {
    "groups": [
+    "bbc",
     "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde deprem hareketliği",
+   "title": "Trump: ABD Küba'yı vurdu",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Küba Devlet Başkanı DiazCanel: ABD'nin diyalog iddiaları tamamen asılsız",
-   "score": 9.0
   },
   {
    "groups": [
@@ -139,21 +122,41 @@
   {
    "groups": [
     "aa",
-    "albayrak",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
+   "title": "Küba Devlet Başkanı Diaz-Canel'den ABD iddialarına yanıt: Tamamen asılsız",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dw",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'li Senatör Sanders'tan ABD'nin Küba'ya yönelik saldırısına tepki",
    "score": 0
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
+    "albayrak",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
+   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
    "score": 0
   }
  ],
