@@ -1409,5 +1409,34 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2130-4041.jpg",
   "groups": 3,
   "ig": "18138259075689125"
+ },
+ {
+  "at": "2026-12-29T22:00:05.669466+03:00",
+  "at_utc": "2026-12-29T19:00:05.669466+00:00",
+  "stems": [
+   "altın",
+   "arif",
+   "dorse",
+   "dışın",
+   "karar",
+   "kaçar",
+   "kocab",
+   "medya",
+   "provo",
+   "sosya",
+   "tahli",
+   "tutuk",
+   "tır",
+   "yakal",
+   "yurt",
+   "ünlüs"
+  ],
+  "breaking": false,
+  "id": "20261229-2200-6856",
+  "headline": "TIR dorsesinde yakalanan Arif Kocabıyık'a tahliye kararı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2200-6856.jpg",
+  "groups": 4,
+  "ig": "18134523671298227"
  }
 ]
