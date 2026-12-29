@@ -1407,5 +1407,31 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2100-5079.jpg",
   "groups": 4,
   "ig": "18124296551060557"
+ },
+ {
+  "at": "2026-12-29T21:30:05.650821+03:00",
+  "at_utc": "2026-12-29T18:30:05.650821+00:00",
+  "stems": [
+   "1497",
+   "618",
+   "depre",
+   "dev",
+   "ilçes",
+   "konte",
+   "kurul",
+   "murad",
+   "sarma",
+   "sefer",
+   "van",
+   "yaral",
+   "çadır"
+  ],
+  "breaking": false,
+  "id": "20261229-2130-4041",
+  "headline": "Van Muradiye'de depremlerin ardından 618 konteyner ve 1497 çadır kuruldu",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2130-4041.jpg",
+  "groups": 3,
+  "ig": "18138259075689125"
  }
 ]
