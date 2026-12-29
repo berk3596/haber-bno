@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T03:20:05.881833+00:00",
+ "at": "2026-12-29T03:30:05.729410+00:00",
  "items": 633,
  "recent": 599,
  "clusters": 452,
@@ -29,7 +29,6 @@
     "bbc",
     "ciner",
     "cumhuriyet",
-    "demiroren",
     "dogus",
     "dw",
     "sozcu",
@@ -49,20 +48,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanı Hakan Fidan, Suudi Arabistanlı mevkidaşı ile görüştü",
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
    "score": 0
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
+    "albayrak",
     "cumhuriyet",
-    "dw",
-    "trt",
+    "demiroren",
+    "dogus",
+    "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -79,14 +78,14 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "dogus",
-    "sozcu",
+    "dw",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Kırşehir’de feci kaza. 4 kişi hayatını kaybetti",
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
@@ -97,7 +96,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Resmi Gazete’de",
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
    "score": 9.5
   },
   {
@@ -109,16 +108,6 @@
    ],
    "tips": [],
    "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye Kupası Galatasaray'ın!",
    "score": 0
   },
   {
@@ -159,6 +148,16 @@
    ],
    "tips": [],
    "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Meksika, ABD'nin Küba'ya saldırısının ardından askeri faaliyetlerin derhal durdurulmasını istedi",
    "score": 0
   }
  ],
