@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T16:40:05.824531+00:00",
- "items": 637,
- "recent": 614,
- "clusters": 481,
+ "at": "2026-12-29T16:50:05.768184+00:00",
+ "items": 638,
+ "recent": 615,
+ "clusters": 476,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,14 +26,16 @@
   {
    "groups": [
     "aa",
-    "albayrak",
+    "ciner",
     "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Google’ın Gemini yapay zekası çalındı",
    "score": 0
   },
   {
@@ -46,7 +48,20 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Danıştay'dan kararını verdi: Şahap Kavcıoğlu ve 4 yöneticinin soruşturma izinleri kesinleşti",
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
   },
   {
@@ -58,7 +73,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Sağlık Bakanlığı sözleşmeli personel alımı için tercihler yarın başlıyor",
+   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
    "score": 0
   },
   {
@@ -72,18 +87,7 @@
     "tip_bpt"
    ],
    "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 6.76
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Gemini modellerine siber saldırı",
-   "score": 0
+   "score": 6.6
   },
   {
    "groups": [
@@ -97,6 +101,56 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Borsa salı gününü yükselişle tamamladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren"
@@ -104,56 +158,6 @@
    "tips": [],
    "title": "Market çalışanından skandal hareket: O anlar kamerada",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD Başkanı Trump, İran'ın anlaşmaya muhtaç olduğunu savundu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Borsa günü yükselişle tamamladı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İran, ABD'nin ablukası nedeniyle düşen petrol ihracatını halka açıyor",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yeni yılda hava nasıl olacak?",
-   "score": 9.0
   }
  ],
  "picks": [],
