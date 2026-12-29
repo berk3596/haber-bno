@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T13:00:05.768648+00:00",
- "items": 634,
- "recent": 611,
- "clusters": 493,
+ "at": "2026-12-29T13:10:05.765635+00:00",
+ "items": 632,
+ "recent": 609,
+ "clusters": 494,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,18 @@
   "BPT (ipucu)": 11
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "score": 11.5
+  },
   {
    "groups": [
     "aa",
@@ -44,6 +56,16 @@
    "tips": [],
    "title": "Prof. Dr. Medaim Yanık son yolculuğuna uğurlandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Murat Ongun ve Hüseyin Köksal hakkında yeni iddianame. 33 yıl hapis cezası talebi",
+   "score": 7.0
   },
   {
    "groups": [
@@ -77,16 +99,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "dogus"
@@ -107,16 +119,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Gıda standartlarında yeni dönem",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "demiroren"
@@ -127,21 +129,22 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "TIR dorsesinin altında yakalanmıştı... Arif Kocabıyık'a tahliye",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "albayrak",
     "dogus"
    ],
    "tips": [],
    "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "score": 5.0
   }
  ],
  "picks": [],
