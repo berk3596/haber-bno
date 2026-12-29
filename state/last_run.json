@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T17:20:05.929699+00:00",
- "items": 638,
- "recent": 614,
- "clusters": 474,
+ "at": "2026-12-29T17:30:05.724878+00:00",
+ "items": 639,
+ "recent": 615,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -39,6 +39,19 @@
   {
    "groups": [
     "aa",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum'dan dönüşüm çağrısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
@@ -46,19 +59,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
+   "title": "Cumhurbaşkanı Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
    "score": 0
   },
   {
@@ -70,7 +71,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "ÖSYM SAĞLIK BAKANLIĞI KILAVUZ 2026| SAĞLIK BAKANLIĞI PERSONEL ALIMI TERCİH EKRANI: ÖSYM Sağlık Bakanlığı Sözleşmeli Personel Alımı Tercihi Nasıl Yapılır, Nereden? KPSS-2026/3 Tercih Kılavuzu",
+   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
    "score": 0
   },
   {
@@ -84,7 +85,18 @@
     "tip_bpt"
    ],
    "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 6.1
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -110,12 +122,22 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "trt"
+    "albayrak",
+    "dogus",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Gemini modellerine siber saldırı",
+   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Google skandalı duyurdu! Gemini modellerine ait kodlar ele geçirildi!",
    "score": 0
   },
   {
@@ -136,26 +158,6 @@
    ],
    "tips": [],
    "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
    "score": 7.0
   }
  ],
