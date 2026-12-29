@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T18:10:05.698616+00:00",
+ "at": "2026-12-29T18:20:05.665041+00:00",
  "items": 639,
- "recent": 613,
- "clusters": 477,
+ "recent": 614,
+ "clusters": 476,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -65,7 +65,19 @@
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Arif Kocabıyık tahliye edildi.",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu",
@@ -83,7 +95,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Kurum'dan dönüşüm çağrısı",
+   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
    "score": 0
   },
   {
@@ -100,23 +112,21 @@
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "dogus",
+    "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 0
+   "tips": [],
+   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
+   "score": 7.5
   },
   {
    "groups": [
-    "cumhuriyet",
+    "albayrak",
     "dogus",
-    "sozcu"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
    "score": 7.0
   },
   {
@@ -141,22 +151,12 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "OCAK AYI KİRA ARTIŞ ORANI: Ocak Ayı Kira Zammı Yüzde Kaç Olacak, Ne Zaman Açıklanacak? Aralık Ayı Enflasyon Oranı Ne Zaman Açıklanacak? Gözler TÜİK Kira Zammında",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
-    "albayrak",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Van'da deprem yaralarını sarmak için dev seferberlik: 618 konteyner ve 1497 çadır kuruldu",
+   "title": "Alman eposta platformu CleverReach'e siber saldırı düzenlendi",
    "score": 9.0
   }
  ],
