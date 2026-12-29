@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T11:40:05.870472+00:00",
- "items": 633,
- "recent": 609,
- "clusters": 505,
+ "at": "2026-12-29T11:50:05.682536+00:00",
+ "items": 632,
+ "recent": 608,
+ "clusters": 501,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,35 +26,45 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "ciner",
     "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan açıklamalar",
-   "score": 0
+   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
+   "score": 11.5
   },
   {
    "groups": [
-    "ciner",
+    "aa",
     "dogus",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
+   "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
    "score": 0
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
+   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan: Dünya bir hakikat krizi yaşıyor",
+   "score": 0
   },
   {
    "groups": [
@@ -68,23 +78,13 @@
   },
   {
    "groups": [
-    "aa",
+    "ciner",
     "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
-   "score": 7.5
+   "title": "TUSAŞ Bangladeş'e ATAK helikopteri satacak",
+   "score": 0
   },
   {
    "groups": [
@@ -108,16 +108,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "2 turistin öldüğü otel yangınında 2 sanığa hapis",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "turkuvaz"
@@ -128,13 +118,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
+    "aa",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
-   "score": 7.0
+   "title": "Telefon numarası taşıma sayısı Türkiye nüfusunun 2,5 katını geçti",
+   "score": 9.0
   },
   {
    "groups": [
@@ -143,8 +133,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Milyonlarca televizyon aynı anda bozulacak: Kritik tarih belli oldu",
+   "title": "Milyonlarca televizyon 2038'de bozulabilir",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
+   "score": 7.0
   }
  ],
  "picks": [],
