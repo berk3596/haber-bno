@@ -1003,5 +1003,32 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0700-9148.jpg",
   "groups": 4,
   "ig": "17997952770074507"
+ },
+ {
+  "at": "2026-12-29T07:50:06.247464+03:00",
+  "at_utc": "2026-12-29T04:50:06.247464+00:00",
+  "stems": [
+   "abd",
+   "asıls",
+   "başka",
+   "canel",
+   "den",
+   "devle",
+   "diaz",
+   "diazc",
+   "diyal",
+   "iddia",
+   "küba",
+   "nin",
+   "tamam",
+   "yanıt"
+  ],
+  "breaking": false,
+  "id": "20261229-0750-242",
+  "headline": "Küba Devlet Başkanı Diaz-Canel: ABD'nin diyalog iddiaları tamamen asılsız",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0750-242.jpg",
+  "groups": 3,
+  "ig": "18395768623232816"
  }
 ]

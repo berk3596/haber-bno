@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T04:40:05.919919+00:00",
- "items": 629,
- "recent": 595,
- "clusters": 461,
+ "at": "2026-12-29T04:50:06.247464+00:00",
+ "items": 625,
+ "recent": 591,
+ "clusters": 459,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -41,19 +41,6 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "dogus",
@@ -73,7 +60,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Latin Amerika ülkelerinden ABD'nin Küba saldırısına farklı tepkiler",
+   "title": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
    "score": 0
   },
   {
@@ -84,7 +71,18 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Resmi Gazete’de",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
    "score": 0
   },
   {
@@ -100,14 +98,43 @@
   },
   {
    "groups": [
-    "bbc",
     "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "ABD'nin Küba'ya saldırısı. Ömer Çelik: İlkesel olarak karşısındayız",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
+   "title": "Ege Denizi'nde deprem hareketliği",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Küba Devlet Başkanı DiazCanel: ABD'nin diyalog iddiaları tamamen asılsız",
+   "score": 9.0
   },
   {
    "groups": [
@@ -122,44 +149,72 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den geçerlilik süresi dolacak kimlik kartları için uyarı",
+   "score": 0
+  }
+ ],
+ "picks": [
+  {
+   "id": "20261229-0750-242",
+   "headline": "Küba Devlet Başkanı Diaz-Canel: ABD'nin diyalog iddiaları tamamen asılsız",
+   "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin saldırısının ardından Küba'nın diyaloğa başvurduğu yönündeki iddiaların asılsız olduğunu belirtti. Başkent Havana'da düzenlenen protestoda konuşan Diaz-Canel, baskı altında diyalog kurmadıklarını vurguladı.",
+   "x_text": "Küba Devlet Başkanı Diaz-Canel, ABD'nin saldırısının ardından Küba'nın diyaloğa başvurduğu yönündeki iddiaların tamamen asılsız olduğunu açıkladı.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Dünya",
+   "hashtags": [
+    "dünya",
+    "küba",
+    "abd",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Miguel Diaz-Canel",
+    "must": [
+     "Miguel",
+     "Diaz-Canel"
+    ],
+    "alt": [
+     "Havana Cuba",
+     "Jose Marti Anti-Imperialist Square"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+    "title": "File:Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "El divo de placetas",
+    "w": 1092,
+    "h": 1450
+   },
+   "icon": "dunya",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "AA"
+   ],
+   "groups": [
+    "aa",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Küba Devlet Başkanı Diaz-Canel'den ABD iddialarına yanıt: Tamamen asılsız",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dw",
-    "sozcu"
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz-968190.html",
+    "https://www.sozcu.com.tr/kuba-devlet-baskani-diaz-canel-den-abd-iddialarina-yanit-tamamen-asilsiz-p394478",
+    "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abdnin-diyalog-iddialari-tamamen-asilsiz/4174094"
    ],
-   "tips": [],
-   "title": "ABD'li Senatör Sanders'tan ABD'nin Küba'ya yönelik saldırısına tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AK Parti Sözcüsü Çelik: Küba'nın egemenliğine ve toprak bütünlüğüne dönük saldırılar kabul edilemez",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ege Denizi'nde 4,8 büyüklüğünde deprem",
-   "score": 0
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0750-242.jpg",
+   "ig": "18395768623232816",
+   "x": "6b333c35f01cea63a0d4518b",
+   "story": "18104417105667088"
   }
  ],
- "picks": [],
  "summary": null
 }
