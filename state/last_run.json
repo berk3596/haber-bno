@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T20:40:05.697585+00:00",
- "items": 643,
+ "at": "2026-12-29T20:50:05.675041+00:00",
+ "items": 642,
  "recent": 615,
- "clusters": 483,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -44,7 +44,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan Yarısı Bizden paylaşımı: Yuvalarına 18 ayda kavuşan ailelerimizin mutluluğu bizim de mutluluğumuz",
+   "title": "Bakan Kurum’dan 'Yarısı Bizden' paylaşımı",
    "score": 0
   },
   {
@@ -57,17 +57,6 @@
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
    "score": 0
   },
   {
@@ -90,6 +79,29 @@
    ],
    "tips": [],
    "title": "Dünyadan ABD’ye Küba tepkileri",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Isparta merkezli kaçak malzeme ve rüşvet soruşturmasında 8 beyin cerrahı ile 1 medikal firma yetkilisi tutuklandı.",
    "score": 0
   },
   {
@@ -124,23 +136,13 @@
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu... 6 adet için daha imzalar atıldı, ülke ekonomisine toplam katkısı 35 milyarı doları aşkın",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
-   "score": 0
+   "title": "SON DAKİKA HABERİ: Hürmüz Boğazı'nda petrol tankeri alev aldı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -149,8 +151,8 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
-   "score": 0
+   "title": "İstanbul'da trafik yoğunluğu yüzde 87'ye ulaştı",
+   "score": 7.0
   }
  ],
  "picks": [],
