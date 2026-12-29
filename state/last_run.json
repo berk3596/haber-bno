@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T04:10:05.900437+00:00",
- "items": 618,
- "recent": 584,
- "clusters": 452,
+ "at": "2026-12-29T04:20:05.717088+00:00",
+ "items": 613,
+ "recent": 579,
+ "clusters": 450,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 58,
+  "Hürriyet": 53,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -43,7 +43,6 @@
    "groups": [
     "albayrak",
     "ciner",
-    "demiroren",
     "dogus",
     "sozcu",
     "trt"
@@ -87,17 +86,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "sozcu",
@@ -115,6 +103,16 @@
    ],
    "tips": [],
    "title": "Bakan Çiftçi'den kimlik kartı uyarısı. 8 milyondan fazla kişiyi ilgilendiriyor",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
    "score": 0
   },
   {
