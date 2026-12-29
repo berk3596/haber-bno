@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T22:50:05.858917+00:00",
+ "at": "2026-12-29T23:00:05.661441+00:00",
  "items": 644,
  "recent": 618,
- "clusters": 460,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -41,26 +41,11 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "2027'nin ilk gününde ücretsiz olacak toplu ulaşım hatları: — Marmaray — Başkentray — İZBAN — Sirkeci-Kazlıçeşme Raylı Sistem Hattı — Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı — Ümraniye-Ataşehir-Göztepe Metro Ha",
-   "score": 11.87
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
+    "dogus"
    ],
    "tips": [],
    "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
-   "score": 11.5
+   "score": 9.5
   },
   {
    "groups": [
@@ -72,6 +57,17 @@
    "tips": [],
    "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
    "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Market çalışanından skandal hareket: O anlar kamerada",
+   "score": 0
   },
   {
    "groups": [
@@ -99,17 +95,6 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Market çalışanından skandal hareket: O anlar kamerada",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
     "sozcu",
     "trt"
    ],
@@ -119,9 +104,21 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "2027'nin ilk gününde ücretsiz olacak toplu ulaşım hatları: — Marmaray — Başkentray — İZBAN — Sirkeci-Kazlıçeşme Raylı Sistem Hattı — Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı — Ümraniye-Ataşehir-Göztepe Metro Ha",
+   "score": 6.7
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
-    "dogus",
-    "turkuvaz"
+    "dogus"
    ],
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
@@ -139,23 +136,23 @@
   },
   {
    "groups": [
+    "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Hasta ve çalışan hakları için yeni düzenleme",
-   "score": 7.5
+   "title": "Google'a siber saldırı! İki yapay zeka modelinin kodları çalındı",
+   "score": 0
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu... 6 adet için daha imzalar atıldı, ülke ekonomisine toplam katkısı 35 milyarı doları aşkın",
-   "score": 0
+   "title": "1 Ocak'ta 'ücretsiz taşıma' kararı Resmi Gazete'de",
+   "score": 7.5
   }
  ],
  "picks": [],
