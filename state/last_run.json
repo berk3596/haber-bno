@@ -1,7 +1,7 @@
 {
- "at": "2026-12-29T08:50:05.651833+00:00",
- "items": 634,
- "recent": 612,
+ "at": "2026-12-29T09:00:05.846764+00:00",
+ "items": 635,
+ "recent": 613,
  "clusters": 486,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -54,9 +54,9 @@
    "groups": [
     "albayrak",
     "ciner",
-    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dogus",
+    "trt"
    ],
    "tips": [],
    "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
@@ -85,43 +85,23 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul Havalimanı'nda 2027 hedefi 90 milyon yolcu",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Arabuluculukta 2027 ücretleri belli oldu",
+   "title": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı",
    "score": 7.5
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "395 internet sitesine erişim engeli getirildi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "İstanbul Valiliği'nden yılbaşı önlemleri: Havai fişek, maytap yok 8 ilçeye ağır tonajlı araç girişi yasak",
-   "score": 0
+   "title": "Ağrı şikayetiyle ilaç içip yatmıştı: 6. sınıf öğrencisi Elif, yatağında ölü bulundu",
+   "score": 7.0
   },
   {
    "groups": [
@@ -130,8 +110,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump’ın saçma savaş bahanesi: İHA'sı var diyerek Küba'ya saldırdı",
-   "score": 0
+   "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! 15 ilde kuvvetli yağış, sel, rüzgar ve don bekleniyor",
+   "score": 7.0
   },
   {
    "groups": [
@@ -146,12 +126,32 @@
   {
    "groups": [
     "aa",
-    "sozcu",
+    "albayrak",
     "trt"
    ],
    "tips": [],
-   "title": "Piyasalar jeopolitik ve ticari gerilimlerle karışık seyrediyor",
+   "title": "İstanbul Havalimanı yılı 86 milyon yolcuyla tamamlayacak",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "395 internet sitesine erişim engellendi",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "İzmir'de kadın cinayeti: Nuray, 5 yaşındaki kızının gözü önünde öldürüldü",
+   "score": 7.5
   }
  ],
  "picks": [],
