@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T09:40:05.863753+00:00",
- "items": 634,
- "recent": 614,
- "clusters": 491,
+ "at": "2026-12-29T09:50:05.854652+00:00",
+ "items": 636,
+ "recent": 616,
+ "clusters": 492,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,23 +20,9 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 11
+  "BPT (ipucu)": 12
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "6 Şubat depremlerinde Hatay’da 56 kişinin yaşamını yitirdiği Nilüfer Apartmanı davasında, kırmızı bültenle aranan firari şüpheli S.S",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -52,6 +38,19 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "6 Şubat depremlerinde Hatay’da 56 kişinin yaşamını yitirdiği Nilüfer Apartmanı davasında, kırmızı bültenle aranan firari şüpheli S.S",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
     "dogus",
     "sozcu"
@@ -59,6 +58,17 @@
    "tips": [],
    "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -73,31 +83,11 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "ciner",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Gıda standartlarında yeni dönem",
+   "title": "Gıda standartlarında yeni dönem! Bakan Yumaklı tek tek anlattı: İşte market raflarındaki düzenlemenin detayları",
    "score": 7.0
   },
   {
@@ -107,7 +97,27 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Uşak'ta kaçak içki operasyonunda 1 şüpheli yakalandı",
+   "title": "Sivas merkezli dolandırıcılık operasyonunda 4 zanlı tutuklandı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Milyonlarca televizyon aynı anda bozulacak: Kritik tarih belli oldu",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "6. sınıf öğrencisi Elif'in sır ölümü...",
    "score": 7.0
   },
   {
@@ -129,16 +139,6 @@
    "tips": [],
    "title": "Mardinde 4 yaşındaki çocuk kalp krizi geçirdi",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul Havalimanı yılı 86 milyon yolcuyla tamamlayacak",
-   "score": 9.0
   },
   {
    "groups": [
