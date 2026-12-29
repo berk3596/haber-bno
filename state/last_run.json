@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T09:00:05.846764+00:00",
- "items": 635,
- "recent": 613,
- "clusters": 486,
+ "at": "2026-12-29T09:10:05.711572+00:00",
+ "items": 634,
+ "recent": 614,
+ "clusters": 489,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 12
  },
  "top": [
   {
@@ -52,25 +52,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Fatih'te büyük panik! Kafedeki kahve makinesi bomba gibi patladı",
+   "title": "Kafedeki kahve makinesi patladı! Büyük panik yaşandı",
    "score": 0
   },
   {
@@ -92,6 +80,26 @@
    "tips": [],
    "title": "Fatih’te denizde bulunan ceset yaşlı adama ait çıktı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Yoğun bakımda akılalmaz olay! Hemşire emziği ağzına bantladı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -120,18 +128,18 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Adana merkezli 5 ilde sahte içki operasyonu: 31 gözaltı",
+   "title": "Uşak'ta kaçak içki operasyonunda 1 şüpheli yakalandı",
    "score": 7.0
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul Havalimanı yılı 86 milyon yolcuyla tamamlayacak",
-   "score": 9.0
+   "title": "Ankara'da devrilen otomobilin sürücüsü hayatını kaybetti",
+   "score": 0
   },
   {
    "groups": [
@@ -140,20 +148,15 @@
     "trt"
    ],
    "tips": [],
-   "title": "395 internet sitesine erişim engellendi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "İzmir'de kadın cinayeti: Nuray, 5 yaşındaki kızının gözü önünde öldürüldü",
+   "title": "395 internet sitesine erişim engeli getirildi",
    "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "title": "İstanbul Havalimanı yılı 86 milyon yolcuyla tamamlayacak",
+   "skipped": "writer"
+  }
+ ],
  "summary": null
 }
