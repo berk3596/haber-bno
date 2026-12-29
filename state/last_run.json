@@ -1,16 +1,16 @@
 {
- "at": "2026-12-29T07:30:05.875061+00:00",
- "items": 632,
- "recent": 608,
- "clusters": 460,
+ "at": "2026-12-29T07:40:05.641784+00:00",
+ "items": 634,
+ "recent": 610,
+ "clusters": 462,
  "errors": {},
  "counts": {
-  "AA": 27,
+  "AA": 28,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -30,12 +30,11 @@
     "cumhuriyet",
     "demiroren",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
    "title": "Kırmızı bültenle aranıyordu! Nilüfer Apartmanı davasının firarisi Irak’tan Türkiye'ye getirildi",
-   "score": 17.5
+   "score": 15.5
   },
   {
    "groups": [
@@ -51,35 +50,38 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Küba saldırısına dünyadan tepki yağdı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Küresel piyasalar karışık seyirde! Jeopolitik gerilimler ve ticari riskler gündemde",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
+    "demiroren",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD’nin Küba’ya saldırı gerekçesi gösterdiği İHA’ların hobi düzeyinde kalacak kadar ilkel olduğu ortaya çıktı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Demirci atölyesinden tarih çıktı: 127 eser ele geçirildi",
    "score": 0
   },
   {
@@ -90,19 +92,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "395 internet sitesine erişim engellendi",
+   "title": "395 internet sitesine erişim engeli getirildi",
    "score": 11.5
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "sozcu",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Tarihi eser kaçakçılığı operasyonunda 67 obje ile 60 sikke ele geçirildi",
-   "score": 0
+   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -126,6 +127,16 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -143,16 +154,6 @@
    "tips": [],
    "title": "İstanbul Valiliği, yılbaşı önlemlerini duyurdu: 8 ilçeye yasaklandı",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2027 kamu lojmanlarının kira bedelleri belli oldu! İşte metrekare ücretleri",
-   "score": 9.0
   }
  ],
  "picks": [],
