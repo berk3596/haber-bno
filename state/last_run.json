@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T03:40:05.891037+00:00",
+ "at": "2026-12-29T03:50:05.680791+00:00",
  "items": 633,
  "recent": 599,
- "clusters": 447,
+ "clusters": 450,
  "errors": {},
  "counts": {
   "AA": 19,
@@ -36,12 +36,11 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
+   "title": "Dışişleri'nden ABD'nin Küba saldırısı sonrası uluslararası hukuk vurgusu",
    "score": 0
   },
   {
    "groups": [
-    "aa",
     "albayrak",
     "ciner",
     "demiroren",
@@ -50,7 +49,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "title": "Bakan Fidan, Suudi Arabistanlı mevkidaşıyla görüştü",
    "score": 0
   },
   {
@@ -62,19 +61,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ankara'da vize zirvesi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dw",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "title": "Bakan Ersoy ve Bakan Çiftçi'den vize zirvesi",
    "score": 0
   },
   {
@@ -97,7 +84,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Resmi Gazete’de",
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
    "score": 9.5
   },
   {
@@ -115,10 +102,22 @@
    "groups": [
     "ciner",
     "cumhuriyet",
+    "dw",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Türkiye Kupası Galatasaray'ın!",
+   "title": "Latin Amerika'nın bazı ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
    "score": 0
   },
   {
