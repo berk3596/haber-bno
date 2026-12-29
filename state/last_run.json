@@ -1,16 +1,16 @@
 {
- "at": "2026-12-29T07:20:05.619797+00:00",
- "items": 631,
- "recent": 607,
+ "at": "2026-12-29T07:30:05.875061+00:00",
+ "items": 632,
+ "recent": 608,
  "clusters": 460,
  "errors": {},
  "counts": {
-  "AA": 25,
+  "AA": 27,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,28 +26,16 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Yılbaşında İstanbul'a geniş güvenlik önlemi: Valilik tek tek açıkladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
    "title": "Kırmızı bültenle aranıyordu! Nilüfer Apartmanı davasının firarisi Irak’tan Türkiye'ye getirildi",
-   "score": 15.5
+   "score": 17.5
   },
   {
    "groups": [
@@ -63,27 +51,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Demirci atölyesinden tarih çıktı: 127 eser ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
     "ciner",
+    "cumhuriyet",
     "demiroren",
     "dw"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD’nin Küba’ya saldırı gerekçesi gösterdiği İHA’ların hobi düzeyinde kalacak kadar ilkel olduğu ortaya çıktı",
+   "tips": [],
+   "title": "Küba saldırısına dünyadan tepki yağdı",
    "score": 0
   },
   {
@@ -99,6 +73,39 @@
   },
   {
    "groups": [
+    "aa",
+    "ciner",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Son dakika… İstanbul Valiliği yılbaşı tedbirlerini açıkladı: 52 bin güvenlik personeli görev yapacak!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "395 internet sitesine erişim engellendi",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Tarihi eser kaçakçılığı operasyonunda 67 obje ile 60 sikke ele geçirildi",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus"
@@ -109,32 +116,12 @@
   },
   {
    "groups": [
+    "cumhuriyet",
     "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Sağlık hizmetlerinde yeni denetim modeli Resmi Gazete’de",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "2027 kamu lojmanlarının kira bedelleri belli oldu! İşte metrekare ücretleri",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Fidan'dan Suudi mevkidaşıyla görüşme",
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
    "score": 0
   },
   {
@@ -149,13 +136,23 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği, yılbaşı önlemlerini duyurdu: 8 ilçeye yasaklandı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Amerika’nın bitmeyen Küba meselesi",
-   "score": 0
+   "title": "2027 kamu lojmanlarının kira bedelleri belli oldu! İşte metrekare ücretleri",
+   "score": 9.0
   }
  ],
  "picks": [],
