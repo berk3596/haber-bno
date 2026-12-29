@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T12:30:05.780459+00:00",
+ "at": "2026-12-29T12:40:05.712386+00:00",
  "items": 632,
- "recent": 607,
- "clusters": 493,
+ "recent": 609,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 12
+  "BPT (ipucu)": 11
  },
  "top": [
   {
@@ -89,10 +89,20 @@
    "groups": [
     "albayrak",
     "ciner",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Gıda standartlarında yeni dönem! Bakan Yumaklı tek tek anlattı: İşte market raflarındaki düzenlemenin detayları",
+   "title": "Gıda standartlarında yeni dönem",
    "score": 7.0
   },
   {
@@ -117,13 +127,13 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
-    "ciner",
-    "medyascope"
+    "demiroren"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-   "score": 0
+   "title": "AKOM ve Meteoroloji'den peş peşe uyarı: İstanbul'da hava 8 derece birden değişecek! Kuvvetli kar ve sağanak nedeniyle 14 il için sarı kodlu uyarı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -133,17 +143,58 @@
    "tips": [],
    "title": "Son dakika Kayseri'de deprem mi oldu? Az önce deprem Kayseri'de nerede oldu? Kayseri deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Murat Ongun ve Hüseyin Köksal hakkında yeni iddianame. 33 yıl hapis cezası talebi",
-   "score": 5.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261229-1540-1431",
+   "headline": "AKOM ve Meteoroloji'den hava durumu uyarısı: Sıcaklık artacak, 14 il için sarı kod",
+   "summary": "AKOM ve Meteoroloji Genel Müdürlüğü, İstanbul'da sıcaklığın perşembe gününden itibaren 13-15 dereceye yükseleceğini bildirdi. Meteoroloji, kuvvetli yağış ve kar nedeniyle 14 il için sarı kodlu uyarıda bulundu.",
+   "x_text": "AKOM ve Meteoroloji'den hava durumu uyarısı: İstanbul'da sıcaklık artacak, kuvvetli yağış ve kar nedeniyle 14 il için sarı kodlu uyarı yapıldı.\n\nKaynak: Hürriyet, Yeni Şafak",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "hava",
+    "istanbul",
+    "meteoroloji"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Turkish State Meteorological Service building",
+    "must": [
+     "Meteoroloji"
+    ],
+    "alt": [
+     "Istanbul",
+     "AKOM"
+    ]
+   },
+   "photo": null,
+   "icon": "hava",
+   "sources": [
+    "Hürriyet",
+    "Yeni Şafak",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.hurriyet.com.tr/gundem/akom-ve-meteorolojiden-pes-pese-uyari-istanbulda-hava-8-derece-birden-degisecek-15-ilde-kuvvetli-yagis-sel-ruzgar-ve-don-bekleniyor-43430153",
+    "https://www.yenisafak.com/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari-artvin-batman-diyarbakir-giresun-rizetrabzon-bitlis-mus-mardin-hava-durumu-4886968",
+    "https://www.yenisafak.com/galeri/gundem/meteorolojiden-15-il-icin-pes-pese-uyari-hava-birden-degisecek-saganak-ve-firtina-kapida-4886861",
+    "https://www.aa.com.tr/tr/gundem/meteorolojiden-kuvvetli-kar-ve-saganak-nedeniyle-14-il-icin-sari-kodlu-uyari/4174545"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1540-1431.jpg",
+   "ig": "18000650277054790",
+   "x": "6b33aae008b98c8bb3fea80b",
+   "story": "17973550143218602"
+  }
+ ],
  "summary": null
 }
