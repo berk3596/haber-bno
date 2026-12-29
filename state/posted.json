@@ -1413,5 +1413,27 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1700-9165.jpg",
   "groups": 3,
   "ig": "18116459861213974"
+ },
+ {
+  "at": "2026-12-29T17:50:05.754444+03:00",
+  "at_utc": "2026-12-29T14:50:05.754444+00:00",
+  "stems": [
+   "aksak",
+   "başka",
+   "cumhu",
+   "dsp",
+   "erdoğ",
+   "genel",
+   "görüş",
+   "kabul",
+   "lider"
+  ],
+  "breaking": false,
+  "id": "20261229-1750-8499",
+  "headline": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1750-8499.jpg",
+  "groups": 7,
+  "ig": "17984956571919454"
  }
 ]

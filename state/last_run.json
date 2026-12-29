@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T14:40:05.756220+00:00",
- "items": 636,
- "recent": 613,
- "clusters": 488,
+ "at": "2026-12-29T14:50:05.754444+00:00",
+ "items": 632,
+ "recent": 609,
+ "clusters": 484,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,7 +25,20 @@
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
+   "score": 17.5
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -39,19 +52,19 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
-   "score": 11.5
+   "title": "Konya'daki binanın çökme anı",
+   "score": 13.5
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "dogus",
     "sozcu",
     "trt"
@@ -81,7 +94,27 @@
     "tip_bpt"
    ],
    "title": "Arif Kocabıyık tahliye edildi.",
-   "score": 6.77
+   "score": 6.6
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Başsavcılıktan Nilperi Şahinkaya açıklaması: \"Vücudunda uyuşturucu maddeye rastlanmadı\"",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Aralık ayı enflasyon beklentisi açıklandı! Ekonomistlerin tahmini yüzde 0,75",
+   "score": 9.5
   },
   {
    "groups": [
@@ -115,16 +148,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Konya'da çöken binanın ardından 3 şüpheli daha gözaltında",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "aa",
     "sozcu",
     "trt"
@@ -132,32 +155,77 @@
    "tips": [],
    "title": "TÜBA ve TÜBİTAK Bilim Ödülleri sahiplerine takdim edildi",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yeni yılda hava nasıl olacak?",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Aralık ayı enflasyon beklentisi açıklandı! Ekonomistlerin tahmini yüzde 0,75",
-   "score": 9.5
   }
  ],
  "picks": [
   {
-   "title": "Başkan Erdoğan DSP Genel Başkanı Aksakal'ı kabul etti",
-   "skipped": "writer"
+   "id": "20261229-1750-8499",
+   "headline": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, DSP Genel Başkanı Önder Aksakal'ı kabul etti. Cumhurbaşkanlığı Külliyesi'nde gerçekleşen kabul, basına kapalı olarak yürütüldü.",
+   "x_text": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti. Cumhurbaşkanlığı Külliyesi'ndeki görüşme basına kapalı gerçekleşti.\n\nKaynak: Sabah, TRT Haber",
+   "category": "Siyaset",
+   "hashtags": [
+    "siyaset",
+    "receptayyiperdogan",
+    "onderaksakal",
+    "gundem"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Recep Tayyip Erdoğan",
+    "must": [
+     "Recep",
+     "Erdoğan"
+    ],
+    "alt": [
+     "Önder Aksakal",
+     "Presidential Complex Ankara"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg",
+    "title": "File:Turkish President Recep Tayyip Erdoğan in January 2024 (cropped).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Rory Arnold",
+    "w": 1527,
+    "h": 1976
+   },
+   "icon": "siyaset",
+   "sources": [
+    "Sabah",
+    "TRT Haber",
+    "Milliyet",
+    "Yeni Şafak",
+    "Sözcü",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.sabah.com.tr/gundem/2026/12/29/baskan-erdogan-dsp-genel-baskani-aksakali-kabul-etti",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-968314.html",
+    "https://www.milliyet.com.tr/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-7833511",
+    "https://www.yenisafak.com/gundem/cumhurbaskani-erdogan-dsp-genel-baskani-aksakali-kabul-etti-4887016",
+    "https://www.sozcu.com.tr/cumhurbaskani-recep-tayyip-erdogan-onder-aksakal-gorustu-p394706",
+    "https://www.cumhuriyet.com.tr/siyaset/erdogan-dsp-genel-baskani-aksakal-la-gorustu-2569048"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1750-8499.jpg",
+   "ig": "17984956571919454",
+   "x": "6b33c8e0131484acae02a236",
+   "story": "18294143509288687",
+   "reel": "18152793583563538"
   }
  ],
  "summary": null
