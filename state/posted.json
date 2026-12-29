@@ -1136,5 +1136,41 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1010-5127.jpg",
   "groups": 5,
   "ig": "18354190915253270"
+ },
+ {
+  "at": "2026-12-29T10:50:05.838110+03:00",
+  "at_utc": "2026-12-29T07:50:05.838110+00:00",
+  "stems": [
+   "apart",
+   "arana",
+   "aranı",
+   "bülte",
+   "daki",
+   "davas",
+   "depre",
+   "firar",
+   "getir",
+   "hatay",
+   "kişin",
+   "kırmı",
+   "nilüf",
+   "nın",
+   "sanığ",
+   "tan",
+   "türki",
+   "yakal",
+   "yaşam",
+   "yitir",
+   "ırak",
+   "şubat",
+   "şüphe"
+  ],
+  "breaking": false,
+  "id": "20261229-1050-5227",
+  "headline": "Kırmızı bültenle aranan Nilüfer Apartmanı davası sanığı Türkiye'ye getirildi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1050-5227.jpg",
+  "groups": 8,
+  "ig": "18294662050295362"
  }
 ]
