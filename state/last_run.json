@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T16:00:05.704516+00:00",
- "items": 641,
+ "at": "2026-12-30T16:10:06.094500+00:00",
+ "items": 642,
  "recent": 620,
- "clusters": 480,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -52,18 +52,6 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu",
@@ -71,6 +59,18 @@
    ],
    "tips": [],
    "title": "7 ilde organize suç örgütlerine yönelik operasyon; 81 tutuklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli’de kaldırım çöktü; açılan çukura düşen 1 kişi mahsur kaldı",
    "score": 0
   },
   {
@@ -131,18 +131,6 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "demiroren"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı.",
-   "score": 7.44
-  },
-  {
-   "groups": [
-    "aa",
     "ciner",
     "dogus"
    ],
@@ -158,6 +146,16 @@
    ],
    "tips": [],
    "title": "Milli Piyango 2027 yılbaşı çekilişi. Milli Piyango büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
    "score": 0
   }
  ],
