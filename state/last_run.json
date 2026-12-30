@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T07:00:05.626223+00:00",
- "items": 637,
- "recent": 608,
- "clusters": 461,
+ "at": "2026-12-30T07:10:05.614981+00:00",
+ "items": 638,
+ "recent": 609,
+ "clusters": 459,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,26 +25,29 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
+    "ciner",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
-   "tips": [],
-   "title": "İstanbul'da otel yangını",
-   "score": 11.5
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
+   "score": 8.74
   },
   {
    "groups": [
     "aa",
     "demiroren",
-    "dogus",
+    "sozcu",
     "trt"
    ],
-   "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu. Sağlık Bakanlığı personel alımı tercihleri ne zaman, saat kaçta?",
-   "score": 0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yurt dışından ticari amaç dışında getirilen cep telefonu, televizyon, radyo ve bilgisayar gibi elektronik cihazların bandrol bedelleri 2027 yılında değişmeyecek",
+   "score": 11.21
   },
   {
    "groups": [
@@ -70,57 +73,42 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 6.41
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yurt dışından ticari amaç dışında getirilen cep telefonu, televizyon, radyo ve bilgisayar gibi elektronik cihazların bandrol bedelleri 2027 yılında değişmeyecek",
-   "score": 8.87
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 30 Aralık 2026",
+   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 30 Aralık 2026",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "cumhuriyet",
-    "dogus"
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "title": "KPSS 2026/3 tercih kılavuzu. Sağlık Bakanlığı personel alımı tercihleri ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "6 ilde 'rüşvet' ve 'dolandırıcılık' operasyonu: 8'i beyin cerrahı 9 şüpheli tutuklandı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "30 Aralık hava durumu: Meteoroloji'den 8 ile uyarı! Bugün yağmur veya kar yağacak mı?",
    "score": 0
   },
   {
@@ -135,16 +123,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Okul müdürü İsmail Bayram'ın ölümünde sır perdesi: İsmail hocanın son anlarına ait görüntüler ortaya çıktı | Yapay zeka iddiasına bilirkişi incelemesi",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "trt"
@@ -152,73 +130,28 @@
    "tips": [],
    "title": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261230-1000-8959",
-   "headline": "İstanbul Beyoğlu'nda 5 katlı otelde çıkan yangın kontrol altına alındı",
-   "summary": "İstanbul Beyoğlu'ndaki 5 katlı bir otelin ikinci katında henüz belirlenemeyen bir nedenle yangın çıktı. İhbar üzerine sevk edilen itfaiye ekipleri alevleri kontrol altına alırken, bina tahliye edildi. Olayda can kaybı veya yaralanma yaşanmadı.",
-   "x_text": "İstanbul Beyoğlu'nda 5 katlı bir otelin ikinci katında henüz belirlenemeyen nedenle yangın çıktı. İtfaiye ekiplerinin müdahalesiyle söndürülen yangında bina tahliye edildi, can kaybı veya yaralanma yaşanmadı.\n\nKaynak: TRT Haber, CNN Türk",
-   "category": "Yaşam",
-   "hashtags": [
-    "istanbul",
-    "beyoglu",
-    "yangin",
-    "gundem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Beyoglu Istanbul",
-    "must": [
-     "Beyoglu",
-     "Istanbul"
-    ],
-    "alt": [
-     "Taksim Istanbul",
-     "Huseyinaga Mahalleleri"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Beyo%C4%9Flu-%C4%B0stanbul_-_panoramio_%282%29.jpg/1920px-Beyo%C4%9Flu-%C4%B0stanbul_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Beyo%C4%9Flu-%C4%B0stanbul_-_panoramio_(2).jpg",
-    "title": "File:Beyoğlu-İstanbul - panoramio (2).jpg",
-    "license": "CC BY 3.0",
-    "artist": "qwesy qwesy",
-    "w": 4608,
-    "h": 3456
-   },
-   "icon": "genel",
-   "sources": [
-    "TRT Haber",
-    "CNN Türk",
-    "Cumhuriyet",
-    "Sözcü",
-    "Yeni Şafak"
-   ],
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
+    "aa",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.trthaber.com/haber/turkiye/istanbulda-otel-yangini-968383.html",
-    "https://www.cnnturk.com/turkiye/istanbul-beyoglunda-otelde-yangin-3517092",
-    "https://www.cumhuriyet.com.tr/turkiye/beyoglu-nda-5-katli-otelde-yangin-bina-tahliye-edildi-2569173",
-    "https://www.sozcu.com.tr/son-dakika-beyoglu-nda-otel-yangini-p394797",
-    "https://www.yenisafak.com/video/gundem/beyoglunda-otel-yangini-binayi-duman-kapladi-4887158"
+   "title": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,3 milyon dolarlık sözleşme",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "sozcu",
+    "trt"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1000-8959.jpg",
-   "reel": "18115859939577942",
-   "ig": "18115859939577942",
-   "x": "6b34ac52929979eff7a625b6",
-   "story": "18125417327118559"
+   "tips": [],
+   "title": "İstanbul'da otel yangını",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
