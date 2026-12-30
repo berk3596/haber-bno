@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T11:50:06.349882+00:00",
+ "at": "2026-12-30T12:00:05.941183+00:00",
  "items": 637,
- "recent": 613,
- "clusters": 480,
+ "recent": 612,
+ "clusters": 479,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,28 +25,10 @@
  "top": [
   {
    "groups": [
-    "albayrak",
     "bbc",
-    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "dw",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [
@@ -58,25 +40,38 @@
   {
    "groups": [
     "albayrak",
+    "bbc",
     "ciner",
-    "cumhuriyet",
-    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "title": "MSB: S400 hava savunma sistemi Türkiye'den ayrıldı",
    "score": 0
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus",
     "sozcu"
    ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
+   "score": 6.97
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
    "tips": [],
-   "title": "İBB davasında tahliye",
-   "score": 9.5
+   "title": "Bakan Bolat'tan 2027 mesajı: Başta emekliler olmak üzere toplum rahatlatılacak",
+   "score": 11.5
   },
   {
    "groups": [
@@ -86,7 +81,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Muhittin Böcek ve oğluna rüşvet suçlamasıyla yeni dava açıldı",
+   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
    "score": 9.5
   },
   {
@@ -103,13 +98,13 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Ahmet Türk’ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
-   "score": 9.0
+   "title": "Ankara'da yılbaşı tedbirleri: 32 bin 361 personel görev yapacak",
+   "score": 0
   },
   {
    "groups": [
@@ -120,6 +115,26 @@
    "tips": [],
    "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İBB davasında tahliye",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -140,26 +155,6 @@
    "tips": [],
    "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
    "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Influenza can aldı, 5 yaşındaki çocuk hayatını kaybetti",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den \"Küresel Barış Komisyonu\" teklifi. \"Türkiye, ABD, Rusya, Çin ve AB yer almalı\"",
-   "score": 9.0
   }
  ],
  "picks": [],
