@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T15:20:05.678401+00:00",
+ "at": "2026-12-30T15:30:05.828430+00:00",
  "items": 640,
  "recent": 617,
- "clusters": 487,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -28,6 +28,7 @@
     "albayrak",
     "bbc",
     "ciner",
+    "demiroren",
     "dogus",
     "dw",
     "trt"
@@ -38,26 +39,14 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "demiroren",
     "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde organize suç örgütlerine operasyon; 81 tutuklama",
+   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
    "score": 0
   },
   {
@@ -74,12 +63,12 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
     "dogus",
-    "medyascope"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
+   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -103,6 +92,29 @@
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı.",
+   "score": 7.94
   },
   {
    "groups": [
@@ -142,16 +154,6 @@
    ],
    "tips": [],
    "title": "Milli Piyango 2027 yılbaşı çekilişi. Milli Piyango büyük ikramiye çekilişi ne zaman, saat kaçta?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "DMM'den Türkiye'ye ait F-16'larla ilgili iddiaya yalanlama",
    "score": 0
   }
  ],
