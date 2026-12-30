@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T06:40:05.832962+00:00",
- "items": 641,
- "recent": 611,
- "clusters": 467,
+ "at": "2026-12-30T06:50:05.630212+00:00",
+ "items": 638,
+ "recent": 608,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,14 +26,13 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "demiroren",
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Resmi Gazete'de yayımlandı: Bazı raylı sistemler 1 Ocak’ta ücretsiz olacak!",
-   "score": 13.5
+   "title": "KPSS 2026/3 tercih kılavuzu. Sağlık Bakanlığı personel alımı tercihleri ne zaman, saat kaçta?",
+   "score": 0
   },
   {
    "groups": [
@@ -59,6 +58,39 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Sağanak yağmur ve kar yağışı uyarısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da otel yangını",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "sozcu",
@@ -78,7 +110,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 6.74
+   "score": 6.57
   },
   {
    "groups": [
@@ -88,16 +120,6 @@
    ],
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 30 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu. Sağlık Bakanlığı personel alımı tercihleri ne zaman, saat kaçta?",
    "score": 0
   },
   {
@@ -128,26 +150,6 @@
    ],
    "tips": [],
    "title": "İstanbul'da yılbaşında 52 bin güvenlik personeli görev yapacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,3 milyon dolarlık sözleşme",
    "score": 0
   }
  ],
