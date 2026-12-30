@@ -1,25 +1,5 @@
 [
  {
-  "at": "2026-12-28T12:00:05.404737+03:00",
-  "at_utc": "2026-12-28T09:00:05.404737+00:00",
-  "stems": [
-   "abd",
-   "asker",
-   "başla",
-   "donal",
-   "gerçe",
-   "küba",
-   "saldı",
-   "tan",
-   "trump",
-   "vurdu"
-  ],
-  "breaking": false,
-  "id": "20261228-1200-9588",
-  "headline": "ABD Başkanı Donald Trump, Küba'ya askeri saldırı başlattıklarını açıkladı",
-  "dry": false
- },
- {
   "at": "2026-12-28T13:00:05.389986+03:00",
   "at_utc": "2026-12-28T10:00:05.389986+00:00",
   "stems": [
@@ -1426,5 +1406,33 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1120-9094.jpg",
   "groups": 4,
   "ig": "17983804278172398"
+ },
+ {
+  "at": "2026-12-30T12:00:05.621727+03:00",
+  "at_utc": "2026-12-30T09:00:05.621727+00:00",
+  "stems": [
+   "can",
+   "göçük",
+   "hayat",
+   "işçi",
+   "işçiy",
+   "kaybe",
+   "kaybı",
+   "kişi",
+   "maden",
+   "ocağı",
+   "ruhsa",
+   "ulaşı",
+   "var",
+   "zongu",
+   "çalış"
+  ],
+  "breaking": false,
+  "id": "20261230-1200-7811",
+  "headline": "Zonguldak'ta ruhsatsız maden ocağında göçük: 1 işçi hayatını kaybetti",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1200-7811.jpg",
+  "groups": 4,
+  "ig": "18143452501735344"
  }
 ]

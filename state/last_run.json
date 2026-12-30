@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T08:50:05.617886+00:00",
- "items": 640,
- "recent": 617,
- "clusters": 486,
+ "at": "2026-12-30T09:00:05.621727+00:00",
+ "items": 641,
+ "recent": 618,
+ "clusters": 491,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,7 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
     "albayrak",
     "bbc",
     "ciner",
@@ -36,33 +35,11 @@
     "sozcu",
     "trt"
    ],
-   "tips": [],
-   "title": "SON DAKİKA... MSB açıkladı: S-400'ler Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
    "tips": [
     "tip_bpt"
    ],
-   "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 7.07
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Zonguldak'ta maden ocağında göçük: 1 işçi hayatını kaybetti",
-   "score": 9.5
+   "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
+   "score": 0
   },
   {
    "groups": [
@@ -80,11 +57,44 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Zonguldak'ta ruhsatsız maden ocağında göçük",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
    "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
-   "score": 9.0
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
+   "score": 7.5
   },
   {
    "groups": [
@@ -95,6 +105,16 @@
    "tips": [],
    "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "10 ilde kaçakçılık operasyonu: Çok sayıda silah ve mühimmat ele geçirildi",
+   "score": 7.5
   },
   {
    "groups": [
@@ -128,16 +148,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kolombiya Cumhurbaşkanı De la Espriella, ABD'nin Küba'ya saldırısına desteğini yineledi",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "trt"
    ],
@@ -146,17 +156,71 @@
    ],
    "title": "Bilim insanları, kedilerin nasıl mırladığına ilişkin yıllardır süren gizemi açıklayabilecek yeni bir matematiksel model geliştirdi",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 30 Aralık 2026",
-   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-1200-7811",
+   "headline": "Zonguldak'ta ruhsatsız maden ocağında göçük: 1 işçi hayatını kaybetti",
+   "summary": "Zonguldak'ın Kilimli ilçesindeki ruhsatsız maden ocağında göçük meydana geldi. Mahsur kalan işçilerden Selçuk Günay hayatını kaybederken, diğer işçiyi kurtarma çalışmaları sürüyor.",
+   "x_text": "Zonguldak'ın Kilimli ilçesindeki ruhsatsız maden ocağında göçük meydana geldi. Mahsur kalan işçilerden Selçuk Günay hayatını kaybetti, diğer işçi aranıyor.\n\nKaynak: TRT Haber, CNN Türk",
+   "category": "Gündem",
+   "hashtags": [
+    "zonguldak",
+    "gündem",
+    "kaza",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Kilimli Zonguldak",
+    "must": [
+     "Kilimli",
+     "Zonguldak"
+    ],
+    "alt": [
+     "Zonguldak landscape"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Zonguldak_location_Kilimli.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Zonguldak_location_Kilimli.PNG",
+    "title": "File:Zonguldak location Kilimli.PNG",
+    "license": "CC BY-SA 4.0",
+    "artist": "Batuhan duz",
+    "w": 900,
+    "h": 700
+   },
+   "icon": "genel",
+   "sources": [
+    "TRT Haber",
+    "CNN Türk",
+    "Hürriyet",
+    "Cumhuriyet",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/turkiye/zonguldakta-ruhsatsiz-maden-ocaginda-gocuk-968426.html",
+    "https://www.cnnturk.com/turkiye/zonguldakta-maden-ocaginda-gocuk-1-isci-hayatini-kaybetti-3517310",
+    "https://www.hurriyet.com.tr/gundem/zonguldakta-maden-ocaginda-gocuk-1-isciye-ulasilmaya-calisiliyor-1-kisi-hayatini-kaybetti-43431551",
+    "https://www.cumhuriyet.com.tr/turkiye/zonguldak-ta-maden-ocaginda-gocuk-1-isci-hayatini-kaybetti-2569213",
+    "https://www.yenisafak.com/gundem/zonguldakta-maden-ocaginda-gocuk-can-kaybi-var-4887171"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1200-7811.jpg",
+   "reel": "18143452501735344",
+   "ig": "18143452501735344",
+   "x": "6b34c8b3929979eff7b1c6aa",
+   "story": "18151158988596294"
+  }
+ ],
  "summary": null
 }
