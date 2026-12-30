@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T11:10:06.425871+00:00",
- "items": 642,
- "recent": 619,
+ "at": "2026-12-30T11:20:06.169703+00:00",
+ "items": 641,
+ "recent": 620,
  "clusters": 479,
  "errors": {},
  "counts": {
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 12
  },
  "top": [
   {
@@ -48,6 +48,7 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [
@@ -58,18 +59,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "medyascope",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İBB davasında tahliye",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "cumhuriyet",
@@ -77,8 +66,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İBB davasında tahliye",
+   "score": 9.5
   },
   {
    "groups": [
@@ -145,23 +145,23 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "demiroren"
+    "dw"
    ],
    "tips": [],
-   "title": "Doğal gaz sızıntısı nedeniyle rögardan alevler yükseldi",
-   "score": 7.0
+   "title": "İsrail'in 'Küba' senaryosu",
+   "score": 7.5
   },
   {
    "groups": [
     "cumhuriyet",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "İmamoğlu çıkar amaçlı suç örgütü davasında bir tahliye kararı! 36 sanığın tutukluluğu sürecek",
-   "score": 7.5
+   "title": "Üsküdar'da kıyafetlerini çıkarıp denize atlayan kişi gözden kayboldu",
+   "score": 7.0
   }
  ],
  "picks": [],
