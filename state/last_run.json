@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T18:20:05.655137+00:00",
- "items": 640,
+ "at": "2026-12-30T18:30:05.849062+00:00",
+ "items": 641,
  "recent": 617,
- "clusters": 473,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 12
+  "BPT (ipucu)": 13
  },
  "top": [
   {
@@ -62,6 +62,18 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Ünlü isimler Gazze için tek yürek oldu! 1 Ocak Yürüyüşü için tarihi çağrı: Herkes sussa biz susmayız",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -71,7 +83,7 @@
     "tip_bpt"
    ],
    "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 7.44
+   "score": 7.27
   },
   {
    "groups": [
@@ -97,35 +109,13 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Valilik duyurdu: Kars'ta eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Ünlü isimler Gazze için tek yürek oldu! 1 Ocak Yürüyüşü için tarihi çağrı: Herkes sussa biz susmayız",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
+   "title": "7 ilde organize suç operasyonu: 153 şüpheli hakkında işlem, 81 tutuklama",
    "score": 0
   },
   {
@@ -157,8 +147,74 @@
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
+   "score": 9.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-2130-7906",
+   "headline": "İran'da savaşlarda hasar gören tüm havalimanları yeniden hizmete açıldı",
+   "summary": "İran Havalimanları Şirketi Yönetim Kurulu Üyesi Ali Rustemi, 12 ve 40 gün süren savaşlardaki saldırılarda hasar gören tüm havalimanlarının yeniden faaliyete geçirildiğini açıkladı. Kuleler için geçici mobil kuleler kurularak alternatif terminallerin hizmete alındığı bildirildi.",
+   "x_text": "İran'da savaşlarda hasar gören tüm havalimanları yeniden hizmete açıldı. Yetkililer, geçici mobil kuleler ve alternatif terminallerle uçuşların sürdürüldüğünü bildirdi.\n\nKaynak: Milliyet, TRT Haber",
+   "category": "Dünya",
+   "hashtags": [
+    "dünya",
+    "iran",
+    "havalimanı",
+    "haberbnò"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Tehran Mehrabad International Airport",
+    "must": [
+     "Tehran"
+    ],
+    "alt": [
+     "Imam Khomeini International Airport"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Caspian_Airlines_EP-CPZ_approaching_Tehran_Mehrabad_International_Airport%2C_2017.jpg/1920px-Caspian_Airlines_EP-CPZ_approaching_Tehran_Mehrabad_International_Airport%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Caspian_Airlines_EP-CPZ_approaching_Tehran_Mehrabad_International_Airport,_2017.jpg",
+    "title": "File:Caspian Airlines EP-CPZ approaching Tehran Mehrabad International Airport, 2017.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Javidfa",
+    "w": 4122,
+    "h": 2318
+   },
+   "icon": "dunya",
+   "sources": [
+    "Milliyet",
+    "TRT Haber",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.milliyet.com.tr/dunya/iran-savasin-izlerini-siliyor-tum-havalimanlari-yeniden-acildi-7835057",
+    "https://www.trthaber.com/haber/dunya/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu-968495.html",
+    "https://www.aa.com.tr/tr/dunya/iran-savaslarda-hasar-goren-tum-havalimanlarinin-yeniden-hizmete-acildigini-duyurdu/4176020"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2130-7906.jpg",
+   "reel": "17919983250657902",
+   "ig": "17919983250657902",
+   "x": "6b354e3b897ea29066a68308"
+  }
+ ],
  "summary": null
 }

@@ -1,34 +1,5 @@
 [
  {
-  "at": "2026-12-28T21:20:05.795121+03:00",
-  "at_utc": "2026-12-28T18:20:05.795121+00:00",
-  "stems": [
-   "avrup",
-   "bakan",
-   "dan",
-   "den",
-   "değer",
-   "ersoy",
-   "körfe",
-   "masad",
-   "masay",
-   "uygul",
-   "vize",
-   "yatır",
-   "yönel",
-   "zirve",
-   "çiftç",
-   "ülkel"
-  ],
-  "breaking": false,
-  "id": "20261228-2120-2231",
-  "headline": "Bakanlar Ersoy ve Çiftçi Körfez ve Avrupa vize uygulamalarını değerlendirdi",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2120-2231.jpg",
-  "groups": 2,
-  "ig": "17955561207370697"
- },
- {
   "at": "2026-12-28T21:40:06.134036+03:00",
   "at_utc": "2026-12-28T18:40:06.134036+00:00",
   "stems": [
@@ -1529,5 +1500,30 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2050-5218.jpg",
   "groups": 4,
   "ig": "17925068442550804"
+ },
+ {
+  "at": "2026-12-30T21:30:05.849062+03:00",
+  "at_utc": "2026-12-30T18:30:05.849062+00:00",
+  "stems": [
+   "açıld",
+   "duyur",
+   "gören",
+   "hasar",
+   "haval",
+   "hizme",
+   "iran",
+   "izler",
+   "savaş",
+   "siliy",
+   "tüm",
+   "yenid"
+  ],
+  "breaking": false,
+  "id": "20261230-2130-7906",
+  "headline": "İran'da savaşlarda hasar gören tüm havalimanları yeniden hizmete açıldı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2130-7906.jpg",
+  "groups": 3,
+  "ig": "17919983250657902"
  }
 ]
