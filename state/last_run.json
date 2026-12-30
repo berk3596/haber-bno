@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T15:10:05.845268+00:00",
- "items": 641,
+ "at": "2026-12-30T15:20:05.678401+00:00",
+ "items": 640,
  "recent": 617,
- "clusters": 486,
+ "clusters": 487,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 12
  },
  "top": [
   {
@@ -38,19 +38,8 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
+    "demiroren",
     "dogus",
     "sozcu",
     "turkuvaz"
@@ -58,6 +47,29 @@
    "tips": [],
    "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "7 ilde organize suç örgütlerine operasyon; 81 tutuklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 9.0
   },
   {
    "groups": [
@@ -95,46 +107,12 @@
   {
    "groups": [
     "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "İçişleri Bakanlığı, valiliklere Ramazan programlarıyla ilgili yazı gönderdi: — Protokol odaklı ve gösterişli organizasyonlar yerine ev ziyaretleri yapılacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı.",
-   "score": 8.27
-  },
-  {
-   "groups": [
-    "aa",
     "ciner",
     "dogus"
    ],
    "tips": [],
    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 30 Aralık 2026",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 7.0
   },
   {
    "groups": [
@@ -155,65 +133,28 @@
    "tips": [],
    "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
    "score": 7.0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261230-1810-9981",
-   "headline": "DMM'den Somali'deki F-16 iddialarına yalanlama",
-   "summary": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi, Türkiye'ye ait F-16 savaş uçaklarının Somali'den geri çekildiği iddialarını yalanladı. Açıklamada, hava unsurlarında herhangi bir geri çekilme veya görev iptalinin söz konusu olmadığı bildirildi.",
-   "x_text": "DMM, Türkiye'ye ait F-16 savaş uçaklarının Somali'den geri çekildiği iddialarını yalanladı. Bölgedeki hava unsurlarında herhangi bir geri çekilme veya görev iptalinin söz konusu olmadığı bildirildi.\n\nKaynak: Hürriyet, Sözcü",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "dmm",
-    "somali",
-    "f16"
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
    ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Mogadishu skyline",
-    "must": [
-     "Mogadishu"
-    ],
-    "alt": [
-     "Somalia capital",
-     "Mogadishu city"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Politicians_and_Somali_elders_attend_the_signing_of_the_Baidoa_Six_State_Agreement_at_Villa_Somalia_in_the_country%27s_capital_of_Mogadishu_on_July_30._AMISOM_Photo_-_Tobin_Jones_%2814599866799%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Politicians_and_Somali_elders_attend_the_signing_of_the_Baidoa_Six_State_Agreement_at_Villa_Somalia_in_the_country%27s_capital_of_Mogadishu_on_July_30._AMISOM_Photo_-_Tobin_Jones_(14599866799).jpg",
-    "title": "File:Politicians and Somali elders attend the signing of the Baidoa Six State Agreement at Villa Somalia in the country's capital of Mogadishu on July 30. AMISOM Photo - Tobin Jones (14599866799).jpg",
-    "license": "CC0",
-    "artist": "AMISOM Public Information",
-    "w": 4041,
-    "h": 2689
-   },
-   "icon": "genel",
-   "sources": [
-    "Hürriyet",
-    "Sözcü",
-    "AA"
-   ],
+   "tips": [],
+   "title": "Milli Piyango 2027 yılbaşı çekilişi. Milli Piyango büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
    "groups": [
     "aa",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.hurriyet.com.tr/gundem/dmmden-turkiyeye-ait-f-16larla-ilgili-iddiaya-yalanlama-43432294",
-    "https://www.sozcu.com.tr/dmm-den-f-16-iddialarina-aciklama-p394985",
-    "https://www.aa.com.tr/tr/gundem/dmmden-turkiyeye-ait-f-16-savas-ucaklarinin-somaliden-geri-cekildigi-iddialarina-yalanlama/4175932"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1810-9981.jpg",
-   "reel": "18209321584392007",
-   "ig": "18209321584392007",
-   "x": "6b351f7d066df54c828e0348"
+   "title": "DMM'den Türkiye'ye ait F-16'larla ilgili iddiaya yalanlama",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
