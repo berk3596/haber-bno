@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T17:00:06.135638+00:00",
- "items": 642,
- "recent": 619,
- "clusters": 474,
+ "at": "2026-12-30T17:10:06.145861+00:00",
+ "items": 641,
+ "recent": 618,
+ "clusters": 477,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,19 +23,6 @@
   "BPT (ipucu)": 12
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "dogus",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -52,14 +39,27 @@
   {
    "groups": [
     "albayrak",
+    "bbc",
     "ciner",
-    "demiroren",
     "dogus",
-    "sozcu"
+    "dw",
+    "trt"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye telefonu",
-   "score": 11.5
+   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 12.0
   },
   {
    "groups": [
@@ -81,7 +81,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala",
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
    "score": 9.0
   },
   {
@@ -93,28 +93,6 @@
    ],
    "tips": [],
    "title": "Ahmet Türk'ün acı günü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli’de kaldırım çöktü; açılan çukura düşen 1 kişi mahsur kaldı",
    "score": 0
   },
   {
@@ -138,7 +116,7 @@
     "tip_bpt"
    ],
    "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 0
+   "score": 6.1
   },
   {
    "groups": [
@@ -152,15 +130,101 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
+    "bbc",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanlığı açıkladı: CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı!",
-   "score": 9.0
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Küba krizinde gerilim tırmanıyor: Trump'tan İran iddiası! Putin'den Küba'ya destek",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "DMM'den Türkiye'ye ait F-16'larla ilgili iddiaya yalanlama",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-2010-7262",
+   "headline": "Devlet Bahçeli'den kızı vefat eden Ahmet Türk'e taziye telefonu",
+   "summary": "MHP Genel Başkanı Devlet Bahçeli, kızı Mizgin Türk'ün vefatı nedeniyle Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü telefonla arayarak başsağlığı diledi. Yayımladığı taziye mesajında acıyı paylaştığını belirten Bahçeli, merhumeye Allah'tan rahmet ve aileye sabır diledi.",
+   "x_text": "Devlet Bahçeli'den kızı vefat eden Ahmet Türk'e taziye telefonu\n\nMHP Genel Başkanı Devlet Bahçeli, kızı Mizgin Türk'ün vefatı nedeniyle Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü arayarak başsağlığı diledi.\n\nKaynak: NTV, CNN Türk",
+   "category": "Siyaset",
+   "hashtags": [
+    "gündem",
+    "devletbahçeli",
+    "ahmettürk",
+    "siyaset"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Devlet Bahçeli",
+    "must": [
+     "Devlet",
+     "Bahçeli"
+    ],
+    "alt": [
+     "Ahmet Türk"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Devlet_Bah%C3%A7eli_VOA_2015_(cropped).jpg",
+    "title": "File:Devlet Bahçeli VOA 2015 (cropped).jpg",
+    "license": "Public domain",
+    "artist": "Yıldız Yazıcıoğlu",
+    "w": 953,
+    "h": 1271
+   },
+   "icon": "siyaset",
+   "sources": [
+    "NTV",
+    "CNN Türk",
+    "Milliyet",
+    "Sözcü",
+    "TRT Haber",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/bahceliden-ahmet-turke-bassagligi-mesaji-1758033",
+    "https://www.cnnturk.com/turkiye/mhp-lideri-bahceliden-ahmet-turke-taziye-telefonu-3517599",
+    "https://www.milliyet.com.tr/gundem/mhp-lideri-devlet-bahceliden-ahmet-turke-taziye-mesaji-bassagligi-diledi-7835108",
+    "https://www.sozcu.com.tr/omer-celik-ten-ahmet-turk-e-taziye-mesaji-p394937",
+    "https://www.trthaber.com/haber/gundem/mhp-genel-baskani-bahceliden-mizgin-turk-icin-taziye-mesaji-968500.html",
+    "https://www.yenisafak.com/gundem/mhp-genel-baskani-bahceliden-mizgin-turk-icin-taziye-mesaji-4887319"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2010-7262.jpg",
+   "reel": "18118099168891246",
+   "ig": "18118099168891246",
+   "x": "6b353b47efeef029ca28cd50",
+   "story": "18132070165803992"
+  }
+ ],
  "summary": null
 }

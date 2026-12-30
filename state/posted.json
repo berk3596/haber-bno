@@ -1,35 +1,5 @@
 [
  {
-  "at": "2026-12-28T20:10:05.798112+03:00",
-  "at_utc": "2026-12-28T17:10:05.798112+00:00",
-  "stems": [
-   "akp",
-   "bütün",
-   "dönük",
-   "edile",
-   "egeme",
-   "kabul",
-   "küba",
-   "müzak",
-   "nın",
-   "parti",
-   "saldı",
-   "sorun",
-   "sözcü",
-   "topra",
-   "çelik",
-   "çözül",
-   "ömer"
-  ],
-  "breaking": false,
-  "id": "20261228-2010-8775",
-  "headline": "Ömer Çelik: Küba'nın egemenliğine dönük saldırılar kabul edilemez",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2010-8775.jpg",
-  "groups": 3,
-  "ig": "18391187767234029"
- },
- {
   "at": "2026-12-28T20:40:05.755987+03:00",
   "at_utc": "2026-12-28T17:40:05.755987+00:00",
   "stems": [
@@ -1553,5 +1523,36 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1930-7098.jpg",
   "groups": 4,
   "ig": "18480934411185303"
+ },
+ {
+  "at": "2026-12-30T20:10:06.145861+03:00",
+  "at_utc": "2026-12-30T17:10:06.145861+00:00",
+  "stems": [
+   "ahmet",
+   "bahçe",
+   "başka",
+   "başsa",
+   "den",
+   "devle",
+   "diled",
+   "genel",
+   "lider",
+   "mesaj",
+   "mhp",
+   "mizgi",
+   "taziy",
+   "telef",
+   "ten",
+   "türk",
+   "çelik",
+   "ömer"
+  ],
+  "breaking": false,
+  "id": "20261230-2010-7262",
+  "headline": "Devlet Bahçeli'den kızı vefat eden Ahmet Türk'e taziye telefonu",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2010-7262.jpg",
+  "groups": 5,
+  "ig": "18118099168891246"
  }
 ]
