@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T20:30:05.848159+00:00",
+ "at": "2026-12-30T20:40:05.694638+00:00",
  "items": 643,
  "recent": 617,
- "clusters": 472,
+ "clusters": 470,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,55 +25,82 @@
  "top": [
   {
    "groups": [
-    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
+    "dogus",
     "sozcu",
-    "trt",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği",
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Valilikler peş peşe duyurdu: Üç ilde eğitime 1 gün ara verildi",
+   "score": 11.5
   },
   {
    "groups": [
     "aa",
     "albayrak",
     "demiroren",
-    "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 13.13
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
-   "score": 10.0
   },
   {
    "groups": [
@@ -85,66 +112,36 @@
     "tip_bpt"
    ],
    "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
-   "score": 6.25
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
-   "score": 9.0
+   "score": 6.08
   },
   {
    "groups": [
     "demiroren",
     "dogus",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MHP Genel Başkanı Bahçeli'den Mizgin Türk için taziye mesajı",
+   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "14 şehirde 2 milyon metrekareden fazla alan fidanla buluşturuldu",
-   "score": 9.0
   },
   {
    "groups": [
     "albayrak",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
-   "score": 0
+   "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
+   "score": 7.0
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
-    "sozcu",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "İçişleri Bakanlığından 81 il valiliğine Üç Aylar ve Ramazan Ayı yazısı",
+   "title": "Ahmet Türk'ün acı günü",
    "score": 0
   },
   {
@@ -154,7 +151,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "title": "2026 yılının kelimesi belli oldu",
    "score": 0
   }
  ],
