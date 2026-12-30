@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T22:50:05.691701+00:00",
+ "at": "2026-12-30T23:00:05.740003+00:00",
  "items": 648,
  "recent": 620,
- "clusters": 433,
+ "clusters": 434,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -40,48 +40,14 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 14.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "albayrak",
     "ciner",
     "dogus",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
    "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 9.0
+   "score": 11.5
   },
   {
    "groups": [
@@ -97,23 +63,57 @@
   {
    "groups": [
     "albayrak",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "albayrak",
     "bbc",
     "ciner",
     "dw"
    ],
    "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "title": "Kremlin’den S-400’lere ilişkin net mesaj: Sistemler Türkiye’nin mülkiyetinde",
    "score": 0
   },
   {
    "groups": [
+    "aa",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Isparta ve Konya'nın bazı ilçelerinde eğitime kar engeli",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
-   "score": 0
+   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
+   "score": 9.5
   },
   {
    "groups": [
@@ -127,33 +127,33 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ünlü isimlerden Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne katılım çağrısı: Yavaşlatılmış soykırım sürerken susamayız",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
+   "title": "İstanbul’da akşam saatlerinde trafik kilitlendi: Yoğunluk yüzde 89’a ulaştı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bazı illerde eğitime kar engeli",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD basını duyurdu! Trump İran gündemiyle kabinesini topladı",
-   "score": 9.0
   }
  ],
  "picks": [],
