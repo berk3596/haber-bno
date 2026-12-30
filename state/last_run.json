@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T12:30:05.684785+00:00",
- "items": 641,
- "recent": 617,
- "clusters": 477,
+ "at": "2026-12-30T12:40:05.640366+00:00",
+ "items": 642,
+ "recent": 618,
+ "clusters": 471,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,15 +20,15 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 12
+  "BPT (ipucu)": 13
  },
  "top": [
   {
    "groups": [
-    "bbc",
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [
@@ -40,26 +40,14 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
-    "ciner",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MSB: S400 hava savunma sistemi Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
     "cumhuriyet",
     "demiroren",
-    "trt"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Yılbaşı gecesi hava nasıl olacak?",
-   "score": 0
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 11.5
   },
   {
    "groups": [
@@ -71,18 +59,6 @@
    ],
    "tips": [],
    "title": "Muhittin Böcek ve oğluna rüşvet suçlamasıyla yeni dava açıldı",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
    "score": 0
   },
   {
@@ -90,66 +66,78 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
-   "score": 6.47
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "turkuvaz"
+    "dw",
+    "medyascope"
    ],
    "tips": [],
-   "title": "S-400'ler Türkiye'den ayrıldı: F-35 sürecinde kritik viraj! İşte yol haritası",
+   "title": "Milli Savunma Bakanlığı S-400’lerin Türkiye’den ayrıldığını açıkladı",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bolat: Başta emekliler olmak üzere toplumsal kesimler rahatlatılacak",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "10 ilde silah kaçakçılığı operasyonu: 165 silah ele geçirildi",
-   "score": 9.5
-  },
-  {
-   "groups": [
+    "bbc",
     "cumhuriyet",
     "dogus",
     "dw"
    ],
    "tips": [],
    "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
-   "score": 7.5
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İBB davasında tahliye",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Bolat'tan 2027 mesajı: Başta emekliler olmak üzere toplum rahatlatılacak",
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ömer Çelik'ten Ahmet Türk'e başsağlığı mesajı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Organize suçlarla mücadele operasyonlarında 81 şüpheli tutuklandı",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
+    "ciner",
     "cumhuriyet",
-    "dogus"
+    "trt"
    ],
    "tips": [],
-   "title": "İBB davasında tahliye",
-   "score": 7.5
+   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "score": 0
   },
   {
    "groups": [
@@ -160,72 +148,18 @@
    "tips": [],
    "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
    "score": 7.0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261230-1530-4659",
-   "headline": "Muhittin Böcek ve oğlu hakkında rüşvet suçlamasıyla yeni dava açıldı",
-   "summary": "Antalya Büyükşehir Belediye Başkanlığı görevinden uzaklaştırılan Muhittin Böcek ve oğlu Mustafa Gökhan Böcek hakkında rüşvet suçlamasıyla yeni bir dava açıldı. Müteahhide maddi menfaat karşılığında inşaat alanı artışı sağlandığı gerekçesiyle açılan davanın ilk duruşması 27 Mart 2027'de görülecek.",
-   "x_text": "Muhittin Böcek ve oğlu Mustafa Gökhan Böcek hakkında 'rüşvet alma ve verme' suçlamasıyla yeni dava açıldı. İnşaat alanı artışı sağlandığı gerekçesiyle açılan davanın ilk duruşması 27 Mart 2027'de görülecek.\n\nKaynak: TRT Haber, Hürriyet",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "antalya",
-    "muhittinböcek",
-    "dava"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Muhittin Böcek",
-    "must": [
-     "Muhittin",
-     "Böcek"
-    ],
-    "alt": [
-     "Antalya Metropolitan Municipality"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Muhittin_B%C3%96CEK_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Muhittin_B%C3%96CEK_(cropped).jpeg",
-    "title": "File:Muhittin BÖCEK (cropped).jpeg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Cemilbocek",
-    "w": 1170,
-    "h": 1468
-   },
-   "icon": "yargi",
-   "sources": [
-    "TRT Haber",
-    "Hürriyet",
-    "Yeni Şafak",
-    "Cumhuriyet",
-    "Sözcü"
-   ],
    "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.trthaber.com/haber/gundem/muhittin-bocek-ve-ogluna-rusvet-suclamasiyla-yeni-dava-acildi-968463.html",
-    "https://www.hurriyet.com.tr/gundem/muhittin-bocek-ve-oglu-hakkinda-yeni-dava-acildi-43432020",
-    "https://www.yenisafak.com/gundem/muhittin-bocek-ve-ogluna-yeni-dava-4887206",
-    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-muhittin-bocek-ve-oglu-hakkinda-yeni-dava-ilk-durusma-tarihi-belli-oldu-2569247",
-    "https://www.sozcu.com.tr/muhittin-bocek-ve-oglu-hakkinda-yeni-dava-acildi-p394894"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1530-4659.jpg",
-   "reel": "17951494101368507",
-   "ig": "17951494101368507",
-   "x": "6b34f9ef066df54c827ba265",
-   "story": "17934318978428586"
+   "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
+   "score": 7.0
   }
  ],
+ "picks": [],
  "summary": null
 }
