@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T17:50:05.870470+00:00",
+ "at": "2026-12-30T18:00:05.861784+00:00",
  "items": 642,
- "recent": 619,
- "clusters": 482,
+ "recent": 618,
+ "clusters": 476,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -29,11 +29,25 @@
     "demiroren",
     "dogus",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 15.5
   },
   {
    "groups": [
@@ -62,35 +76,23 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
     "demiroren",
     "sozcu",
-    "trt"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Uyuşturucu operasyonunda 2 tutuklama",
+   "title": "Derince'de aynı olay 4'üncü kez yaşandı! Kaldırım çöktü: 1 kişi hayatını kaybetti",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "dogus",
-    "turkuvaz"
+    "cumhuriyet",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
+   "title": "7 ilde organize suç örgütlerine operasyon; 81 tutuklama",
    "score": 0
   },
   {
@@ -102,7 +104,7 @@
    ],
    "tips": [],
    "title": "Ünlü isimler Gazze için tek yürek oldu! 1 Ocak Yürüyüşü için tarihi çağrı: Herkes sussa biz susmayız",
-   "score": 11.0
+   "score": 0
   },
   {
    "groups": [
@@ -114,7 +116,7 @@
     "tip_bpt"
    ],
    "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 5.44
+   "score": 5.27
   },
   {
    "groups": [
@@ -128,6 +130,26 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Yılbaşına 'tatlı' sürpriz! Bu pastalardan altın ve pırlanta çıkıyor",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "dogus",
     "trt"
@@ -135,89 +157,13 @@
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
-   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261230-2050-5218",
-   "headline": "Ünlü isimlerden Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "summary": "TÜGVA öncülüğünde 1 Ocak'ta Galata Köprüsü'nde düzenlenecek Filistin ve Gazze'ye destek yürüyüşü için ünlü isimlerin yer aldığı çağrı filmi yayımlandı. Çok sayıda sanatçı ve ekran yüzünün yer aldığı videoda, Gazze'deki insani duruma dikkat çekilerek 1 Ocak Cuma günü saat 08.30'daki etkinliğe katılım çağrısı yapıldı.",
-   "x_text": "Ünlü isimlerden Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne katılım çağrısı\n\nTÜGVA öncülüğünde 1 Ocak'ta düzenlenecek yürüyüş için yayımlanan videoda, çok sayıda sanatçı Gazze'deki duruma dikkat çekerek katılım çağrısında bulundu.\n\nKaynak: Sabah, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "filistin",
-    "galata",
-    "gazze"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Galata Bridge Istanbul",
-    "must": [
-     "Galata"
-    ],
-    "alt": [
-     "Galata Köprüsü",
-     "Galata Bridge"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg/1920px-Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Istanbul-_Yeni_Cami_(The_New_Mosque),_Galata_Bridge._Turkey,_Southeastern_Europe.jpg",
-    "title": "File:Panoramic view of Istanbul- Yeni Cami (The New Mosque), Galata Bridge. Turkey, Southeastern Europe.jpg",
-    "license": "CC BY-SA 3.0",
-    "artist": "Mstyslav Chernov",
-    "w": 4000,
-    "h": 1784
-   },
-   "icon": "genel",
-   "sources": [
-    "Sabah",
-    "TRT Haber",
-    "Milliyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.sabah.com.tr/gundem/2026/12/30/unlu-isimler-gazze-icin-tek-yurek-oldu-1-ocak-icin-tarihi-cagri-herkes-sussa-biz-susmayiz",
-    "https://www.trthaber.com/haber/gundem/unlu-isimlerden-gazzeye-destek-yuruyusune-katilim-cagrisi-968502.html",
-    "https://www.milliyet.com.tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi-herkes-sussa-biz-susmayiz-7835126",
-    "https://www.aa.com.tr/tr/gundem/unlu-isimlerden-1-ocakta-galata-koprusundeki-gazzeye-destek-yuruyusune-katilim-cagrisi/4176151"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2050-5218.jpg",
-   "reel": "17925068442550804",
-   "ig": "17925068442550804",
-   "x": "6b3544a51ce30ac4b7068bd8",
-   "story": "18025086836954279"
-  }
- ],
- "summary": null
+ "picks": [],
+ "summary": {
+  "kind": "aksam",
+  "count": 7,
+  "ig": "18107805671261989",
+  "x": "6b354707efeef029ca2e8dd9"
+ }
 }
