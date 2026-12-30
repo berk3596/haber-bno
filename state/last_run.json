@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T03:30:05.703176+00:00",
+ "at": "2026-12-30T03:40:05.688967+00:00",
  "items": 644,
  "recent": 609,
- "clusters": 447,
+ "clusters": 446,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -52,25 +52,13 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 13.5
-  },
-  {
-   "groups": [
-    "aa",
     "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "ABD'de 2 F-16 uçağı pistte çarpıştı",
+   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
    "score": 13.5
   },
   {
@@ -86,24 +74,13 @@
   },
   {
    "groups": [
+    "aa",
     "demiroren",
-    "sozcu",
-    "trt",
+    "dogus",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'de bomba ihbarı yapılan yolcu uçağı New York'taki havalimanına indi",
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
    "score": 11.5
   },
   {
@@ -114,7 +91,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+   "title": "ABD'de yolcu uçağında bomba ihbarı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
    "score": 0
   },
   {
@@ -125,7 +113,29 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ceza'dan Filistin için yeni şarkı: Mahcup",
+   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
    "score": 0
   },
   {
@@ -140,23 +150,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Silahlı saldırı ile 16 yaşında sönen hayat",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Fenerbahçe'den PANA'ya geçit yok!",
-   "score": 7.5
+   "title": "6 ATAK helikopteri için Bangladeş ile imzalar atıldı",
+   "score": 0
   }
  ],
  "picks": [],
