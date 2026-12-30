@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T13:30:05.651109+00:00",
- "items": 640,
- "recent": 617,
- "clusters": 478,
+ "at": "2026-12-30T13:40:05.656430+00:00",
+ "items": 641,
+ "recent": 618,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -76,19 +76,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "İçişleri Bakanlığı, valiliklere Ramazan programlarıyla ilgili yazı gönderdi: — Protokol odaklı ve gösterişli organizasyonlar yerine ev ziyaretleri yapılacak",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "cumhuriyet",
     "dogus",
@@ -123,12 +110,13 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
     "sozcu",
     "trt"
    ],
-   "tips": [],
-   "title": "7 ilde organize suç örgütlerine operasyon; 81 tutuklama",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İçişleri Bakanlığı, valiliklere Ramazan programlarıyla ilgili yazı gönderdi: — Protokol odaklı ve gösterişli organizasyonlar yerine ev ziyaretleri yapılacak",
    "score": 0
   },
   {
@@ -159,6 +147,16 @@
    ],
    "tips": [],
    "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Soğuk algınlığı şikayetiyle hastaneye başvuran 2 çocuk annesi hayatını kaybetti",
    "score": 7.0
   }
  ],
