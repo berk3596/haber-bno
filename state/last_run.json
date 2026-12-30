@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T08:40:05.611202+00:00",
- "items": 642,
- "recent": 618,
+ "at": "2026-12-30T08:50:05.617886+00:00",
+ "items": 640,
+ "recent": 617,
  "clusters": 486,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -36,10 +36,8 @@
     "sozcu",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
+   "tips": [],
+   "title": "SON DAKİKA... MSB açıkladı: S-400'ler Türkiye'den ayrıldı",
    "score": 0
   },
   {
@@ -53,7 +51,18 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 7.24
+   "score": 7.07
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Zonguldak'ta maden ocağında göçük: 1 işçi hayatını kaybetti",
+   "score": 9.5
   },
   {
    "groups": [
@@ -71,43 +80,11 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Zonguldak'ta ruhsatsız maden ocağında göçük",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
     "sozcu"
    ],
    "tips": [],
    "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Rafting kaptanı halı saha maçında hayatını kaybetti",
-   "score": 0
   },
   {
    "groups": [
@@ -157,6 +134,26 @@
    ],
    "tips": [],
    "title": "Kolombiya Cumhurbaşkanı De la Espriella, ABD'nin Küba'ya saldırısına desteğini yineledi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Bilim insanları, kedilerin nasıl mırladığına ilişkin yıllardır süren gizemi açıklayabilecek yeni bir matematiksel model geliştirdi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 30 Aralık 2026",
    "score": 0
   }
  ],
