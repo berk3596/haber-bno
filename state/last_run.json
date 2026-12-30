@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T20:50:05.633614+00:00",
+ "at": "2026-12-30T21:00:05.679666+00:00",
  "items": 643,
  "recent": 617,
- "clusters": 472,
+ "clusters": 477,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,16 +25,15 @@
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
-    "cumhuriyet",
     "demiroren",
-    "dogus",
     "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
    "score": 0
   },
   {
@@ -49,7 +48,7 @@
     "tip_bpt"
    ],
    "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 12.79
+   "score": 12.63
   },
   {
    "groups": [
@@ -62,6 +61,17 @@
     "tip_bpt"
    ],
    "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
    "score": 0
   },
   {
@@ -79,23 +89,12 @@
    "groups": [
     "aa",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Valilikler peş peşe duyurdu: Üç ilde eğitime 1 gün ara verildi",
+   "title": "Eğitime kar engeli! 31 Aralık Perşembe günü hangi illerde okullar tatil edildi?",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kocaeli'de kaldırım faciası: Dördüncü kez çöktü, 1 kişi hayatını kaybetti",
-   "score": 0
   },
   {
    "groups": [
@@ -158,6 +157,75 @@
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-0000-1966",
+   "headline": "ABD, Türkiye'nin S-400 adımı sonrası F-35 konusunda iş birliğine hazır olduğunu açıkladı",
+   "summary": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını duyurdu. ABD Dışişleri Bakanlığı Sözcüsü, karardan memnuniyet duyduklarını belirterek bu adımın F-35 savaş uçakları konusunda yeniden iş birliği yapılmasının önünü açabileceğini açıkladı.",
+   "x_text": "ABD, Türkiye'nin S-400 adımı sonrası F-35 konusunda iş birliğine hazır olduğunu açıkladı. MSB, S-400 sistemlerinin Türkiye'den ayrıldığını duyurmuştu.\n\nKaynak: Sözcü, Habertürk",
+   "category": "Dünya",
+   "hashtags": [
+    "gündem",
+    "dünya",
+    "f35",
+    "s400"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Yaşar Güler",
+    "must": [
+     "Yaşar",
+     "Güler"
+    ],
+    "alt": [
+     "Yasar Guler"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Turkish_Defense_Minister_Yasar_G%C3%BCler_at_NATO_headquarters%2C_Brussels%2C_Belgium%2C_June_16%2C_2023_-_230616-D-XI929-1007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkish_Defense_Minister_Yasar_G%C3%BCler_at_NATO_headquarters,_Brussels,_Belgium,_June_16,_2023_-_230616-D-XI929-1007_(cropped).jpg",
+    "title": "File:Turkish Defense Minister Yasar Güler at NATO headquarters, Brussels, Belgium, June 16, 2023 - 230616-D-XI929-1007 (cropped).jpg",
+    "license": "Public domain",
+    "artist": "U.S. Secretary of Defense",
+    "w": 909,
+    "h": 1083
+   },
+   "icon": "dunya",
+   "sources": [
+    "Sözcü",
+    "Habertürk",
+    "Milliyet",
+    "CNN Türk",
+    "Hürriyet",
+    "Yeni Şafak",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://t.me/bpthaber/106175",
+    "https://www.sozcu.com.tr/turkiye-nin-s-400-hamlesine-abd-den-ilk-mesaj-p395031",
+    "https://www.haberturk.com/dunya/son-dakika-abd-den-f-35-ve-s-400-aciklamasi-3939077",
+    "https://www.milliyet.com.tr/dunya/son-dakika-turkiyenin-s-400-hamlesi-sonrasi-abdden-f-35-mesaji-7835146",
+    "https://www.cnnturk.com/dunya/son-dakika-turkiyenin-s-400-hamlesine-abdden-ilk-mesaj-3517637",
+    "https://www.hurriyet.com.tr/dunya/turkiyenin-s-400-kararina-abdden-ilk-mesaj-memnuniyetle-karsiladik-43432516"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0000-1966.jpg",
+   "reel": "18134083118304035",
+   "ig": "18134083118304035",
+   "x": "6b3571470ddb17bb3e12d39e",
+   "story": "17972193579233411"
+  }
+ ],
  "summary": null
 }

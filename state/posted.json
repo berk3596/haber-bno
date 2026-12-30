@@ -1375,5 +1375,40 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2210-3007.jpg",
   "groups": 3,
   "ig": "18162017623546132"
+ },
+ {
+  "at": "2026-12-31T00:00:05.679666+03:00",
+  "at_utc": "2026-12-30T21:00:05.679666+00:00",
+  "stems": [
+   "400",
+   "abd",
+   "adımı",
+   "bakan",
+   "den",
+   "dışiş",
+   "hamle",
+   "ilişk",
+   "karar",
+   "karşı",
+   "kreml",
+   "lere",
+   "memnu",
+   "mesaj",
+   "mülki",
+   "net",
+   "nin",
+   "siste",
+   "sonra",
+   "sözcü",
+   "türki",
+   "yönet"
+  ],
+  "breaking": false,
+  "id": "20261231-0000-1966",
+  "headline": "ABD, Türkiye'nin S-400 adımı sonrası F-35 konusunda iş birliğine hazır olduğunu açıkladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0000-1966.jpg",
+  "groups": 5,
+  "ig": "18134083118304035"
  }
 ]
