@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T22:00:05.620345+00:00",
+ "at": "2026-12-30T22:10:05.866761+00:00",
  "items": 647,
- "recent": 621,
- "clusters": 443,
+ "recent": 620,
+ "clusters": 440,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,23 +25,11 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eğitime kar engeli! 31 Aralık Perşembe günü hangi illerde okullar tatil edildi?",
-   "score": 16.0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [],
@@ -52,14 +40,14 @@
    "groups": [
     "aa",
     "ciner",
+    "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "trt",
+    "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 0
+   "tips": [],
+   "title": "Eğitime kar engeli! 31 Aralık Perşembe günü hangi illerde okullar tatil edildi?",
+   "score": 16.0
   },
   {
    "groups": [
@@ -86,24 +74,12 @@
   {
    "groups": [
     "aa",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu",
-   "score": 11.5
+   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
+   "score": 9.5
   },
   {
    "groups": [
@@ -118,12 +94,12 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "sozcu"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
-   "score": 9.5
+   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
   },
   {
    "groups": [
@@ -137,22 +113,42 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "trt"
+    "bbc",
+    "ciner",
+    "dw"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Şarampole yuvarlanan araçtaki 3 kişi öldü, 3 kişi ağır yaralandı",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "aa",
-    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
+   "title": "Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Rusya ile Ukrayna arasında yeni esir takası",
    "score": 9.0
   }
  ],
