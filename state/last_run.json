@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T20:00:05.841662+00:00",
- "items": 642,
- "recent": 617,
- "clusters": 466,
+ "at": "2026-12-30T20:10:05.863125+00:00",
+ "items": 641,
+ "recent": 616,
+ "clusters": 471,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,19 +23,6 @@
   "BPT (ipucu)": 13
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
-   "score": 0
-  },
   {
    "groups": [
     "albayrak",
@@ -63,11 +50,23 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
     "bbc",
     "ciner",
     "demiroren",
-    "dw",
-    "trt"
+    "dw"
    ],
    "tips": [],
    "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
@@ -76,26 +75,13 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
-   "score": 9.25
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
+    "demiroren",
     "dogus",
-    "turkuvaz"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 9.0
+   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
+   "score": 0
   },
   {
    "groups": [
@@ -105,34 +91,24 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
+   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
    "score": 0
   },
   {
    "groups": [
     "aa",
     "cumhuriyet",
-    "demiroren",
     "trt"
    ],
-   "tips": [],
-   "title": "BDDK'dan yeni düzenleme! Kredi ve değerleme sınırları artırıldı",
-   "score": 0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
+   "score": 6.58
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "demiroren",
     "sozcu"
    ],
@@ -140,7 +116,7 @@
     "tip_bpt"
    ],
    "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 6.63
+   "score": 6.96
   },
   {
    "groups": [
@@ -161,6 +137,26 @@
    "tips": [],
    "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "BDDK'dan yeni düzenleme! Kredi ve değerleme sınırları artırıldı",
+   "score": 0
   }
  ],
  "picks": [],
