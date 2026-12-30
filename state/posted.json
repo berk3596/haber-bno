@@ -1396,5 +1396,35 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1100-5276.jpg",
   "groups": 9,
   "ig": "17927757405525817"
+ },
+ {
+  "at": "2026-12-30T11:20:05.587190+03:00",
+  "at_utc": "2026-12-30T08:20:05.587190+00:00",
+  "stems": [
+   "2026",
+   "arttı",
+   "artış",
+   "aylık",
+   "azald",
+   "endek",
+   "fiyat",
+   "hizme",
+   "işsiz",
+   "kasım",
+   "oranı",
+   "tüik",
+   "yükse",
+   "yüzde",
+   "yıllı",
+   "üfe",
+   "üreti"
+  ],
+  "breaking": false,
+  "id": "20261230-1120-9094",
+  "headline": "TÜİK kasım ayı işsizlik oranını yüzde 9,3 olarak açıkladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1120-9094.jpg",
+  "groups": 4,
+  "ig": "17983804278172398"
  }
 ]
