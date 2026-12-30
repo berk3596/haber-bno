@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T02:00:06.322351+00:00",
+ "at": "2026-12-30T03:00:05.696842+00:00",
  "items": 644,
- "recent": 611,
+ "recent": 609,
  "clusters": 446,
  "errors": {},
  "counts": {
@@ -27,7 +27,6 @@
    "groups": [
     "aa",
     "ciner",
-    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
@@ -35,21 +34,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "2027'nin ilk gününde ücretsiz olacak toplu ulaşım hatları: — Marmaray — Başkentray — İZBAN — Sirkeci-Kazlıçeşme Raylı Sistem Hattı — Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı — Ümraniye-Ataşehir-Göztepe Metro Ha",
+   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
    "score": 0
   },
   {
@@ -86,6 +71,50 @@
    "tips": [],
    "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
+   "score": 0
   },
   {
    "groups": [
@@ -130,38 +159,6 @@
    "tips": [],
    "title": "ABD'de yolcu uçağında bomba ihbarı",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
-   "score": 0
   }
  ],
  "picks": [],
