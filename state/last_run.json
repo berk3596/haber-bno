@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T15:50:05.896607+00:00",
+ "at": "2026-12-30T16:00:05.704516+00:00",
  "items": 641,
  "recent": 620,
- "clusters": 479,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,21 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "demiroren",
@@ -54,7 +39,19 @@
   {
    "groups": [
     "albayrak",
+    "bbc",
     "ciner",
+    "dogus",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
     "dogus",
     "sozcu",
@@ -62,6 +59,18 @@
    ],
    "tips": [],
    "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "7 ilde organize suç örgütlerine yönelik operasyon; 81 tutuklama",
    "score": 0
   },
   {
@@ -113,11 +122,11 @@
     "albayrak",
     "cumhuriyet",
     "sozcu",
-    "trt"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
-   "score": 9.5
+   "title": "İstanbul'da trafik felç! Mesai bitimi harita kırmızıya döndü: Yoğunluk yüzde 90'a dayandı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -129,7 +138,7 @@
     "tip_bpt"
    ],
    "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı.",
-   "score": 7.6
+   "score": 7.44
   },
   {
    "groups": [
@@ -150,66 +159,8 @@
    "tips": [],
    "title": "Milli Piyango 2027 yılbaşı çekilişi. Milli Piyango büyük ikramiye çekilişi ne zaman, saat kaçta?",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İstanbul'da trafik felç! Mesai bitimi harita kırmızıya döndü: Yoğunluk yüzde 90'a dayandı",
-   "score": 7.0
   }
  ],
- "picks": [
-  {
-   "id": "20261230-1850-2981",
-   "headline": "Yedi ilde organize suç operasyonu: 81 şüpheli tutuklandı",
-   "summary": "İçişleri Bakanlığı koordinesinde 7 ilde düzenlenen organize suç operasyonlarında 153 şüpheli hakkında adli işlem yapıldı. Adliyeye sevk edilen şüphelilerden 81'i tutuklanırken, 26'sı hakkında adli kontrol hükümleri uygulandı. Diğer şüphelilerin işlemlerinin devam ettiği bildirildi.",
-   "x_text": "İçişleri Bakanlığı, 7 ilde düzenlenen organize suç operasyonlarında 153 şüpheli hakkında işlem yapıldığını açıkladı. Şüphelilerden 81'i tutuklandı, 26'sı hakkında adli kontrol kararı verildi.\n\nKaynak: TRT Haber, Sözcü",
-   "category": "Gündem",
-   "hashtags": [
-    "operasyon",
-    "gündem",
-    "içişleribakanlığı",
-    "asayiş"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "yargi",
-   "sources": [
-    "TRT Haber",
-    "Sözcü",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.trthaber.com/haber/gundem/7-ilde-organize-suclarla-mucadele-operasyonu-81-tutuklama-968471.html",
-    "https://www.sozcu.com.tr/7-ilde-organize-suc-orgutlerine-operasyon-81-tutuklama-p394969",
-    "https://www.cumhuriyet.com.tr/turkiye/7-ilde-organize-suc-operasyonu-153-supheli-hakkinda-islem-81-tutuklama-2569286",
-    "https://www.yenisafak.com/gundem/organize-suc-orgutlerine-darbe-7-ilde-81-kisi-tutuklandi-4887301"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1850-2981.jpg",
-   "reel": "18116861753218973",
-   "ig": "18116861753218973",
-   "x": "6b35287a0ddb17bb3eef33d6",
-   "story": "18131003348473570"
-  }
- ],
+ "picks": [],
  "summary": null
 }
