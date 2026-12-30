@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T03:00:05.696842+00:00",
+ "at": "2026-12-30T03:10:05.889303+00:00",
  "items": 644,
  "recent": 609,
- "clusters": 446,
+ "clusters": 445,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -36,6 +36,19 @@
    "tips": [],
    "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "score": 16.0
   },
   {
    "groups": [
@@ -74,50 +87,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "sozcu",
     "trt",
@@ -140,13 +109,24 @@
   },
   {
    "groups": [
+    "aa",
     "demiroren",
-    "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
+   "title": "ABD'de yolcu uçağında bomba ihbarı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
    "score": 0
   },
   {
@@ -157,8 +137,30 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD'de yolcu uçağında bomba ihbarı",
-   "score": 11.5
+   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: ABD Küba'yı vurdu",
+   "score": 0
   }
  ],
  "picks": [],
