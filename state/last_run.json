@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T08:00:05.828179+00:00",
- "items": 636,
- "recent": 612,
- "clusters": 462,
+ "at": "2026-12-30T08:10:05.613160+00:00",
+ "items": 635,
+ "recent": 611,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -39,7 +39,7 @@
     "tip_bpt"
    ],
    "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
-   "score": 21.81
+   "score": 0
   },
   {
    "groups": [
@@ -52,7 +52,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 7.91
+   "score": 7.74
   },
   {
    "groups": [
@@ -67,24 +67,24 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "cumhuriyet",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da otel yangını",
-   "score": 0
+   "title": "Hizmet üretici fiyatlarında yıllık artış yüzde 35,11 oldu",
+   "score": 11.5
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "sozcu",
+    "bbc",
+    "dw",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "İstanbul Valiliği duyurdu: Yılbaşı ve Gazze yürüyüşü için kapanacak yollar belli oldu",
+   "title": "ABD’nin Küba saldırısında İsrail parmağı: Trump yönetimini aylar öncesinden kışkırtmışlar! Tel Aviv’in perde arkasındaki hesabı ortaya çıktı",
    "score": 0
   },
   {
@@ -121,12 +121,12 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Hizmet üretici fiyatlarında yıllık artış yüzde 35,11 oldu",
-   "score": 9.5
+   "title": "SON DAKİKA | Kasım ayı iş gücü rakamları belli oldu",
+   "score": 0
   },
   {
    "groups": [
@@ -135,8 +135,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Kasım ayı iş gücü rakamları belli oldu",
-   "score": 0
+   "title": "İtalya Başbakanı Meloni'nin, Ukrayna'ya yeni silah tedariki sağlamama talebini kabul ettiği belirtildi",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Hindistan'da yoğun kar yağışı nedeniyle 28 kişi hayatını kaybetti",
+   "score": 9.0
   },
   {
    "groups": [
@@ -147,93 +157,8 @@
    "tips": [],
    "title": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,3 milyon dolarlık sözleşme",
-   "score": 7.5
   }
  ],
- "picks": [
-  {
-   "id": "20261230-1100-5276",
-   "headline": "MSB: S-400 hava savunma sistemleri Türkiye'den ayrıldı",
-   "summary": "Milli Savunma Bakanlığı (MSB), S-400 Uzun Menzilli Hava ve Füze Savunma Sistemlerinin Türkiye'den ayrıldığını duyurdu. Açıklamada, konuya ilişkin mektubun ABD Savaş Bakanı Pete Hegseth'e gönderildiği bildirildi. Sürece ilişkin ayrıntılı açıklamanın yarınki MSB Haftalık Basın Bilgilendirme Toplantısında yapılacağı belirtildi.",
-   "x_text": "MSB: S-400 hava savunma sistemleri Türkiye'den ayrıldı\n\nMilli Savunma Bakanlığı, S-400 sistemlerinin Türkiye'den ayrıldığını ve konuya ilişkin olarak ABD Savaş Bakanı Pete Hegseth'e mektup gönderildiğini açıkladı.\n\nKaynak: NTV, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "msb",
-    "s400",
-    "gündem",
-    "turkiye"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of National Defense Turkey Ankara",
-    "must": [
-     "Defense"
-    ],
-    "alt": [
-     "Milli Savunma Bakanligi",
-     "S-400 missile system"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/U.S._Secretary_of_Defense_Chuck_Hagel%2C_center_left%2C_meets_with_Turkish_Minister_of_National_Defense_Ismet_Yilmaz%2C_center_right%2C_at_the_Ministry_of_National_Defense_in_Ankara%2C_Turkey%2C_Sept_140908-D-NI589-829.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:U.S._Secretary_of_Defense_Chuck_Hagel,_center_left,_meets_with_Turkish_Minister_of_National_Defense_Ismet_Yilmaz,_center_right,_at_the_Ministry_of_National_Defense_in_Ankara,_Turkey,_Sept_140908-D-NI589-829.jpg",
-    "title": "File:U.S. Secretary of Defense Chuck Hagel, center left, meets with Turkish Minister of National Defense Ismet Yilmaz, center right, at the Ministry of National Defense in Ankara, Turkey, Sept 140908-D-NI589-829.jpg",
-    "license": "Public domain",
-    "artist": "Glenn Fawcett",
-    "w": 4928,
-    "h": 3280
-   },
-   "icon": "siyaset",
-   "sources": [
-    "NTV",
-    "TRT Haber",
-    "Sabah",
-    "Habertürk",
-    "Sözcü",
-    "Cumhuriyet",
-    "Yeni Şafak",
-    "Milliyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "breaking": true,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://t.me/bpthaber/106141",
-    "https://t.me/bpthaber/106143",
-    "https://www.ntv.com.tr/turkiye/msb-s400-hava-savunma-sistemi-turkiyeden-ayrildi-1757943",
-    "https://www.trthaber.com/haber/gundem/msb-s400-hava-savunma-sistemi-ulkemizden-ayrildi-968415.html",
-    "https://www.sabah.com.tr/gundem/2026/12/30/son-dakika-msb-acikladi-s-400-hava-savunma-sistemleri-ulkemizden-ayrildi",
-    "https://www.trthaber.com/haber/gundem/msb-s400-hava-savunma-sistemi-ulkemizden-ayrildi-968415.html"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1100-5276.jpg",
-   "reel": "17927757405525817",
-   "ig": "17927757405525817",
-   "x": "6b34babe131484acae64dcba",
-   "story": "18083095748769605"
-  }
- ],
+ "picks": [],
  "summary": null
 }
