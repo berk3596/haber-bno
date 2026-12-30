@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T20:20:05.657453+00:00",
+ "at": "2026-12-30T20:30:05.848159+00:00",
  "items": 643,
- "recent": 618,
- "clusters": 473,
+ "recent": 617,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -27,13 +27,14 @@
    "groups": [
     "aa",
     "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
+   "title": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği",
    "score": 0
   },
   {
@@ -41,12 +42,12 @@
     "aa",
     "albayrak",
     "demiroren",
+    "dogus",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
    "score": 0
   },
   {
@@ -61,53 +62,39 @@
     "tip_bpt"
    ],
    "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 13.29
+   "score": 13.13
   },
   {
    "groups": [
-    "aa",
     "albayrak",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
-   "score": 14.0
+   "title": "Bakan Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+   "score": 10.0
   },
   {
    "groups": [
     "aa",
     "cumhuriyet",
-    "demiroren",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
-   "score": 8.92
+   "score": 6.25
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "title": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
    "score": 9.0
   },
   {
@@ -117,27 +104,47 @@
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi",
    "score": 7.5
   },
   {
    "groups": [
-    "albayrak",
     "demiroren",
-    "dogus"
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
-   "score": 7.0
+   "title": "MHP Genel Başkanı Bahçeli'den Mizgin Türk için taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "14 şehirde 2 milyon metrekareden fazla alan fidanla buluşturuldu",
+   "score": 9.0
   },
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "dogus"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
+   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İçişleri Bakanlığından 81 il valiliğine Üç Aylar ve Ramazan Ayı yazısı",
    "score": 0
   },
   {
@@ -147,17 +154,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "BDDK'dan yeni düzenleme! Kredi ve değerleme sınırları artırıldı",
+   "title": "2026 yılının kelimesi gerçeklik oldu",
    "score": 0
   }
  ],
