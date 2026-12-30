@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T14:40:05.648565+00:00",
- "items": 641,
- "recent": 617,
- "clusters": 480,
+ "at": "2026-12-30T14:50:05.912062+00:00",
+ "items": 642,
+ "recent": 618,
+ "clusters": 484,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,6 +26,20 @@
   {
    "groups": [
     "albayrak",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "ciner",
     "demiroren",
     "dogus",
@@ -38,39 +52,15 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
-    "bbc",
-    "ciner",
-    "dogus",
-    "dw",
+    "cumhuriyet",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
+   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
-   "score": 9.5
   },
   {
    "groups": [
@@ -85,50 +75,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Influenza can aldı, 5 yaşındaki çocuk hayatını kaybetti",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "DMM'den Türkiye'ye ait F-16'larla ilgili iddiaya yalanlama",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Organize suçlarla mücadele operasyonlarında 81 şüpheli tutuklandı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "sozcu",
     "trt"
@@ -138,6 +84,18 @@
    ],
    "title": "İçişleri Bakanlığı, valiliklere Ramazan programlarıyla ilgili yazı gönderdi: — Protokol odaklı ve gösterişli organizasyonlar yerine ev ziyaretleri yapılacak",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı.",
+   "score": 8.6
   },
   {
    "groups": [
@@ -158,6 +116,46 @@
    "tips": [],
    "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "S-400'ler Türkiye'den ayrıldı: F-35 sürecinde kritik viraj! İşte yol haritası",
+   "score": 0
   }
  ],
  "picks": [],
