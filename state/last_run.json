@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T09:50:05.574152+00:00",
- "items": 640,
- "recent": 617,
- "clusters": 488,
+ "at": "2026-12-30T10:00:05.589687+00:00",
+ "items": 641,
+ "recent": 618,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -44,6 +44,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu",
@@ -68,17 +80,6 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yılbaşında 310 bin 548 güvenlik personeli görev yapacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
     "sozcu",
     "trt"
    ],
@@ -88,15 +89,23 @@
   },
   {
    "groups": [
-    "ciner",
-    "trt",
-    "turkuvaz"
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
    ],
-   "tips": [
-    "tip_bpt"
+   "tips": [],
+   "title": "İBB yöneticisi Erhan Karaal'ın kaçırılması davasında 9 tahliye",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
    ],
-   "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 0
+   "tips": [],
+   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -107,6 +116,26 @@
    "tips": [],
    "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TürkiyeAB ticaretinde yeni dönem",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yeni yılda hava nasıl olacak?",
+   "score": 7.5
   },
   {
    "groups": [
@@ -125,36 +154,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Yeni yılda hava nasıl olacak?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Muhittin Böcek ve oğluna yeni dava",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 30 Aralık 2026",
+   "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
    "score": 0
   }
  ],
