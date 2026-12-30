@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T12:20:05.830283+00:00",
- "items": 639,
- "recent": 615,
+ "at": "2026-12-30T12:30:05.684785+00:00",
+ "items": 641,
+ "recent": 617,
  "clusters": 477,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,25 +25,10 @@
  "top": [
   {
    "groups": [
-    "albayrak",
     "bbc",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "dw",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MSB: S400 hava savunma sistemi Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [
@@ -54,50 +39,86 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "albayrak",
+    "bbc",
+    "ciner",
     "dogus",
-    "medyascope",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "İBB davasında tahliye",
+   "title": "MSB: S400 hava savunma sistemi Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yılbaşı gecesi hava nasıl olacak?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Muhittin Böcek ve oğluna rüşvet suçlamasıyla yeni dava açıldı",
    "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
+   "score": 6.47
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "S-400'ler Türkiye'den ayrıldı: F-35 sürecinde kritik viraj! İşte yol haritası",
+   "score": 0
   },
   {
    "groups": [
     "aa",
     "ciner",
     "demiroren",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Bolat'tan 2027 mesajı: Başta emekliler olmak üzere toplum rahatlatılacak",
-   "score": 14.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
+   "title": "Bakan Bolat: Başta emekliler olmak üzere toplumsal kesimler rahatlatılacak",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Ahmet Türk’ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
-   "score": 9.0
   },
   {
    "groups": [
@@ -112,17 +133,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "dw"
@@ -133,35 +143,89 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
     "dogus"
    ],
    "tips": [],
-   "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
-   "score": 7.0
+   "title": "İBB davasında tahliye",
+   "score": 7.5
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
-    "dogus",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
+   "score": 7.0
+  }
+ ],
+ "picks": [
+  {
+   "id": "20261230-1530-4659",
+   "headline": "Muhittin Böcek ve oğlu hakkında rüşvet suçlamasıyla yeni dava açıldı",
+   "summary": "Antalya Büyükşehir Belediye Başkanlığı görevinden uzaklaştırılan Muhittin Böcek ve oğlu Mustafa Gökhan Böcek hakkında rüşvet suçlamasıyla yeni bir dava açıldı. Müteahhide maddi menfaat karşılığında inşaat alanı artışı sağlandığı gerekçesiyle açılan davanın ilk duruşması 27 Mart 2027'de görülecek.",
+   "x_text": "Muhittin Böcek ve oğlu Mustafa Gökhan Böcek hakkında 'rüşvet alma ve verme' suçlamasıyla yeni dava açıldı. İnşaat alanı artışı sağlandığı gerekçesiyle açılan davanın ilk duruşması 27 Mart 2027'de görülecek.\n\nKaynak: TRT Haber, Hürriyet",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "antalya",
+    "muhittinböcek",
+    "dava"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Muhittin Böcek",
+    "must": [
+     "Muhittin",
+     "Böcek"
+    ],
+    "alt": [
+     "Antalya Metropolitan Municipality"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Muhittin_B%C3%96CEK_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Muhittin_B%C3%96CEK_(cropped).jpeg",
+    "title": "File:Muhittin BÖCEK (cropped).jpeg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Cemilbocek",
+    "w": 1170,
+    "h": 1468
+   },
+   "icon": "yargi",
+   "sources": [
+    "TRT Haber",
+    "Hürriyet",
+    "Yeni Şafak",
+    "Cumhuriyet",
+    "Sözcü"
+   ],
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu"
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.trthaber.com/haber/gundem/muhittin-bocek-ve-ogluna-rusvet-suclamasiyla-yeni-dava-acildi-968463.html",
+    "https://www.hurriyet.com.tr/gundem/muhittin-bocek-ve-oglu-hakkinda-yeni-dava-acildi-43432020",
+    "https://www.yenisafak.com/gundem/muhittin-bocek-ve-ogluna-yeni-dava-4887206",
+    "https://www.cumhuriyet.com.tr/turkiye/son-dakika-muhittin-bocek-ve-oglu-hakkinda-yeni-dava-ilk-durusma-tarihi-belli-oldu-2569247",
+    "https://www.sozcu.com.tr/muhittin-bocek-ve-oglu-hakkinda-yeni-dava-acildi-p394894"
    ],
-   "tips": [],
-   "title": "11 çocuğunun annesini canice katletti",
-   "score": 7.5
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1530-4659.jpg",
+   "reel": "17951494101368507",
+   "ig": "17951494101368507",
+   "x": "6b34f9ef066df54c827ba265",
+   "story": "17934318978428586"
   }
  ],
- "picks": [],
  "summary": null
 }
