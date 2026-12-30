@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T19:00:05.680864+00:00",
- "items": 641,
- "recent": 617,
- "clusters": 473,
+ "at": "2026-12-30T19:10:05.838456+00:00",
+ "items": 642,
+ "recent": 618,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,14 +25,16 @@
  "top": [
   {
    "groups": [
-    "albayrak",
+    "aa",
+    "ciner",
     "cumhuriyet",
     "demiroren",
-    "dogus",
     "trt"
    ],
-   "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
    "score": 0
   },
   {
@@ -50,26 +52,24 @@
   {
    "groups": [
     "aa",
+    "cumhuriyet",
     "demiroren",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "title": "Valilik duyurdu: Kars'ta eğitime kar engeli",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
     "cumhuriyet",
     "demiroren",
+    "dogus",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
    "score": 0
   },
   {
@@ -85,9 +85,20 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "demiroren",
-    "trt",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
     "turkuvaz"
    ],
    "tips": [],
@@ -97,7 +108,7 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
+    "ciner",
     "sozcu",
     "turkuvaz"
    ],
@@ -117,6 +128,16 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "dogus",
     "trt"
@@ -127,35 +148,64 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
-    "trt",
-    "turkuvaz"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İran, savaşlarda hasar gören tüm havalimanlarının yeniden hizmete açıldığını duyurdu",
-   "score": 0
+   "title": "BDDK'dan yeni düzenleme! Kredi ve değerleme sınırları artırıldı",
+   "score": 9.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-2210-3007",
+   "headline": "BDDK, bankaların değerleme ve kredi işlemlerindeki sınırları yükseltti",
+   "summary": "BDDK, 1 Ocak 2027'den itibaren geçerli olmak üzere kredi ve değerleme sınırlarını güncelledi. Gayrimenkullerde iki değerleme raporu zorunluluğu eşiği 10 milyon liradan 30 milyon liraya çıkarıldı. Bağımsız denetim raporu talep etme risk eşiği ise 200 milyon liradan 600 milyon liraya yükseltildi.",
+   "x_text": "BDDK, bankaların değerleme ve kredi işlemlerindeki sınırları yükseltti.\n\n1 Ocak 2027'de yürürlüğe girecek kararla gayrimenkullerde çift değerleme raporu eşiği 30 milyon TL'ye, bağımsız denetim raporu risk eşiği 600 milyon TL'ye çıkarıldı.\n\nKaynak: CNN Türk, Cumhuriyet",
+   "category": "Ekonomi",
+   "hashtags": [
+    "bddk",
+    "ekonomi",
+    "bankacilik",
+    "kredi"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Banking Regulation and Supervision Agency",
+    "must": [
+     "Banking"
+    ],
+    "alt": [
+     "BDDK",
+     "Bankacılık Düzenleme ve Denetleme Kurumu"
+    ]
+   },
+   "photo": null,
+   "icon": "ekonomi",
+   "sources": [
+    "CNN Türk",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.cnnturk.com/finans-haberler/ekonomi/bddkdan-yeni-duzenleme-kredi-ve-degerleme-sinirlari-artirildi-3517628",
+    "https://www.cumhuriyet.com.tr/ekonomi/bddk-den-yeni-duzenleme-bankalarin-kredi-islemlerinde-limitleri-artirdi-2569433",
+    "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2210-3007.jpg",
+   "reel": "18162017623546132",
+   "ig": "18162017623546132",
+   "x": "6b3557a90ddb17bb3e0724f4"
+  }
+ ],
  "summary": null
 }
