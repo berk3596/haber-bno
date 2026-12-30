@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T09:40:05.600277+00:00",
- "items": 639,
+ "at": "2026-12-30T09:50:05.574152+00:00",
+ "items": 640,
  "recent": 617,
- "clusters": 483,
+ "clusters": 488,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -44,18 +44,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
-   "score": 12.0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "sozcu",
@@ -84,7 +72,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Zonguldak'ta maden ocağında göçük: 1 işçiye ulaşılmaya çalışılıyor, 1 kişi hayatını kaybetti",
+   "title": "Yılbaşında 310 bin 548 güvenlik personeli görev yapacak",
    "score": 0
   },
   {
@@ -112,16 +100,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -132,12 +110,12 @@
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
-    "dogus",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu. KPSS Sağlık Bakanlığı personel alımı tercihleri başladı",
+   "title": "Zonguldak'ta maden ocağında göçük; 1 işçinin cansız bedenine ulaşıldı/ Ek fotoğraflar",
    "score": 0
   },
   {
@@ -147,7 +125,17 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
+   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Yeni yılda hava nasıl olacak?",
    "score": 0
   },
   {
@@ -157,76 +145,19 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
+   "title": "Muhittin Böcek ve oğluna yeni dava",
    "score": 7.0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261230-1240-2960",
-   "headline": "İçişleri Bakanı Çiftçi yılbaşı tedbirlerini açıkladı: 310 bini aşkın personel görev yapacak",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, 30 Aralık 2026-1 Ocak 2027 tarihlerinde 81 ilde 310 bin 548 güvenlik personelinin sahada olacağını açıkladı. Yılbaşı gecesi 223 binden fazla personelin görev alacağını belirten Çiftçi, güvenlik önlemlerinin artırıldığını bildirdi. İstanbul Valiliği de kentte 52 bin 239 personelin görev yapacağını duyurdu.",
-   "x_text": "İçişleri Bakanı Mustafa Çiftçi, 30 Aralık-1 Ocak arasında 81 ilde 310 binden fazla güvenlik personelinin görev yapacağını açıkladı. Yılbaşı gecesi 223 bin 111 personel sahada olacak. İstanbul'da ise 52 bin 239 personel görev alacak.\n\nKaynak: Habertürk, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "yılbaşı",
-    "güvenlik",
-    "içişleribakanlığı",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Mustafa Çiftçi",
-    "must": [
-     "Mustafa",
-     "Çiftçi"
-    ],
-    "alt": [
-     "İçişleri Bakanlığı"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mustafa_%C3%87ift%C3%A7i_9042026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Mustafa_%C3%87ift%C3%A7i_9042026.jpg",
-    "title": "File:Mustafa Çiftçi 9042026.jpg",
-    "license": "CC BY 4.0",
-    "artist": "Press Service of the President of the Republic of Azerbaijan",
-    "w": 1340,
-    "h": 977
-   },
-   "icon": "genel",
-   "sources": [
-    "Habertürk",
-    "TRT Haber",
-    "CNN Türk",
-    "Hürriyet",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
    "groups": [
-    "albayrak",
-    "ciner",
     "cumhuriyet",
-    "demiroren",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.haberturk.com/gundem/son-dakika-bakan-ciftciden-yilbasi-tedbirleri-aciklamasi-3938880",
-    "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html",
-    "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html",
-    "https://www.cnnturk.com/turkiye/yilbasinda-310-bin-548-guvenlik-personeli-gorev-yapacak-3517316",
-    "https://www.hurriyet.com.tr/gundem/bakan-ciftci-yilbasinda-81-ilde-310-bin-personel-sahada-olacak-43431567",
-    "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasi-tedbirleri-kapsaminda-310-bini-askin-personel-gorev-yapacak-968414.html"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1240-2960.jpg",
-   "reel": "18122356850174876",
-   "ig": "18122356850174876",
-   "x": "6b34d202131484acae6ec69e",
-   "story": "18143099662641798"
+   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 30 Aralık 2026",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
