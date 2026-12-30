@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T16:30:05.630477+00:00",
+ "at": "2026-12-30T16:40:05.868633+00:00",
  "items": 641,
- "recent": 620,
- "clusters": 480,
+ "recent": 619,
+ "clusters": 481,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,20 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "demiroren",
@@ -48,6 +34,31 @@
    ],
    "tips": [],
    "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "ciner",
+    "dogus",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
    "score": 0
   },
   {
@@ -70,19 +81,19 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala",
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
    "score": 9.0
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
+    "albayrak",
+    "demiroren",
     "dogus",
-    "dw"
+    "medyascope"
    ],
    "tips": [],
-   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
-   "score": 9.5
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 0
   },
   {
    "groups": [
@@ -108,17 +119,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "dogus"
@@ -139,85 +139,25 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
+    "aa",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
-   "score": 0
+   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
+   "score": 9.0
   },
   {
    "groups": [
     "aa",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "İletişim Başkanlığı açıkladı: CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı!",
-   "score": 9.0
+   "title": "DMM'den Türkiye'ye ait F-16'larla ilgili iddiaya yalanlama",
+   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261230-1930-7098",
-   "headline": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay uzatıldı",
-   "summary": "İçişleri Bakanlığı, Esenyurt Belediye Başkanı Ahmet Özer'in görevden uzaklaştırılma süresini iki ay daha uzattı. MHP Genel Başkan Yardımcısı Feti Yıldız, kararın siyasal iklime uyumlu olmadığını belirterek tepki gösterdi.",
-   "x_text": "İçişleri Bakanlığı, Esenyurt Belediye Başkanı Ahmet Özer'in görevden uzaklaştırılma süresini iki ay daha uzattı. MHP'den karara tepki geldi.\n\nKaynak: NTV, Cumhuriyet",
-   "category": "Siyaset",
-   "hashtags": [
-    "siyaset",
-    "ahmetözer",
-    "mhp",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Esenyurt",
-    "must": [
-     "Esenyurt"
-    ],
-    "alt": [
-     "Istanbul"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Haramidere_G%C3%B6kdelenler_B%C3%B6lgesi_Esenyurt_%C4%B0stanbul.JPG/1920px-Haramidere_G%C3%B6kdelenler_B%C3%B6lgesi_Esenyurt_%C4%B0stanbul.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Haramidere_G%C3%B6kdelenler_B%C3%B6lgesi_Esenyurt_%C4%B0stanbul.JPG",
-    "title": "File:Haramidere Gökdelenler Bölgesi Esenyurt İstanbul.JPG",
-    "license": "CC BY-SA 3.0",
-    "artist": "buzkozan",
-    "w": 3264,
-    "h": 2448
-   },
-   "icon": "siyaset",
-   "sources": [
-    "NTV",
-    "Cumhuriyet",
-    "DW Türkçe",
-    "BBC Türkçe"
-   ],
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/ahmet-ozerin-gorevden-uzaklastirilma-suresi-iki-ay-daha-uzatildi-mhp-tepki-gosterdi-1757990",
-    "https://www.cumhuriyet.com.tr/siyaset/bahceli-ahmet-ler-makama-demisti-ahmet-ozer-in-gorevden-uzaklastirilma-suresinin-uzatilmasina-mhp-den-tepki-2569262",
-    "https://www.dw.com/tr/ahmet-özer-in-görevden-uzaklaştırılma-süresi-iki-ay-daha-uzatıldı/a-80319717?maca=tur-rss-tur-all-1495-rdf",
-    "https://www.bbc.com/turkce/articles/cm9wwpw7jyq4o?at_medium=RSS&at_campaign=rss"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1930-7098.jpg",
-   "reel": "18480934411185303",
-   "ig": "18480934411185303",
-   "x": "6b353241066df54c82974d03",
-   "story": "18124568234092263"
-  }
- ],
+ "picks": [],
  "summary": null
 }
