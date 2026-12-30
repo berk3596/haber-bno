@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T10:30:05.662200+00:00",
- "items": 638,
- "recent": 615,
- "clusters": 484,
+ "at": "2026-12-30T10:40:05.663205+00:00",
+ "items": 639,
+ "recent": 617,
+ "clusters": 481,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,9 +28,12 @@
     "albayrak",
     "bbc",
     "ciner",
+    "cumhuriyet",
+    "demiroren",
     "dogus",
     "dw",
     "medyascope",
+    "sozcu",
     "trt"
    ],
    "tips": [
@@ -41,24 +44,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu"
+    "medyascope"
    ],
    "tips": [],
-   "title": "Fon soruşturmasında yeni gelişme. Eski BDDK 4. Daire Başkanı Taş dahil 4 şüpheli tahliye edildi",
+   "title": "İBB yöneticisi Erhan Karaal'ın kaçırılması davasında 9 tahliye",
    "score": 9.5
   },
   {
@@ -77,10 +69,21 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Zonguldak'ta ruhsatsız maden ocağında göçük",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
+   "title": "Son dakika... Muhittin Böcek ve oğlu hakkında yeni dava: İlk duruşma tarihi belli oldu",
    "score": 9.0
   },
   {
@@ -89,19 +92,31 @@
     "demiroren",
     "dogus"
    ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
-   "score": 9.5
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye'de 2026 yılının kelimesi 'Gerçeklik' oldu",
+   "score": 9.33
   },
   {
    "groups": [
+    "ciner",
     "cumhuriyet",
-    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "İsrail'in 'Küba' senaryosu",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
     "dogus"
    ],
    "tips": [],
-   "title": "İBB yöneticisi Erhan Karaal'ın kaçırılması davasında 9 tahliye",
-   "score": 7.5
+   "title": "Emlakçıdan kadın kiracıya zam dayağı!",
+   "score": 7.0
   },
   {
    "groups": [
@@ -115,43 +130,33 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Doğal gaz sızıntısı nedeniyle rögardan alevler yükseldi",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Zonguldak'ta maden ocağında göçük; 1 işçinin cansız bedenine ulaşıldı/ Ek fotoğraflar",
+   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
     "cumhuriyet",
-    "dw"
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "İsrail'in 'Küba' senaryosu",
+   "title": "Fon soruşturmasında yeni gelişme. Eski BDDK 4. Daire Başkanı Taş dahil 11 şüpheli tahliye edildi",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
+   "score": 0
   }
  ],
  "picks": [],
