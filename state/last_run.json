@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T21:30:05.643798+00:00",
- "items": 642,
- "recent": 617,
- "clusters": 454,
+ "at": "2026-12-30T21:40:05.631683+00:00",
+ "items": 646,
+ "recent": 621,
+ "clusters": 448,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 76,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,13 +25,54 @@
  "top": [
   {
    "groups": [
-    "bbc",
-    "ciner",
+    "aa",
+    "albayrak",
     "demiroren",
-    "dw"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eğitime kar engeli! 31 Aralık Perşembe günü hangi illerde okullar tatil edildi?",
+   "score": 14.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
    "score": 0
   },
   {
@@ -58,50 +99,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan’dan Ahmet Türk'e baş sağlığı mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eğitime kar engeli! 31 Aralık Perşembe günü hangi illerde okullar tatil edildi?",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "sozcu"
@@ -113,12 +110,12 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
+    "ciner",
     "dogus"
    ],
    "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
-   "score": 0
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 7.0
   },
   {
    "groups": [
@@ -143,12 +140,22 @@
   {
    "groups": [
     "aa",
-    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
     "trt"
    ],
    "tips": [],
-   "title": "Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı",
-   "score": 9.0
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "score": 0
   }
  ],
  "picks": [],
