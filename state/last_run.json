@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T00:00:06.181185+00:00",
+ "at": "2026-12-30T01:00:06.151454+00:00",
  "items": 644,
- "recent": 617,
- "clusters": 448,
+ "recent": 614,
+ "clusters": 444,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,6 +26,7 @@
   {
    "groups": [
     "aa",
+    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -33,35 +34,8 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 16.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "2027'nin ilk gününde ücretsiz olacak toplu ulaşım hatları: — Marmaray — Başkentray — İZBAN — Sirkeci-Kazlıçeşme Raylı Sistem Hattı — Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı — Ümraniye-Ataşehir-Göztepe Metro Ha",
-   "score": 10.7
+   "title": "Hasta ve çalışan hakları için yeni düzenleme",
+   "score": 18.0
   },
   {
    "groups": [
@@ -72,19 +46,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
+   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon; 32 gözaltı",
    "score": 12.0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dogus",
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
-   "score": 9.5
+   "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+   "score": 0
   },
   {
    "groups": [
@@ -96,6 +71,17 @@
    "tips": [],
    "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti; o anlar kamerada",
+   "score": 9.5
   },
   {
    "groups": [
@@ -116,18 +102,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan Yarısı Bizden paylaşımı: Yuvalarına 18 ayda kavuşan ailelerimizin mutluluğu bizim de mutluluğumuz",
+   "title": "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "ciner",
+    "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, DSP lideri Aksakal ile kabul etti",
+   "title": "ABD'nin Küba hamlesine Putin'den ilk tepki",
    "score": 0
   },
   {
@@ -143,23 +129,35 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "2027'nin ilk gününde ücretsiz olacak toplu ulaşım hatları: — Marmaray — Başkentray — İZBAN — Sirkeci-Kazlıçeşme Raylı Sistem Hattı — Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı — Ümraniye-Ataşehir-Göztepe Metro Ha",
+   "score": 4.7
+  },
+  {
+   "groups": [
     "cumhuriyet",
-    "dogus",
-    "turkuvaz"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
+   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
    "score": 7.5
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
+    "cumhuriyet",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
-   "score": 0
+   "title": "Muhtar kendisine sopayla saldıran kişiyi tabancayla öldürdü",
+   "score": 7.0
   }
  ],
  "picks": [],
