@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T09:00:05.621727+00:00",
+ "at": "2026-12-30T09:10:05.626492+00:00",
  "items": 641,
  "recent": 618,
- "clusters": 491,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -31,6 +31,7 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "dw",
     "medyascope",
     "sozcu",
     "trt"
@@ -40,6 +41,18 @@
    ],
    "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
+   "score": 13.5
   },
   {
    "groups": [
@@ -55,13 +68,24 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "10 ilde kaçakçılık operasyonu: Çok sayıda silah ve mühimmat ele geçirildi",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
    "title": "Zonguldak'ta ruhsatsız maden ocağında göçük",
-   "score": 9.5
+   "score": 0
   },
   {
    "groups": [
@@ -72,7 +96,7 @@
    ],
    "tips": [],
    "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
-   "score": 0
+   "score": 9.0
   },
   {
    "groups": [
@@ -88,6 +112,16 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Muhittin Böcek ve oğluna yeni dava",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu"
@@ -95,46 +129,6 @@
    "tips": [],
    "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "10 ilde kaçakçılık operasyonu: Çok sayıda silah ve mühimmat ele geçirildi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İtalya Başbakanı Meloni'nin, Ukrayna'ya yeni silah tedariki sağlamama talebini kabul ettiği belirtildi",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
-   "score": 0
   },
   {
    "groups": [
@@ -148,6 +142,16 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "trt"
    ],
@@ -158,69 +162,6 @@
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261230-1200-7811",
-   "headline": "Zonguldak'ta ruhsatsız maden ocağında göçük: 1 işçi hayatını kaybetti",
-   "summary": "Zonguldak'ın Kilimli ilçesindeki ruhsatsız maden ocağında göçük meydana geldi. Mahsur kalan işçilerden Selçuk Günay hayatını kaybederken, diğer işçiyi kurtarma çalışmaları sürüyor.",
-   "x_text": "Zonguldak'ın Kilimli ilçesindeki ruhsatsız maden ocağında göçük meydana geldi. Mahsur kalan işçilerden Selçuk Günay hayatını kaybetti, diğer işçi aranıyor.\n\nKaynak: TRT Haber, CNN Türk",
-   "category": "Gündem",
-   "hashtags": [
-    "zonguldak",
-    "gündem",
-    "kaza",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Kilimli Zonguldak",
-    "must": [
-     "Kilimli",
-     "Zonguldak"
-    ],
-    "alt": [
-     "Zonguldak landscape"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Zonguldak_location_Kilimli.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Zonguldak_location_Kilimli.PNG",
-    "title": "File:Zonguldak location Kilimli.PNG",
-    "license": "CC BY-SA 4.0",
-    "artist": "Batuhan duz",
-    "w": 900,
-    "h": 700
-   },
-   "icon": "genel",
-   "sources": [
-    "TRT Haber",
-    "CNN Türk",
-    "Hürriyet",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.trthaber.com/haber/turkiye/zonguldakta-ruhsatsiz-maden-ocaginda-gocuk-968426.html",
-    "https://www.cnnturk.com/turkiye/zonguldakta-maden-ocaginda-gocuk-1-isci-hayatini-kaybetti-3517310",
-    "https://www.hurriyet.com.tr/gundem/zonguldakta-maden-ocaginda-gocuk-1-isciye-ulasilmaya-calisiliyor-1-kisi-hayatini-kaybetti-43431551",
-    "https://www.cumhuriyet.com.tr/turkiye/zonguldak-ta-maden-ocaginda-gocuk-1-isci-hayatini-kaybetti-2569213",
-    "https://www.yenisafak.com/gundem/zonguldakta-maden-ocaginda-gocuk-can-kaybi-var-4887171"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1200-7811.jpg",
-   "reel": "18143452501735344",
-   "ig": "18143452501735344",
-   "x": "6b34c8b3929979eff7b1c6aa",
-   "story": "18151158988596294"
-  }
- ],
+ "picks": [],
  "summary": null
 }
