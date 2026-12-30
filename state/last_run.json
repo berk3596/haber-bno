@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T19:50:05.625653+00:00",
+ "at": "2026-12-30T20:00:05.841662+00:00",
  "items": 642,
  "recent": 617,
- "clusters": 470,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -38,6 +38,19 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "dogus",
@@ -50,6 +63,18 @@
   },
   {
    "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "ciner",
     "cumhuriyet",
@@ -59,31 +84,7 @@
     "tip_bpt"
    ],
    "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
-   "score": 9.42
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dw",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
-   "score": 0
+   "score": 9.25
   },
   {
    "groups": [
@@ -98,14 +99,48 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan’dan Ahmet Türk'e baş sağlığı mesajı",
+   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "BDDK'dan yeni düzenleme! Kredi ve değerleme sınırları artırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
+   "score": 6.63
   },
   {
    "groups": [
@@ -126,36 +161,6 @@
    "tips": [],
    "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Derince'de aynı olay 4'üncü kez yaşandı! Kaldırım çöktü: 1 kişi hayatını kaybetti",
-   "score": 0
   }
  ],
  "picks": [],

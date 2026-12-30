@@ -1,40 +1,5 @@
 [
  {
-  "at": "2026-12-28T23:00:05.658287+03:00",
-  "at_utc": "2026-12-28T20:00:05.658287+00:00",
-  "stems": [
-   "bakan",
-   "den",
-   "dolan",
-   "eriyo",
-   "fazla",
-   "geçer",
-   "ilgil",
-   "ilişk",
-   "içişl",
-   "işlem",
-   "kartl",
-   "kartı",
-   "kimli",
-   "kişin",
-   "kişiy",
-   "kulla",
-   "milyo",
-   "resmi",
-   "sona",
-   "süres",
-   "uyarı",
-   "çiftç"
-  ],
-  "breaking": false,
-  "id": "20261228-2300-6449",
-  "headline": "İçişleri Bakanı Çiftçi'den kimlik kartı yenileme uyarısı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2300-6449.jpg",
-  "groups": 4,
-  "ig": "18356871523249904"
- },
- {
   "at": "2026-12-28T23:30:05.627935+03:00",
   "at_utc": "2026-12-28T20:30:05.627935+00:00",
   "stems": [
