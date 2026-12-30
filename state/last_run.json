@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T07:30:05.610199+00:00",
- "items": 637,
- "recent": 609,
- "clusters": 463,
+ "at": "2026-12-30T07:40:05.607413+00:00",
+ "items": 641,
+ "recent": 614,
+ "clusters": 471,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,18 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Osmaniye’de yılbaşı günü 1112 personel görev yapacak",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "sozcu",
     "trt",
@@ -46,7 +34,18 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 8.41
+   "score": 8.24
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Rafting kaptanı halı saha maçında hayatını kaybetti",
+   "score": 0
   },
   {
    "groups": [
@@ -63,11 +62,22 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
+   "title": "İstanbul'da otel yangını",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "İstanbul Valiliği duyurdu: Yılbaşı ve Gazze yürüyüşü için kapanacak yollar belli oldu",
    "score": 0
   },
   {
@@ -91,26 +101,26 @@
     "tip_bpt"
    ],
    "title": "Yurt dışından ticari amaç dışında getirilen cep telefonu, televizyon, radyo ve bilgisayar gibi elektronik cihazların bandrol bedelleri 2027 yılında değişmeyecek",
-   "score": 8.37
+   "score": 8.21
   },
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "dogus"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 30 Aralık 2026",
-   "score": 0
+   "title": "Fon soruşturmasında yeni gelişme. Eski BDDK 4. Daire Başkanı Taş dahil 4 şüpheli tahliye edildi",
+   "score": 7.0
   },
   {
    "groups": [
     "aa",
-    "demiroren",
+    "ciner",
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Kasım ayı iş güçü rakamları belli oldu",
+   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
    "score": 9.0
   },
   {
@@ -120,40 +130,80 @@
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Borsa İstanbul güne yükselişle başladı! BIST 100, 11.500 puanı aştı",
+   "title": "Kasım ayı işsizlik rakamları açıklandı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Borsa güne 11.503,99 puandan başladı",
    "score": 9.0
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren"
+    "trt"
    ],
    "tips": [],
-   "title": "Kastamonu'da silahlı kavgada 1 kişi yaralandı",
-   "score": 7.0
-  },
+   "title": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
+   "score": 0
+  }
+ ],
+ "picks": [
   {
+   "id": "20261230-1040-3050",
+   "headline": "Kasım ayı işsizlik rakamları açıklandı",
+   "summary": "TÜİK verilerine göre kasım ayında işsizlik oranı 0,9 puan artarak yüzde 9,3 oldu. İşsiz sayısı 3 milyon 352 bin kişiye yükseldi.",
+   "x_text": "TÜİK, kasım ayı iş gücü istatistiklerini açıkladı. İşsizlik oranı 0,9 puan artarak yüzde 9,3 oldu, işsiz sayısı 3 milyon 352 bin kişiye ulaştı.\n\nKaynak: TRT Haber, CNN Türk",
+   "category": "Ekonomi",
+   "hashtags": [
+    "ekonomi",
+    "tüik",
+    "işsizlik",
+    "gündem",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Turkish Statistical Institute building",
+    "must": [
+     "Turkish Statistical Institute"
+    ],
+    "alt": [
+     "TÜİK binası",
+     "Ankara"
+    ]
+   },
+   "photo": null,
+   "icon": "ekonomi",
+   "sources": [
+    "TRT Haber",
+    "CNN Türk",
+    "AA"
+   ],
    "groups": [
-    "ciner",
+    "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "6 ilde 'rüşvet' ve 'dolandırıcılık' operasyonu: 8'i beyin cerrahı 9 şüpheli tutuklandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "sozcu",
-    "turkuvaz"
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/ekonomi/kasim-ayi-issizlik-rakamlari-aciklandi-968399.html",
+    "https://www.cnnturk.com/ekonomi/son-dakika-kasim-ayi-is-gucu-rakamlari-belli-oldu-3517175",
+    "https://www.aa.com.tr/tr/ekonomi/issizlik-rakamlari-aciklandi/4175338"
    ],
-   "tips": [],
-   "title": "İşsizlik oranı 43 aydır tek hanede! TÜİK açıkladı: İşte kadın, erken ve genç istihdam oranı",
-   "score": 7.0
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1040-3050.jpg",
+   "reel": "18154731199602898",
+   "ig": "18154731199602898",
+   "x": "6b34b5b683506ddadd25beac"
   }
  ],
- "picks": [],
  "summary": null
 }
