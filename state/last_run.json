@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T17:10:06.145861+00:00",
+ "at": "2026-12-30T17:20:06.123575+00:00",
  "items": 641,
  "recent": 618,
- "clusters": 477,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,22 +25,10 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "bbc",
     "ciner",
+    "demiroren",
     "dogus",
     "dw",
     "trt"
@@ -48,6 +36,19 @@
    "tips": [],
    "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 15.5
   },
   {
    "groups": [
@@ -59,52 +60,41 @@
    ],
    "tips": [],
    "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
-   "score": 12.0
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
+   "score": 11.0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Uyuşturucu operasyonunda 2 tutuklama",
+   "title": "Organize suç örgütlerine darbe: 7 ilde 81 kişi tutuklandı",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İstanbul'da trafik felç! Mesai bitimi harita kırmızıya döndü: Yoğunluk yüzde 90'a dayandı",
-   "score": 9.0
   },
   {
    "groups": [
@@ -116,7 +106,7 @@
     "tip_bpt"
    ],
    "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 6.1
+   "score": 5.94
   },
   {
    "groups": [
@@ -140,91 +130,35 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "demiroren"
+    "albayrak",
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Küba krizinde gerilim tırmanıyor: Trump'tan İran iddiası! Putin'den Küba'ya destek",
-   "score": 9.5
+   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İstanbul’da akşam saatlerinde trafik kilitlendi: Yoğunluk yüzde 89’a ulaştı",
+   "score": 7.0
   },
   {
    "groups": [
     "aa",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "DMM'den Türkiye'ye ait F-16'larla ilgili iddiaya yalanlama",
-   "score": 0
-  }
- ],
- "picks": [
-  {
-   "id": "20261230-2010-7262",
-   "headline": "Devlet Bahçeli'den kızı vefat eden Ahmet Türk'e taziye telefonu",
-   "summary": "MHP Genel Başkanı Devlet Bahçeli, kızı Mizgin Türk'ün vefatı nedeniyle Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü telefonla arayarak başsağlığı diledi. Yayımladığı taziye mesajında acıyı paylaştığını belirten Bahçeli, merhumeye Allah'tan rahmet ve aileye sabır diledi.",
-   "x_text": "Devlet Bahçeli'den kızı vefat eden Ahmet Türk'e taziye telefonu\n\nMHP Genel Başkanı Devlet Bahçeli, kızı Mizgin Türk'ün vefatı nedeniyle Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü arayarak başsağlığı diledi.\n\nKaynak: NTV, CNN Türk",
-   "category": "Siyaset",
-   "hashtags": [
-    "gündem",
-    "devletbahçeli",
-    "ahmettürk",
-    "siyaset"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Devlet Bahçeli",
-    "must": [
-     "Devlet",
-     "Bahçeli"
-    ],
-    "alt": [
-     "Ahmet Türk"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Devlet_Bah%C3%A7eli_VOA_2015_(cropped).jpg",
-    "title": "File:Devlet Bahçeli VOA 2015 (cropped).jpg",
-    "license": "Public domain",
-    "artist": "Yıldız Yazıcıoğlu",
-    "w": 953,
-    "h": 1271
-   },
-   "icon": "siyaset",
-   "sources": [
-    "NTV",
-    "CNN Türk",
-    "Milliyet",
-    "Sözcü",
-    "TRT Haber",
-    "Yeni Şafak"
-   ],
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/bahceliden-ahmet-turke-bassagligi-mesaji-1758033",
-    "https://www.cnnturk.com/turkiye/mhp-lideri-bahceliden-ahmet-turke-taziye-telefonu-3517599",
-    "https://www.milliyet.com.tr/gundem/mhp-lideri-devlet-bahceliden-ahmet-turke-taziye-mesaji-bassagligi-diledi-7835108",
-    "https://www.sozcu.com.tr/omer-celik-ten-ahmet-turk-e-taziye-mesaji-p394937",
-    "https://www.trthaber.com/haber/gundem/mhp-genel-baskani-bahceliden-mizgin-turk-icin-taziye-mesaji-968500.html",
-    "https://www.yenisafak.com/gundem/mhp-genel-baskani-bahceliden-mizgin-turk-icin-taziye-mesaji-4887319"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2010-7262.jpg",
-   "reel": "18118099168891246",
-   "ig": "18118099168891246",
-   "x": "6b353b47efeef029ca28cd50",
-   "story": "18132070165803992"
+   "title": "İletişim Başkanlığı açıkladı: CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı!",
+   "score": 9.0
   }
  ],
+ "picks": [],
  "summary": null
 }
