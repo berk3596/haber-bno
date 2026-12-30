@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T12:40:05.640366+00:00",
- "items": 642,
- "recent": 618,
- "clusters": 471,
+ "at": "2026-12-30T12:50:05.658144+00:00",
+ "items": 641,
+ "recent": 616,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,21 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "bbc",
+    "ciner",
+    "dogus",
+    "dw",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "MSB: S400 hava savunma sistemi Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -43,35 +58,11 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu"
+    "medyascope"
    ],
    "tips": [],
    "title": "Ahmet Türk'ün acı günü",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muhittin Böcek ve oğluna rüşvet suçlamasıyla yeni dava açıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Milli Savunma Bakanlığı S-400’lerin Türkiye’den ayrıldığını açıkladı",
-   "score": 0
   },
   {
    "groups": [
@@ -108,24 +99,13 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ömer Çelik'ten Ahmet Türk'e başsağlığı mesajı",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Organize suçlarla mücadele operasyonlarında 81 şüpheli tutuklandı",
+   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
    "score": 0
   },
   {
@@ -137,6 +117,17 @@
    ],
    "tips": [],
    "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Organize suçlarla mücadele operasyonlarında 81 şüpheli tutuklandı",
    "score": 0
   },
   {
@@ -158,6 +149,16 @@
    "tips": [],
    "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "11 çocuğunun annesini canice katletti",
+   "score": 7.5
   }
  ],
  "picks": [],
