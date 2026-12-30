@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T12:50:05.658144+00:00",
+ "at": "2026-12-30T13:00:05.853185+00:00",
  "items": 641,
- "recent": 616,
- "clusters": 474,
+ "recent": 617,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -28,6 +28,8 @@
     "albayrak",
     "bbc",
     "ciner",
+    "cumhuriyet",
+    "demiroren",
     "dogus",
     "dw",
     "medyascope",
@@ -54,15 +56,26 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Bir kişi mahsur kaldı",
+   "score": 12.0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus",
-    "medyascope"
+    "dogus"
    ],
    "tips": [],
    "title": "Ahmet Türk'ün acı günü",
-   "score": 11.5
+   "score": 9.5
   },
   {
    "groups": [
@@ -88,36 +101,25 @@
   },
   {
    "groups": [
+    "albayrak",
     "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Bolat'tan 2027 mesajı: Başta emekliler olmak üzere toplum rahatlatılacak",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
-   "score": 0
+   "title": "İçişleri Bakanlığından 81 il valiliğine \"Üç Aylar ve Ramazan Ayı\" yazısı",
+   "score": 11.5
   },
   {
    "groups": [
@@ -153,11 +155,11 @@
   {
    "groups": [
     "ciner",
-    "demiroren",
-    "sozcu"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "11 çocuğunun annesini canice katletti",
+   "title": "Avrupa'nın geleceği Türkiye'ye bağlı! Bakan Bolat'tan \"Made in EU\" uyarısı: Üretim yüzde 29'a düşüyor",
    "score": 7.5
   }
  ],
