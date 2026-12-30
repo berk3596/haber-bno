@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T14:50:05.912062+00:00",
- "items": 642,
- "recent": 618,
- "clusters": 484,
+ "at": "2026-12-30T15:00:05.897342+00:00",
+ "items": 643,
+ "recent": 619,
+ "clusters": 485,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,7 +28,6 @@
     "albayrak",
     "bbc",
     "ciner",
-    "demiroren",
     "dogus",
     "dw",
     "trt"
@@ -41,7 +40,6 @@
    "groups": [
     "albayrak",
     "ciner",
-    "demiroren",
     "dogus",
     "sozcu",
     "turkuvaz"
@@ -59,8 +57,30 @@
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
+   "title": "7 ilde organize suç örgütlerine operasyon; 81 tutuklama",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
+   "score": 9.5
   },
   {
    "groups": [
@@ -71,6 +91,17 @@
    ],
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
    "score": 0
   },
   {
@@ -95,7 +126,7 @@
     "tip_bpt"
    ],
    "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı.",
-   "score": 8.6
+   "score": 8.44
   },
   {
    "groups": [
@@ -119,16 +150,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
     "dogus"
@@ -136,26 +157,6 @@
    "tips": [],
    "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "S-400'ler Türkiye'den ayrıldı: F-35 sürecinde kritik viraj! İşte yol haritası",
-   "score": 0
   }
  ],
  "picks": [],
