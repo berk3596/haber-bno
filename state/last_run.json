@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T21:20:05.891798+00:00",
+ "at": "2026-12-30T21:30:05.643798+00:00",
  "items": 642,
- "recent": 616,
- "clusters": 452,
+ "recent": 617,
+ "clusters": 454,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,27 +25,24 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "bbc",
+    "ciner",
     "demiroren",
-    "dogus",
-    "sozcu"
+    "dw"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
   },
   {
    "groups": [
-    "aa",
     "cumhuriyet",
     "demiroren",
+    "dogus",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
    "score": 0
   },
   {
@@ -61,6 +58,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan’dan Ahmet Türk'e baş sağlığı mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "trt",
@@ -73,14 +81,24 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "sozcu"
+    "cumhuriyet",
+    "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
-   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
+   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala",
+   "score": 7.0
   },
   {
    "groups": [
@@ -95,12 +113,12 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
+    "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 7.0
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 0
   },
   {
    "groups": [
@@ -125,32 +143,12 @@
   {
    "groups": [
     "aa",
-    "trt",
-    "turkuvaz"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
+   "title": "Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "ABD'den Türkiye'ye F-35 mesajı",
-   "score": 0
   }
  ],
  "picks": [],
