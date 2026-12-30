@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T05:20:05.655764+00:00",
+ "at": "2026-12-30T05:20:35.213447+00:00",
  "items": 642,
  "recent": 607,
  "clusters": 467,
@@ -78,8 +78,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
+   "title": "Halı saha maçında kalp krizi geçiren kişi kurtarılamadı: O anlar kamerada",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
+   "score": 11.0
   },
   {
    "groups": [
@@ -133,22 +144,12 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "dogus"
+    "ciner",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "dw",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "title": "Sağlık operasyonunda 8 beyin cerrahı tutuklandı",
    "score": 0
   }
  ],
