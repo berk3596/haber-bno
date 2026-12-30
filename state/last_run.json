@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T19:10:05.838456+00:00",
- "items": 642,
+ "at": "2026-12-30T19:20:05.937546+00:00",
+ "items": 643,
  "recent": 618,
- "clusters": 474,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,20 @@
   "BPT (ipucu)": 13
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
+  },
   {
    "groups": [
     "aa",
@@ -51,29 +65,6 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Valilik duyurdu: Kars'ta eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "dogus",
@@ -85,35 +76,56 @@
   },
   {
    "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "title": "Derince'de aynı olay 4'üncü kez yaşandı! Kaldırım çöktü: 1 kişi hayatını kaybetti",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Valilikler peş peşe duyurdu: İki ilde eğitime 1 gün ara verildi",
+   "score": 11.5
   },
   {
    "groups": [
     "aa",
     "albayrak",
     "demiroren",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Ünlü isimler Gazze için tek yürek oldu! 1 Ocak Yürüyüşü için tarihi çağrı: Herkes sussa biz susmayız",
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "sozcu",
-    "turkuvaz"
+    "demiroren",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
+   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
    "score": 0
   },
   {
@@ -145,67 +157,8 @@
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "BDDK'dan yeni düzenleme! Kredi ve değerleme sınırları artırıldı",
-   "score": 9.5
   }
  ],
- "picks": [
-  {
-   "id": "20261230-2210-3007",
-   "headline": "BDDK, bankaların değerleme ve kredi işlemlerindeki sınırları yükseltti",
-   "summary": "BDDK, 1 Ocak 2027'den itibaren geçerli olmak üzere kredi ve değerleme sınırlarını güncelledi. Gayrimenkullerde iki değerleme raporu zorunluluğu eşiği 10 milyon liradan 30 milyon liraya çıkarıldı. Bağımsız denetim raporu talep etme risk eşiği ise 200 milyon liradan 600 milyon liraya yükseltildi.",
-   "x_text": "BDDK, bankaların değerleme ve kredi işlemlerindeki sınırları yükseltti.\n\n1 Ocak 2027'de yürürlüğe girecek kararla gayrimenkullerde çift değerleme raporu eşiği 30 milyon TL'ye, bağımsız denetim raporu risk eşiği 600 milyon TL'ye çıkarıldı.\n\nKaynak: CNN Türk, Cumhuriyet",
-   "category": "Ekonomi",
-   "hashtags": [
-    "bddk",
-    "ekonomi",
-    "bankacilik",
-    "kredi"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Banking Regulation and Supervision Agency",
-    "must": [
-     "Banking"
-    ],
-    "alt": [
-     "BDDK",
-     "Bankacılık Düzenleme ve Denetleme Kurumu"
-    ]
-   },
-   "photo": null,
-   "icon": "ekonomi",
-   "sources": [
-    "CNN Türk",
-    "Cumhuriyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.cnnturk.com/finans-haberler/ekonomi/bddkdan-yeni-duzenleme-kredi-ve-degerleme-sinirlari-artirildi-3517628",
-    "https://www.cumhuriyet.com.tr/ekonomi/bddk-den-yeni-duzenleme-bankalarin-kredi-islemlerinde-limitleri-artirdi-2569433",
-    "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2210-3007.jpg",
-   "reel": "18162017623546132",
-   "ig": "18162017623546132",
-   "x": "6b3557a90ddb17bb3e0724f4"
-  }
- ],
+ "picks": [],
  "summary": null
 }
