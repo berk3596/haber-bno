@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T09:20:05.621807+00:00",
- "items": 640,
+ "at": "2026-12-30T09:30:05.697846+00:00",
+ "items": 639,
  "recent": 617,
- "clusters": 490,
+ "clusters": 487,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,8 +26,8 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
     "ciner",
+    "cumhuriyet",
     "dogus",
     "dw",
     "medyascope",
@@ -38,6 +38,17 @@
    ],
    "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
+   "score": 10.0
   },
   {
    "groups": [
@@ -81,7 +92,7 @@
    ],
    "tips": [],
    "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
-   "score": 0
+   "score": 9.0
   },
   {
    "groups": [
@@ -118,17 +129,17 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
-   "score": 7.5
+   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
+   "score": 0
   },
   {
    "groups": [
-    "cumhuriyet",
+    "bbc",
     "demiroren",
     "sozcu"
    ],
@@ -138,24 +149,13 @@
   },
   {
    "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Türkiye 2026'da diplomasinin merkezlerinden oldu",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Bilim insanları, kedilerin nasıl mırladığına ilişkin yıllardır süren gizemi açıklayabilecek yeni bir matematiksel model geliştirdi",
-   "score": 0
+   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
+   "score": 7.0
   }
  ],
  "picks": [],
