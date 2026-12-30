@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-12-28T10:00:05.344009+03:00",
-  "at_utc": "2026-12-28T07:00:05.344009+00:00",
-  "stems": [
-   "alaca",
-   "başka",
-   "bütçe",
-   "cumhu",
-   "strat",
-   "uzman",
-   "yardı"
-  ],
-  "breaking": false,
-  "id": "20261228-1000-9180",
-  "headline": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı 38 uzman yardımcısı alacak",
-  "dry": false
- },
- {
   "at": "2026-12-28T10:20:05.394892+03:00",
   "at_utc": "2026-12-28T07:20:05.394892+00:00",
   "stems": [
@@ -1372,5 +1355,31 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0920-7650.jpg",
   "groups": 4,
   "ig": "18157834369470372"
+ },
+ {
+  "at": "2026-12-30T10:00:05.626223+03:00",
+  "at_utc": "2026-12-30T07:00:05.626223+00:00",
+  "stems": [
+   "beyoğ",
+   "bina",
+   "binay",
+   "duman",
+   "edild",
+   "istan",
+   "kapla",
+   "katlı",
+   "nda",
+   "otel",
+   "oteld",
+   "tahli",
+   "yangı"
+  ],
+  "breaking": false,
+  "id": "20261230-1000-8959",
+  "headline": "İstanbul Beyoğlu'nda 5 katlı otelde çıkan yangın kontrol altına alındı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1000-8959.jpg",
+  "groups": 5,
+  "ig": "18115859939577942"
  }
 ]
