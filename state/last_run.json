@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T18:40:05.673452+00:00",
- "items": 642,
- "recent": 618,
- "clusters": 474,
+ "at": "2026-12-30T18:50:05.857796+00:00",
+ "items": 643,
+ "recent": 619,
+ "clusters": 476,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,29 +25,16 @@
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
+    "ciner",
     "dogus",
-    "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "dogus",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 15.5
   },
   {
    "groups": [
@@ -63,23 +50,11 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 7.1
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
    "title": "Valilik duyurdu: Kars'ta eğitime kar engeli",
@@ -88,17 +63,19 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "dogus",
+    "demiroren",
+    "sozcu",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala",
-   "score": 9.0
+   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
+    "ciner",
     "demiroren",
     "sozcu",
     "turkuvaz"
@@ -109,13 +86,45 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "sozcu",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde organize suç örgütlerine operasyon; 81 tutuklama",
+   "title": "2026 yılının kelimesi belli oldu",
    "score": 0
   },
   {
@@ -130,33 +139,23 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "demiroren",
-    "dogus"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Yılbaşına 'tatlı' sürpriz! Bu pastalardan altın ve pırlanta çıkıyor",
-   "score": 7.0
+   "title": "Ünlü isimler Gazze için tek yürek oldu! 1 Ocak Yürüyüşü için tarihi çağrı: Herkes sussa biz susmayız",
+   "score": 0
   },
   {
    "groups": [
     "aa",
-    "ciner",
-    "demiroren"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA | 30 ARALIK 2026 ŞANS TOPU SONUÇLARI AÇIKLANDI! Şans Topu sonuçları nasıl öğrenilir? 3.560.500 TL büyük ikramiye",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
-   "score": 0
+   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
+   "score": 9.0
   }
  ],
  "picks": [],

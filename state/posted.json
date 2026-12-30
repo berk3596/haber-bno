@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-12-28T21:40:06.134036+03:00",
-  "at_utc": "2026-12-28T18:40:06.134036+00:00",
-  "stems": [
-   "başka",
-   "dan",
-   "deste",
-   "duran",
-   "düzen",
-   "filis",
-   "ileti",
-   "ilişk",
-   "ocak",
-   "payla",
-   "yürüy"
-  ],
-  "breaking": false,
-  "id": "20261228-2140-6256",
-  "headline": "İletişim Başkanı Duran'dan 1 Ocak'taki Filistin yürüyüşüne ilişkin paylaşım",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-2140-6256.jpg",
-  "groups": 2,
-  "ig": "18112281869336293"
- },
- {
   "at": "2026-12-28T22:10:05.635279+03:00",
   "at_utc": "2026-12-28T19:10:05.635279+00:00",
   "stems": [
