@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T06:20:05.578660+00:00",
- "items": 639,
- "recent": 609,
+ "at": "2026-12-30T06:30:05.760180+00:00",
+ "items": 640,
+ "recent": 610,
  "clusters": 469,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -37,6 +37,18 @@
   },
   {
    "groups": [
+    "aa",
+    "cumhuriyet",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "score": 13.5
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus",
@@ -44,18 +56,7 @@
    ],
    "tips": [],
    "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Resmi Gazete'de yayımlandı: Bazı raylı sistemler 1 Ocak’ta ücretsiz olacak!",
-   "score": 9.5
+   "score": 0
   },
   {
    "groups": [
@@ -78,7 +79,17 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 7.07
+   "score": 6.91
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 30 Aralık 2026",
+   "score": 0
   },
   {
    "groups": [
@@ -113,12 +124,12 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "sozcu"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Resmi Gazete'de yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
-   "score": 0
+   "title": "Hürmüz Boğazı'nda hareketlilik!",
+   "score": 9.0
   },
   {
    "groups": [
@@ -127,78 +138,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da otel yangını",
+   "title": "İstanbul Beyoğlu'nda otelde yangın",
    "score": 7.5
   },
   {
    "groups": [
     "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "albayrak",
-    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "İETT otobüsünde yangın",
-   "score": 7.0
+   "title": "İstanbul'da yılbaşında 52 bin güvenlik personeli görev yapacak",
+   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261230-0920-7650",
-   "headline": "Antalya'da halı saha maçında kalp krizi geçiren Ali Ünal hayatını kaybetti",
-   "summary": "Antalya'nın Serik ilçesinde halı saha maçında fenalaşarak kalp krizi geçiren 37 yaşındaki Ali Ünal, hastanedeki müdahalelere rağmen kurtarılamadı. Ünal'ın fenalaştığı anlar güvenlik kamerasına yansıdı.",
-   "x_text": "Antalya'nın Serik ilçesinde halı saha maçında kalp krizi geçiren 37 yaşındaki Ali Ünal, kaldırıldığı hastanede hayatını kaybetti. O anlar güvenlik kamerasına yansıdı.\n\nKaynak: NTV, TRT Haber",
-   "category": "Yaşam",
-   "hashtags": [
-    "antalya",
-    "serik",
-    "asayis",
-    "gundem"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "genel",
-   "sources": [
-    "NTV",
-    "TRT Haber",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/hali-saha-macinda-kalp-krizi-gecirip-hayatini-kaybetti-1757868",
-    "https://www.trthaber.com/haber/turkiye/hali-saha-macinda-kalp-krizi-geciren-kisi-kurtarilamadi-o-anlar-kamerada-968363.html",
-    "https://www.cumhuriyet.com.tr/turkiye/hali-saha-macinda-kalp-krizi-gecirip-hayatini-kaybetti-o-anlar-kamerada-2569159",
-    "https://www.yenisafak.com/gundem/hali-sahada-kalp-krizi-hayattan-kopardi-4887083"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0920-7650.jpg",
-   "reel": "18157834369470372",
-   "ig": "18157834369470372",
-   "x": "6b34a311ea7c68aecbfb5d63",
-   "story": "18123939269094944"
-  }
- ],
+ "picks": [],
  "summary": null
 }
