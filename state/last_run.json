@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T16:10:06.094500+00:00",
- "items": 642,
- "recent": 620,
+ "at": "2026-12-30T16:20:05.867315+00:00",
+ "items": 641,
+ "recent": 619,
  "clusters": 483,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -52,25 +52,25 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "7 ilde organize suç örgütlerine yönelik operasyon; 81 tutuklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "ciner",
     "demiroren",
     "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Kocaeli’de kaldırım çöktü; açılan çukura düşen 1 kişi mahsur kaldı",
+   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
    "score": 0
   },
   {
