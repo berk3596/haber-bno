@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T19:40:05.848644+00:00",
- "items": 643,
- "recent": 619,
- "clusters": 468,
+ "at": "2026-12-30T19:50:05.625653+00:00",
+ "items": 642,
+ "recent": 617,
+ "clusters": 470,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -39,44 +39,6 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
     "dogus",
     "sozcu",
@@ -89,24 +51,27 @@
   {
    "groups": [
     "aa",
+    "ciner",
     "cumhuriyet",
-    "demiroren",
-    "sozcu",
     "trt"
    ],
-   "tips": [],
-   "title": "Valilikler peş peşe duyurdu: İki ilde eğitime 1 gün ara verildi",
-   "score": 0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
+   "score": 9.42
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
+    "albayrak",
     "demiroren",
-    "dw"
+    "dw",
+    "sozcu"
    ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
    "score": 0
   },
   {
@@ -117,19 +82,40 @@
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
-   "score": 10.0
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
+    "albayrak",
+    "ciner",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan’dan Ahmet Türk'e baş sağlığı mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "BDDK'den yeni düzenleme: Bankaların kredi işlemlerinde limitleri artırdı",
-   "score": 0
+   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+   "score": 7.5
   },
   {
    "groups": [
@@ -159,6 +145,16 @@
    ],
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Derince'de aynı olay 4'üncü kez yaşandı! Kaldırım çöktü: 1 kişi hayatını kaybetti",
    "score": 0
   }
  ],
