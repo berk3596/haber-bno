@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T07:20:05.658334+00:00",
- "items": 636,
- "recent": 607,
- "clusters": 454,
+ "at": "2026-12-30T07:30:05.610199+00:00",
+ "items": 637,
+ "recent": 609,
+ "clusters": 463,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,39 +25,15 @@
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
-    "ciner",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "30 Aralık hava durumu: Meteoroloji'den 8 ile uyarı! Bugün yağmur veya kar yağacak mı?",
+   "title": "Osmaniye’de yılbaşı günü 1112 personel görev yapacak",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Resmi Gazete'de yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
-   "score": 14.0
   },
   {
    "groups": [
@@ -70,20 +46,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 8.57
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yurt dışından ticari amaç dışında getirilen cep telefonu, televizyon, radyo ve bilgisayar gibi elektronik cihazların bandrol bedelleri 2027 yılında değişmeyecek",
-   "score": 11.04
+   "score": 8.41
   },
   {
    "groups": [
@@ -109,14 +72,26 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
     "cumhuriyet",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da yılbaşında 52 bin güvenlik personeli görev yapacak",
+   "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yurt dışından ticari amaç dışında getirilen cep telefonu, televizyon, radyo ve bilgisayar gibi elektronik cihazların bandrol bedelleri 2027 yılında değişmeyecek",
+   "score": 8.37
   },
   {
    "groups": [
@@ -135,8 +110,28 @@
     "trt"
    ],
    "tips": [],
+   "title": "SON DAKİKA | Kasım ayı iş güçü rakamları belli oldu",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
    "title": "SON DAKİKA | Borsa İstanbul güne yükselişle başladı! BIST 100, 11.500 puanı aştı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Kastamonu'da silahlı kavgada 1 kişi yaralandı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -150,12 +145,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
+    "cumhuriyet",
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Okul müdürü İsmail Bayram'ın ölümünde sır perdesi: İsmail hocanın son anlarına ait görüntüler ortaya çıktı | Yapay zeka iddiasına bilirkişi incelemesi",
+   "title": "İşsizlik oranı 43 aydır tek hanede! TÜİK açıkladı: İşte kadın, erken ve genç istihdam oranı",
    "score": 7.0
   }
  ],
