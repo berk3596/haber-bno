@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T22:20:05.885775+00:00",
+ "at": "2026-12-30T22:30:05.865605+00:00",
  "items": 647,
- "recent": 620,
- "clusters": 441,
+ "recent": 619,
+ "clusters": 436,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -38,6 +38,7 @@
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -72,13 +73,13 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "demiroren",
-    "trt"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
-   "score": 11.0
+   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
   },
   {
    "groups": [
@@ -88,6 +89,16 @@
    ],
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
   },
   {
@@ -102,33 +113,13 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "dw"
+    "cumhuriyet",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
-   "score": 9.0
+   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
+   "score": 7.5
   },
   {
    "groups": [
@@ -143,11 +134,21 @@
   {
    "groups": [
     "aa",
-    "sozcu",
+    "albayrak",
     "trt"
    ],
    "tips": [],
-   "title": "Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladı",
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu",
    "score": 9.0
   }
  ],
