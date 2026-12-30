@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T08:20:05.587190+00:00",
- "items": 641,
- "recent": 617,
- "clusters": 472,
+ "at": "2026-12-30T08:30:05.630987+00:00",
+ "items": 642,
+ "recent": 618,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -27,6 +27,7 @@
    "groups": [
     "aa",
     "albayrak",
+    "bbc",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -43,6 +44,18 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da yılbaşı tedbirleri ve Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "sozcu",
     "trt",
@@ -52,17 +65,17 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 7.57
+   "score": 7.41
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
+    "albayrak",
+    "demiroren",
     "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Resmi Gazete'de yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
+   "title": "Rafting kaptanı halı saha maçında hayatını kaybetti",
    "score": 0
   },
   {
@@ -78,34 +91,44 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
+   "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
    "title": "Hizmet üretici fiyatlarında yıllık artış yüzde 35,11 oldu",
-   "score": 11.5
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Rafting kaptanı halı saha maçında hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
-    "demiroren",
-    "dogus"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
-   "score": 0
+   "title": "Zonguldak'ta maden ocağında göçük; 1 işçinin cansız bedenine ulaşıldı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -115,16 +138,6 @@
    ],
    "tips": [],
    "title": "İtalya Başbakanı Meloni'nin, Ukrayna'ya yeni silah tedariki sağlamama talebini kabul ettiği belirtildi",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Hindistan'da yoğun kar yağışı nedeniyle 28 kişi hayatını kaybetti",
    "score": 9.0
   },
   {
@@ -146,71 +159,8 @@
    "tips": [],
    "title": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,3 milyon dolarlık sözleşme",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kolombiya Cumhurbaşkanı De la Espriella, ABD'nin Küba'ya saldırısına desteğini yineledi",
-   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261230-1120-9094",
-   "headline": "TÜİK kasım ayı işsizlik oranını yüzde 9,3 olarak açıkladı",
-   "summary": "TÜİK verilerine göre mevsim etkisinden arındırılmış işsizlik oranı kasım ayında 0,9 puan artarak yüzde 9,3'e yükseldi. İşsiz sayısı bir ayda 361 bin kişi artarak 3 milyon 352 bin kişiye ulaştı. 15-24 yaş grubundaki genç işsizlik oranı ise yüzde 18,1 olarak kaydedildi.",
-   "x_text": "TÜİK kasım ayı işsizlik oranını yüzde 9,3 olarak açıkladı. Verilere göre işsiz sayısı bir ayda 361 bin kişi artarak 3 milyon 352 bin kişiye yükseldi. Genç işsizlik oranı ise yüzde 18,1 oldu.\n\nKaynak: CNN Türk, Cumhuriyet",
-   "category": "Ekonomi",
-   "hashtags": [
-    "tuik",
-    "issizlik",
-    "ekonomi"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Turkish Statistical Institute building",
-    "must": [
-     "Statistical"
-    ],
-    "alt": [
-     "TÜİK",
-     "Ankara"
-    ]
-   },
-   "photo": null,
-   "icon": "ekonomi",
-   "sources": [
-    "CNN Türk",
-    "Cumhuriyet",
-    "Sözcü",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.cnnturk.com/ekonomi/hizmet-uretici-fiyatlarinda-yillik-artis-yuzde-35-11-oldu-3517235",
-    "https://www.cumhuriyet.com.tr/ekonomi/tuik-kasim-2026-h-ufe-yi-acikladi-hizmet-fiyatlari-yillik-yuzde-35-11-artti-2569204",
-    "https://www.cumhuriyet.com.tr/ekonomi/tuik-kasimda-issizlik-oranini-yuzde-9-3-olarak-acikladi-2569201",
-    "https://www.sozcu.com.tr/tuik-acikladi-kasimda-issizlik-p394832",
-    "https://www.aa.com.tr/tr/ekonomi/hizmet-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-18-azaldi-yillik-yuzde-35-11-artti/4175340"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1120-9094.jpg",
-   "reel": "17983804278172398",
-   "ig": "17983804278172398",
-   "x": "6b34bf55f825697b22aabc9e",
-   "story": "17936929071427735"
-  }
- ],
+ "picks": [],
  "summary": null
 }
