@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T17:30:05.885330+00:00",
- "items": 641,
- "recent": 617,
- "clusters": 475,
+ "at": "2026-12-30T17:40:05.682804+00:00",
+ "items": 640,
+ "recent": 616,
+ "clusters": 477,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,25 +26,11 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "dogus",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
@@ -76,14 +62,36 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "medyascope",
+    "bbc",
+    "ciner",
+    "dogus",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği",
+   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Ahmet Türk'ün acı günü",
    "score": 0
   },
   {
@@ -99,28 +107,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Galata yürüyüşü için geri sayım başladı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -129,16 +115,16 @@
     "tip_bpt"
    ],
    "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 5.77
+   "score": 5.6
   },
   {
    "groups": [
     "aa",
     "ciner",
-    "dogus"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 30 Aralık 2026",
+   "title": "SON DAKİKA | 30 ARALIK 2026 ŞANS TOPU SONUÇLARI AÇIKLANDI! Şans Topu sonuçları nasıl öğrenilir? 3.560.500 TL büyük ikramiye",
    "score": 0
   },
   {
@@ -159,6 +145,16 @@
    ],
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
    "score": 0
   }
  ],
