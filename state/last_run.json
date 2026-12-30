@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T11:00:05.709362+00:00",
+ "at": "2026-12-30T11:03:33.098038+00:00",
  "items": 643,
  "recent": 620,
  "clusters": 485,
@@ -28,30 +28,15 @@
     "albayrak",
     "bbc",
     "ciner",
-    "cumhuriyet",
-    "demiroren",
     "dogus",
     "dw",
     "medyascope",
-    "sozcu",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
    "score": 0
   },
   {
@@ -65,7 +50,18 @@
     "tip_bpt"
    ],
    "title": "Türkiye'de 2026 yılının kelimesi 'Gerçeklik' oldu",
-   "score": 11.5
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "İBB davasında tahliye",
+   "score": 9.5
   },
   {
    "groups": [
@@ -76,17 +72,6 @@
    ],
    "tips": [],
    "title": "Zonguldak'ta maden ocağında göçük; 1 işçinin cansız bedenine ulaşıldı/ Ek fotoğraflar",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
    "score": 0
   },
   {
@@ -102,6 +87,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "sozcu"
@@ -110,37 +106,7 @@
     "tip_bpt"
    ],
    "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
-   "score": 5.97
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dw"
-   ],
-   "tips": [],
-   "title": "İsrail'in 'Küba' senaryosu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Emlakçıdan kadın kiracıya zam dayağı!",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Erhan Karaal’ın kaçırılmasına ilişkin davada 9 sanık tahliye edildi",
-   "score": 7.0
+   "score": 5.91
   },
   {
    "groups": [
@@ -154,6 +120,26 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
@@ -161,75 +147,18 @@
    "tips": [],
    "title": "Fon soruşturmasında yeni gelişme. Eski BDDK 4. Daire Başkanı Taş dahil 11 şüpheli tahliye edildi",
    "score": 7.5
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261230-1400-5789",
-   "headline": "2026 yılının kelimesi \"gerçeklik\" oldu",
-   "summary": "Türk Dil Kurumu ve İLAUM iş birliğiyle yürütülen çalışmada, 317 bini aşkın oyun kullanıldığı halk oylaması sonucunda 2026 yılının kelimesi \"gerçeklik\" seçildi. Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, oylama sonucunu kamuoyuna duyurdu.",
-   "x_text": "Türk Dil Kurumu ve İLAUM iş birliğiyle yapılan halk oylamasında 2026 yılının kelimesi \"gerçeklik\" olarak belirlendi. 317 bini aşkın oyun kullanıldığı oylamanın sonucunu Bakan Mehmet Nuri Ersoy duyurdu.\n\nKaynak: CNN Türk, NTV",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "tdk",
-    "gerçeklik",
-    "türkiye"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ankara University building",
-    "must": [
-     "Ankara",
-     "University"
-    ],
-    "alt": [
-     "Turkish Language Association building",
-     "Ankara"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ankara_H%C3%BCk%C3%BCmet_Meydan%C4%B1_Social_Science_University_in_2011_03.jpg/1920px-Ankara_H%C3%BCk%C3%BCmet_Meydan%C4%B1_Social_Science_University_in_2011_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Ankara_H%C3%BCk%C3%BCmet_Meydan%C4%B1_Social_Science_University_in_2011_03.jpg",
-    "title": "File:Ankara Hükümet Meydanı Social Science University in 2011 03.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Dosseman",
-    "w": 4256,
-    "h": 2832
-   },
-   "icon": "genel",
-   "sources": [
-    "CNN Türk",
-    "NTV",
-    "Hürriyet",
-    "Cumhuriyet",
-    "AA"
-   ],
    "groups": [
-    "aa",
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "dogus"
+    "demiroren"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://t.me/bpthaber/106149",
-    "https://www.cnnturk.com/turkiye/bakan-ersoy-duyurdu-2026-yilinin-kelimesi-gerceklik-oldu-3517387",
-    "https://www.ntv.com.tr/turkiye/galeri-2026-yilinin-kelimesi-belli-oldu-1757982",
-    "https://www.hurriyet.com.tr/gundem/bakan-ersoy-duyurdu-2026-yilinin-kelimesi-gerceklik-oldu-43431820",
-    "https://www.cumhuriyet.com.tr/yasam/2026-yilinin-kelimesi-belli-oldu-gerceklik-2569267",
-    "https://www.aa.com.tr/tr/kultur/bakan-ersoy-2026-yilinin-kelimesinin-gerceklik-oldugunu-duyurdu/4175625"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1400-5789.jpg",
-   "reel": "18204758935387316",
-   "ig": "18204758935387316",
-   "x": "6b34e4c66fcef7f14cea5659",
-   "story": "18027408839957850"
+   "tips": [],
+   "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
