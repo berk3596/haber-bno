@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T22:40:33.867071+00:00",
+ "at": "2026-12-30T22:50:05.691701+00:00",
  "items": 648,
  "recent": 620,
- "clusters": 438,
+ "clusters": 433,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -39,6 +39,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 11.5
+  },
+  {
+   "groups": [
     "aa",
     "ciner",
     "cumhuriyet",
@@ -48,18 +60,6 @@
    "tips": [],
    "title": "Bazı illerde eğitime kar engeli",
    "score": 14.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala",
-   "score": 11.5
   },
   {
    "groups": [
@@ -74,24 +74,45 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
+    "albayrak",
+    "ciner",
+    "dogus",
+    "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 0
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 9.0
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
+   "score": 11.0
+  },
+  {
+   "groups": [
+    "albayrak",
     "bbc",
     "ciner",
     "dw"
    ],
    "tips": [],
    "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
    "score": 0
   },
   {
@@ -106,23 +127,13 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
+    "cumhuriyet",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne katılım çağrısı: Yavaşlatılmış soykırım sürerken susamayız",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İstanbul’da akşam saatlerinde trafik kilitlendi: Yoğunluk yüzde 89’a ulaştı",
-   "score": 7.0
+   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
+   "score": 7.5
   },
   {
    "groups": [
@@ -131,27 +142,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor",
+   "title": "Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı",
    "score": 9.0
   },
   {
    "groups": [
     "aa",
-    "sozcu",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını açıkladı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD Başkanı Trump, Küba'ya yönelik saldırılar konusunda Kongreye resmi bildirimde bulundu",
+   "title": "ABD basını duyurdu! Trump İran gündemiyle kabinesini topladı",
    "score": 9.0
   }
  ],
