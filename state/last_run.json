@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T17:20:06.123575+00:00",
+ "at": "2026-12-30T17:30:05.885330+00:00",
  "items": 641,
- "recent": 618,
- "clusters": 480,
+ "recent": 617,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -31,24 +31,12 @@
     "demiroren",
     "dogus",
     "dw",
+    "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 15.5
   },
   {
    "groups": [
@@ -59,7 +47,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uyuşturucu operasyonunda 2 tutuklama",
    "score": 0
   },
   {
@@ -77,6 +77,18 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
     "trt",
     "turkuvaz"
@@ -88,12 +100,23 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
+    "ciner",
+    "dogus",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Organize suç örgütlerine darbe: 7 ilde 81 kişi tutuklandı",
+   "title": "Eminönü’nde 18 metrelik Hanzala: Galata yürüyüşü için geri sayım başladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
    "score": 0
   },
   {
@@ -106,7 +129,7 @@
     "tip_bpt"
    ],
    "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 5.94
+   "score": 5.77
   },
   {
    "groups": [
@@ -120,36 +143,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İstanbul’da akşam saatlerinde trafik kilitlendi: Yoğunluk yüzde 89’a ulaştı",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
@@ -157,6 +150,16 @@
    "tips": [],
    "title": "İletişim Başkanlığı açıkladı: CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı!",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
   }
  ],
  "picks": [],
