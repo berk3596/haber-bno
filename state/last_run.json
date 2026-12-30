@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T18:50:05.857796+00:00",
- "items": 643,
- "recent": 619,
- "clusters": 476,
+ "at": "2026-12-30T19:00:05.680864+00:00",
+ "items": 641,
+ "recent": 617,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,16 +25,15 @@
  "top": [
   {
    "groups": [
-    "aa",
     "albayrak",
-    "ciner",
+    "cumhuriyet",
+    "demiroren",
     "dogus",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 15.5
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
   },
   {
    "groups": [
@@ -51,37 +50,13 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Valilik duyurdu: Kars'ta eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
+   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
    "score": 0
   },
   {
@@ -100,22 +75,45 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Ünlü isimler Gazze için tek yürek oldu! 1 Ocak Yürüyüşü için tarihi çağrı: Herkes sussa biz susmayız",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
     "dogus"
    ],
    "tips": [],
    "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
-   "score": 0
   },
   {
    "groups": [
@@ -129,22 +127,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "medyascope"
+    "bbc",
+    "ciner",
+    "dw"
    ],
    "tips": [],
-   "title": "Ahmet Türk'ün kızı Mizgin Türk son yolculuğuna uğurlandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Ünlü isimler Gazze için tek yürek oldu! 1 Ocak Yürüyüşü için tarihi çağrı: Herkes sussa biz susmayız",
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
   },
   {
@@ -156,6 +144,16 @@
    "tips": [],
    "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İran, savaşlarda hasar gören tüm havalimanlarının yeniden hizmete açıldığını duyurdu",
+   "score": 0
   }
  ],
  "picks": [],
