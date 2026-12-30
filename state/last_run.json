@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T09:10:05.626492+00:00",
- "items": 641,
- "recent": 618,
- "clusters": 486,
+ "at": "2026-12-30T09:20:05.621807+00:00",
+ "items": 640,
+ "recent": 617,
+ "clusters": 490,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,12 +28,9 @@
     "albayrak",
     "bbc",
     "ciner",
-    "cumhuriyet",
-    "demiroren",
     "dogus",
     "dw",
     "medyascope",
-    "sozcu",
     "trt"
    ],
    "tips": [
@@ -41,18 +38,6 @@
    ],
    "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
-   "score": 13.5
   },
   {
    "groups": [
@@ -68,12 +53,12 @@
   {
    "groups": [
     "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "10 ilde kaçakçılık operasyonu: Çok sayıda silah ve mühimmat ele geçirildi",
+   "title": "Yılbaşında 310 bin 548 güvenlik personeli görev yapacak",
    "score": 9.5
   },
   {
@@ -84,7 +69,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Zonguldak'ta ruhsatsız maden ocağında göçük",
+   "title": "Zonguldak'ta maden ocağında göçük: 1 işçi hayatını kaybetti",
    "score": 0
   },
   {
@@ -96,7 +81,18 @@
    ],
    "tips": [],
    "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
-   "score": 9.0
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "10 ilde kaçakçılık operasyonu: Çok sayıda silah ve mühimmat ele geçirildi",
+   "score": 9.5
   },
   {
    "groups": [
@@ -113,12 +109,12 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "sozcu"
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "Muhittin Böcek ve oğluna yeni dava",
-   "score": 7.5
+   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -132,23 +128,23 @@
   },
   {
    "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,3 milyon dolarlık sözleşme",
-   "score": 7.5
+   "title": "Son dakika... MSB duyurdu: S-400'ler ülkemizden ayrıldı",
+   "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
+    "aa",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
-   "score": 0
+   "title": "Türkiye 2026'da diplomasinin merkezlerinden oldu",
+   "score": 9.0
   },
   {
    "groups": [
