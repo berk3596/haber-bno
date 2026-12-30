@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T15:00:05.897342+00:00",
- "items": 643,
- "recent": 619,
- "clusters": 485,
+ "at": "2026-12-30T15:10:05.845268+00:00",
+ "items": 641,
+ "recent": 617,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -38,18 +38,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "cumhuriyet",
@@ -57,7 +45,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde organize suç örgütlerine operasyon; 81 tutuklama",
+   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -95,17 +94,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "sozcu",
     "trt"
@@ -126,7 +114,7 @@
     "tip_bpt"
    ],
    "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı.",
-   "score": 8.44
+   "score": 8.27
   },
   {
    "groups": [
@@ -157,8 +145,75 @@
    "tips": [],
    "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
+   "score": 7.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-1810-9981",
+   "headline": "DMM'den Somali'deki F-16 iddialarına yalanlama",
+   "summary": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi, Türkiye'ye ait F-16 savaş uçaklarının Somali'den geri çekildiği iddialarını yalanladı. Açıklamada, hava unsurlarında herhangi bir geri çekilme veya görev iptalinin söz konusu olmadığı bildirildi.",
+   "x_text": "DMM, Türkiye'ye ait F-16 savaş uçaklarının Somali'den geri çekildiği iddialarını yalanladı. Bölgedeki hava unsurlarında herhangi bir geri çekilme veya görev iptalinin söz konusu olmadığı bildirildi.\n\nKaynak: Hürriyet, Sözcü",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "dmm",
+    "somali",
+    "f16"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Mogadishu skyline",
+    "must": [
+     "Mogadishu"
+    ],
+    "alt": [
+     "Somalia capital",
+     "Mogadishu city"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Politicians_and_Somali_elders_attend_the_signing_of_the_Baidoa_Six_State_Agreement_at_Villa_Somalia_in_the_country%27s_capital_of_Mogadishu_on_July_30._AMISOM_Photo_-_Tobin_Jones_%2814599866799%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Politicians_and_Somali_elders_attend_the_signing_of_the_Baidoa_Six_State_Agreement_at_Villa_Somalia_in_the_country%27s_capital_of_Mogadishu_on_July_30._AMISOM_Photo_-_Tobin_Jones_(14599866799).jpg",
+    "title": "File:Politicians and Somali elders attend the signing of the Baidoa Six State Agreement at Villa Somalia in the country's capital of Mogadishu on July 30. AMISOM Photo - Tobin Jones (14599866799).jpg",
+    "license": "CC0",
+    "artist": "AMISOM Public Information",
+    "w": 4041,
+    "h": 2689
+   },
+   "icon": "genel",
+   "sources": [
+    "Hürriyet",
+    "Sözcü",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.hurriyet.com.tr/gundem/dmmden-turkiyeye-ait-f-16larla-ilgili-iddiaya-yalanlama-43432294",
+    "https://www.sozcu.com.tr/dmm-den-f-16-iddialarina-aciklama-p394985",
+    "https://www.aa.com.tr/tr/gundem/dmmden-turkiyeye-ait-f-16-savas-ucaklarinin-somaliden-geri-cekildigi-iddialarina-yalanlama/4175932"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1810-9981.jpg",
+   "reel": "18209321584392007",
+   "ig": "18209321584392007",
+   "x": "6b351f7d066df54c828e0348"
+  }
+ ],
  "summary": null
 }
