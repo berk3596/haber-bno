@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T21:40:05.631683+00:00",
- "items": 646,
+ "at": "2026-12-30T21:50:05.875011+00:00",
+ "items": 647,
  "recent": 621,
- "clusters": 448,
+ "clusters": 441,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,34 +20,19 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 15
  },
  "top": [
   {
    "groups": [
-    "aa",
     "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
    "score": 0
   },
   {
@@ -65,25 +50,25 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
+    "ciner",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [
     "tip_bpt"
    ],
-   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
+   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
    "score": 0
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
     "dogus",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
    "score": 0
   },
   {
@@ -99,23 +84,36 @@
   },
   {
    "groups": [
-    "demiroren",
+    "albayrak",
+    "ciner",
     "dogus",
-    "sozcu"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "dogus"
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 7.0
+   "title": "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu",
+   "score": 11.5
   },
   {
    "groups": [
@@ -125,16 +123,6 @@
    ],
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Milli Piyango 2027 yılbaşı çekilişi. Milli Piyango büyük ikramiye çekilişi ne zaman, saat kaçta?",
    "score": 0
   },
   {
@@ -156,6 +144,16 @@
    "tips": [],
    "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
+   "score": 9.0
   }
  ],
  "picks": [],
