@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T15:30:05.828430+00:00",
+ "at": "2026-12-30T15:40:05.910755+00:00",
  "items": 640,
- "recent": 617,
- "clusters": 486,
+ "recent": 619,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 12
+  "BPT (ipucu)": 11
  },
  "top": [
   {
@@ -40,6 +40,7 @@
   {
    "groups": [
     "aa",
+    "albayrak",
     "demiroren",
     "dogus",
     "sozcu",
@@ -101,7 +102,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
+   "title": "7 ilde organize suç örgütlerine operasyon; 81 tutuklama",
    "score": 9.5
   },
   {
@@ -114,7 +115,7 @@
     "tip_bpt"
    ],
    "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı.",
-   "score": 7.94
+   "score": 7.77
   },
   {
    "groups": [
@@ -128,32 +129,32 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
    ],
    "tips": [],
    "title": "Milli Piyango 2027 yılbaşı çekilişi. Milli Piyango büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Borsa çarşamba gününü yükselişle tamamladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
    "score": 0
   }
  ],
