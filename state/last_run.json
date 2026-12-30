@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T10:40:05.663205+00:00",
- "items": 639,
- "recent": 617,
+ "at": "2026-12-30T10:50:05.612940+00:00",
+ "items": 640,
+ "recent": 618,
  "clusters": 481,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -44,14 +44,50 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye'de 2026 yılının kelimesi 'Gerçeklik' oldu",
+   "score": 11.67
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
     "medyascope"
    ],
    "tips": [],
-   "title": "İBB yöneticisi Erhan Karaal'ın kaçırılması davasında 9 tahliye",
+   "title": "İBB davasında tahliye",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Zonguldak'ta maden ocağında göçük; 1 işçinin cansız bedenine ulaşıldı/ Ek fotoğraflar",
+   "score": 0
   },
   {
    "groups": [
@@ -69,54 +105,11 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Zonguldak'ta ruhsatsız maden ocağında göçük",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
     "sozcu"
    ],
    "tips": [],
    "title": "Son dakika... Muhittin Böcek ve oğlu hakkında yeni dava: İlk duruşma tarihi belli oldu",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Türkiye'de 2026 yılının kelimesi 'Gerçeklik' oldu",
-   "score": 9.33
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dw"
-   ],
-   "tips": [],
-   "title": "İsrail'in 'Küba' senaryosu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Emlakçıdan kadın kiracıya zam dayağı!",
-   "score": 7.0
   },
   {
    "groups": [
@@ -126,6 +119,16 @@
    ],
    "tips": [],
    "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
    "score": 7.0
   },
   {
@@ -150,13 +153,13 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "trt"
+    "dw"
    ],
    "tips": [],
-   "title": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
-   "score": 0
+   "title": "İsrail'in 'Küba' senaryosu",
+   "score": 7.5
   }
  ],
  "picks": [],
