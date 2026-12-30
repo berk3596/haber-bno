@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T16:50:50.818296+00:00",
+ "at": "2026-12-30T17:00:06.135638+00:00",
  "items": 642,
- "recent": 620,
- "clusters": 475,
+ "recent": 619,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -28,7 +28,6 @@
     "albayrak",
     "bbc",
     "ciner",
-    "demiroren",
     "dogus",
     "dw",
     "trt"
@@ -36,19 +35,6 @@
    "tips": [],
    "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala",
-   "score": 15.5
   },
   {
    "groups": [
@@ -66,6 +52,18 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye telefonu",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu",
@@ -78,24 +76,57 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli’de kaldırım çöktü; açılan çukura düşen 1 kişi mahsur kaldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "İstanbul'da trafik yoğunluğu yüzde 89'a ulaştı",
+   "title": "İstanbul'da trafik felç! Mesai bitimi harita kırmızıya döndü: Yoğunluk yüzde 90'a dayandı",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "14 ilde yeni bitkilendirme çalışmaları gerçekleştirildi! Bakan Kurum duyurdu: 2 milyon metrekareden fazla alanı fidanla buluşturduk",
-   "score": 11.0
   },
   {
    "groups": [
@@ -107,7 +138,7 @@
     "tip_bpt"
    ],
    "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 6.42
+   "score": 0
   },
   {
    "groups": [
@@ -121,16 +152,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
@@ -138,26 +159,6 @@
    "tips": [],
    "title": "İletişim Başkanlığı açıkladı: CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı!",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Borsa çarşamba gününü yükselişle tamamladı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
-   "score": 0
   }
  ],
  "picks": [],
