@@ -1,8 +1,8 @@
 {
- "at": "2026-12-29T23:36:12.986223+00:00",
+ "at": "2026-12-30T00:00:06.181185+00:00",
  "items": 644,
  "recent": 617,
- "clusters": 457,
+ "clusters": 448,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,6 +26,19 @@
   {
    "groups": [
     "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "score": 16.0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
     "dogus",
     "sozcu",
@@ -35,6 +48,43 @@
    "tips": [],
    "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "2027'nin ilk gününde ücretsiz olacak toplu ulaşım hatları: — Marmaray — Başkentray — İZBAN — Sirkeci-Kazlıçeşme Raylı Sistem Hattı — Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı — Ümraniye-Ataşehir-Göztepe Metro Ha",
+   "score": 10.7
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
+   "score": 12.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
+   "score": 9.5
   },
   {
    "groups": [
@@ -60,46 +110,24 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "demiroren",
     "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
+   "title": "Bakan Kurum’dan Yarısı Bizden paylaşımı: Yuvalarına 18 ayda kavuşan ailelerimizin mutluluğu bizim de mutluluğumuz",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, DSP lideri Aksakal ile kabul etti",
    "score": 0
   },
   {
@@ -110,40 +138,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD'de hava üssündeki pistte 2 adet F-16 savaş uçağı çarpıştı",
+   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "2027'nin ilk gününde ücretsiz olacak toplu ulaşım hatları: — Marmaray — Başkentray — İZBAN — Sirkeci-Kazlıçeşme Raylı Sistem Hattı — Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı — Ümraniye-Ataşehir-Göztepe Metro Ha",
-   "score": 6.1
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Hasta ve çalışan hakları için yeni düzenleme",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
-   "score": 7.5
   },
   {
    "groups": [
@@ -154,6 +150,16 @@
    "tips": [],
    "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "NATO boru hattı delindi, mahalleli kabusu yaşadı. Üç kişi hastaneye kaldırıldı",
+   "score": 0
   }
  ],
  "picks": [],
