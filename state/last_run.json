@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T13:20:05.633750+00:00",
+ "at": "2026-12-30T13:30:05.651109+00:00",
  "items": 640,
- "recent": 616,
- "clusters": 475,
+ "recent": 617,
+ "clusters": 478,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 12
  },
  "top": [
   {
@@ -28,7 +28,6 @@
     "albayrak",
     "bbc",
     "ciner",
-    "demiroren",
     "dogus",
     "dw",
     "trt"
@@ -43,7 +42,6 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [
@@ -78,15 +76,16 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "dogus",
-    "medyascope",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
-   "tips": [],
-   "title": "İBB davasında tahliye",
-   "score": 11.5
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İçişleri Bakanlığı, valiliklere Ramazan programlarıyla ilgili yazı gönderdi: — Protokol odaklı ve gösterişli organizasyonlar yerine ev ziyaretleri yapılacak",
+   "score": 0
   },
   {
    "groups": [
@@ -112,6 +111,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "sozcu",
@@ -123,34 +133,22 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İçişleri Bakanlığından 81 il valiliğine \"Üç Aylar ve Ramazan Ayı\" yazısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Son dakika... Muhittin Böcek ve oğlu hakkında yeni dava: İlk duruşma tarihi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "dogus"
    ],
    "tips": [],
    "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
    "score": 7.0
   },
   {
