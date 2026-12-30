@@ -1413,5 +1413,28 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1320-7424.jpg",
   "groups": 4,
   "ig": "18126854404976871"
+ },
+ {
+  "at": "2026-12-30T14:00:05.709362+03:00",
+  "at_utc": "2026-12-30T11:00:05.709362+00:00",
+  "stems": [
+   "2026",
+   "bakan",
+   "belli",
+   "duyur",
+   "ersoy",
+   "gerçe",
+   "kelim",
+   "olduğ",
+   "türki",
+   "yılın"
+  ],
+  "breaking": false,
+  "id": "20261230-1400-5789",
+  "headline": "2026 yılının kelimesi \"gerçeklik\" oldu",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1400-5789.jpg",
+  "groups": 4,
+  "ig": "18204758935387316"
  }
 ]
