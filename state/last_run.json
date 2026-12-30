@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T12:00:05.941183+00:00",
- "items": 637,
- "recent": 612,
+ "at": "2026-12-30T12:10:05.630882+00:00",
+ "items": 639,
+ "recent": 615,
  "clusters": 479,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -54,35 +54,37 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Bolat'tan emeklilere nefes aldıracak mesaj",
+   "score": 14.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
     "sozcu"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
-   "score": 6.97
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bolat'tan 2027 mesajı: Başta emekliler olmak üzere toplum rahatlatılacak",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
-   "score": 9.5
+   "score": 6.8
   },
   {
    "groups": [
@@ -103,7 +105,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ankara'da yılbaşı tedbirleri: 32 bin 361 personel görev yapacak",
+   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
    "score": 0
   },
   {
