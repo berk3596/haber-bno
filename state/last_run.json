@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T21:50:05.875011+00:00",
+ "at": "2026-12-30T22:00:05.620345+00:00",
  "items": 647,
  "recent": 621,
- "clusters": 441,
+ "clusters": 443,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,6 +25,19 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eğitime kar engeli! 31 Aralık Perşembe günü hangi illerde okullar tatil edildi?",
+   "score": 16.0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
@@ -39,18 +52,6 @@
    "groups": [
     "aa",
     "ciner",
-    "cumhuriyet",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eğitime kar engeli! 31 Aralık Perşembe günü hangi illerde okullar tatil edildi?",
-   "score": 14.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
     "demiroren",
     "sozcu"
    ],
@@ -58,17 +59,6 @@
     "tip_bpt"
    ],
    "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
    "score": 0
   },
   {
@@ -124,6 +114,16 @@
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
+   "score": 9.5
   },
   {
    "groups": [
