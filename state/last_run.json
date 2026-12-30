@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T08:30:05.630987+00:00",
+ "at": "2026-12-30T08:40:05.611202+00:00",
  "items": 642,
  "recent": 618,
- "clusters": 480,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -32,26 +32,14 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "medyascope",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da yılbaşı tedbirleri ve Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
    "score": 0
   },
   {
@@ -65,18 +53,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 7.41
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Rafting kaptanı halı saha maçında hayatını kaybetti",
-   "score": 0
+   "score": 7.24
   },
   {
    "groups": [
@@ -94,10 +71,42 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Zonguldak'ta ruhsatsız maden ocağında göçük",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
    "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Rafting kaptanı halı saha maçında hayatını kaybetti",
    "score": 0
   },
   {
@@ -109,26 +118,6 @@
    "tips": [],
    "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Hizmet üretici fiyatlarında yıllık artış yüzde 35,11 oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Zonguldak'ta maden ocağında göçük; 1 işçinin cansız bedenine ulaşıldı",
-   "score": 7.0
   },
   {
    "groups": [
@@ -159,6 +148,16 @@
    "tips": [],
    "title": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,3 milyon dolarlık sözleşme",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kolombiya Cumhurbaşkanı De la Espriella, ABD'nin Küba'ya saldırısına desteğini yineledi",
+   "score": 0
   }
  ],
  "picks": [],
