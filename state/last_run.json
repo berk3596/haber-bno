@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T13:50:05.647600+00:00",
+ "at": "2026-12-30T14:00:05.651269+00:00",
  "items": 641,
  "recent": 618,
- "clusters": 479,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -34,7 +34,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "MSB: S400 hava savunma sistemi Türkiye'den ayrıldı",
+   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
    "score": 0
   },
   {
@@ -61,7 +61,18 @@
    ],
    "tips": [],
    "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
-   "score": 12.0
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 9.5
   },
   {
    "groups": [
@@ -73,6 +84,17 @@
    "tips": [],
    "title": "Bakan Bolat'tan 2027 mesajı: Başta emekliler olmak üzere toplum rahatlatılacak",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Organize suçlarla mücadele operasyonlarında 81 şüpheli tutuklandı",
+   "score": 0
   },
   {
    "groups": [
@@ -99,31 +121,11 @@
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "dogus",
     "dw"
    ],
    "tips": [],
    "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "İBB davasında tahliye",
    "score": 7.5
   },
   {
@@ -148,79 +150,15 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Ömer Çelik'ten Ahmet Türk'e başsağlığı mesajı",
-   "score": 9.5
+   "title": "Soğuk algınlığı şikayetiyle hastaneye başvuran 2 çocuk annesi hayatını kaybetti",
+   "score": 7.0
   }
  ],
- "picks": [
-  {
-   "id": "20261230-1650-6774",
-   "headline": "Kocaeli'de kaldırım 4'üncü kez çöktü: Çukura düşen 1 kişi hayatını kaybetti",
-   "summary": "Kocaeli'nin Derince ilçesinde aynı kaldırımın dördüncü kez çökmesi sonucu oluşan çukura düşen bir kişi hayatını kaybetti. Olayın ardından bölgedeki binalar tahliye edilerek metro çalışmaları durduruldu. Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, olayla ilgili adli ve idari inceleme başlatıldığını bildirdi.",
-   "x_text": "Kocaeli'nin Derince ilçesinde aynı kaldırım 4'üncü kez çöktü. Çukura düşen 1 kişi hayatını kaybetti. Bölgedeki binalar tahliye edildi, metro çalışmaları durduruldu.\n\nKaynak: NTV, Sabah",
-   "category": "Yerel",
-   "hashtags": [
-    "kocaeli",
-    "derince",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Derince Kocaeli",
-    "must": [
-     "Derince"
-    ],
-    "alt": [
-     "Kocaeli"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Derince_Stad%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Derince_Stad%C4%B1.jpg",
-    "title": "File:Derince Stadı.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Ucandairebaskani",
-    "w": 1600,
-    "h": 900
-   },
-   "icon": "genel",
-   "sources": [
-    "NTV",
-    "Sabah",
-    "Sözcü",
-    "TRT Haber",
-    "Milliyet",
-    "Hürriyet"
-   ],
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/galeri-kocaelide-ayni-kaldirim-dorduncu-kez-coktu-cukura-dusen-kisi-hayatini-kaybetti-1758012",
-    "https://www.sabah.com.tr/yasam/kocaelinde-ayni-kaldirimda-dorduncu-cokme-1-kisi-mahsur-kaldi-ekiplerin-kurtarma-calismasi-suruyor-7732810",
-    "https://www.sozcu.com.tr/ayni-kaldirim-4-uncu-kez-coktu-1-kisi-mahsur-kaldi-p394958",
-    "https://www.trthaber.com/haber/turkiye/kocaelide-kaldirim-dorduncu-kez-coktu-1-kisi-mahsur-kaldi-968475.html",
-    "https://www.milliyet.com.tr/gundem/ayni-kaldirim-4uncu-kez-coktu-bu-kez-bir-kisi-mahsur-kaldi-7834930",
-    "https://www.hurriyet.com.tr/gundem/derincede-ayni-olay-4uncu-kez-yasandi-ayni-kaldirim-bu-kez-yuttu-1-kisi-cukurda-mahsur-kaldi-43432146"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1650-6774.jpg",
-   "reel": "18144483973711203",
-   "ig": "18144483973711203",
-   "x": "6b350cb0897ea2906685af81",
-   "story": "18178709305506534"
-  }
- ],
+ "picks": [],
  "summary": null
 }
