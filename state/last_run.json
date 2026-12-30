@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T10:20:05.637269+00:00",
- "items": 639,
- "recent": 616,
- "clusters": 479,
+ "at": "2026-12-30T10:30:05.662200+00:00",
+ "items": 638,
+ "recent": 615,
+ "clusters": 484,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,30 +28,15 @@
     "albayrak",
     "bbc",
     "ciner",
-    "cumhuriyet",
-    "demiroren",
     "dogus",
     "dw",
     "medyascope",
-    "sozcu",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "SON DAKİKA | Türkiye'deki S-400 hava savunma sistemleri, ülkeden ayrıldı.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
    "score": 0
   },
   {
@@ -63,7 +48,7 @@
    ],
    "tips": [],
    "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
-   "score": 10.0
+   "score": 0
   },
   {
    "groups": [
@@ -95,8 +80,18 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Muhittin Böcek ve oğluna bir dava daha! İlk duruşma tarihi belli oldu",
+   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 9.5
   },
   {
    "groups": [
@@ -159,70 +154,6 @@
    "score": 7.5
   }
  ],
- "picks": [
-  {
-   "id": "20261230-1320-7424",
-   "headline": "Bakan Gürlek'ten İmamoğlu'nun diplomasına ilişkin soruşturma açıklaması",
-   "summary": "Adalet Bakanı Akın Gürlek, Ekrem İmamoğlu'nun Belçika'daki üniversite diplomasına yönelik soruşturmanın Ankara 20. Noterliği'nin ihbarıyla başladığını bildirdi. Gürlek, Brüksel'deki üniversiteye 19 başlıkta soru sorulduğunu ve İmamoğlu'nun cezaevi idaresine eğitim başvurusu bulunmadığını söyledi.",
-   "x_text": "Bakan Gürlek'ten İmamoğlu'nun diplomasına ilişkin soruşturma açıklaması: Adalet Bakanı Akın Gürlek, İmamoğlu'nun Belçika'daki diplomasına yönelik soruşturmada Brüksel'deki üniversiteye 19 başlıkta soru yöneltildiğini açıkladı.\n\nKaynak: NTV, TRT Haber",
-   "category": "Siyaset",
-   "hashtags": [
-    "gündem",
-    "siyaset",
-    "akıngürlek",
-    "ekremimamoğlu"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Akın Gürlek",
-    "must": [
-     "Akın",
-     "Gürlek"
-    ],
-    "alt": [
-     "Ekrem İmamoğlu",
-     "Ekrem Imamoglu"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ak%C4%B1n_G%C3%BCrlek_in_July_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Ak%C4%B1n_G%C3%BCrlek_in_July_2026.jpg",
-    "title": "File:Akın Gürlek in July 2026.jpg",
-    "license": "CC BY 4.0",
-    "artist": "Press Service of the President of the Republic of Azerbaijan",
-    "w": 1340,
-    "h": 893
-   },
-   "icon": "yargi",
-   "sources": [
-    "NTV",
-    "TRT Haber",
-    "Milliyet",
-    "Hürriyet",
-    "Sözcü"
-   ],
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/bakan-gurlekten-diploma-aciklamasi-imamoglunun-cezaevine-basvurusu-yok-1757960",
-    "https://www.trthaber.com/haber/gundem/bakan-gurlek-imamoglunun-belcikada-egitim-almak-icin-cezaevi-idaresine-basvurusu-yok-968435.html",
-    "https://www.milliyet.com.tr/gundem/bakan-gurlekten-imamoglunun-belkcika-diplomasiyla-ilgili-yeni-aciklama-7834757",
-    "https://www.hurriyet.com.tr/gundem/bakan-gurlekten-imamoglunun-belcika-diplomasina-iliskin-aciklama-cezaevi-idaresine-basvurusu-yok-43431655",
-    "https://www.sozcu.com.tr/akin-gurlek-imamoglu-nun-diplomasina-iliskin-konustu-p394863"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1320-7424.jpg",
-   "reel": "18126854404976871",
-   "ig": "18126854404976871",
-   "x": "6b34db76ee76f8b08e6bec3b",
-   "story": "17980791200943168"
-  }
- ],
+ "picks": [],
  "summary": null
 }
