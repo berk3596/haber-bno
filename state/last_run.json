@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T16:50:05.672331+00:00",
+ "at": "2026-12-30T16:50:50.818296+00:00",
  "items": 642,
  "recent": 620,
- "clusters": 478,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -34,8 +34,21 @@
     "trt"
    ],
    "tips": [],
-   "title": "MSB: S-400 hava savunma sistemi Türkiye'den ayrıldı",
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala",
+   "score": 15.5
   },
   {
    "groups": [
@@ -59,29 +72,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
+   "title": "Uyuşturucu operasyonunda 2 tutuklama",
    "score": 0
   },
   {
@@ -92,7 +83,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "İstanbul'da trafik felç! Mesai bitimi harita kırmızıya döndü: Yoğunluk yüzde 90'a dayandı",
+   "title": "İstanbul'da trafik yoğunluğu yüzde 89'a ulaştı",
    "score": 9.0
   },
   {
@@ -108,17 +99,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -127,7 +107,7 @@
     "tip_bpt"
    ],
    "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
-   "score": 6.44
+   "score": 6.42
   },
   {
    "groups": [
@@ -141,12 +121,22 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "İran, savaşlarda hasar gören tüm havalimanlarının yeniden hizmete açıldığını duyurdu",
+   "title": "İletişim Başkanlığı açıkladı: CİMER'e 2026'da 7 milyon 525 bin başvuru yapıldı!",
    "score": 9.0
   },
   {
@@ -156,8 +146,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "CİMER'e 7 milyon 525 bin başvuru yapıldı",
+   "title": "SON DAKİKA | Borsa çarşamba gününü yükselişle tamamladı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
+   "score": 0
   }
  ],
  "picks": [],
