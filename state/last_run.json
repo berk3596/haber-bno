@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T03:50:05.816247+00:00",
+ "at": "2026-12-30T04:00:05.871848+00:00",
  "items": 644,
  "recent": 609,
- "clusters": 445,
+ "clusters": 444,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -30,10 +30,11 @@
     "demiroren",
     "dogus",
     "sozcu",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
    "score": 0
   },
   {
@@ -64,23 +65,35 @@
    "groups": [
     "aa",
     "cumhuriyet",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "score": 14.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
+   "title": "ABD'de F-16 kazası! 2 savaş uçağı çarpıştı",
    "score": 13.5
   },
   {
    "groups": [
     "demiroren",
-    "dw",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
+   "title": "Bakan Kurum’dan Yarısı Bizden paylaşımı: Yuvalarına 18 ayda kavuşan ailelerimizin mutluluğu bizim de mutluluğumuz",
    "score": 0
   },
   {
@@ -91,7 +104,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD'de yolcu uçağında bomba ihbarı",
+   "title": "ABD'de havada bomba paniği: İhbar yapılan uçak New York'taki havalimanına indi",
    "score": 11.5
   },
   {
@@ -118,23 +131,13 @@
   },
   {
    "groups": [
-    "demiroren",
+    "ciner",
+    "dw",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Bakan Kurum: Dönüşüme katılın, güvenli yuvalarımızı birlikte çoğaltalım",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
+   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
    "score": 0
   },
   {
@@ -149,15 +152,80 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran: Türkiye, barış için inisiyatiflerin oluşmasına katkı veriyor",
-   "score": 9.0
+   "title": "ATAK’tan GÖKBEY’e Türkiye’nin helikopter vizyonu... 6 adet için daha imzalar atıldı, ülke ekonomisine toplam katkısı 35 milyarı doları aşkın",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-0700-8668",
+   "headline": "Hasta Hakları Yönetmeliği değişti: Dijital başvuru sistemi kurulacak",
+   "summary": "Resmi Gazete'de yayımlanan karara göre sağlık kuruluşlarında Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Yeni düzenlemeyle talep, şikayet ve öneriler için dijital başvuru sistemi kurulacak; hasta ile çalışan haklarına ilişkin süreçler tek çatı altında birleştirilecek.",
+   "x_text": "Hasta Hakları Yönetmeliği değişti: Dijital başvuru sistemi kurulacak. Yeni düzenlemeyle sağlık kuruluşlarında Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak, talep ve şikayetler tek çatı altında birleştirilecek.\n\nKaynak: NTV, Sabah",
+   "category": "Sağlık",
+   "hashtags": [
+    "saglik",
+    "resmigazete",
+    "hastahaklari",
+    "hastane"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Ministry of Health Turkey building",
+    "must": [
+     "Ministry",
+     "Health"
+    ],
+    "alt": [
+     "TC Sağlık Bakanlığı",
+     "Turkey Ministry of Health"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%26TKHK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Sa%C4%9Fl%C4%B1k_Bakanl%C4%B1%C4%9F%C4%B1%26TKHK.jpg",
+    "title": "File:Sağlık Bakanlığı&TKHK.jpg",
+    "license": "CC0",
+    "artist": "Sabri76",
+    "w": 901,
+    "h": 960
+   },
+   "icon": "saglik",
+   "sources": [
+    "NTV",
+    "Sabah",
+    "TRT Haber",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/hasta-haklari-yonetmeliginde-degisiklik-resmi-gazetede-1757867",
+    "https://www.sabah.com.tr/yasam/saglik-bakanligindan-yonetmelik-reformu-resmi-gazetede-yayimlandi-hasta-ve-calisan-haklari-tek-cati-altinda-birlesti-7732411",
+    "https://www.trthaber.com/haber/saglik/saglik-kuruluslarinda-hasta-ve-calisan-haklari-icin-yeni-basvuru-sistemi-968351.html",
+    "https://www.cumhuriyet.com.tr/saglik/hasta-haklari-yonetmeligi-degisti-dijital-basvuru-sistemi-ve-yeni-birimler-geliyor-2569167",
+    "https://www.aa.com.tr/tr/gundem/hasta-haklari-yonetmeliginde-yapilan-degisiklik-resmi-gazetede/4175135"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0700-8668.jpg",
+   "reel": "18103023530400274",
+   "ig": "18103023530400274",
+   "x": "6b34824ef825697b2293c02f",
+   "story": "17950847880388421"
+  }
+ ],
  "summary": null
 }

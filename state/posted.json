@@ -1,30 +1,5 @@
 [
  {
-  "at": "2026-12-28T07:00:05.290731+03:00",
-  "at_utc": "2026-12-28T04:00:05.290731+00:00",
-  "stems": [
-   "abd",
-   "açıkl",
-   "büyük",
-   "dir",
-   "düşma",
-   "fed",
-   "nin",
-   "nitel",
-   "olay",
-   "sözle",
-   "tan",
-   "tehli",
-   "trump",
-   "çarpı",
-   "ülkem"
-  ],
-  "breaking": false,
-  "id": "20261228-0700-1864",
-  "headline": "Trump, Fed'i ABD'nin en büyük ve en tehlikeli düşmanı olarak nitelendirdi",
-  "dry": false
- },
- {
   "at": "2026-12-28T08:00:05.315016+03:00",
   "at_utc": "2026-12-28T05:00:05.315016+00:00",
   "stems": [
@@ -1383,5 +1358,42 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0000-2880.jpg",
   "groups": 5,
   "ig": "17925711855502580"
+ },
+ {
+  "at": "2026-12-30T07:00:05.871848+03:00",
+  "at_utc": "2026-12-30T04:00:05.871848+00:00",
+  "stems": [
+   "altın",
+   "bakan",
+   "başvu",
+   "birim",
+   "birle",
+   "değiş",
+   "dijit",
+   "gazet",
+   "geliy",
+   "hakla",
+   "hasta",
+   "kurul",
+   "ndan",
+   "nde",
+   "refor",
+   "resmi",
+   "sağlı",
+   "siste",
+   "tek",
+   "yapıl",
+   "yayım",
+   "yönet",
+   "çalış",
+   "çatı"
+  ],
+  "breaking": false,
+  "id": "20261230-0700-8668",
+  "headline": "Hasta Hakları Yönetmeliği değişti: Dijital başvuru sistemi kurulacak",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0700-8668.jpg",
+  "groups": 5,
+  "ig": "18103023530400274"
  }
 ]
