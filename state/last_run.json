@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T05:30:05.641473+00:00",
- "items": 645,
- "recent": 610,
- "clusters": 468,
+ "at": "2026-12-30T05:40:05.601681+00:00",
+ "items": 642,
+ "recent": 607,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -114,6 +114,26 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "17 yıl sonra babaya ağır müebbet! Melek gibi uyu bebek",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "T.C. SERİK İCRA DAİRESİ",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "trt"
@@ -131,28 +151,60 @@
    "tips": [],
    "title": "Hasta ve çalışan hakları için yeni düzenleme",
    "score": 0
-  },
+  }
+ ],
+ "picks": [
   {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
+   "id": "20261230-0840-4357",
+   "headline": "Abd'de hava üssündeki pistte iki F-16 savaş uçağı çarpıştı",
+   "summary": "Abd'nin Arizona eyaletindeki bir hava üssünün pistinde iki F-16 savaş uçağı çarpıştı. Maddi hasar meydana gelen kazada pilotlar sağlık kontrolünden geçirildi.",
+   "x_text": "Abd'de hava üssündeki pistte iki F-16 savaş uçağı çarpıştı. Maddi hasar oluşan kazada pilotlar sağlık kontrolünden geçirildi.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Dünya",
+   "hashtags": [
+    "dünya",
+    "abd",
+    "f16",
+    "haber"
    ],
-   "tips": [],
-   "title": "Muhtar kendisine sopayla saldıran kişiyi tabancayla öldürdü",
-   "score": 7.0
-  },
-  {
+   "image_hint": {
+    "kind": "place",
+    "query": "Arizona air base",
+    "must": [
+     "Arizona"
+    ],
+    "alt": [
+     "Tucson International Airport"
+    ]
+   },
+   "photo": null,
+   "icon": "genel",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "Cumhuriyet",
+    "AA"
+   ],
    "groups": [
     "aa",
-    "demiroren",
+    "cumhuriyet",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
-   "score": 9.0
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-968352.html",
+    "https://www.sozcu.com.tr/abd-de-2-f-16-ucagi-pistte-carpisti-p394773",
+    "https://www.cumhuriyet.com.tr/turkiye/abd-de-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-2569169",
+    "https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0840-4357.jpg",
+   "reel": "18033029840925880",
+   "ig": "18033029840925880",
+   "x": "6b349a3983506ddadd1b20d6",
+   "story": "18122608421614293"
   }
  ],
- "picks": [],
  "summary": null
 }
