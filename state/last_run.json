@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T14:00:05.651269+00:00",
+ "at": "2026-12-30T14:10:05.664491+00:00",
  "items": 641,
  "recent": 618,
- "clusters": 480,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -39,6 +39,7 @@
   },
   {
    "groups": [
+    "bbc",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -53,6 +54,7 @@
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
     "dogus",
     "sozcu",
@@ -66,35 +68,24 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
+    "ciner",
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
    "score": 9.5
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bolat'tan 2027 mesajı: Başta emekliler olmak üzere toplum rahatlatılacak",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "aa",
+    "bbc",
     "cumhuriyet",
-    "sozcu",
-    "trt"
+    "dogus",
+    "dw"
    ],
    "tips": [],
-   "title": "Organize suçlarla mücadele operasyonlarında 81 şüpheli tutuklandı",
-   "score": 0
+   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
+   "score": 9.5
   },
   {
    "groups": [
@@ -110,22 +101,22 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
+    "cumhuriyet",
+    "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 7.0
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 7.5
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
-    "dogus",
-    "dw"
+    "dogus"
    ],
    "tips": [],
-   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
+   "title": "İBB davasında tahliye",
    "score": 7.5
   },
   {
@@ -140,13 +131,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu"
+    "aa",
+    "albayrak",
+    "demiroren"
    ],
    "tips": [],
-   "title": "11 çocuğunun annesini canice katletti",
-   "score": 7.5
+   "title": "Putin'den Cumhurbaşkanı Erdoğan'a yeni yıl tebriği",
+   "score": 9.0
   },
   {
    "groups": [
@@ -155,8 +146,18 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Soğuk algınlığı şikayetiyle hastaneye başvuran 2 çocuk annesi hayatını kaybetti",
+   "title": "Bursa'da rögardan yükselen alevler mahalleliyi şaşırttı",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Muhittin Böcek ve oğluna yeni dava",
+   "score": 0
   }
  ],
  "picks": [],
