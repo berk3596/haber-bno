@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T11:20:06.169703+00:00",
+ "at": "2026-12-30T11:30:06.142500+00:00",
  "items": 641,
- "recent": 620,
- "clusters": 479,
+ "recent": 619,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -28,12 +28,9 @@
     "albayrak",
     "bbc",
     "ciner",
-    "cumhuriyet",
-    "demiroren",
     "dogus",
     "dw",
     "medyascope",
-    "sozcu",
     "trt"
    ],
    "tips": [
@@ -48,7 +45,6 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [
@@ -60,14 +56,15 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
     "cumhuriyet",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
-   "tips": [],
-   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
-   "score": 0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
+   "score": 7.47
   },
   {
    "groups": [
@@ -94,13 +91,13 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Ahmet Türk’ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
-   "score": 9.0
+   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "score": 0
   },
   {
    "groups": [
@@ -112,6 +109,16 @@
    "tips": [],
    "title": "10 ilde silah kaçakçılığı operasyonu: 165 silah ele geçirildi",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
+   "score": 7.5
   },
   {
    "groups": [
@@ -145,23 +152,13 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
-    "dw"
+    "demiroren"
    ],
    "tips": [],
-   "title": "İsrail'in 'Küba' senaryosu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Üsküdar'da kıyafetlerini çıkarıp denize atlayan kişi gözden kayboldu",
-   "score": 7.0
+   "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
+   "score": 0
   }
  ],
  "picks": [],
