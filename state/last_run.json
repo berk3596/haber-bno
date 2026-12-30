@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T07:10:05.614981+00:00",
- "items": 638,
- "recent": 609,
- "clusters": 459,
+ "at": "2026-12-30T07:20:05.658334+00:00",
+ "items": 636,
+ "recent": 607,
+ "clusters": 454,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,42 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "30 Aralık hava durumu: Meteoroloji'den 8 ile uyarı! Bugün yağmur veya kar yağacak mı?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Resmi Gazete'de yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "score": 14.0
+  },
+  {
+   "groups": [
     "ciner",
     "sozcu",
     "trt",
@@ -34,7 +70,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 8.74
+   "score": 8.57
   },
   {
    "groups": [
@@ -47,7 +83,7 @@
     "tip_bpt"
    ],
    "title": "Yurt dışından ticari amaç dışında getirilen cep telefonu, televizyon, radyo ve bilgisayar gibi elektronik cihazların bandrol bedelleri 2027 yılında değişmeyecek",
-   "score": 11.21
+   "score": 11.04
   },
   {
    "groups": [
@@ -73,6 +109,17 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da yılbaşında 52 bin güvenlik personeli görev yapacak",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
@@ -84,12 +131,12 @@
   {
    "groups": [
     "aa",
-    "dogus",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "KPSS 2026/3 tercih kılavuzu. Sağlık Bakanlığı personel alımı tercihleri ne zaman, saat kaçta?",
-   "score": 0
+   "title": "SON DAKİKA | Borsa İstanbul güne yükselişle başladı! BIST 100, 11.500 puanı aştı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -103,53 +150,13 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "30 Aralık hava durumu: Meteoroloji'den 8 ile uyarı! Bugün yağmur veya kar yağacak mı?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Başkentte yılbaşı gecesi 32 bin 361 personel görev yapacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,3 milyon dolarlık sözleşme",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da otel yangını",
-   "score": 0
+   "title": "Okul müdürü İsmail Bayram'ın ölümünde sır perdesi: İsmail hocanın son anlarına ait görüntüler ortaya çıktı | Yapay zeka iddiasına bilirkişi incelemesi",
+   "score": 7.0
   }
  ],
  "picks": [],

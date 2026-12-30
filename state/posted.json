@@ -1,25 +1,5 @@
 [
  {
-  "at": "2026-12-28T10:20:05.394892+03:00",
-  "at_utc": "2026-12-28T07:20:05.394892+00:00",
-  "stems": [
-   "abd",
-   "asker",
-   "başka",
-   "başla",
-   "duyur",
-   "karşı",
-   "küba",
-   "saldı",
-   "trump",
-   "önley"
-  ],
-  "breaking": true,
-  "id": "20261228-1020-8274",
-  "headline": "ABD Başkanı Trump, Küba'ya saldırı başlattıklarını duyurdu",
-  "dry": false
- },
- {
   "at": "2026-12-28T11:00:05.433731+03:00",
   "at_utc": "2026-12-28T08:00:05.433731+00:00",
   "stems": [
