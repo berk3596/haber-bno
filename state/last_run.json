@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T22:30:05.865605+00:00",
- "items": 647,
- "recent": 619,
- "clusters": 436,
+ "at": "2026-12-30T22:40:05.648660+00:00",
+ "items": 648,
+ "recent": 620,
+ "clusters": 438,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 76,
+  "Hürriyet": 77,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -33,12 +33,34 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
+   "title": "Eğitime kar engeli! 31 Aralık Perşembe günü hangi illerde okullar tatil edildi?",
    "score": 16.0
   },
   {
    "groups": [
+    "aa",
     "albayrak",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Galata yürüyüşü için geri sayım başladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -62,44 +84,13 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "dogus",
-    "turkuvaz"
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "title": "Cenaze dönüşü buzlu yolda facia: 3 kişi öldü, 3 kişi ağır yaralandı",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Başkan Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
   },
   {
    "groups": [
@@ -113,13 +104,23 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "bbc",
+    "ciner",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
-   "score": 7.5
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
   },
   {
    "groups": [
