@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T14:10:05.664491+00:00",
+ "at": "2026-12-30T14:20:05.836545+00:00",
  "items": 641,
  "recent": 618,
- "clusters": 472,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,9 +26,21 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "bbc",
     "ciner",
-    "demiroren",
     "dogus",
     "dw",
     "trt"
@@ -43,7 +55,6 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [
@@ -55,37 +66,47 @@
   {
    "groups": [
     "albayrak",
+    "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "medyascope"
    ],
    "tips": [],
-   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
-   "score": 0
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 11.5
   },
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "dogus",
-    "trt"
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "title": "Influenza can aldı, 5 yaşındaki çocuk hayatını kaybetti",
    "score": 9.5
   },
   {
    "groups": [
-    "bbc",
+    "albayrak",
     "cumhuriyet",
-    "dogus",
-    "dw"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
-   "score": 9.5
+   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Organize suçlarla mücadele operasyonlarında 81 şüpheli tutuklandı",
+   "score": 0
   },
   {
    "groups": [
@@ -101,23 +122,33 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "albayrak",
+    "ciner",
     "dogus"
    ],
    "tips": [],
-   "title": "Ahmet Türk'ün acı günü",
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
    "score": 7.5
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
+    "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "İBB davasında tahliye",
-   "score": 7.5
+   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -128,36 +159,6 @@
    "tips": [],
    "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Putin'den Cumhurbaşkanı Erdoğan'a yeni yıl tebriği",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Bursa'da rögardan yükselen alevler mahalleliyi şaşırttı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muhittin Böcek ve oğluna yeni dava",
-   "score": 0
   }
  ],
  "picks": [],
