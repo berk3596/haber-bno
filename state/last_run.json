@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T15:40:05.910755+00:00",
- "items": 640,
- "recent": 619,
- "clusters": 483,
+ "at": "2026-12-30T15:50:05.896607+00:00",
+ "items": 641,
+ "recent": 620,
+ "clusters": 479,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 11
+  "BPT (ipucu)": 12
  },
  "top": [
   {
@@ -31,6 +31,7 @@
     "demiroren",
     "dogus",
     "dw",
+    "sozcu",
     "trt"
    ],
    "tips": [],
@@ -54,6 +55,19 @@
    "groups": [
     "albayrak",
     "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
     "dogus",
     "turkuvaz"
    ],
@@ -64,12 +78,12 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
     "dogus",
-    "sozcu",
-    "turkuvaz"
+    "medyascope"
    ],
    "tips": [],
-   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
+   "title": "Ahmet Türk'ün acı günü",
    "score": 0
   },
   {
@@ -102,7 +116,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde organize suç örgütlerine operasyon; 81 tutuklama",
+   "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
    "score": 9.5
   },
   {
@@ -115,7 +129,7 @@
     "tip_bpt"
    ],
    "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı.",
-   "score": 7.77
+   "score": 7.6
   },
   {
    "groups": [
@@ -139,25 +153,63 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
+    "albayrak",
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Borsa çarşamba gününü yükselişle tamamladı",
-   "score": 9.0
-  },
+   "title": "İstanbul'da trafik felç! Mesai bitimi harita kırmızıya döndü: Yoğunluk yüzde 90'a dayandı",
+   "score": 7.0
+  }
+ ],
+ "picks": [
   {
+   "id": "20261230-1850-2981",
+   "headline": "Yedi ilde organize suç operasyonu: 81 şüpheli tutuklandı",
+   "summary": "İçişleri Bakanlığı koordinesinde 7 ilde düzenlenen organize suç operasyonlarında 153 şüpheli hakkında adli işlem yapıldı. Adliyeye sevk edilen şüphelilerden 81'i tutuklanırken, 26'sı hakkında adli kontrol hükümleri uygulandı. Diğer şüphelilerin işlemlerinin devam ettiği bildirildi.",
+   "x_text": "İçişleri Bakanlığı, 7 ilde düzenlenen organize suç operasyonlarında 153 şüpheli hakkında işlem yapıldığını açıkladı. Şüphelilerden 81'i tutuklandı, 26'sı hakkında adli kontrol kararı verildi.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Gündem",
+   "hashtags": [
+    "operasyon",
+    "gündem",
+    "içişleribakanlığı",
+    "asayiş"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "yargi",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "Cumhuriyet",
+    "Yeni Şafak"
+   ],
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "YILBAŞINDA İSTANBUL'DA HANGİ YOLLAR TRAFİĞE KAPALI? 31 Aralık'ta Hangi Yollar Kapalı? İstanbul Valiliği açıklaması: Alternatif güzergahlar - Ankara ve İzmir'de kapalı yollar...",
-   "score": 0
+   "breaking": false,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://www.trthaber.com/haber/gundem/7-ilde-organize-suclarla-mucadele-operasyonu-81-tutuklama-968471.html",
+    "https://www.sozcu.com.tr/7-ilde-organize-suc-orgutlerine-operasyon-81-tutuklama-p394969",
+    "https://www.cumhuriyet.com.tr/turkiye/7-ilde-organize-suc-operasyonu-153-supheli-hakkinda-islem-81-tutuklama-2569286",
+    "https://www.yenisafak.com/gundem/organize-suc-orgutlerine-darbe-7-ilde-81-kisi-tutuklandi-4887301"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1850-2981.jpg",
+   "reel": "18116861753218973",
+   "ig": "18116861753218973",
+   "x": "6b35287a0ddb17bb3eef33d6",
+   "story": "18131003348473570"
   }
  ],
- "picks": [],
  "summary": null
 }

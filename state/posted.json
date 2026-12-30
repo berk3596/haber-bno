@@ -1,33 +1,5 @@
 [
  {
-  "at": "2026-12-28T18:50:05.778579+03:00",
-  "at_utc": "2026-12-28T15:50:05.778579+00:00",
-  "stems": [
-   "açıkl",
-   "başla",
-   "belli",
-   "heyec",
-   "kupas",
-   "maç",
-   "maçla",
-   "müsab",
-   "nda",
-   "ocak",
-   "progr",
-   "turu",
-   "turun",
-   "türki",
-   "ziraa"
-  ],
-  "breaking": false,
-  "id": "20261228-1850-9003",
-  "headline": "Ziraat Türkiye Kupası'nda son 16 turu maç programı açıklandı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261228-1850-9003.jpg",
-  "groups": 4,
-  "ig": "18081424802470560"
- },
- {
   "at": "2026-12-28T19:10:05.780894+03:00",
   "at_utc": "2026-12-28T16:10:05.780894+00:00",
   "stems": [
@@ -1579,5 +1551,31 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1810-9981.jpg",
   "groups": 3,
   "ig": "18209321584392007"
+ },
+ {
+  "at": "2026-12-30T18:50:05.896607+03:00",
+  "at_utc": "2026-12-30T15:50:05.896607+00:00",
+  "stems": [
+   "153",
+   "darbe",
+   "ilde",
+   "işlem",
+   "kişi",
+   "mücad",
+   "opera",
+   "organ",
+   "suç",
+   "suçla",
+   "tutuk",
+   "örgüt",
+   "şüphe"
+  ],
+  "breaking": false,
+  "id": "20261230-1850-2981",
+  "headline": "Yedi ilde organize suç operasyonu: 81 şüpheli tutuklandı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1850-2981.jpg",
+  "groups": 4,
+  "ig": "18116861753218973"
  }
 ]
