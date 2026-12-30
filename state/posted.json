@@ -1,24 +1,5 @@
 [
  {
-  "at": "2026-12-28T09:20:05.364048+03:00",
-  "at_utc": "2026-12-28T06:20:05.364048+00:00",
-  "stems": [
-   "afad",
-   "açıkl",
-   "beşik",
-   "büyük",
-   "datça",
-   "depre",
-   "duyur",
-   "geldi",
-   "meyda",
-   "murad",
-   "van"
-  ],
-  "skipped": true,
-  "breaking": true
- },
- {
   "at": "2026-12-28T09:40:05.351147+03:00",
   "at_utc": "2026-12-28T06:40:05.351147+00:00",
   "stems": [
@@ -1394,5 +1375,32 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0840-4357.jpg",
   "groups": 4,
   "ig": "18033029840925880"
+ },
+ {
+  "at": "2026-12-30T09:20:05.578660+03:00",
+  "at_utc": "2026-12-30T06:20:05.578660+00:00",
+  "stems": [
+   "anlar",
+   "geçir",
+   "halı",
+   "hayat",
+   "kalp",
+   "kamer",
+   "kaybe",
+   "kişi",
+   "kopar",
+   "krizi",
+   "kurta",
+   "maçın",
+   "saha",
+   "sahad"
+  ],
+  "breaking": false,
+  "id": "20261230-0920-7650",
+  "headline": "Antalya'da halı saha maçında kalp krizi geçiren Ali Ünal hayatını kaybetti",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0920-7650.jpg",
+  "groups": 4,
+  "ig": "18157834369470372"
  }
 ]
