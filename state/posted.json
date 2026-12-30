@@ -1520,5 +1520,39 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1610-6583.jpg",
   "groups": 4,
   "ig": "18061784222804551"
+ },
+ {
+  "at": "2026-12-30T16:50:05.647600+03:00",
+  "at_utc": "2026-12-30T13:50:05.647600+00:00",
+  "stems": [
+   "aynı",
+   "derin",
+   "dördü",
+   "düşen",
+   "düştü",
+   "hayat",
+   "kaldı",
+   "kaybe",
+   "kez",
+   "kişi",
+   "kocae",
+   "mahsu",
+   "nde",
+   "olay",
+   "yaşan",
+   "yer",
+   "yuttu",
+   "çukur",
+   "çökme",
+   "çöktü",
+   "üncü"
+  ],
+  "breaking": false,
+  "id": "20261230-1650-6774",
+  "headline": "Kocaeli'de kaldırım 4'üncü kez çöktü: Çukura düşen 1 kişi hayatını kaybetti",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1650-6774.jpg",
+  "groups": 5,
+  "ig": "18144483973711203"
  }
 ]
