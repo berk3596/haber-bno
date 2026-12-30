@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T20:10:05.863125+00:00",
- "items": 641,
- "recent": 616,
- "clusters": 471,
+ "at": "2026-12-30T20:20:05.657453+00:00",
+ "items": 643,
+ "recent": 618,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,21 +20,48 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 14
  },
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
-    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
+   "score": 13.29
   },
   {
    "groups": [
@@ -50,73 +77,38 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
+    "demiroren",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
-   "score": 6.58
+   "score": 8.92
   },
   {
    "groups": [
-    "ciner",
+    "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "dogus",
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "turkuvaz"
    ],
-   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 6.96
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 9.0
   },
   {
    "groups": [
@@ -137,6 +129,16 @@
    "tips": [],
    "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Ahmet Türk'ün acı günü",
+   "score": 0
   },
   {
    "groups": [
