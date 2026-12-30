@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T12:10:05.630882+00:00",
+ "at": "2026-12-30T12:20:05.830283+00:00",
  "items": 639,
  "recent": 615,
- "clusters": 479,
+ "clusters": 477,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,10 +25,25 @@
  "top": [
   {
    "groups": [
+    "albayrak",
     "bbc",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "dw",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "MSB: S400 hava savunma sistemi Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [
@@ -39,15 +54,27 @@
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
+    "cumhuriyet",
+    "demiroren",
     "dogus",
+    "medyascope",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İBB davasında tahliye",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "MSB: S400 hava savunma sistemi Türkiye'den ayrıldı",
-   "score": 0
+   "title": "Bakan Bolat'tan 2027 mesajı: Başta emekliler olmak üzere toplum rahatlatılacak",
+   "score": 14.0
   },
   {
    "groups": [
@@ -63,28 +90,14 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bolat'tan emeklilere nefes aldıracak mesaj",
-   "score": 14.0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
-   "score": 6.8
+   "tips": [],
+   "title": "Ahmet Türk’ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
+   "score": 9.0
   },
   {
    "groups": [
@@ -105,7 +118,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
    "score": 0
   },
   {
@@ -117,26 +130,6 @@
    "tips": [],
    "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İBB davasında tahliye",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
-   "score": 7.0
   },
   {
    "groups": [
@@ -157,6 +150,16 @@
    "tips": [],
    "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "11 çocuğunun annesini canice katletti",
+   "score": 7.5
   }
  ],
  "picks": [],
