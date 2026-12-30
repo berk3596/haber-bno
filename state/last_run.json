@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T06:30:05.760180+00:00",
- "items": 640,
- "recent": 610,
- "clusters": 469,
+ "at": "2026-12-30T06:40:05.832962+00:00",
+ "items": 641,
+ "recent": 611,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,18 +25,6 @@
  "top": [
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "sozcu",
@@ -44,8 +32,19 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "title": "Resmi Gazete'de yayımlandı: Bazı raylı sistemler 1 Ocak’ta ücretsiz olacak!",
    "score": 13.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
+   "score": 0
   },
   {
    "groups": [
@@ -79,7 +78,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
-   "score": 6.91
+   "score": 6.74
   },
   {
    "groups": [
@@ -124,31 +123,31 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Hürmüz Boğazı'nda hareketlilik!",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul Beyoğlu'nda otelde yangın",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
     "trt"
    ],
    "tips": [],
    "title": "İstanbul'da yılbaşında 52 bin güvenlik personeli görev yapacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: ABD Küba'yı vurdu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ASELSAN ile Savunma Sanayii Başkanlığı arasında 274,3 milyon dolarlık sözleşme",
    "score": 0
   }
  ],
