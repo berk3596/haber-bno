@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T05:40:05.601681+00:00",
- "items": 642,
+ "at": "2026-12-30T05:50:05.581868+00:00",
+ "items": 641,
  "recent": 607,
- "clusters": 472,
+ "clusters": 470,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -61,13 +61,24 @@
   },
   {
    "groups": [
+    "aa",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
    "score": 9.5
   },
   {
@@ -78,19 +89,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
-   "score": 11.0
   },
   {
    "groups": [
@@ -124,23 +124,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "T.C. SERİK İCRA DAİRESİ",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
+    "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "1 OCAK TOPLU TAŞIMA ÜCRETSİZ Mİ? İstanbul, İzmir, Ankara’da Ulaşım Bedava Mı? İETT, ESHOT, EGO, Otobüs, Metro, Marmaray 1 Ocak Ücret Tarifesi!",
-   "score": 7.0
+   "title": "İletişim Başkanı Duran: Türkiye, barış için inisiyatiflerin oluşmasına katkı veriyor",
+   "score": 9.0
   },
   {
    "groups": [
@@ -149,62 +139,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Hasta ve çalışan hakları için yeni düzenleme",
-   "score": 0
-  }
- ],
- "picks": [
+   "title": "İETT otobüsünde yangın",
+   "score": 7.5
+  },
   {
-   "id": "20261230-0840-4357",
-   "headline": "Abd'de hava üssündeki pistte iki F-16 savaş uçağı çarpıştı",
-   "summary": "Abd'nin Arizona eyaletindeki bir hava üssünün pistinde iki F-16 savaş uçağı çarpıştı. Maddi hasar meydana gelen kazada pilotlar sağlık kontrolünden geçirildi.",
-   "x_text": "Abd'de hava üssündeki pistte iki F-16 savaş uçağı çarpıştı. Maddi hasar oluşan kazada pilotlar sağlık kontrolünden geçirildi.\n\nKaynak: TRT Haber, Sözcü",
-   "category": "Dünya",
-   "hashtags": [
-    "dünya",
-    "abd",
-    "f16",
-    "haber"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Arizona air base",
-    "must": [
-     "Arizona"
-    ],
-    "alt": [
-     "Tucson International Airport"
-    ]
-   },
-   "photo": null,
-   "icon": "genel",
-   "sources": [
-    "TRT Haber",
-    "Sözcü",
-    "Cumhuriyet",
-    "AA"
-   ],
    "groups": [
     "aa",
-    "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.trthaber.com/haber/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-968352.html",
-    "https://www.sozcu.com.tr/abd-de-2-f-16-ucagi-pistte-carpisti-p394773",
-    "https://www.cumhuriyet.com.tr/turkiye/abd-de-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-2569169",
-    "https://www.aa.com.tr/tr/dunya/abdde-hava-ussundeki-pistte-2-adet-f-16-savas-ucagi-carpisti-/4175132"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0840-4357.jpg",
-   "reel": "18033029840925880",
-   "ig": "18033029840925880",
-   "x": "6b349a3983506ddadd1b20d6",
-   "story": "18122608421614293"
+   "title": "ABD, BM'deki acil toplantıda Çin ve Rusya'nın sert eleştirilerinin ardından Küba saldırısını savundu",
+   "score": 9.0
   }
  ],
+ "picks": [],
  "summary": null
 }
