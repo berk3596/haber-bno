@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T19:20:05.937546+00:00",
+ "at": "2026-12-30T19:30:05.668704+00:00",
  "items": 643,
- "recent": 618,
+ "recent": 619,
  "clusters": 472,
  "errors": {},
  "counts": {
@@ -25,13 +25,25 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
    "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
@@ -61,7 +73,7 @@
    ],
    "tips": [],
    "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
-   "score": 0
+   "score": 14.0
   },
   {
    "groups": [
@@ -87,46 +99,46 @@
   },
   {
    "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "BDDK'dan yeni düzenleme! Kredi ve değerleme sınırları artırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Derince'de aynı olay 4'üncü kez yaşandı! Kaldırım çöktü: 1 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Valilikler peş peşe duyurdu: İki ilde eğitime 1 gün ara verildi",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
    "score": 0
   },
   {
    "groups": [
     "demiroren",
     "dogus",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden 1 Ocak çağrısı. \"Herkes sussa biz susmayız\"",
-   "score": 0
+   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+   "score": 7.5
   },
   {
    "groups": [
@@ -146,16 +158,6 @@
    ],
    "tips": [],
    "title": "Ahmet Türk'ün acı günü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
    "score": 0
   }
  ],
