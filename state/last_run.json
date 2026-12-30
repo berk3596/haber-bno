@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T20:40:05.694638+00:00",
+ "at": "2026-12-30T20:50:05.633614+00:00",
  "items": 643,
  "recent": 617,
- "clusters": 470,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -30,7 +30,8 @@
     "demiroren",
     "dogus",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
    "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
@@ -38,14 +39,30 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
+   "score": 12.79
+  },
+  {
+   "groups": [
+    "aa",
     "cumhuriyet",
     "demiroren",
-    "dogus",
     "trt"
    ],
-   "tips": [],
-   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
-   "score": 10.0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
+   "score": 0
   },
   {
    "groups": [
@@ -60,28 +77,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -93,26 +88,24 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
+    "ciner",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "title": "Kocaeli'de kaldırım faciası: Dördüncü kez çöktü, 1 kişi hayatını kaybetti",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
+    "demiroren",
+    "dogus",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Milli satranççımız Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi oldu",
-   "score": 6.08
+   "tips": [],
+   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+   "score": 7.5
   },
   {
    "groups": [
@@ -132,6 +125,16 @@
    ],
    "tips": [],
    "title": "30 yıllık gelenek sürecek. Pastalardan altın ve pırlanta çıkıyor",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
    "score": 7.0
   },
   {
