@@ -1395,5 +1395,31 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0700-8668.jpg",
   "groups": 5,
   "ig": "18103023530400274"
+ },
+ {
+  "at": "2026-12-30T07:50:05.653891+03:00",
+  "at_utc": "2026-12-30T04:50:05.653891+00:00",
+  "stems": [
+   "adana",
+   "alınd",
+   "baskı",
+   "depo",
+   "fabri",
+   "görün",
+   "gözal",
+   "imala",
+   "kaçak",
+   "opera",
+   "sigar",
+   "üreti",
+   "şüphe"
+  ],
+  "breaking": false,
+  "id": "20261230-0750-7016",
+  "headline": "Adana'da kaçak sigara imalathanesine operasyon: 32 şüpheli gözaltına alındı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0750-7016.jpg",
+  "groups": 5,
+  "ig": "18084350978724912"
  }
 ]

@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T04:40:05.633491+00:00",
+ "at": "2026-12-30T04:50:05.653891+00:00",
  "items": 644,
  "recent": 609,
- "clusters": 463,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,7 +33,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Sağlık Bakanlığı 29 bin 61 personel alacak! Tercihler başladı, son gün 7 Ocak",
+   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
    "score": 0
   },
   {
@@ -45,7 +45,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon; 32 gözaltı",
+   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
    "score": 12.0
   },
   {
@@ -57,41 +57,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti; o anlar kamerada",
+   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
    "score": 12.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
-   "score": 0
   },
   {
    "groups": [
@@ -117,22 +84,63 @@
   },
   {
    "groups": [
+    "aa",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Hasta ve çalışan hakları için yeni düzenleme",
+   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
+   "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "dw",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
    "score": 0
   },
   {
    "groups": [
     "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Muhtar kendisine sopayla saldıran kişiyi tabancayla öldürdü",
+   "title": "T.C. SERİK İCRA DAİRESİ",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sağlık operasyonunda 8 beyin cerrahı tutuklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İran'dan Güney Kore'ye Hürmüz Boğazı tepkisi",
    "score": 7.0
   },
   {
@@ -142,20 +150,74 @@
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
+   "title": "İngiltere'de geçen yıl çocukların ebeveynlerine karşı işlediği suçlar 18 bini aştı",
    "score": 9.0
-  },
+  }
+ ],
+ "picks": [
   {
+   "id": "20261230-0750-7016",
+   "headline": "Adana'da kaçak sigara imalathanesine operasyon: 32 şüpheli gözaltına alındı",
+   "summary": "Adana'nın Seyhan ilçesinde inşaat malzemesi deposu görünümündeki kaçak sigara imalathanesine düzenlenen operasyonda 32 yabancı uyruklu şüpheli gözaltına alındı. Adreste çok sayıda paketlenmiş sigara, makaron, tütün ile üretim makineleri ele geçirildi.",
+   "x_text": "Adana'da depo görünümlü kaçak sigara imalathanesine düzenlenen operasyonda 32 şüpheli gözaltına alındı; çok sayıda makaron ve üretim makinesine el konuldu.\n\nKaynak: NTV, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "adana",
+    "operasyon",
+    "gündem",
+    "haber"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Adana Seyhan",
+    "must": [
+     "Adana"
+    ],
+    "alt": [
+     "Adana",
+     "Seyhan Adana"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Sheraton_Hotel_Adana_and_Seyhan_River.jpg/1920px-Sheraton_Hotel_Adana_and_Seyhan_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Sheraton_Hotel_Adana_and_Seyhan_River.jpg",
+    "title": "File:Sheraton Hotel Adana and Seyhan River.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "ThibautRe",
+    "w": 6450,
+    "h": 4416
+   },
+   "icon": "genel",
+   "sources": [
+    "NTV",
+    "TRT Haber",
+    "Sözcü",
+    "Cumhuriyet",
+    "CNN Türk"
+   ],
    "groups": [
     "cumhuriyet",
     "demiroren",
-    "turkuvaz"
+    "dogus",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "İSTANBUL GAYRİMENKUL SATIŞ İCRA DAİRESİ MÜDÜRLÜĞÜ",
-   "score": 7.0
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/depo-gorunumlu-kacak-sigara-imalathanesine-operasyon-32-supheli-gozaltina-alindi-1757870",
+    "https://www.trthaber.com/haber/turkiye/adanada-kacak-sigara-uretilen-fabrikaya-operasyon-32-gozalti-968350.html",
+    "https://www.sozcu.com.tr/adana-da-kacak-sigara-uretilen-fabrikaya-operasyon-32-gozalti-p394758",
+    "https://www.cumhuriyet.com.tr/turkiye/adana-da-depo-gorunumlu-kacak-sigara-fabrikasina-baskin-32-gozalti-2569162",
+    "https://www.cnnturk.com/yerel-haberler/adana/seyhan/depo-gorunumlu-kacak-sigara-imalathanesine-operasyon-32-gozalti-3516629"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0750-7016.jpg",
+   "reel": "18084350978724912",
+   "ig": "18084350978724912",
+   "x": "6b348dd1816c717eb777da72",
+   "story": "18155787310562967"
   }
  ],
- "picks": [],
  "summary": null
 }
