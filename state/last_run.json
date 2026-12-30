@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T11:30:06.142500+00:00",
- "items": 641,
- "recent": 619,
- "clusters": 483,
+ "at": "2026-12-30T11:40:06.348390+00:00",
+ "items": 637,
+ "recent": 614,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -41,7 +41,19 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
+   "score": 7.3
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -55,49 +67,25 @@
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
-   "score": 7.47
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
     "dogus",
+    "medyascope",
     "sozcu"
    ],
    "tips": [],
    "title": "İBB davasında tahliye",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
-   "score": 0
+   "score": 9.0
   },
   {
    "groups": [
     "albayrak",
-    "ciner",
     "cumhuriyet",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
-   "score": 0
+   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -109,6 +97,17 @@
    "tips": [],
    "title": "10 ilde silah kaçakçılığı operasyonu: 165 silah ele geçirildi",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "score": 10.0
   },
   {
    "groups": [
@@ -142,25 +141,88 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Fon soruşturmasında yeni gelişme. Eski BDDK 4. Daire Başkanı Taş dahil 11 şüpheli tahliye edildi",
-   "score": 7.5
+   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
+   "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
+    "aa",
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
-   "score": 0
+   "title": "Bahçeli'den \"Küresel Barış Komisyonu\" teklifi. \"Türkiye, ABD, Rusya, Çin ve AB yer almalı\"",
+   "score": 9.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-1440-6001",
+   "headline": "1 Ocak'ta bazı raylı sistem hatları ücretsiz hizmet verecek",
+   "summary": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı doğrultusunda 1 Ocak'ta Ankara, İstanbul ve İzmir'deki bazı kent içi raylı sistem hatları ücretsiz olacak. Ulaştırma Bakanı Abdulkadir Uraloğlu; Marmaray, Başkentray, İZBAN, Sirkeci-Kazlıçeşme ve Gayrettepe-Halkalı hatlarının gün boyunca ücretsiz hizmet vereceğini bildirdi.",
+   "x_text": "1 Ocak'ta bazı raylı sistem hatları ücretsiz hizmet verecek. Ulaştırma Bakanı Abdulkadir Uraloğlu; Marmaray, Başkentray, İZBAN, Sirkeci-Kazlıçeşme ve Gayrettepe-Halkalı hatlarının 1 Ocak'ta ücretsiz olacağını açıkladı.\n\nKaynak: Habertürk, Cumhuriyet",
+   "category": "Gündem",
+   "hashtags": [
+    "ulaşım",
+    "marmaray",
+    "izban",
+    "başkentray"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Abdulkadir Uraloglu",
+    "must": [
+     "Abdulkadir",
+     "Uraloglu"
+    ],
+    "alt": [
+     "Marmaray",
+     "IZBAN"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Abdulkadir_Uralo%C4%9Flu_in_Brussel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Abdulkadir_Uralo%C4%9Flu_in_Brussel_(cropped).jpg",
+    "title": "File:Abdulkadir Uraloğlu in Brussel (cropped).jpg",
+    "license": "CC BY 4.0",
+    "artist": "Lukasz Kobus",
+    "w": 1262,
+    "h": 1687
+   },
+   "icon": "trafik",
+   "sources": [
+    "Habertürk",
+    "Cumhuriyet",
+    "TRT Haber",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.haberturk.com/ekonomi/bazi-rayli-sistemlerle-ulasim-yeni-yilin-ilk-gunu-ucretsiz-olacak-3938864",
+    "https://www.cumhuriyet.com.tr/turkiye/bakan-uraloglu-duyurdu-1-ocak-ta-5-rayli-sistem-hatti-ucretsiz-hizmet-verecek-2569202",
+    "https://www.trthaber.com/haber/gundem/ankara-istanbul-ve-izmirdeki-bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968408.html",
+    "https://www.yenisafak.com/video/gundem/bakan-uraloglu-duyurdu-yeni-yilin-ilk-gununde-ucretsiz-4887163",
+    "https://www.yenisafak.com/gundem/1-ocak-2027de-toplu-tasima-ucretsiz-mi-marmaray-izban-ve-baskentrayda-ucretsiz-ulasim-karari-4887094"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1440-6001.jpg",
+   "reel": "18098627045703497",
+   "ig": "18098627045703497",
+   "x": "6b34ee20066df54c82759f79",
+   "story": "17983001853178143"
+  }
+ ],
  "summary": null
 }
