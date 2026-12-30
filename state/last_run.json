@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T05:50:05.581868+00:00",
+ "at": "2026-12-30T06:00:05.673562+00:00",
  "items": 641,
- "recent": 607,
- "clusters": 470,
+ "recent": 611,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,22 +20,9 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 17
+  "BPT (ipucu)": 14
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
-   "score": 0
-  },
   {
    "groups": [
     "cumhuriyet",
@@ -62,12 +49,12 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
+    "ciner",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
+   "title": "Resmi Gazete'de yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
    "score": 0
   },
   {
@@ -78,7 +65,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
    "score": 9.5
   },
   {
@@ -89,8 +76,31 @@
     "trt"
    ],
    "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
+   "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye ile Avrupa Birliği arasındaki ticarette yeni dönem başlıyor",
+   "score": 7.41
   },
   {
    "groups": [
@@ -129,7 +139,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran: Türkiye, barış için inisiyatiflerin oluşmasına katkı veriyor",
+   "title": "Hürmüz Boğazı'nda hareketlilik!",
    "score": 9.0
   },
   {
@@ -139,18 +149,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "İETT otobüsünde yangın",
+   "title": "İstanbul Beyoğlu'nda otelde yangın",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD, BM'deki acil toplantıda Çin ve Rusya'nın sert eleştirilerinin ardından Küba saldırısını savundu",
-   "score": 9.0
   }
  ],
  "picks": [],
