@@ -1381,5 +1381,37 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1240-2960.jpg",
   "groups": 5,
   "ig": "18122356850174876"
+ },
+ {
+  "at": "2026-12-30T13:20:05.637269+03:00",
+  "at_utc": "2026-12-30T10:20:05.637269+00:00",
+  "stems": [
+   "akın",
+   "almak",
+   "açıkl",
+   "bakan",
+   "başvu",
+   "belkç",
+   "belçi",
+   "cezae",
+   "diplo",
+   "eğiti",
+   "gürle",
+   "idare",
+   "ilgil",
+   "ilişk",
+   "imamo",
+   "konuş",
+   "nun",
+   "ten",
+   "yok"
+  ],
+  "breaking": false,
+  "id": "20261230-1320-7424",
+  "headline": "Bakan Gürlek'ten İmamoğlu'nun diplomasına ilişkin soruşturma açıklaması",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1320-7424.jpg",
+  "groups": 4,
+  "ig": "18126854404976871"
  }
 ]
