@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T03:10:05.889303+00:00",
+ "at": "2026-12-30T03:20:05.633790+00:00",
  "items": 644,
  "recent": 609,
- "clusters": 445,
+ "clusters": 441,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -120,6 +120,17 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "sozcu",
@@ -149,17 +160,6 @@
    ],
    "tips": [],
    "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
    "score": 0
   }
  ],
