@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T13:00:05.853185+00:00",
- "items": 641,
- "recent": 617,
- "clusters": 473,
+ "at": "2026-12-30T13:10:05.839915+00:00",
+ "items": 638,
+ "recent": 614,
+ "clusters": 478,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -32,7 +32,6 @@
     "demiroren",
     "dogus",
     "dw",
-    "medyascope",
     "trt"
    ],
    "tips": [],
@@ -41,7 +40,6 @@
   },
   {
    "groups": [
-    "bbc",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -59,12 +57,11 @@
     "demiroren",
     "dogus",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Bir kişi mahsur kaldı",
-   "score": 12.0
+   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
+   "score": 10.0
   },
   {
    "groups": [
@@ -101,14 +98,14 @@
   },
   {
    "groups": [
-    "albayrak",
     "ciner",
     "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den yılbaşı tedbirleri açıklaması",
-   "score": 0
+   "title": "Bakan Bolat'tan 2027 mesajı: Başta emekliler olmak üzere toplum rahatlatılacak",
+   "score": 10.0
   },
   {
    "groups": [
@@ -134,16 +131,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Şantaj iddiası araştırılıyor: Okul müdürü İsmail Bayram'ın son görüntüsü ortaya çıktı",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -155,14 +142,78 @@
   {
    "groups": [
     "ciner",
-    "sozcu",
-    "turkuvaz"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Avrupa'nın geleceği Türkiye'ye bağlı! Bakan Bolat'tan \"Made in EU\" uyarısı: Üretim yüzde 29'a düşüyor",
+   "title": "11 çocuğunun annesini canice katletti",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Soğuk algınlığı şikayetiyle hastaneye başvuran 2 çocuk annesi hayatını kaybetti",
+   "score": 7.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-1610-6583",
+   "headline": "İçişleri Bakanlığı 81 il valiliğine 'Üç Aylar ve Ramazan Ayı' genelgesi gönderdi",
+   "summary": "İçişleri Bakanlığı, üç aylar ve ramazan ayında yürütülecek faaliyetlere ilişkin 81 il valiliğine yazı gönderdi. İçişleri Bakanı Mustafa Çiftçi imzalı yazıda; gösterişli organizasyonlar yerine hane ziyaretlerine ağırlık verilmesi, ihtiyaç sahiplerine yardımların artırılması ve güvenlik tedbirlerinin alınması istendi.",
+   "x_text": "İçişleri Bakanlığı 81 il valiliğine 'Üç Aylar ve Ramazan Ayı' yazısı gönderdi. İçişleri Bakanı Mustafa Çiftçi imzalı talimatta, gösterişli organizasyonlar yerine hane ziyaretlerine ağırlık verilmesi ve yardımların artırılması istendi.\n\nKaynak: Sözcü, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "içişleribakanlığı",
+    "ramazan",
+    "üçaylar"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Mustafa Çiftçi",
+    "must": [
+     "Mustafa",
+     "Çiftçi"
+    ],
+    "alt": [
+     "Ministry of Interior Turkey",
+     "TC İçişleri Bakanlığı"
+    ]
+   },
+   "photo": null,
+   "icon": "genel",
+   "sources": [
+    "Sözcü",
+    "TRT Haber",
+    "Milliyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.sozcu.com.tr/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazan-ayi-yazisi-p394963",
+    "https://www.trthaber.com/haber/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazan-ayi-yazisi-968468.html",
+    "https://www.milliyet.com.tr/gundem/uc-aylar-ve-ramazan-icin-81-ile-talimat-icisleri-bakanligindan-yeni-tedbirler-7834941",
+    "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-81-il-valiligine-uc-aylar-ve-ramazana-iliskin-yazi-gonderildi/4175807"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1610-6583.jpg",
+   "reel": "18061784222804551",
+   "ig": "18061784222804551",
+   "x": "6b3503a1bb0f54f22d4be9b9",
+   "story": "18116551679463211"
+  }
+ ],
  "summary": null
 }

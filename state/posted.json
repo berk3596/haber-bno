@@ -1494,5 +1494,31 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1530-4659.jpg",
   "groups": 5,
   "ig": "17951494101368507"
+ },
+ {
+  "at": "2026-12-30T16:10:05.839915+03:00",
+  "at_utc": "2026-12-30T13:10:05.839915+00:00",
+  "stems": [
+   "aylar",
+   "ayı",
+   "bakan",
+   "gönde",
+   "ilişk",
+   "içişl",
+   "ndan",
+   "ramaz",
+   "talim",
+   "tedbi",
+   "valil",
+   "yazı",
+   "yazıs"
+  ],
+  "breaking": false,
+  "id": "20261230-1610-6583",
+  "headline": "İçişleri Bakanlığı 81 il valiliğine 'Üç Aylar ve Ramazan Ayı' genelgesi gönderdi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1610-6583.jpg",
+  "groups": 4,
+  "ig": "18061784222804551"
  }
 ]
