@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T14:20:05.836545+00:00",
+ "at": "2026-12-30T14:30:05.663118+00:00",
  "items": 641,
- "recent": 618,
- "clusters": 474,
+ "recent": 617,
+ "clusters": 482,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,27 +20,15 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 12
+  "BPT (ipucu)": 13
  },
  "top": [
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "bbc",
     "ciner",
+    "demiroren",
     "dogus",
     "dw",
     "trt"
@@ -51,16 +39,14 @@
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
     "dogus",
-    "trt"
+    "sozcu",
+    "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Türkiye'de 2026 yılının kelimesi 'Gerçeklik' oldu",
+   "tips": [],
+   "title": "Kocaeli'de aynı kaldırım dördüncü kez çöktü. Çukura düşen kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -77,35 +63,47 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Influenza can aldı, 5 yaşındaki çocuk hayatını kaybetti",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Muhittin Böcek ve oğlu hakkında yeni dava açıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
+    "albayrak",
     "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "Organize suçlarla mücadele operasyonlarında 81 şüpheli tutuklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Muhittin Böcek ve oğluna rüşvet suçlamasıyla yeni dava açıldı",
    "score": 0
   },
   {
@@ -132,16 +130,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay daha uzatıldı. MHP tepki gösterdi",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
     "dogus"
@@ -159,8 +147,81 @@
    "tips": [],
    "title": "Emlakçı, kiraya zam talebini kabul etmeyen kadını darp etti",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "10 ilde silah kaçakçılığı operasyonu: 165 silah ele geçirildi",
+   "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261230-1730-9556",
+   "headline": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün kızı Mizgin Türk hayatını kaybetti",
+   "summary": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün kanser tedavisi gören kızı Mizgin Türk, 48 yaşında hayatını kaybetti. Cenazesi Derik ilçesine bağlı Atlı Mahallesi'nde toprağa verilen Mizgin Türk için AK Parti Sözcüsü Ömer Çelik de taziye mesajı yayımladı.",
+   "x_text": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün kızı Mizgin Türk hayatını kaybetti. Kanser tedavisi gören Mizgin Türk'ün cenazesi Derik ilçesinde toprağa verildi.\n\nKaynak: NTV, Hürriyet",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "mardin",
+    "ahmettürk"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Ahmet Türk",
+    "must": [
+     "Ahmet",
+     "Türk"
+    ],
+    "alt": [
+     "Ahmet Türk Mardin"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ahmet_T%C3%BCrk_%26_Asya_Abdullah_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Ahmet_T%C3%BCrk_%26_Asya_Abdullah_2013.jpg",
+    "title": "File:Ahmet Türk & Asya Abdullah 2013.jpg",
+    "license": "Public domain",
+    "artist": "Xecican Farqin (VOA)",
+    "w": 1920,
+    "h": 1080
+   },
+   "icon": "genel",
+   "sources": [
+    "NTV",
+    "Hürriyet",
+    "Medyascope",
+    "Cumhuriyet",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "medyascope"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/ahmet-turkun-aci-gunu-1757973",
+    "https://www.hurriyet.com.tr/gundem/ahmet-turkun-kizi-hayatini-kaybetti-43431882",
+    "https://medyascope.tv/2026/12/30/ahmet-turkun-kizi-mizgin-turk-yasamini-yitirdi/",
+    "https://www.cumhuriyet.com.tr/siyaset/ahmet-turk-un-aci-gunu-kizi-mizgin-turk-hayatini-kaybetti-2569244",
+    "https://www.yenisafak.com/gundem/ahmet-turkun-kizi-mizgin-turk-hayatini-kaybetti-4887245"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1730-9556.jpg",
+   "reel": "17983911081139481",
+   "ig": "17983911081139481",
+   "x": "6b35163d1ce30ac4b7f011a1",
+   "story": "18119373491594940"
+  }
+ ],
  "summary": null
 }
