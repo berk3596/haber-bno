@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T11:03:33.098038+00:00",
- "items": 643,
- "recent": 620,
- "clusters": 485,
+ "at": "2026-12-30T11:10:06.425871+00:00",
+ "items": 642,
+ "recent": 619,
+ "clusters": 479,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,9 +28,12 @@
     "albayrak",
     "bbc",
     "ciner",
+    "cumhuriyet",
+    "demiroren",
     "dogus",
     "dw",
     "medyascope",
+    "sozcu",
     "trt"
    ],
    "tips": [
@@ -44,7 +47,8 @@
     "aa",
     "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dogus",
+    "trt"
    ],
    "tips": [
     "tip_bpt"
@@ -57,22 +61,46 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "medyascope"
+    "medyascope",
+    "sozcu"
    ],
    "tips": [],
    "title": "İBB davasında tahliye",
-   "score": 9.5
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Zonguldak'ta maden ocağında göçük; 1 işçinin cansız bedenine ulaşıldı/ Ek fotoğraflar",
-   "score": 0
+   "title": "Ahmet Türk’ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
+   "score": 9.0
   },
   {
    "groups": [
@@ -84,29 +112,6 @@
    "tips": [],
    "title": "10 ilde silah kaçakçılığı operasyonu: 165 silah ele geçirildi",
    "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Geçtiğimiz aylarda hayatını kaybeden Eren Kaşıkçı’nın kızı Maya, MasterChef’e konuk oldu.",
-   "score": 5.91
   },
   {
    "groups": [
@@ -130,16 +135,6 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Gürlek'ten diploma açıklaması: \"İmamoğlu'nun cezaevine başvurusu yok\"",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
@@ -155,8 +150,18 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Ege Denizi'nde 4 büyüklüğünde deprem",
-   "score": 0
+   "title": "Doğal gaz sızıntısı nedeniyle rögardan alevler yükseldi",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İmamoğlu çıkar amaçlı suç örgütü davasında bir tahliye kararı! 36 sanığın tutukluluğu sürecek",
+   "score": 7.5
   }
  ],
  "picks": [],
