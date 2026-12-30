@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T04:10:05.650262+00:00",
- "items": 644,
- "recent": 609,
- "clusters": 448,
+ "at": "2026-12-30T04:20:05.622963+00:00",
+ "items": 634,
+ "recent": 599,
+ "clusters": 449,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 61,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -30,8 +30,7 @@
     "demiroren",
     "dogus",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
    "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
@@ -63,25 +62,24 @@
   },
   {
    "groups": [
-    "aa",
     "cumhuriyet",
-    "dogus",
-    "trt",
-    "turkuvaz"
+    "demiroren",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 0
+   "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+   "score": 9.5
   },
   {
    "groups": [
+    "aa",
     "demiroren",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Bakan Kurum’dan “Yarısı Bizden” paylaşımı: Güvenli yuvalarımızı birlikte çoğaltalım",
+   "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
    "score": 0
   },
   {
@@ -92,62 +90,39 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD'de yolcu uçağında bomba ihbarı",
+   "title": "Ceza'dan Filistin için 'Mahçup' şarkısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD'de bomba ihbarı yapılan yolcu uçağı New York'taki havalimanına indi",
    "score": 11.5
   },
   {
    "groups": [
+    "demiroren",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump’ın Küba saldırısının perde arkası: Uzman isim ABD’nin asıl hedefini açıkladı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
-    "sozcu",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
-   "score": 11.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sivas'ın Zara ilçesinde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Rap sanatçısı Ceza'dan Filistin için 'Mahcup' şarkısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: ABD Küba'yı vurdu",
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
    "score": 0
   },
   {
@@ -159,6 +134,26 @@
    "tips": [],
    "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Hasta ve çalışan hakları için yeni düzenleme",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Muhtar kendisine sopayla saldıran kişiyi tabancayla öldürdü",
+   "score": 7.0
   }
  ],
  "picks": [],
