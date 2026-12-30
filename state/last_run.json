@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T19:30:05.668704+00:00",
+ "at": "2026-12-30T19:40:05.848644+00:00",
  "items": 643,
  "recent": 619,
- "clusters": 472,
+ "clusters": 468,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -38,19 +38,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "cumhuriyet",
@@ -61,6 +48,30 @@
     "tip_bpt"
    ],
    "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda finale yükseldi! 🇹🇷",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
    "score": 0
   },
   {
@@ -77,14 +88,15 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "turkuvaz"
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 9.0
+   "title": "Valilikler peş peşe duyurdu: İki ilde eğitime 1 gün ara verildi",
+   "score": 0
   },
   {
    "groups": [
@@ -99,46 +111,25 @@
   },
   {
    "groups": [
-    "aa",
     "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "BDDK'dan yeni düzenleme! Kredi ve değerleme sınırları artırıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kocaeli'nde aynı kaldırımda dördüncü çökme! Çukura düşen 1 kişi hayatını kaybetti!",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "trt"
    ],
    "tips": [],
    "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
-   "score": 7.5
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "BDDK'den yeni düzenleme: Bankaların kredi işlemlerinde limitleri artırdı",
+   "score": 0
   },
   {
    "groups": [
@@ -158,6 +149,16 @@
    ],
    "tips": [],
    "title": "Ahmet Türk'ün acı günü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
    "score": 0
   }
  ],
