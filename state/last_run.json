@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T03:40:05.688967+00:00",
+ "at": "2026-12-30T03:50:05.816247+00:00",
  "items": 644,
  "recent": 609,
- "clusters": 446,
+ "clusters": 445,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -30,11 +30,10 @@
     "demiroren",
     "dogus",
     "sozcu",
-    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
+   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
    "score": 0
   },
   {
@@ -51,6 +50,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
+   "score": 12.0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -63,25 +74,14 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dw",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 11.5
+   "title": "Trump: ABD Küba'yı vurdu",
+   "score": 0
   },
   {
    "groups": [
@@ -129,13 +129,12 @@
   },
   {
    "groups": [
-    "ciner",
-    "dw",
-    "sozcu",
-    "trt"
+    "dogus",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
+   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
    "score": 0
   },
   {
@@ -150,13 +149,13 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "6 ATAK helikopteri için Bangladeş ile imzalar atıldı",
-   "score": 0
+   "title": "İletişim Başkanı Duran: Türkiye, barış için inisiyatiflerin oluşmasına katkı veriyor",
+   "score": 9.0
   }
  ],
  "picks": [],
