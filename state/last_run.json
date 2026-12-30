@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T04:20:05.622963+00:00",
- "items": 634,
- "recent": 599,
- "clusters": 449,
+ "at": "2026-12-30T04:30:05.850061+00:00",
+ "items": 626,
+ "recent": 591,
+ "clusters": 445,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 61,
+  "Hürriyet": 53,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -33,7 +33,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
+   "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
    "score": 0
   },
   {
@@ -45,7 +45,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
+   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon; 32 gözaltı",
    "score": 12.0
   },
   {
@@ -57,7 +57,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti",
+   "title": "Halı saha maçında kalp krizi geçirip, hayatını kaybetti; o anlar kamerada",
    "score": 12.0
   },
   {
@@ -101,38 +101,29 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD'de bomba ihbarı yapılan yolcu uçağı New York'taki havalimanına indi",
+   "title": "ABD'de yolcu uçağında bomba ihbarı",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump’ın Küba saldırısının perde arkası: Uzman isim ABD’nin asıl hedefini açıkladı",
-   "score": 0
   },
   {
    "groups": [
     "aa",
     "cumhuriyet",
-    "dogus"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Hasta Hakları Yönetmeliğinde değişiklik Resmi Gazete'de",
-   "score": 0
+   "title": "ABD'de hava üssündeki pistte 2 adet F16 savaş uçağı çarpıştı",
+   "score": 11.0
   },
   {
    "groups": [
-    "dogus",
+    "ciner",
     "dw",
-    "medyascope"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
+   "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
    "score": 0
   },
   {
@@ -154,6 +145,16 @@
    "tips": [],
    "title": "Muhtar kendisine sopayla saldıran kişiyi tabancayla öldürdü",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
+   "score": 9.0
   }
  ],
  "picks": [],
