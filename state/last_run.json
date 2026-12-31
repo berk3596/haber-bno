@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T03:30:05.704561+00:00",
+ "at": "2026-12-31T03:40:05.710231+00:00",
  "items": 647,
  "recent": 614,
- "clusters": 433,
+ "clusters": 435,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -39,18 +39,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "cumhuriyet",
@@ -64,6 +52,28 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'da kaza! 23 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'den Türkiye'ye F-35 mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "dogus",
     "sozcu",
     "trt"
@@ -71,17 +81,6 @@
    "tips": [],
    "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
    "score": 10.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
-   "score": 11.0
   },
   {
    "groups": [
@@ -100,8 +99,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "title": "Eminönü’nde 18 metrelik Hanzala",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -116,22 +125,12 @@
   {
    "groups": [
     "aa",
-    "ciner",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "ABD'den Türkiye'ye F-35 mesajı",
+   "title": "Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
   },
   {
    "groups": [
@@ -140,7 +139,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
+   "title": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
    "score": 9.5
   },
   {
@@ -150,7 +149,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Kars'ta şarampole yuvarlanan araçtaki üç kişi öldü, üç kişi ağır yaralandı",
+   "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü",
    "score": 7.5
   }
  ],
