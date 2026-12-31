@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T07:50:05.604617+00:00",
- "items": 643,
- "recent": 617,
- "clusters": 440,
+ "at": "2026-12-31T08:00:05.624871+00:00",
+ "items": 645,
+ "recent": 619,
+ "clusters": 451,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 16
  },
  "top": [
   {
@@ -78,45 +78,22 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "aa",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Geri dönüşüm tesisini alevler sardı: TOMA'lar da müdahale etti",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ankara'da 60 yıl 7 ay kesinleşmiş hapis cezası bulunan hükümlü yakalandı",
+   "title": "Küresel piyasalarda yılın son gününde karışık seyir! Fed, dolar ve jeopolitik riskler gündemde",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
     "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump'ın İran'a yönelik yeni saldırıları değerlendirdiği öne sürüldü",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "demiroren",
-    "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Bugün okullar yarım gün mü? 31 Aralık Perşembe günü öğleden sonra ders var mı?",
+   "title": "Markette kedi tekmelemişti... Manidar ceza",
    "score": 7.5
   },
   {
@@ -131,13 +108,43 @@
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Küresel piyasalarda yılın son gününde karışık seyir! Fed, dolar ve jeopolitik riskler gündemde",
+   "title": "Geri dönüşüm tesisini alevler sardı: TOMA'lar da müdahale etti",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs faciası öncesi yolcuların son görüntüleri ortaya çıktı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bugün hava nasıl olacak? Meteoroloji hava durumu raporunu yayımladı: Kar, yağmur, buzlanma, don, pus ve sis uyarısı (31 Aralık 2026)",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Endonezya 6.1 büyüklüğünde depremle sarsıldı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -147,16 +154,6 @@
    ],
    "tips": [],
    "title": "Sırbistan'da mühimmat fabrikasındaki patlamada ölü sayısı 21'e yükseldi",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sigaranın ÖTV'sinde yeni düzenleme",
    "score": 9.0
   }
  ],
