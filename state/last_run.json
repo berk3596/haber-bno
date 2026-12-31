@@ -1,8 +1,8 @@
 {
- "at": "2026-12-30T23:00:05.740003+00:00",
+ "at": "2026-12-31T00:00:05.723952+00:00",
  "items": 648,
- "recent": 620,
- "clusters": 434,
+ "recent": 618,
+ "clusters": 430,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -34,20 +34,32 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "title": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Mizgin Türk için taziye mesajı: Ahmet Türk'ün acısını paylaşıyorum",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "ciner",
-    "dogus",
-    "trt",
-    "turkuvaz"
+    "cumhuriyet",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
-   "score": 11.5
+   "title": "Bazı illerde eğitime kar engeli",
+   "score": 14.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'den Türkiye'ye F-35 mesajı",
+   "score": 0
   },
   {
    "groups": [
@@ -68,42 +80,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+   "title": "Bakan Fidan ve Arap Ligi Genel Sekreteri Fehmi’den bölge gündemi ve iş birliği değerlendirmesi",
    "score": 10.0
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Kremlin’den S-400’lere ilişkin net mesaj: Sistemler Türkiye’nin mülkiyetinde",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "cumhuriyet",
     "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Isparta ve Konya'nın bazı ilçelerinde eğitime kar engeli",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
+    "dogus",
     "sozcu"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD Dışişleri Bakanlığı Sözcüsü: \"Türkiye'nin S-400'lere ilişkin kararını memnuniyetle karşılıyoruz",
-   "score": 0
+   "tips": [],
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 9.5
   },
   {
    "groups": [
@@ -117,12 +106,32 @@
   },
   {
    "groups": [
-    "bbc",
-    "dogus",
+    "cumhuriyet",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
+   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
   },
   {
@@ -144,16 +153,6 @@
    "tips": [],
    "title": "İstanbul’da akşam saatlerinde trafik kilitlendi: Yoğunluk yüzde 89’a ulaştı",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 7.5
   }
  ],
  "picks": [],
