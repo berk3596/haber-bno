@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T21:10:05.897302+00:00",
+ "at": "2026-12-31T21:20:05.874777+00:00",
  "items": 647,
  "recent": 624,
- "clusters": 468,
+ "clusters": 470,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -29,7 +29,6 @@
     "ciner",
     "cumhuriyet",
     "sozcu",
-    "trt",
     "turkuvaz"
    ],
    "tips": [],
@@ -63,6 +62,17 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Emekli zammı için tarih belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
     "sozcu",
     "trt"
@@ -81,7 +91,19 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 6.31
+   "score": 6.15
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye, 2027 yılına girdi",
+   "score": 7.17
   },
   {
    "groups": [
@@ -105,13 +127,13 @@
   },
   {
    "groups": [
+    "albayrak",
     "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Dünyadan 24 ilginç yılbaşı geleneği",
-   "score": 7.5
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
+   "score": 0
   },
   {
    "groups": [
@@ -120,38 +142,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Trump, ABD pazarını Çin otomobillerine kapattı",
+   "title": "İletişim Başkanı Duran'dan İsrail'in Suriye'deki saldırılarına tepki",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
-   "score": 0
+   "title": "Kahramanmaraş'ta toptancılar halinde depo yangını",
+   "score": 7.5
   }
  ],
  "picks": [],
