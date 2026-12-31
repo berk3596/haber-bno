@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T20:00:05.875488+00:00",
+ "at": "2026-12-31T20:10:05.855304+00:00",
  "items": 649,
- "recent": 621,
- "clusters": 471,
+ "recent": 622,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,7 +33,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
+   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
    "score": 0
   },
   {
@@ -67,6 +67,18 @@
    ],
    "tips": [],
    "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Millî Muharip Uçak KAAN’ın 2026 yılının son gününde gerçekleştirdiği test uçuşundan yeni görüntüler paylaşıldı",
    "score": 0
   },
   {
@@ -111,43 +123,33 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "title": "Dünyadan 24 ilginç yılbaşı geleneği",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
    "score": 0
   },
   {
    "groups": [
-    "bbc",
-    "demiroren",
-    "dw"
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Trump, ABD pazarını Çin otomobillerine kapattı",
-   "score": 0
+   "title": "Emekli zammı için tarih belli oldu",
+   "score": 7.5
   }
  ],
  "picks": [],
