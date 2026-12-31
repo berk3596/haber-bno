@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T06:20:05.625704+00:00",
- "items": 638,
- "recent": 609,
- "clusters": 447,
+ "at": "2026-12-31T06:30:05.600716+00:00",
+ "items": 641,
+ "recent": 613,
+ "clusters": 444,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,21 +25,9 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dw",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA… S-400 Türkiye’den ayrıldı F35 yolu açıldı… İlk 6 uçak sonbaharda teslim edilecek!",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
+    "bbc",
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -48,7 +36,7 @@
     "tip_bpt"
    ],
    "title": "Erzurum'un Tortum ilçesinde yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsünün şarampole yuvarlanması sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.",
-   "score": 12.94
+   "score": 0
   },
   {
    "groups": [
@@ -66,6 +54,18 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
     "dogus",
     "trt"
    ],
@@ -75,13 +75,13 @@
   },
   {
    "groups": [
-    "ciner",
+    "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
+   "title": "31 ARALIK YILBAŞI HAVA DURUMU| Bugün Hava Nasıl Olacak? İstanbul, İzmir, Ankara Yılbaşı Hava Tahminleri: Meteoroloji Yağmur ve Kar Yağacak İlleri Açıkladı!",
    "score": 0
   },
   {
@@ -94,6 +94,28 @@
    "tips": [],
    "title": "Sigara ve akaryakıtta yeni ÖTV düzenlemesi! İlk 6 ay geçerli olacak",
    "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
+   "score": 11.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -118,16 +140,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "31 ARALIK YILBAŞI HAVA DURUMU| Bugün Hava Nasıl Olacak? İstanbul, İzmir, Ankara Yılbaşı Hava Tahminleri: Meteoroloji Yağmur ve Kar Yağacak İlleri Açıkladı!",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "medyascope",
     "sozcu"
@@ -138,92 +150,15 @@
   },
   {
    "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AYM üyeliğine Şükran Doğan seçildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Akaryakıtta otomatik ÖTV artışı durduruldu",
-   "score": 9.0
-  }
- ],
- "picks": [
-  {
-   "id": "20261231-0920-5387",
-   "headline": "Erzurum'da tur otobüsü uçuruma devrildi: 23 kişi hayatını kaybetti",
-   "summary": "Erzurum-Tortum kara yolunda Diyarbakır'dan Tiflis'e giden tur otobüsü yaklaşık 50 metreden uçuruma devrildi. Kazada 20'si olay yerinde, 3'ü hastanede olmak üzere 23 kişi hayatını kaybetti. Yaralanan yolcuların hastanelerdeki tedavisi sürüyor.",
-   "x_text": "Erzurum-Tortum kara yolunda Tiflis'e giden tur otobüsünün yaklaşık 50 metrelik uçuruma devrilmesi sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.\n\nKaynak: CNN Türk, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "erzurum",
-    "trafikkazası",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Tortum Erzurum",
-    "must": [
-     "Tortum"
-    ],
-    "alt": [
-     "Erzurum",
-     "Erzurum city"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tortum_G%C3%B6l%C3%BC_Erzurum_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Tortum_G%C3%B6l%C3%BC_Erzurum_II.jpg",
-    "title": "File:Tortum Gölü Erzurum II.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Azra Ece Güney",
-    "w": 1024,
-    "h": 768
-   },
-   "icon": "trafik",
-   "sources": [
-    "CNN Türk",
-    "TRT Haber",
-    "Hürriyet",
-    "Cumhuriyet",
-    "Yeni Şafak",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "demiroren",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://t.me/bpthaber/106181",
-    "https://www.cnnturk.com/turkiye/son-dakika-erzurumda-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-3517651",
-    "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html",
-    "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html",
-    "https://www.hurriyet.com.tr/gundem/erzurumda-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-43432615",
-    "https://www.cumhuriyet.com.tr/turkiye/erzurum-da-katliam-gibi-kaza-tur-otobusu-ucuruma-yuvarlandi-23-olu-25-yarali-2569461"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0920-5387.jpg",
-   "reel": "17988934520899930",
-   "ig": "17988934520899930",
-   "x": "6b35f4bd066df54c82e9bf6c",
-   "story": "17936559780425208"
+   "tips": [],
+   "title": "Bazı illerde eğitime kar engeli",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
