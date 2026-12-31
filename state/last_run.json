@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T11:30:05.769763+00:00",
- "items": 644,
- "recent": 621,
- "clusters": 479,
+ "at": "2026-12-31T11:40:05.750932+00:00",
+ "items": 645,
+ "recent": 623,
+ "clusters": 481,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -41,19 +41,6 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -67,6 +54,29 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "dw",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "cumhuriyet",
     "demiroren",
@@ -76,17 +86,6 @@
     "tip_bpt"
    ],
    "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dw",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (6)",
    "score": 0
   },
   {
@@ -133,13 +132,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu"
+    "albayrak",
+    "demiroren",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
-   "score": 7.0
+   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
+   "score": 0
   },
   {
    "groups": [
@@ -153,15 +152,76 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
+    "ciner",
+    "cumhuriyet",
+    "sozcu"
    ],
    "tips": [],
-   "title": "İç savaşın ayak sesleri mi? İsrailli bakandan şok iddia: 'Netanyahu kan istiyor'",
-   "score": 9.0
+   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
+   "score": 7.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1440-2411",
+   "headline": "Erzurum'da tur otobüsü uçuruma devrildi: 23 kişi hayatını kaybetti",
+   "summary": "Diyarbakır'dan Gürcistan'a giden tur otobüsü, Erzurum-Tortum kara yolunda kontrolden çıkarak yaklaşık 50 metrelik uçuruma devrildi. Erzurum Valisi Aydın Baruş, kazada 20'si olay yerinde olmak üzere 23 kişinin yaşamını yitirdiğini, 25 kişinin yaralandığını açıkladı.",
+   "x_text": "Erzurum-Tortum kara yolunda Diyarbakır'dan Gürcistan'a giden tur otobüsünün uçuruma devrilmesi sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.\n\nKaynak: Sabah, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "erzurum",
+    "kaza",
+    "tortum",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Tortum Erzurum",
+    "must": [
+     "Tortum"
+    ],
+    "alt": [
+     "Erzurum",
+     "Tortum"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tortum_G%C3%B6l%C3%BC_Erzurum_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Tortum_G%C3%B6l%C3%BC_Erzurum_II.jpg",
+    "title": "File:Tortum Gölü Erzurum II.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Azra Ece Güney",
+    "w": 1024,
+    "h": 768
+   },
+   "icon": "trafik",
+   "sources": [
+    "Sabah",
+    "TRT Haber",
+    "Hürriyet",
+    "Cumhuriyet"
+   ],
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://www.sabah.com.tr/yasam/son-dakika-erzurumdaki-tur-otobusu-faciasinda-23-olu-gorgu-tanigi-kazayi-anlatti-takla-ata-ata-dustu-7733361",
+    "https://www.trthaber.com/haber/turkiye/erzurumdaki-otobus-kazasini-gorgu-tanigi-anlatti-968588.html",
+    "https://www.hurriyet.com.tr/gundem/erzurumdaki-tur-otobusu-kazasinin-gorgu-tanigi-anlatti-insanlarin-savruldugunu-gorduk-43432959",
+    "https://www.cumhuriyet.com.tr/turkiye/erzurum-daki-otobus-faciasi-oncesi-son-mola-kamerada-2569528"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1440-2411.jpg",
+   "reel": "18126093446057951",
+   "ig": "18126093446057951",
+   "x": "6b363fb21ce30ac4b7700e5e",
+   "story": "18151334677594182"
+  }
+ ],
  "summary": null
 }
