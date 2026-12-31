@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T20:40:05.909996+00:00",
- "items": 649,
- "recent": 623,
- "clusters": 470,
+ "at": "2026-12-31T20:50:05.873043+00:00",
+ "items": 648,
+ "recent": 624,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 17
+  "BPT (ipucu)": 16
  },
  "top": [
   {
@@ -38,13 +38,14 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
    "score": 0
   },
   {
@@ -80,7 +81,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 6.81
+   "score": 6.65
   },
   {
    "groups": [
@@ -104,16 +105,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "demiroren",
     "dw"
@@ -124,32 +115,41 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Emekli zammı için tarih belli oldu",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran'dan İsrail'in Suriye'deki saldırılarına tepki",
+   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Tarih verdi: AKP'li Güler'den 'emekli zammı' açıklaması",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
    "score": 0
   }
  ],
