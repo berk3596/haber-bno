@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T06:30:05.600716+00:00",
- "items": 641,
- "recent": 613,
- "clusters": 444,
+ "at": "2026-12-31T06:40:05.688214+00:00",
+ "items": 643,
+ "recent": 615,
+ "clusters": 451,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -52,15 +52,28 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "bbc",
+    "ciner",
     "demiroren",
+    "dw",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
     "sozcu",
     "trt"
    ],
-   "tips": [],
-   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
-   "score": 0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
+   "score": 10.26
   },
   {
    "groups": [
@@ -75,57 +88,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "31 ARALIK YILBAŞI HAVA DURUMU| Bugün Hava Nasıl Olacak? İstanbul, İzmir, Ankara Yılbaşı Hava Tahminleri: Meteoroloji Yağmur ve Kar Yağacak İlleri Açıkladı!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sigara ve akaryakıtta yeni ÖTV düzenlemesi! İlk 6 ay geçerli olacak",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
     "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
-   "score": 11.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
+   "title": "AYM üyeliğine Şükran Doğan seçildi",
    "score": 0
   },
   {
@@ -140,13 +109,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "medyascope",
-    "sozcu"
+    "ciner",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "ABD Büyükelçisi Barrack'tan S-400 ve F-35 açıklaması",
-   "score": 7.5
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
+   "score": 0
   },
   {
    "groups": [
@@ -157,6 +126,36 @@
    "tips": [],
    "title": "Bazı illerde eğitime kar engeli",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sigara ve akaryakıtta ÖTV düzenlemesi",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "48 saatlik ateşkes başladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bitcoin yılın son günü 51 bin doların üzerine çıktı",
+   "score": 9.0
   }
  ],
  "picks": [],

@@ -1,35 +1,5 @@
 [
  {
-  "at": "2026-12-29T09:30:06.407782+03:00",
-  "at_utc": "2026-12-29T06:30:06.407782+00:00",
-  "stems": [
-   "239",
-   "araç",
-   "bin",
-   "duyur",
-   "görev",
-   "güven",
-   "ilçey",
-   "istan",
-   "kapsa",
-   "kollu",
-   "kuvve",
-   "kısıt",
-   "perso",
-   "tedbi",
-   "valil",
-   "yapac",
-   "yılba"
-  ],
-  "breaking": false,
-  "id": "20261229-0930-3715",
-  "headline": "İstanbul Valiliği yılbaşı tedbirlerini açıkladı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0930-3715.jpg",
-  "groups": 6,
-  "ig": "18202326337349718"
- },
- {
   "at": "2026-12-29T10:10:05.672032+03:00",
   "at_utc": "2026-12-29T07:10:05.672032+00:00",
   "stems": [
