@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T07:30:05.618423+00:00",
- "items": 643,
- "recent": 616,
- "clusters": 443,
+ "at": "2026-12-31T07:40:05.597593+00:00",
+ "items": 641,
+ "recent": 614,
+ "clusters": 439,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,7 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
     "albayrak",
     "bbc",
     "cumhuriyet",
@@ -52,7 +51,7 @@
     "tip_bpt"
    ],
    "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
-   "score": 11.93
+   "score": 11.76
   },
   {
    "groups": [
@@ -70,21 +69,23 @@
    "groups": [
     "aa",
     "albayrak",
-    "ciner"
-   ],
-   "tips": [],
-   "title": "İddia: Trump, İran'a yeniden saldıracak",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "ciner",
-    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 0
+   "title": "İddia: Trump, İran'a yeniden saldıracak",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Adana'da geri dönüşüm tesisinde çıkan yangın korkuttu",
+   "score": 9.0
   },
   {
    "groups": [
@@ -95,16 +96,6 @@
    "tips": [],
    "title": "Sigara ve akaryakıtta ÖTV düzenlemesi",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki tur otobüsü kazası sonrası siyasilerden taziye mesajları",
-   "score": 7.0
   },
   {
    "groups": [
@@ -138,13 +129,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "aa",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Geri dönüşüm tesisini alevler sardı: TOMA'lar da müdahale etti",
-   "score": 7.0
+   "title": "Bitcoin yılın son günü 51 bin doların üzerine çıktı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -155,8 +146,79 @@
    "tips": [],
    "title": "AYM üyeliğine Şükran Doğan seçildi",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs faciası öncesi yolcuların son görüntüleri ortaya çıktı",
+   "score": 7.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1040-6053",
+   "headline": "Taşınmaz satışlarında Güvenli Ödeme Sistemi zorunlu oluyor",
+   "summary": "Taşınmaz satışlarında dolandırıcılık risklerine karşı geliştirilen ve 1 Aralık 2026'da isteğe bağlı hayata geçirilen Güvenli Ödeme Sistemi, 1 Ocak'tan itibaren zorunlu uygulanacak. Satış bedeli, tapu devri tamamlanana kadar havuz hesabında bekletilecek.",
+   "x_text": "Taşınmaz satışlarında Güvenli Ödeme Sistemi 1 Ocak'tan itibaren zorunlu oluyor. Satış bedeli, tapu devri tamamlanana kadar havuz hesabında bloke edilecek.\n\nKaynak: CNN Türk, TRT Haber",
+   "category": "Ekonomi",
+   "hashtags": [
+    "ekonomi",
+    "tapu",
+    "emlak",
+    "gündem",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "General Directorate of Land Registry and Cadastre Ankara",
+    "must": [
+     "Tapu",
+     "Ankara"
+    ],
+    "alt": [
+     "Ministry of Trade Turkey building",
+     "Turkish Union of Chambers and Commodity Exchanges building"
+    ]
+   },
+   "photo": null,
+   "icon": "ekonomi",
+   "sources": [
+    "CNN Türk",
+    "TRT Haber",
+    "Sözcü",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://t.me/bpthaber/106182",
+    "https://www.cnnturk.com/ekonomi/ev-ve-arsa-satislarinda-yeni-donem-guvenli-odeme-sistemi-zorunlu-oluyor-3517725",
+    "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-donemi-basliyor-968570.html",
+    "https://www.trthaber.com/haber/ekonomi/tasinmaz-satisinda-guvenli-odeme-donemi-basliyor-968560.html",
+    "https://www.sozcu.com.tr/ticaret-bakanligi-duyuru-guvenli-odeme-sistemi-1-ocak-2027-de-zorunlu-olacak-p395102",
+    "https://www.cumhuriyet.com.tr/ekonomi/ev-ve-arsa-satislarinda-yeni-donem-guvenli-odeme-sistemi-nasil-isleyecek-2569472"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1040-6053.jpg",
+   "reel": "18148471831715109",
+   "ig": "18148471831715109",
+   "x": "6b3607722d966fc1e30ec948",
+   "story": "18178073350477413"
+  }
+ ],
  "summary": null
 }
