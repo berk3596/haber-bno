@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T17:50:05.874206+00:00",
+ "at": "2026-12-31T18:00:05.875921+00:00",
  "items": 649,
  "recent": 619,
- "clusters": 452,
+ "clusters": 454,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -56,7 +56,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında 502 kişiden kan ve DNA örneği alındı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
    "score": 0
   },
   {
@@ -72,63 +83,12 @@
   },
   {
    "groups": [
-    "aa",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Gabar'da günlük petrol üretiminde rekor kırıldı",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bayraktar: Türkiye enerji ve madencilikte yeni hedeflere ulaşacak",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kahramanmaraş'ta toptancılar halinde depo yangını",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ticaret Bakanlığı ekipleri 235,7 kg uyuşturucu ele geçirdi",
+   "title": "SON DAKİKA | Bakan Bayraktar müjdeyi verdi! Gabar'da petrol üretiminde yeni rekor",
    "score": 7.5
   },
   {
@@ -150,8 +110,53 @@
    "tips": [],
    "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Bayraktar: Türkiye enerji ve madencilikte yeni hedeflere ulaşacak",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ticaret Bakanlığı ekipleri 235,7 kg uyuşturucu ele geçirdi",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "score": 0
   }
  ],
  "picks": [],
- "summary": null
+ "summary": {
+  "kind": "aksam",
+  "count": 7,
+  "ig": "17918235945668783",
+  "x": "6b36985f2d966fc1e3526e04"
+ }
 }
