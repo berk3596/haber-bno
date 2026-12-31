@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-12-29T07:00:05.771129+03:00",
-  "at_utc": "2026-12-29T04:00:05.771129+00:00",
-  "stems": [
-   "değiş",
-   "gazet",
-   "resmi",
-   "resmî",
-   "sağlı",
-   "turis",
-   "turiz",
-   "ulusl",
-   "yapıl",
-   "yayım",
-   "yönet"
-  ],
-  "breaking": false,
-  "id": "20261229-0700-9148",
-  "headline": "Sağlık turizmi ve turist sağlığı yönetmeliğinde değişiklik yapıldı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-0700-9148.jpg",
-  "groups": 4,
-  "ig": "17997952770074507"
- },
- {
   "at": "2026-12-29T07:50:06.247464+03:00",
   "at_utc": "2026-12-29T04:50:06.247464+00:00",
   "stems": [
