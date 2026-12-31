@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T06:40:05.688214+00:00",
- "items": 643,
- "recent": 615,
- "clusters": 451,
+ "at": "2026-12-31T06:50:05.651553+00:00",
+ "items": 644,
+ "recent": 616,
+ "clusters": 450,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -30,6 +30,7 @@
     "bbc",
     "cumhuriyet",
     "demiroren",
+    "dw",
     "trt"
    ],
    "tips": [
@@ -52,18 +53,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dw",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "sozcu",
@@ -73,17 +62,17 @@
     "tip_bpt"
    ],
    "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
-   "score": 10.26
+   "score": 10.1
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "trt"
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
   },
   {
@@ -96,6 +85,37 @@
    "tips": [],
    "title": "AYM üyeliğine Şükran Doğan seçildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Küresel piyasalarda yılın son gününde karışık seyir! Fed, dolar ve jeopolitik riskler gündemde",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bugün okullar yarım gün mü? 31 Aralık Perşembe günü öğleden sonra ders var mı?",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki tur otobüsü kazası sonrası siyasilerden taziye mesajları",
+   "score": 7.0
   },
   {
    "groups": [
@@ -135,26 +155,6 @@
    ],
    "tips": [],
    "title": "Sigara ve akaryakıtta ÖTV düzenlemesi",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "48 saatlik ateşkes başladı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bitcoin yılın son günü 51 bin doların üzerine çıktı",
    "score": 9.0
   }
  ],
