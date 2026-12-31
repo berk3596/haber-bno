@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T21:00:05.913159+00:00",
+ "at": "2026-12-31T21:10:05.897302+00:00",
  "items": 647,
- "recent": 622,
- "clusters": 466,
+ "recent": 624,
+ "clusters": 468,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,7 +33,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -73,28 +73,6 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Emekli zammı için tarih belli oldu",
-   "score": 12.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu"
@@ -103,7 +81,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 6.48
+   "score": 6.31
   },
   {
    "groups": [
@@ -127,6 +105,16 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Dünyadan 24 ilginç yılbaşı geleneği",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "sozcu",
     "trt",
     "turkuvaz"
@@ -134,6 +122,16 @@
    "tips": [],
    "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
    "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
+   "score": 7.0
   },
   {
    "groups": [
@@ -147,69 +145,15 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "YILBAŞINDA YAPILAN RİTÜELLER: Nar kırma, 12 üzüm ve kırmızı giyme - Yılbaşında neden kırmızı giyilir? Dünyadan ilginç yeni yıl gelenekleri",
-   "score": 7.5
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20270101-0000-7087",
-   "headline": "AK Parti Grup Başkanı Güler'den emekli zammı ve kademeli emeklilik açıklaması",
-   "summary": "AK Parti Grup Başkanı Abdullah Güler, emekli maaşları zammına ilişkin kanun teklifinin pazartesi veya salı günü Meclis Başkanlığına sunulacağını açıkladı. Güler, enflasyon farkının ardından ek ödeme ve adaletli bir düzenleme üzerinde çalışıldığını belirterek kademeli emeklilik çalışmasının ise gündemlerinde olmadığını ifade etti.",
-   "x_text": "AK Parti Grup Başkanı Abdullah Güler, emekli maaşları zammına ilişkin kanun teklifinin pazartesi veya salı günü Meclis Başkanlığına sunulacağını açıkladı. Güler, kademeli emeklilik konusunda ise bir çalışmaları bulunmadığını bildirdi.\n\nKaynak: Habertürk, Cumhuriyet",
-   "category": "Ekonomi",
-   "hashtags": [
-    "gündem",
-    "emekli",
-    "ekonomi",
-    "tbmm"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Abdullah Güler politician",
-    "must": [
-     "Abdullah",
-     "Güler"
-    ],
-    "alt": [
-     "Grand National Assembly of Turkey building",
-     "TBMM"
-    ]
-   },
-   "photo": null,
-   "icon": "ekonomi",
-   "sources": [
-    "Habertürk",
-    "Cumhuriyet",
-    "Yeni Şafak",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.haberturk.com/ekonomi/emekli-zammi-teklifi-pazartesi-veya-sali-gunu-meclis-e-sunulacak-3939295",
-    "https://www.cumhuriyet.com.tr/siyaset/tarih-verdi-akp-li-guler-den-emekli-zammi-aciklamasi-2569696",
-    "https://www.yenisafak.com/gundem/abdullah-guler-sivasta-acikladi-kademeli-emeklilik-2027-yilinda-cikacak-mi-emekli-zammi-ne-zaman-belli-olacak-takvim-netlesti-4887598",
-    "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0000-7087.jpg",
-   "reel": "18102555302221454",
-   "ig": "18102555302221454",
-   "x": "6b36c35ebb0f54f22d15918b",
-   "story": "18125295500520340"
-  }
- ],
+ "picks": [],
  "summary": null
 }
