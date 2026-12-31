@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T10:30:05.779133+00:00",
+ "at": "2026-12-31T10:40:05.763138+00:00",
  "items": 645,
  "recent": 619,
- "clusters": 474,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -36,7 +36,7 @@
     "tip_bpt"
    ],
    "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 11.35
+   "score": 11.18
   },
   {
    "groups": [
@@ -48,36 +48,25 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "title": "Aziz Yıldırım’dan yeni yıl mesajı",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "bbc",
     "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
+   "title": "Emine Erdoğan'dan Erzurum'daki trafik kazasında hayatını kaybedenler için taziye mesajı",
    "score": 0
   },
   {
    "groups": [
+    "albayrak",
     "bbc",
     "cumhuriyet",
     "demiroren",
@@ -87,18 +76,29 @@
     "tip_bpt"
    ],
    "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
-   "score": 0
+   "score": 9.88
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
+    "bbc",
     "demiroren",
-    "sozcu"
+    "medyascope",
+    "trt"
    ],
    "tips": [],
-   "title": "Markette kedi tekmelemişti... Manidar ceza",
-   "score": 0
+   "title": "Trump imzaladı: ABD'den Çin otomobillerine 15 yıllık yasak",
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA… Erzurum’daki tur otobüsü faciasında 23 ölü! Görgü tanığı kazayı anlattı: Takla ata ata düştü!",
+   "score": 9.5
   },
   {
    "groups": [
@@ -108,8 +108,28 @@
     "trt"
    ],
    "tips": [],
-   "title": "75 ilde uyuşturucu satıcılarına operasyon: 906 tutuklama",
+   "title": "75 ildeki uyuşturucu operasyonlarında 906 şüpheli tutuklandı",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ev, arsa ve tapu satışında yeni dönem! \"Güvenli ödeme sistemi\" 1 Ocak'ta zorunlu oluyor",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
+   "score": 7.5
   },
   {
    "groups": [
@@ -124,42 +144,22 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA… Erzurum’daki tur otobüsü faciasında 23 ölü! Görgü tanığı kazayı anlattı: Takla ata ata düştü!",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "bbc",
     "trt"
    ],
    "tips": [],
-   "title": "Ev, arsa ve tapu satışında yeni dönem! \"Güvenli ödeme sistemi\" 1 Ocak'ta zorunlu oluyor",
+   "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü",
    "score": 0
   },
   {
    "groups": [
     "bbc",
-    "demiroren",
-    "medyascope"
+    "dw",
+    "trt"
    ],
    "tips": [],
-   "title": "Trump imzaladı: ABD'den Çin otomobillerine 15 yıllık yasak",
-   "score": 7.5
+   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "score": 0
   }
  ],
  "picks": [],
