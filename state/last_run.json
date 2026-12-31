@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T12:50:05.947951+00:00",
- "items": 644,
- "recent": 619,
- "clusters": 466,
+ "at": "2026-12-31T13:00:05.802990+00:00",
+ "items": 646,
+ "recent": 621,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,28 +25,14 @@
  "top": [
   {
    "groups": [
+    "ciner",
     "demiroren",
     "dogus",
     "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Galata Kulesi'ne kefiye asıldı.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "dogus",
-    "dw"
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
@@ -64,13 +50,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
    "score": 0
   },
   {
@@ -87,24 +73,24 @@
   {
    "groups": [
     "demiroren",
-    "dogus",
-    "dw",
-    "sozcu"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
-   "score": 0
+   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+   "score": 9.5
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "ciner",
-    "demiroren"
+    "cumhuriyet",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "MHP lideri Bahçeli'den yeni yıl mesajı! Terörsüz Türkiye açıklaması: Tarihi fırsatın heder edilmesine göz yummayacağız",
-   "score": 11.5
+   "title": "75 ilde uyuşturucu satıcılarına operasyon: 906 tutuklama",
+   "score": 9.5
   },
   {
    "groups": [
@@ -119,14 +105,33 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
+    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "75 ildeki uyuşturucu operasyonlarında 906 şüpheli tutuklandı",
-   "score": 9.5
+   "title": "Erzurum'daki otobüs kazasında şoförle ilgili yeni iddialar. \"Gaza basınca duramadı, 31 cezası var\"",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'da kaza yapan otobüsün son görüntüsü: Bingöl'de mola vermişler",
+   "score": 7.5
   },
   {
    "groups": [
@@ -141,24 +146,78 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
+    "dw",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "MSB duyurdu: S-400’ler Türkiye’den ayrıldı",
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İki genç futbolcunun hikayeleri yarım kaldı",
-   "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1600-1041",
+   "headline": "İstanbul'da Gazze yürüyüşü nedeniyle toplu ulaşımda düzenleme",
+   "summary": "İstanbul'da Galata Köprüsü'nde düzenlenecek Gazze'ye destek yürüyüşü nedeniyle İBB, Valilik kararıyla bazı yolların trafiğe kapatılacağını ve toplu ulaşım seferlerinin yeniden düzenlendiğini açıkladı. 1 Ocak saat 08.30'da başlayacak etkinlik için İETT, Metro İstanbul ve Şehir Hatları güzergahlarında değişiklik yapıldı.",
+   "x_text": "İstanbul'da Galata Köprüsü'nde düzenlenecek Gazze yürüyüşü nedeniyle yarın saat 08.30'dan itibaren bazı yollar trafiğe kapatılacak, İETT, Metro İstanbul ve Şehir Hatları seferlerinde geçici düzenlemeye gidilecek.\n\nKaynak: TRT Haber, Yeni Şafak",
+   "category": "Yerel",
+   "hashtags": [
+    "istanbul",
+    "gundem",
+    "ulasim",
+    "gazze",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Galata Bridge Istanbul",
+    "must": [
+     "Galata",
+     "Bridge",
+     "Istanbul"
+    ],
+    "alt": [
+     "Eminonu Istanbul",
+     "Galata Koprusu"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg/1920px-Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Istanbul-_Yeni_Cami_(The_New_Mosque),_Galata_Bridge._Turkey,_Southeastern_Europe.jpg",
+    "title": "File:Panoramic view of Istanbul- Yeni Cami (The New Mosque), Galata Bridge. Turkey, Southeastern Europe.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Mstyslav Chernov",
+    "w": 4000,
+    "h": 1784
+   },
+   "icon": "trafik",
+   "sources": [
+    "TRT Haber",
+    "Yeni Şafak",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/turkiye/istanbulda-gazze-yuruyusu-nedeniyle-bazi-ulasim-seferlerine-duzenleme-968622.html",
+    "https://www.yenisafak.com/gundem/istanbulda-gazze-gunu-4887373",
+    "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-gazze-yuruyusu-nedeniyle-ulasim-kisitlamasi-iett-tramvay-ve-vapur-seferleri-degisti-2569569",
+    "https://www.aa.com.tr/tr/gundem/istanbulda-gazze-yuruyusu-nedeniyle-bazi-toplu-ulasim-seferlerine-gecici-duzenleme/4176972"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1600-1041.jpg",
+   "reel": "18166465378512710",
+   "ig": "18166465378512710",
+   "x": "6b3652621ce30ac4b7791dff",
+   "story": "18128131925064250"
+  }
+ ],
  "summary": null
 }

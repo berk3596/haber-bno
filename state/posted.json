@@ -1425,5 +1425,34 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1520-9161.jpg",
   "groups": 5,
   "ig": "17886240480549048"
+ },
+ {
+  "at": "2026-12-31T16:00:05.802990+03:00",
+  "at_utc": "2026-12-31T13:00:05.802990+00:00",
+  "stems": [
+   "bazı",
+   "değiş",
+   "düzen",
+   "gazze",
+   "geçic",
+   "günü",
+   "iett",
+   "istan",
+   "kısıt",
+   "neden",
+   "sefer",
+   "toplu",
+   "tramv",
+   "ulaşı",
+   "vapur",
+   "yürüy"
+  ],
+  "breaking": false,
+  "id": "20261231-1600-1041",
+  "headline": "İstanbul'da Gazze yürüyüşü nedeniyle toplu ulaşımda düzenleme",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1600-1041.jpg",
+  "groups": 4,
+  "ig": "18166465378512710"
  }
 ]
