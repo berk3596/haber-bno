@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T21:40:05.881976+00:00",
- "items": 642,
- "recent": 619,
- "clusters": 467,
+ "at": "2026-12-31T21:50:05.879562+00:00",
+ "items": 645,
+ "recent": 623,
+ "clusters": 470,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,19 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "cumhuriyet",
@@ -32,7 +45,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -57,6 +70,17 @@
    ],
    "tips": [],
    "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Emekli zammı için tarih belli oldu",
    "score": 0
   },
   {
@@ -91,19 +115,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 5.81
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Türkiye, 2027 yılına girdi",
-   "score": 6.83
+   "score": 5.65
   },
   {
    "groups": [
@@ -144,16 +156,6 @@
    "tips": [],
    "title": "Kahramanmaraş'ta toptancılar halinde depo yangını",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Tarih verdi: AKP'li Güler'den 'emekli zammı' açıklaması",
-   "score": 0
   }
  ],
  "picks": [],
