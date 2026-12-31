@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T12:00:05.791110+00:00",
+ "at": "2026-12-31T12:10:05.778828+00:00",
  "items": 642,
  "recent": 618,
- "clusters": 482,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,6 +25,7 @@
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
     "ciner",
     "demiroren",
@@ -32,7 +33,45 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "dw",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
    "score": 0
   },
   {
@@ -49,49 +88,25 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
+    "aa",
+    "bbc",
     "dw",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
-   "score": 0
+   "title": "Trump'tan Çin'i kızdıracak hamle: 2042'ye kadar yasakladı",
+   "score": 13.5
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "75 ilde uyuşturucu satıcılarına operasyon: 906 tutuklama",
+   "title": "İstanbul ve Ankara’nın simgeleri kefiye kuşandı! Galata yürüyüşü öncesi Filistin’e anlamlı destek…",
    "score": 9.5
   },
   {
@@ -102,28 +117,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle ulaşım kısıtlaması: İETT, tramvay ve vapur seferleri değişti",
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı ulaşım seferlerine düzenleme",
    "score": 11.5
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
-    "demiroren",
-    "turkuvaz"
+    "cumhuriyet",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
-   "score": 0
+   "title": "75 ildeki uyuşturucu operasyonlarında 906 şüpheli tutuklandı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -132,27 +138,27 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA! Denizli'de feci kaza: Yılbaşı planı yarım kalan iki genç futbolcu hayatını kaybetti!",
+   "title": "İki genç futbolcunun hikayeleri yarım kaldı",
    "score": 7.5
   },
   {
    "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
+    "ciner",
+    "cumhuriyet",
+    "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul ve Ankara’nın simgeleri kefiye kuşandı! Galata yürüyüşü öncesi Filistin’e anlamlı destek…",
+   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
    "score": 7.0
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
+    "bbc",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "Emine Erdoğan'dan yeni yıl mesajı: \"İyiliğin ve hakkaniyetin çoğaldığı bir yıl olsun\"",
+   "title": "2026 yılının kelimesi gerçeklik oldu",
    "score": 0
   }
  ],
