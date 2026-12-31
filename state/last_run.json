@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T09:50:05.588102+00:00",
- "items": 644,
+ "at": "2026-12-31T10:00:05.633940+00:00",
+ "items": 645,
  "recent": 620,
- "clusters": 482,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,24 +25,11 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 11.52
-  },
-  {
-   "groups": [
     "bbc",
     "ciner",
     "cumhuriyet",
     "demiroren",
+    "dw",
     "sozcu"
    ],
    "tips": [
@@ -53,6 +40,7 @@
   },
   {
    "groups": [
+    "albayrak",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -62,6 +50,20 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
+   "score": 11.35
   },
   {
    "groups": [
@@ -79,18 +81,6 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "dw",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Erzurum'da tur otobüsü uçuruma yuvarlandı: 23 ölü 25 yaralı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
     "dogus",
     "sozcu"
    ],
@@ -102,65 +92,73 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
     "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
     "sozcu"
    ],
    "tips": [],
-   "title": "Kediye tekme atan market yöneticisine ibretlik ceza",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
-   "score": 0
+   "title": "Markette kedi tekmelemişti... Manidar ceza",
+   "score": 7.0
   },
   {
    "groups": [
     "demiroren",
-    "dogus",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasından kurtulan yolcunun iddiası: \"Şoför gaza basınca duramadı\"",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump, ABD'den Somali'ye para transferini yasaklayan kararnameyi imzaladı",
-   "score": 9.0
+   "title": "Erzurum'daki tur otobüsü kazasının görgü tanığı anlattı: İnsanların savrulduğunu gördük",
+   "score": 7.0
   },
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "turkuvaz"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "S-400'ler hangi ülkeye gönderildi? MSB: Güvenlik nedeniyle açıklanmayacak",
+   "title": "Adana'da geri dönüşüm tesisinde çıkan yangın korkuttu",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bugün hava nasıl olacak? Meteoroloji hava durumu raporunu yayımladı: Kar, yağmur, buzlanma, don, pus ve sis uyarısı (31 Aralık 2026)",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erzurum'da tur otobüsünün şarampole devrildiği kazada 23 kişi hayatını kaybetti: Olay yerinden görüntüler",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Taşınmaz satışında güvenli ödeme dönemi başlıyor",
    "score": 0
   }
  ],
