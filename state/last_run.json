@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T11:10:05.794628+00:00",
+ "at": "2026-12-31T11:20:05.737101+00:00",
  "items": 644,
  "recent": 622,
- "clusters": 474,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -30,6 +30,7 @@
     "cumhuriyet",
     "demiroren",
     "dw",
+    "sozcu",
     "trt",
     "turkuvaz"
    ],
@@ -62,7 +63,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "score": 0
   },
   {
@@ -93,55 +94,14 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA… Erzurum’daki tur otobüsü faciasında 23 ölü! Görgü tanığı kazayı anlattı: Takla ata ata düştü!",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "75 ildeki uyuşturucu operasyonlarında 906 şüpheli tutuklandı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ev, arsa ve tapu satışında yeni dönem! \"Güvenli ödeme sistemi\" 1 Ocak'ta zorunlu oluyor",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "bbc",
-    "demiroren"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
    "title": "Trump imzaladı: ABD'den Çin otomobillerine 15 yıllık yasak",
-   "score": 9.5
+   "score": 11.5
   },
   {
    "groups": [
@@ -155,12 +115,52 @@
   },
   {
    "groups": [
-    "bbc",
-    "dw",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'da kaza yapan otobüsün son görüntüsü: Bingöl'de mola vermişler",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA… Erzurum’daki tur otobüsü faciasında 23 ölü! Görgü tanığı kazayı anlattı: Takla ata ata düştü!",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ev, arsa ve tapu satışında yeni dönem! \"Güvenli ödeme sistemi\" 1 Ocak'ta zorunlu oluyor",
    "score": 0
   }
  ],
