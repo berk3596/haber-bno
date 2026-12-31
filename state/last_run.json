@@ -1,18 +1,20 @@
 {
- "at": "2026-12-31T10:00:05.633940+00:00",
- "items": 645,
- "recent": 620,
- "clusters": 480,
- "errors": {},
+ "at": "2026-12-31T10:10:05.630625+00:00",
+ "items": 636,
+ "recent": 612,
+ "clusters": 474,
+ "errors": {
+  "Sabah https://www.sabah.com.tr/rss/anasayfa.xml": "HTTPError('403 Client Error: Forbidden for url: https://www.sabah.com.tr/rss/anasayfa.xml')"
+ },
  "counts": {
   "AA": 30,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 75,
   "Milliyet": 20,
-  "Sabah": 10,
+  "Sabah": 0,
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
@@ -25,7 +27,6 @@
  "top": [
   {
    "groups": [
-    "bbc",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -40,7 +41,6 @@
   },
   {
    "groups": [
-    "albayrak",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -48,22 +48,8 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: 2027'de fırtına durulacak",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 11.35
   },
   {
    "groups": [
@@ -93,13 +79,46 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
+   "score": 7.18
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dw"
    ],
    "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı / Gündüz dron görüntüleriyle",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Taşınmaz satışında Güvenli Ödeme Sistemi zorunluluğu başlıyor",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Geri dönüşüm tesisinde yangın",
+   "score": 7.0
   },
   {
    "groups": [
@@ -113,22 +132,12 @@
   },
   {
    "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki tur otobüsü kazasının görgü tanığı anlattı: İnsanların savrulduğunu gördük",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Adana'da geri dönüşüm tesisinde çıkan yangın korkuttu",
+   "title": "Erzurum'daki otobüs kazasına tanık olan isim dehşeti anlattı: 'Yolda tamponunu gördüm'",
    "score": 7.0
   },
   {
@@ -149,16 +158,6 @@
    ],
    "tips": [],
    "title": "Erzurum'da tur otobüsünün şarampole devrildiği kazada 23 kişi hayatını kaybetti: Olay yerinden görüntüler",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Taşınmaz satışında güvenli ödeme dönemi başlıyor",
    "score": 0
   }
  ],
