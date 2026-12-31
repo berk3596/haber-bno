@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T14:50:05.776784+00:00",
- "items": 647,
- "recent": 619,
- "clusters": 462,
+ "at": "2026-12-31T15:00:05.769505+00:00",
+ "items": 645,
+ "recent": 617,
+ "clusters": 455,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,19 @@
   "BPT (ipucu)": 16
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
   {
    "groups": [
     "aa",
@@ -38,19 +51,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "demiroren",
     "dogus",
@@ -58,40 +58,49 @@
     "trt"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
     "ciner",
-    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Manisa'da uyuşturucu operasyonu: 2 gözaltı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
     "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "dw",
-    "trt"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (13)",
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
    "score": 0
   },
   {
@@ -106,43 +115,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "MİLLİ PİYANGO YILBAŞI ÇEKİLİŞİ 2027: Milyonlarca kişi için geri sayım başladı! Çekiliş Saat Kaçta, Hangi Kanalda? Büyük İkramiye Ne Kadar? Sonuçlar Ne Zaman Açıklanacak?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Süper Lig harcama limitleri güncellendi",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
+   "title": "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul’un simgeleri kefiye kuşandı: Galata Köprüsü ve Kız Kulesi’nden Filistin’e destek",
-   "score": 7.5
   },
   {
    "groups": [
@@ -153,8 +132,85 @@
    "tips": [],
    "title": "MSB, Mehmetçiğin yeni yıl mesajını paylaştı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı ulaşım seferlerine düzenleme",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "NYT: Trump, Çin otomobillerini 2042'ye kadar yasaklayan yasayı imzaladı",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1800-367",
+   "headline": "Kars Harakani Havalimanı'nın yeni pisti uçuş trafiğine açıldı",
+   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kars Harakani Havalimanı'nda inşa edilen 3 bin 500 metre uzunluğunda ve 60 metre genişliğindeki yeni pistin 31 Aralık itibarıyla hizmete alındığını açıkladı. Proje kapsamında taksi yolları, pist elektrik sistemleri ve seyrüsefer yardımcı sistemleri yenilendi.",
+   "x_text": "Kars Harakani Havalimanı'nın 3 bin 500 metre uzunluğundaki yeni pisti uçuş trafiğine açıldı. Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, pist ve seyrüsefer sistemlerinin yenilendiğini belirtti.\n\nKaynak: Sözcü, Yeni Şafak",
+   "category": "Gündem",
+   "hashtags": [
+    "kars",
+    "havalimanı",
+    "gündem",
+    "ulaştırma"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Kars Harakani Airport",
+    "must": [
+     "Kars",
+     "Airport"
+    ],
+    "alt": [
+     "Kars Harakani Havalimanı"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kars_Airport.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Kars_Airport.JPG",
+    "title": "File:Kars Airport.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ex13",
+    "w": 1600,
+    "h": 1200
+   },
+   "icon": "genel",
+   "sources": [
+    "Sözcü",
+    "Yeni Şafak",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.sozcu.com.tr/kars-harakani-havalimani-nin-yeni-pisti-hizmete-acildi-p395264",
+    "https://www.yenisafak.com/video/gundem/kars-harakani-havalimaninin-yeni-pisti-ilk-ucusla-hizmete-girdi-4887563",
+    "https://www.aa.com.tr/tr/ekonomi/kars-harakani-havalimaninin-yeni-pisti-hizmete-acildi/4177188"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1800-367.jpg",
+   "reel": "18137141869833555",
+   "ig": "18137141869833555",
+   "x": "6b366e9a0ddb17bb3e7ae927"
+  }
+ ],
  "summary": null
 }

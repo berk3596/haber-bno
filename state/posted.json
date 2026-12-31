@@ -1434,5 +1434,27 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1720-4333.jpg",
   "groups": 5,
   "ig": "18140629846801060"
+ },
+ {
+  "at": "2026-12-31T18:00:05.769505+03:00",
+  "at_utc": "2026-12-31T15:00:05.769505+00:00",
+  "stems": [
+   "açıld",
+   "girdi",
+   "harak",
+   "haval",
+   "hizme",
+   "kars",
+   "nın",
+   "pisti",
+   "uçuşl"
+  ],
+  "breaking": false,
+  "id": "20261231-1800-367",
+  "headline": "Kars Harakani Havalimanı'nın yeni pisti uçuş trafiğine açıldı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1800-367.jpg",
+  "groups": 3,
+  "ig": "18137141869833555"
  }
 ]
