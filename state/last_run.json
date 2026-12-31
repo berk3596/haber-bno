@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T21:20:05.874777+00:00",
- "items": 647,
- "recent": 624,
- "clusters": 470,
+ "at": "2026-12-31T21:30:05.871124+00:00",
+ "items": 642,
+ "recent": 619,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,18 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "cumhuriyet",
@@ -32,7 +44,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
+   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
    "score": 0
   },
   {
@@ -46,28 +58,6 @@
     "tip_bpt"
    ],
    "title": "Millî Muharip Uçak KAAN’ın 2026 yılının son gününde gerçekleştirdiği test uçuşundan yeni görüntüler paylaşıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Emekli zammı için tarih belli oldu",
    "score": 0
   },
   {
@@ -91,7 +81,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 6.15
+   "score": 5.98
   },
   {
    "groups": [
@@ -103,7 +93,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye, 2027 yılına girdi",
-   "score": 7.17
+   "score": 7.0
   },
   {
    "groups": [
@@ -127,22 +117,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
-   "score": 0
-  },
-  {
-   "groups": [
     "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran'dan İsrail'in Suriye'deki saldırılarına tepki",
+   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
    "score": 0
   },
   {
@@ -154,6 +134,25 @@
    "tips": [],
    "title": "Kahramanmaraş'ta toptancılar halinde depo yangını",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Tarih verdi: AKP'li Güler'den 'emekli zammı' açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "score": 0
   }
  ],
  "picks": [],
