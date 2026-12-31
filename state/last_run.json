@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T21:30:05.871124+00:00",
+ "at": "2026-12-31T21:40:05.881976+00:00",
  "items": 642,
  "recent": 619,
- "clusters": 472,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -23,18 +23,6 @@
   "BPT (ipucu)": 16
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
-   "score": 0
-  },
   {
    "groups": [
     "albayrak",
@@ -62,6 +50,17 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "sozcu",
@@ -69,6 +68,17 @@
    ],
    "tips": [],
    "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -81,7 +91,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 5.98
+   "score": 5.81
   },
   {
    "groups": [
@@ -93,7 +103,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye, 2027 yılına girdi",
-   "score": 7.0
+   "score": 6.83
   },
   {
    "groups": [
@@ -143,15 +153,6 @@
    ],
    "tips": [],
    "title": "Tarih verdi: AKP'li Güler'den 'emekli zammı' açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
    "score": 0
   }
  ],
