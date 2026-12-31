@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T06:50:05.651553+00:00",
- "items": 644,
- "recent": 616,
- "clusters": 450,
+ "at": "2026-12-31T07:00:05.610432+00:00",
+ "items": 645,
+ "recent": 617,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -62,29 +62,7 @@
     "tip_bpt"
    ],
    "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
-   "score": 10.1
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AYM üyeliğine Şükran Doğan seçildi",
-   "score": 0
+   "score": 9.93
   },
   {
    "groups": [
@@ -99,26 +77,6 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bugün okullar yarım gün mü? 31 Aralık Perşembe günü öğleden sonra ders var mı?",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki tur otobüsü kazası sonrası siyasilerden taziye mesajları",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "dogus",
     "sozcu",
     "trt"
@@ -126,6 +84,16 @@
    "tips": [],
    "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner"
+   ],
+   "tips": [],
+   "title": "İddia: Trump, İran'a yeniden saldıracak",
+   "score": 9.5
   },
   {
    "groups": [
@@ -156,8 +124,86 @@
    "tips": [],
    "title": "Sigara ve akaryakıtta ÖTV düzenlemesi",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bugün hava nasıl olacak? Meteoroloji hava durumu raporunu yayımladı: Kar, yağmur, buzlanma, don, pus ve sis uyarısı (31 Aralık 2026)",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan imzaladı: AYM’nin ilk başörtülü üyesi Şükran Doğan oldu",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1000-8213",
+   "headline": "Küresel piyasalarda yılın son işlem gününde karışık seyir",
+   "summary": "Küresel piyasalar yılın son gününde düşük işlem hacmi ve farklı yönlerde hareketlerle kapanıyor. Fed'in gelecek yıl iki kez faiz artırabileceği beklentisiyle ABD 10 yıllık tahvil faizi yüzde 5,09'a yükselirken, dolar endeksi Mart 2025'ten bu yana ilk kez 107'yi aştı.",
+   "x_text": "Küresel piyasalarda yılın son işlem gününde karışık seyir sürüyor. Fed'in faiz artırımı beklentileriyle 10 yıllık tahvil faizi yüzde 5,09'a çıkarken, dolar endeksi 107'yi aştı.\n\nKaynak: CNN Türk, Sözcü",
+   "category": "Ekonomi",
+   "hashtags": [
+    "ekonomi",
+    "piyasalar",
+    "dolar",
+    "fed"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "ekonomi",
+   "sources": [
+    "CNN Türk",
+    "Sözcü",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.cnnturk.com/finans-haberler/kuresel-piyasalarda-yilin-son-gununde-karisik-seyir-fed-dolar-ve-jeopolitik-riskler-gundemde-3517714",
+    "https://www.sozcu.com.tr/kuresel-piyasalar-yilin-son-islem-gununde-yon-ariyor-p395109",
+    "https://www.cumhuriyet.com.tr/yazarlar/zeynep-oral/yilin-son-gununde-2569417",
+    "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-yilin-son-islem-gununde-yon-arayisi-one-cikiyor/4176402"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1000-8213.jpg",
+   "reel": "18141962284638425",
+   "ig": "18141962284638425",
+   "x": "6b35fdfc6fcef7f14c64ff46",
+   "story": "18045761297844390"
+  }
+ ],
  "summary": null
 }

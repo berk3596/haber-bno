@@ -1389,5 +1389,35 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0920-5387.jpg",
   "groups": 5,
   "ig": "17988934520899930"
+ },
+ {
+  "at": "2026-12-31T10:00:05.610432+03:00",
+  "at_utc": "2026-12-31T07:00:05.610432+00:00",
+  "stems": [
+   "arayı",
+   "arıyo",
+   "dolar",
+   "fed",
+   "günde",
+   "günün",
+   "işlem",
+   "jeopo",
+   "karış",
+   "küres",
+   "piyas",
+   "riskl",
+   "seyir",
+   "yön",
+   "yılın",
+   "çıkıy",
+   "öne"
+  ],
+  "breaking": false,
+  "id": "20261231-1000-8213",
+  "headline": "Küresel piyasalarda yılın son işlem gününde karışık seyir",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1000-8213.jpg",
+  "groups": 4,
+  "ig": "18141962284638425"
  }
 ]
