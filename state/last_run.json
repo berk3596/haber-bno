@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T18:00:05.875921+00:00",
+ "at": "2026-12-31T18:10:05.857451+00:00",
  "items": 649,
- "recent": 619,
- "clusters": 454,
+ "recent": 620,
+ "clusters": 459,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -27,30 +27,6 @@
    "groups": [
     "albayrak",
     "ciner",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
     "cumhuriyet",
     "sozcu",
     "trt"
@@ -67,7 +43,40 @@
     "trt"
    ],
    "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
   },
   {
@@ -83,13 +92,13 @@
   },
   {
    "groups": [
+    "aa",
     "demiroren",
-    "sozcu",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Bakan Bayraktar müjdeyi verdi! Gabar'da petrol üretiminde yeni rekor",
-   "score": 7.5
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -103,22 +112,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
+    "bbc",
+    "dw",
+    "trt"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "title": "2026 yılının kelimesi gerçeklik oldu",
    "score": 0
   },
   {
@@ -143,20 +142,15 @@
   },
   {
    "groups": [
-    "bbc",
-    "dw",
-    "trt"
+    "albayrak",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
    "score": 0
   }
  ],
  "picks": [],
- "summary": {
-  "kind": "aksam",
-  "count": 7,
-  "ig": "17918235945668783",
-  "x": "6b36985f2d966fc1e3526e04"
- }
+ "summary": null
 }
