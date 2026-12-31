@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T19:50:05.868860+00:00",
+ "at": "2026-12-31T20:00:05.875488+00:00",
  "items": 649,
  "recent": 621,
- "clusters": 472,
+ "clusters": 471,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,7 +33,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -111,13 +111,13 @@
   },
   {
    "groups": [
-    "bbc",
     "demiroren",
-    "dw"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump, ABD pazarını Çin otomobillerine kapattı",
-   "score": 0
+   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
+   "score": 7.0
   },
   {
    "groups": [
@@ -141,13 +141,12 @@
   },
   {
    "groups": [
-    "aa",
-    "bbc"
+    "bbc",
+    "demiroren",
+    "dw"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazası hakkında 30 yıllık otobüs şoförü tepki gösterdi: \"Saat 10 oldu nerede bu karayolları? Yazıklar olsun",
+   "tips": [],
+   "title": "Trump, ABD pazarını Çin otomobillerine kapattı",
    "score": 0
   }
  ],
