@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T19:40:05.887266+00:00",
+ "at": "2026-12-31T19:50:05.868860+00:00",
  "items": 649,
  "recent": 621,
- "clusters": 471,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -121,16 +121,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
     "sozcu"
@@ -147,6 +137,17 @@
    ],
    "tips": [],
    "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "bbc"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazası hakkında 30 yıllık otobüs şoförü tepki gösterdi: \"Saat 10 oldu nerede bu karayolları? Yazıklar olsun",
    "score": 0
   }
  ],
