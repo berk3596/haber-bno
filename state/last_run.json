@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T19:00:05.890927+00:00",
+ "at": "2026-12-31T19:10:05.869456+00:00",
  "items": 649,
  "recent": 620,
- "clusters": 457,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,19 +33,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -57,6 +45,17 @@
    ],
    "tips": [],
    "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
    "score": 0
   },
   {
@@ -93,22 +92,32 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "demiroren",
-    "dogus"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
    "score": 0
   },
   {
    "groups": [
     "demiroren",
-    "dogus",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "title": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -119,96 +128,30 @@
    ],
    "tips": [],
    "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
-   "score": 9.0
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Trump, ABD pazarını Çin otomobillerine kapattı",
+   "score": 0
   },
   {
    "groups": [
     "aa",
-    "demiroren",
-    "trt"
+    "bbc"
    ],
-   "tips": [],
-   "title": "Bakan Bayraktar: Türkiye enerji ve madencilikte yeni hedeflere ulaşacak",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
+   "tips": [
+    "tip_bpt"
    ],
-   "tips": [],
-   "title": "Dünyadan 24 ilginç yılbaşı geleneği",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazası hakkında 30 yıllık otobüs şoförü tepki gösterdi: \"Saat 10 oldu nerede bu karayolları? Yazıklar olsun",
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261231-2200-721",
-   "headline": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
-   "summary": "ABD'nin Virginia eyaletinde kamu kurumlarını hedef alan siber saldırılar nedeniyle olağanüstü hal ilan edildi. Vali Abigail Spanberger, kararnamenin kaynakları seferber etmeyi ve savunmayı güçlendirmeyi amaçladığını bildirdi. 1 Aralık'tan bu yana müdahale taleplerinin yüzde 3 bin arttığı kaydedildi.",
-   "x_text": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi. Vali Abigail Spanberger, yapay zeka destekli siber saldırılara karşı kamu kaynaklarının seferber edileceğini duyurdu.\n\nKaynak: TRT Haber, Sözcü",
-   "category": "Teknoloji",
-   "hashtags": [
-    "abd",
-    "virginia",
-    "sibergüvenlik",
-    "teknoloji"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Abigail Spanberger",
-    "must": [
-     "Abigail",
-     "Spanberger"
-    ],
-    "alt": [
-     "Virginia State Capitol"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Abigail_Spanberger_at_JLDC_Groundbreaking_Event.jpg/1920px-Abigail_Spanberger_at_JLDC_Groundbreaking_Event.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Abigail_Spanberger_at_JLDC_Groundbreaking_Event.jpg",
-    "title": "File:Abigail Spanberger at JLDC Groundbreaking Event.jpg",
-    "license": "Public domain",
-    "artist": "Jefferson Lab",
-    "w": 7420,
-    "h": 4914
-   },
-   "icon": "dunya",
-   "sources": [
-    "TRT Haber",
-    "Sözcü",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.trthaber.com/haber/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-968686.html",
-    "https://www.sozcu.com.tr/siber-saldiri-alarmi-abd-nin-bir-eyaletinde-olaganustu-hal-ilan-edildi-p395306",
-    "https://www.aa.com.tr/tr/bilim-teknoloji/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi/4177398"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2200-721.jpg",
-   "reel": "18003039420052763",
-   "ig": "18003039420052763",
-   "x": "6b36a68de2ea5b483673e24c"
-  }
- ],
+ "picks": [],
  "summary": null
 }
