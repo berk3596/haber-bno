@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T15:50:05.764339+00:00",
- "items": 648,
- "recent": 619,
- "clusters": 457,
+ "at": "2026-12-31T16:00:05.766776+00:00",
+ "items": 647,
+ "recent": 618,
+ "clusters": 453,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 76,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,19 @@
   "BPT (ipucu)": 16
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
   {
    "groups": [
     "aa",
@@ -39,26 +52,13 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
    "score": 0
   },
   {
@@ -69,7 +69,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
   },
   {
@@ -80,8 +80,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (15)",
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -115,22 +125,12 @@
   },
   {
    "groups": [
+    "aa",
     "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "2027 MİLLİ PİYANGO YILBAŞI BİLETİ NE KADAR, KAÇ TL? Hangi bilet ne kadar ikramiye kazandırıyor? Birden fazla çeyrek bilet alınır mı?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "title": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı",
    "score": 0
   },
   {
@@ -140,18 +140,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
+   "title": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
+   "score": 9.5
   }
  ],
  "picks": [],
