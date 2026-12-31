@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T11:50:05.782238+00:00",
- "items": 644,
- "recent": 621,
- "clusters": 479,
+ "at": "2026-12-31T12:00:05.791110+00:00",
+ "items": 642,
+ "recent": 618,
+ "clusters": 482,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,36 +23,6 @@
   "BPT (ipucu)": 14
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 0
-  },
   {
    "groups": [
     "albayrak",
@@ -79,6 +49,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "cumhuriyet",
     "demiroren",
@@ -92,13 +74,35 @@
   },
   {
    "groups": [
+    "albayrak",
+    "bbc",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "75 ilde uyuşturucu satıcılarına operasyon: 906 tutuklama",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı ulaşım seferlerine düzenleme",
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle ulaşım kısıtlaması: İETT, tramvay ve vapur seferleri değişti",
    "score": 11.5
   },
   {
@@ -114,12 +118,12 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
+    "demiroren",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Erzurum'da kaza yapan otobüsün son görüntüsü: Bingöl'de mola vermişler",
-   "score": 7.5
+   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
+   "score": 0
   },
   {
    "groups": [
@@ -128,28 +132,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "İki genç futbolcunun hikayeleri yarım kaldı",
+   "title": "SON DAKİKA! Denizli'de feci kaza: Yılbaşı planı yarım kalan iki genç futbolcu hayatını kaybetti!",
    "score": 7.5
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
-   "score": 0
+   "title": "İstanbul ve Ankara’nın simgeleri kefiye kuşandı! Galata yürüyüşü öncesi Filistin’e anlamlı destek…",
+   "score": 7.0
   },
   {
    "groups": [
