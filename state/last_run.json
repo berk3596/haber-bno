@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T05:30:05.662231+00:00",
- "items": 637,
- "recent": 604,
- "clusters": 426,
+ "at": "2026-12-31T05:40:05.595791+00:00",
+ "items": 634,
+ "recent": 602,
+ "clusters": 424,
  "errors": {
   "Sabah https://www.sabah.com.tr/rss/anasayfa.xml": "HTTPError('403 Client Error: Forbidden for url: https://www.sabah.com.tr/rss/anasayfa.xml')"
  },
@@ -12,7 +12,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 76,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 0,
   "Yeni Şafak": 60,
@@ -27,14 +27,27 @@
  "top": [
   {
    "groups": [
-    "bbc",
+    "albayrak",
     "ciner",
+    "cumhuriyet",
     "demiroren",
-    "dw"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
+   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
+   "score": 14.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 9.5
   },
   {
    "groups": [
@@ -46,17 +59,6 @@
    "tips": [],
    "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
-   "score": 9.5
   },
   {
    "groups": [
@@ -103,36 +105,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'den Türkiye'ye F-35 mesajı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "dogus",
     "sozcu",
     "trt"
@@ -150,8 +122,104 @@
    "tips": [],
    "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "31 ARALIK YILBAŞI HAVA DURUMU| Bugün Hava Nasıl Olacak? İstanbul, İzmir, Ankara Yılbaşı Hava Tahminleri: Meteoroloji Yağmur ve Kar Yağacak İlleri Açıkladı!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erzurum'da tur otobüsünün şarampole devrildiği kazada 23 kişi hayatını kaybetti: Olay yerinden görüntüler",
+   "score": 9.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-0840-8712",
+   "headline": "Ankara'da 60 yıl hapis cezası bulunan firari yakalandı",
+   "summary": "Ankara'da düzenlenen operasyonda, nitelikli yağma suçundan hakkında 60 yıl 7 ay 15 gün kesinleşmiş hapis cezası bulunan S.K. yakalandı. İşlemlerinin ardından adliyeye sevk edilen şüpheli tutuklandı.",
+   "x_text": "Ankara'da düzenlenen operasyonda, nitelikli yağma suçundan hakkında 60 yıl 7 ay 15 gün kesinleşmiş hapis cezası bulunan S.K. yakalanarak cezaevine gönderildi.\n\nKaynak: CNN Türk, Yeni Şafak",
+   "category": "Gündem",
+   "hashtags": [
+    "ankara",
+    "gündem",
+    "asayiş"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Etimesgut Ankara",
+    "must": [
+     "Ankara"
+    ],
+    "alt": [
+     "Ankara city"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ankara%2C_Etimesgut%2C_%C5%9Ea%C5%9Fmaz_Bulvar%C4%B1.JPG/1920px-Ankara%2C_Etimesgut%2C_%C5%9Ea%C5%9Fmaz_Bulvar%C4%B1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ankara,_Etimesgut,_%C5%9Ea%C5%9Fmaz_Bulvar%C4%B1.JPG",
+    "title": "File:Ankara, Etimesgut, Şaşmaz Bulvarı.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "İdvadimela",
+    "w": 2560,
+    "h": 1920
+   },
+   "icon": "yargi",
+   "sources": [
+    "CNN Türk",
+    "Yeni Şafak",
+    "TRT Haber",
+    "Hürriyet",
+    "Sözcü",
+    "Cumhuriyet",
+    "Habertürk"
+   ],
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.cnnturk.com/turkiye/60-yil-hapisle-araniyordu-ankarada-yakalandi-3517663",
+    "https://www.yenisafak.com/video/gundem/32-ayri-suc-dosyasi-bulunuyor-62-yil-hapis-cezasi-bulunan-firari-yakalandi-4887365",
+    "https://www.trthaber.com/haber/turkiye/ankarada-60-yil-7-ay-kesinlesmis-hapis-cezasi-bulunan-hukumlu-yakalandi-968539.html",
+    "https://www.hurriyet.com.tr/gundem/ankarada-60-yil-hapisle-aranan-hukumlu-yakalandi-43432634",
+    "https://www.sozcu.com.tr/60-yil-7-ay-cezasi-vardi-ankara-da-yakalandi-p395065",
+    "https://www.cumhuriyet.com.tr/turkiye/kirikkale-de-3-firari-hukumlu-yakalandi-2569458"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0840-8712.jpg",
+   "reel": "18114739886204869",
+   "ig": "18114739886204869",
+   "x": "6b35eb302d966fc1e3036259",
+   "story": "18127176082994177"
+  }
+ ],
  "summary": null
 }

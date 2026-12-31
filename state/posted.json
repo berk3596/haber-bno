@@ -1391,5 +1391,35 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0750-5486.jpg",
   "groups": 4,
   "ig": "17937329667163166"
+ },
+ {
+  "at": "2026-12-31T08:40:05.595791+03:00",
+  "at_utc": "2026-12-31T05:40:05.595791+00:00",
+  "stems": [
+   "ankar",
+   "arana",
+   "aranı",
+   "ayrı",
+   "bulun",
+   "cezas",
+   "dosya",
+   "firar",
+   "hapis",
+   "hüküm",
+   "kesin",
+   "kırık",
+   "suç",
+   "vardı",
+   "yakal",
+   "yağma",
+   "yıl"
+  ],
+  "breaking": false,
+  "id": "20261231-0840-8712",
+  "headline": "Ankara'da 60 yıl hapis cezası bulunan firari yakalandı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0840-8712.jpg",
+  "groups": 6,
+  "ig": "18114739886204869"
  }
 ]
