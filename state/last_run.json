@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T13:50:05.749459+00:00",
- "items": 644,
- "recent": 618,
- "clusters": 473,
+ "at": "2026-12-31T14:00:05.755688+00:00",
+ "items": 647,
+ "recent": 621,
+ "clusters": 467,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,8 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "albayrak",
     "ciner",
     "demiroren",
     "dogus",
@@ -33,6 +35,18 @@
    ],
    "tips": [],
    "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
    "score": 0
   },
   {
@@ -71,44 +85,24 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "75 ilde uyuşturucu satıcılarına operasyon: 906 tutuklama",
+   "title": "Uludağ'da teleski sırasında tekmeli, yumruklu kavga kamerada",
    "score": 9.5
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'da kaza yapan otobüsün son görüntüsü: Bingöl'de mola vermişler",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
+    "demiroren",
     "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
-   "score": 0
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -118,16 +112,6 @@
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dw",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
    "score": 0
   },
   {
@@ -142,13 +126,33 @@
   },
   {
    "groups": [
-    "ciner",
     "cumhuriyet",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
+   "title": "YILBAŞINDA NERELER AÇIK? 31 Aralık ve 1 Ocak çalışma saatleri rehberi: 1 Ocak Cuma günü açık olan yerler tek listede - Yılbaşı tatilinde çalışma düzeni",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TÜGVA Başkanı Beşinci'den Galata Köprüsü'nde düzenlenecek Filistin yürüyüşüne katılım çağrısı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [],
+   "title": "MSB, Mehmetçiğin yeni yıl mesajını paylaştı",
+   "score": 0
   }
  ],
  "picks": [],
