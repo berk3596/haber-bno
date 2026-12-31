@@ -1396,5 +1396,39 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1040-6053.jpg",
   "groups": 5,
   "ig": "18148471831715109"
+ },
+ {
+  "at": "2026-12-31T11:20:05.676548+03:00",
+  "at_utc": "2026-12-31T08:20:05.676548+00:00",
+  "stems": [
+   "başka",
+   "başsa",
+   "cumhu",
+   "daki",
+   "dan",
+   "duran",
+   "erdoğ",
+   "erzur",
+   "hayat",
+   "ileti",
+   "kaybe",
+   "kaza",
+   "kazad",
+   "kazas",
+   "mesaj",
+   "siyas",
+   "sonra",
+   "taziy",
+   "trafi",
+   "yardı",
+   "yılma"
+  ],
+  "breaking": false,
+  "id": "20261231-1120-1172",
+  "headline": "Erzurum'da tur otobüsü devrildi: 23 kişi hayatını kaybetti",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1120-1172.jpg",
+  "groups": 5,
+  "ig": "18078111623497386"
  }
 ]

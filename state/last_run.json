@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T08:10:05.634524+00:00",
- "items": 645,
+ "at": "2026-12-31T08:20:05.676548+00:00",
+ "items": 643,
  "recent": 619,
- "clusters": 452,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 16
+  "BPT (ipucu)": 15
  },
  "top": [
   {
@@ -73,19 +73,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bitcoin yılın son günü 51 bin doların üzerine çıktı",
+   "title": "Bitcoin yükselişe geçti! Yılın son gününde 51 bin doları aştı",
    "score": 0
   },
   {
    "groups": [
     "aa",
+    "albayrak",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "TürkiyeAB ticaretinde yeni dönem",
-   "score": 11.5
+   "title": "Erdoğan'dan Erzurum'daki kaza sonrası başsağlığı mesajı",
+   "score": 13.5
   },
   {
    "groups": [
@@ -95,18 +96,8 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Geri dönüşüm tesisini alevler sardı: TOMA'lar da müdahale etti",
+   "title": "Adana'da geri dönüşüm tesisinde yangın! TOMA'lar da müdahale etti",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Markette kedi tekmelemişti... Manidar ceza",
-   "score": 7.5
   },
   {
    "groups": [
@@ -120,12 +111,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "sozcu",
+    "ciner",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Erzurum'daki kazada vefat edenler için başsağlığı mesajı",
+   "title": "Türk basketbolunda 2026 yılı böyle geçti!",
    "score": 7.5
   },
   {
@@ -135,30 +126,104 @@
     "trt"
    ],
    "tips": [],
-   "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
+   "title": "2027 Merkezi Yönetim Bütçesi Resmi Gazete'de yayımlandı! İşte bütçe rakamları",
    "score": 9.0
   },
   {
    "groups": [
     "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Türkiye'nin dış ticaret açığı kasımda yüzde 30,1 arttı! İthalat ihracatı geride bıraktı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Yılbaşı gecesi kar sürprizi var mı? Meteoroloji 5 günlük haritayı yayınladı: İstanbul, İzmir ve Ankara'da hava durumu nasıl?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "23 kişinin öldüğü otobüs faciası öncesi görüntüler ortaya çıktı! Otobüsler peş peşe yola çıkmış",
+   "score": 7.0
+  }
+ ],
+ "picks": [
+  {
+   "id": "20261231-1120-1172",
+   "headline": "Erzurum'da tur otobüsü devrildi: 23 kişi hayatını kaybetti",
+   "summary": "Diyarbakır'dan Gürcistan'a giden tur otobüsünün Erzurum'un Tortum ilçesinde devrilmesi sonucu 23 kişi hayatını kaybetti, çok sayıda kişi yaralandı. Cumhurbaşkanı Erdoğan ve siyasiler taziye mesajı yayımlarken kazayla ilgili adli soruşturma başlatıldığı açıklandı.",
+   "x_text": "Erzurum'da tur otobüsü devrildi: 23 kişi hayatını kaybetti. Diyarbakır'dan Gürcistan'a giden otobüsün Tortum ilçesinde şarampole devrilmesi sonucu meydana gelen kazanın ardından adli soruşturma başlatıldı.\n\nKaynak: Sözcü, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "erzurum",
+    "trafikkazasi",
+    "tortum",
+    "gundem"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Tortum Erzurum",
+    "must": [
+     "Tortum"
+    ],
+    "alt": [
+     "Erzurum"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tortum_G%C3%B6l%C3%BC_Erzurum_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Tortum_G%C3%B6l%C3%BC_Erzurum_II.jpg",
+    "title": "File:Tortum Gölü Erzurum II.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Azra Ece Güney",
+    "w": 1024,
+    "h": 768
+   },
+   "icon": "trafik",
+   "sources": [
+    "Sözcü",
+    "TRT Haber",
+    "Hürriyet",
+    "Yeni Şafak",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Endonezya'da 6 büyüklüğünde deprem",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.sozcu.com.tr/erdogan-dan-erzurum-daki-kaza-sonrasi-bassagligi-mesaji-p395156",
+    "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-erzurumdaki-kazada-hayatini-kaybedenler-icin-bassagligi-mesaji-968561.html",
+    "https://www.hurriyet.com.tr/gundem/erzurumdaki-kaza-sonrasi-siyasilerden-taziye-mesaji-43432657",
+    "https://www.yenisafak.com/gundem/iletisim-baskani-durandan-erzurumdaki-kaza-sonrasi-bassagligi-mesaji-4887456",
+    "https://www.yenisafak.com/gundem/cumhurbaskani-yardimcisi-yilmazdan-erzurumdaki-kaza-sonrasi-taziye-mesaji-4887425",
+    "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-erzurumdaki-trafik-kazasinda-hayatini-kaybedenler-icin-taziye-mesaji/4176551"
    ],
-   "tips": [],
-   "title": "Sırbistan'da mühimmat fabrikasındaki patlamada ölü sayısı 21'e yükseldi",
-   "score": 9.0
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1120-1172.jpg",
+   "reel": "18078111623497386",
+   "ig": "18078111623497386",
+   "x": "6b3610ba1ce30ac4b75ce2fc",
+   "story": "17976347348962200"
   }
  ],
- "picks": [],
  "summary": null
 }
