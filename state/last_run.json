@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T22:40:05.786236+00:00",
+ "at": "2026-12-31T22:50:05.764189+00:00",
  "items": 646,
  "recent": 624,
- "clusters": 474,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,7 +33,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "score": 0
   },
   {
@@ -51,6 +51,28 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "cumhuriyet",
@@ -62,6 +84,17 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "cumhuriyet",
@@ -69,17 +102,6 @@
    ],
    "tips": [],
    "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Emekli zammı için tarih belli oldu",
    "score": 0
   },
   {
@@ -103,7 +125,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 4.81
+   "score": 4.65
   },
   {
    "groups": [
@@ -119,30 +141,10 @@
    "groups": [
     "albayrak",
     "ciner",
-    "dogus"
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
    "score": 0
   },
   {
@@ -152,7 +154,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu",
+   "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
    "score": 9.0
   }
  ],
