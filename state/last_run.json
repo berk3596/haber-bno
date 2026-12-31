@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T22:00:05.863659+00:00",
+ "at": "2026-12-31T22:00:37.389636+00:00",
  "items": 646,
  "recent": 625,
- "clusters": 476,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -32,7 +32,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -50,24 +50,24 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
+    "aa",
+    "albayrak",
+    "ciner",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "score": 0
   },
   {
    "groups": [
-    "bbc",
+    "cumhuriyet",
     "demiroren",
     "sozcu",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
+   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
    "score": 9.5
   },
   {
@@ -83,28 +83,6 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Emekli zammı için tarih belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu"
@@ -113,7 +91,19 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 5.48
+   "score": 5.47
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye, 2027 yılına girdi",
+   "score": 6.49
   },
   {
    "groups": [
@@ -137,12 +127,12 @@
   },
   {
    "groups": [
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
    "score": 0
   },
   {
@@ -154,6 +144,16 @@
    "tips": [],
    "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
+   "score": 0
   }
  ],
  "picks": [],
