@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T18:30:05.898318+00:00",
+ "at": "2026-12-31T18:40:05.905498+00:00",
  "items": 649,
  "recent": 621,
- "clusters": 462,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,18 +33,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -56,6 +45,17 @@
    ],
    "tips": [],
    "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
    "score": 0
   },
   {
@@ -92,43 +92,23 @@
   },
   {
    "groups": [
-    "aa",
     "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bayraktar: Türkiye enerji ve madencilikte yeni hedeflere ulaşacak",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ticaret Bakanlığı ekipleri 235,7 kg uyuşturucu ele geçirdi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
+    "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Kars Harakani Havalimanı'nın yeni pisti hizmete alındı",
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Dünyadan 24 ilginç yılbaşı geleneği",
+   "score": 7.5
   },
   {
    "groups": [
@@ -142,6 +122,16 @@
   },
   {
    "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren"
@@ -149,6 +139,16 @@
    "tips": [],
    "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Bayraktar: Türkiye enerji ve madencilikte yeni hedeflere ulaşacak",
+   "score": 9.0
   }
  ],
  "picks": [],
