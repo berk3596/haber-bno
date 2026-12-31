@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T16:10:05.759741+00:00",
+ "at": "2026-12-31T16:10:42.453099+00:00",
  "items": 647,
  "recent": 618,
- "clusters": 455,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -51,6 +51,7 @@
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
     "sozcu",
     "trt",
@@ -63,23 +64,23 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
     "dw",
     "turkuvaz"
    ],
    "tips": [],
    "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Erdoğan Mehmetçiklerin yeni yılını kutladı: \"KAAN’dan KIZILELMA’ya ordumuzu donatıyoruz\"",
    "score": 0
   },
   {
@@ -115,26 +116,6 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kars Harakani Havalimanı'nın yeni pisti ilk uçuşla hizmete girdi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs faciasından kurtulan yolcu dehşet anlarını anlattı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
     "demiroren",
     "trt"
    ],
@@ -145,12 +126,32 @@
   {
    "groups": [
     "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
    "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "score": 0
   }
  ],
  "picks": [],
