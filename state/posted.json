@@ -1,38 +1,5 @@
 [
  {
-  "at": "2026-12-29T15:40:05.712386+03:00",
-  "at_utc": "2026-12-29T12:40:05.712386+00:00",
-  "stems": [
-   "akom",
-   "birde",
-   "den",
-   "derec",
-   "değiş",
-   "fırtı",
-   "geliy",
-   "hava",
-   "istan",
-   "kapıd",
-   "kar",
-   "kodlu",
-   "kuvve",
-   "meteo",
-   "neden",
-   "peş",
-   "peşe",
-   "sarı",
-   "sağan",
-   "uyarı"
-  ],
-  "breaking": false,
-  "id": "20261229-1540-1431",
-  "headline": "AKOM ve Meteoroloji'den hava durumu uyarısı: Sıcaklık artacak, 14 il için sarı kod",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1540-1431.jpg",
-  "groups": 3,
-  "ig": "18000650277054790"
- },
- {
   "at": "2026-12-29T16:20:05.703049+03:00",
   "at_utc": "2026-12-29T13:20:05.703049+00:00",
   "stems": [

@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T12:30:05.752181+00:00",
- "items": 640,
- "recent": 615,
- "clusters": 470,
+ "at": "2026-12-31T12:40:05.817244+00:00",
+ "items": 643,
+ "recent": 618,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 16
  },
  "top": [
   {
@@ -40,10 +40,10 @@
    "groups": [
     "albayrak",
     "bbc",
-    "cumhuriyet",
     "demiroren",
     "dogus",
-    "dw"
+    "dw",
+    "sozcu"
    ],
    "tips": [],
    "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
@@ -77,6 +77,17 @@
   {
    "groups": [
     "demiroren",
+    "dogus",
+    "dw",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
     "sozcu",
     "trt",
     "turkuvaz"
@@ -100,27 +111,6 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "75 ildeki uyuşturucu operasyonlarında 906 şüpheli tutuklandı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
     "dogus"
    ],
    "tips": [],
@@ -139,23 +129,33 @@
   },
   {
    "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "İki genç futbolcunun hikayeleri yarım kaldı",
+   "title": "SON DAKİKA! Denizli'de feci kaza: Yılbaşı planı yarım kalan iki genç futbolcu hayatını kaybetti!",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
-   "score": 7.0
   }
  ],
  "picks": [],
