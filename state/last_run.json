@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T15:30:05.804836+00:00",
+ "at": "2026-12-31T15:40:05.783522+00:00",
  "items": 648,
- "recent": 618,
- "clusters": 456,
+ "recent": 619,
+ "clusters": 459,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,19 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "demiroren",
@@ -46,7 +33,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Rojin Kabaiş soruşturmasında 502 kişiden DNA örneği alındı",
    "score": 0
   },
   {
@@ -70,7 +70,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
    "score": 11.5
   },
   {
@@ -81,18 +81,40 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
   },
   {
    "groups": [
     "ciner",
     "cumhuriyet",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
-   "score": 7.0
+   "title": "Uludağ'da teleski sırasında \"önüne geçme\" tartışması kavgaya dönüştü",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Son dakika... Dışişleri Bakanlığından İsrail’in Suriye’ye yönelik saldırılarına kınama",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "2027 MİLLİ PİYANGO YILBAŞI BİLETİ NE KADAR, KAÇ TL? Hangi bilet ne kadar ikramiye kazandırıyor? Birden fazla çeyrek bilet alınır mı?",
+   "score": 0
   },
   {
    "groups": [
@@ -103,16 +125,6 @@
    "tips": [],
    "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
-   "score": 0
   },
   {
    "groups": [
@@ -143,18 +155,73 @@
    "tips": [],
    "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
    "score": 9.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
-   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1840-1572",
+   "headline": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde önemli mesafeler katettik",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, yayımladığı yeni yıl video mesajında \"Terörsüz Türkiye\" sürecinde önemli mesafeler katedildiğini belirtti. Erdoğan, 2026'nın ilk üç çeyreğinde ekonominin yüzde 2,6 büyüdüğünü, kasım itibarıyla yıllık ihracatın 288 milyar dolara, turizm gelirinin 66,4 milyar dolara ulaştığını açıkladı.",
+   "x_text": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde önemli mesafeler katettik\n\nCumhurbaşkanı Erdoğan yeni yıl mesajında, 2026'nın ilk üç çeyreğinde ekonominin %2,6 büyüdüğünü ve yıllık ihracatın 288 milyar dolara ulaştığını bildirdi.\n\nKaynak: Hürriyet, Sözcü",
+   "category": "Siyaset",
+   "hashtags": [
+    "erdogan",
+    "yeniyil",
+    "turkiye",
+    "ekonomi"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Recep Tayyip Erdoğan",
+    "must": [
+     "Recep",
+     "Erdoğan"
+    ],
+    "alt": [
+     "Recep Tayyip Erdogan"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg/1920px-Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg",
+    "title": "File:Recep Tayyip Erdoğan İstanbul Fatih Fen ve Anadolu liseleri tebrik mesajı.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "AkademisyenX",
+    "w": 2448,
+    "h": 3264
+   },
+   "icon": "siyaset",
+   "sources": [
+    "Hürriyet",
+    "Sözcü",
+    "Sabah",
+    "TRT Haber",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.hurriyet.com.tr/dunya/azerbaycandan-turkiyeye-taziye-mesaji-43433103",
+    "https://www.sozcu.com.tr/azerbaycan-dan-turkiye-ye-taziye-mesaji-p395249",
+    "https://www.sabah.com.tr/gundem/2026/12/31/baskan-erdogandan-yeni-yil-mesaji-krizlerin-etkilerinden-buyuk-olcude-korunduk",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html",
+    "https://www.yenisafak.com/gundem/cumhurbaskani-erdogandan-yeni-yil-mesaji-turkiyeyi-savas-ve-krizlerden-uzak-tuttuk-4887477"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1840-1572.jpg",
+   "reel": "17920547811657492",
+   "ig": "17920547811657492",
+   "x": "6b3678245871fb99d5eee9dc",
+   "story": "18157918873553551"
+  }
+ ],
  "summary": null
 }

@@ -1,26 +1,5 @@
 [
  {
-  "at": "2026-12-29T18:40:05.762073+03:00",
-  "at_utc": "2026-12-29T15:40:05.762073+00:00",
-  "stems": [
-   "abd",
-   "anlaş",
-   "başka",
-   "iran",
-   "muhta",
-   "olduğ",
-   "savun",
-   "trump"
-  ],
-  "breaking": false,
-  "id": "20261229-1840-6851",
-  "headline": "Trump, İran'ın ABD ile anlaşma yapmaya muhtaç olduğunu savundu",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1840-6851.jpg",
-  "groups": 3,
-  "ig": "17955204006364520"
- },
- {
   "at": "2026-12-29T19:20:05.751184+03:00",
   "at_utc": "2026-12-29T16:20:05.751184+00:00",
   "stems": [
@@ -1456,5 +1435,36 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1800-367.jpg",
   "groups": 3,
   "ig": "18137141869833555"
+ },
+ {
+  "at": "2026-12-31T18:40:05.783522+03:00",
+  "at_utc": "2026-12-31T15:40:05.783522+00:00",
+  "stems": [
+   "azerb",
+   "başka",
+   "cumhu",
+   "dan",
+   "erdoğ",
+   "katet",
+   "krizl",
+   "mesaf",
+   "mesaj",
+   "savaş",
+   "sürec",
+   "taziy",
+   "terör",
+   "tuttu",
+   "türki",
+   "uzak",
+   "yıl",
+   "öneml"
+  ],
+  "breaking": false,
+  "id": "20261231-1840-1572",
+  "headline": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde önemli mesafeler katettik",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1840-1572.jpg",
+  "groups": 5,
+  "ig": "17920547811657492"
  }
 ]
