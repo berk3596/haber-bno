@@ -1430,5 +1430,33 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1440-2411.jpg",
   "groups": 4,
   "ig": "18126093446057951"
+ },
+ {
+  "at": "2026-12-31T15:20:05.783634+03:00",
+  "at_utc": "2026-12-31T12:20:05.783634+00:00",
+  "stems": [
+   "2042",
+   "abd",
+   "giriş",
+   "hamle",
+   "imzal",
+   "ithal",
+   "kızdı",
+   "nyt",
+   "otomo",
+   "pazar",
+   "tan",
+   "trump",
+   "yasak",
+   "yasay",
+   "çin"
+  ],
+  "breaking": false,
+  "id": "20261231-1520-9161",
+  "headline": "Trump, Çin otomobillerinin ABD'ye girişini 2042'ye kadar yasaklayan yasayı imzaladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1520-9161.jpg",
+  "groups": 5,
+  "ig": "17886240480549048"
  }
 ]

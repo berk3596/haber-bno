@@ -1,6 +1,6 @@
 {
- "at": "2026-12-31T12:10:05.778828+00:00",
- "items": 642,
+ "at": "2026-12-31T12:20:05.783634+00:00",
+ "items": 643,
  "recent": 618,
  "clusters": 473,
  "errors": {},
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 15
  },
  "top": [
   {
@@ -33,7 +33,20 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
    "score": 0
   },
   {
@@ -64,30 +77,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "bbc",
     "dw",
@@ -97,6 +86,28 @@
    "tips": [],
    "title": "Trump'tan Çin'i kızdıracak hamle: 2042'ye kadar yasakladı",
    "score": 13.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
+   "score": 0
   },
   {
    "groups": [
@@ -133,35 +144,81 @@
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
-    "turkuvaz"
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
-   "title": "İki genç futbolcunun hikayeleri yarım kaldı",
+   "title": "Erzurum'da kaza yapan otobüsün son görüntüsü: Bingöl'de mola vermişler",
    "score": 7.5
   },
   {
    "groups": [
     "ciner",
-    "cumhuriyet",
-    "sozcu"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
-   "score": 0
+   "title": "SON DAKİKA! Denizli'de feci kaza: Yılbaşı planı yarım kalan iki genç futbolcu hayatını kaybetti!",
+   "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1520-9161",
+   "headline": "Trump, Çin otomobillerinin ABD'ye girişini 2042'ye kadar yasaklayan yasayı imzaladı",
+   "summary": "ABD Başkanı Donald Trump, Çin menşei otomobillerin 2042'ye kadar ABD'ye ithal edilmesini, ülkede üretilmesini ve satılmasını yasaklayan yasayı imzaladı. Kuzey Kore, Rusya ve İran'da üretilen araçları da kapsayan düzenleme, Ticaret Bakanlığına yasağı süresiz uzatma yetkisi veriyor.",
+   "x_text": "Trump, Çin otomobillerinin ABD'ye girişini 2042'ye kadar yasaklayan yasayı imzaladı. Kuzey Kore, Rusya ve İran'da üretilen araçları da kapsayan düzenleme, Ticaret Bakanlığına yasağı süresiz uzatma yetkisi veriyor.\n\nKaynak: Sabah, TRT Haber",
+   "category": "Dünya",
+   "hashtags": [
+    "abd",
+    "trump",
+    "otomotiv",
+    "dünya"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "White House Washington DC",
+    "must": [
+     "White",
+     "House"
+    ],
+    "alt": [
+     "US Capitol Washington DC"
+    ]
+   },
+   "photo": null,
+   "icon": "dunya",
+   "sources": [
+    "Sabah",
+    "TRT Haber",
+    "BBC Türkçe",
+    "DW Türkçe",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "bbc",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.sabah.com.tr/dunya/trumptan-cini-kizdiracak-hamle-2042ye-kadar-yasakladi-7733580",
+    "https://www.trthaber.com/haber/dunya/nyt-trump-cin-otomobillerini-2042ye-kadar-yasaklayan-yasayi-imzaladi-968619.html",
+    "https://www.bbc.com/turkce/articles/c670058zzqnko?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/tr/trump-çin-otomobillerinin-abd-ye-ithalatını-yasakladı/a-80325255?maca=tur-rss-tur-all-1495-rdf",
+    "https://www.aa.com.tr/tr/dunya/nyt-trump-cin-otomobillerini-2042ye-kadar-yasaklayan-yasayi-imzaladi/4176922"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1520-9161.jpg",
+   "reel": "17886240480549048",
+   "ig": "17886240480549048",
+   "x": "6b3649472d966fc1e32c650c",
+   "story": "18035407193879181"
+  }
+ ],
  "summary": null
 }
