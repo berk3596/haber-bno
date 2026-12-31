@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T07:20:05.790625+00:00",
- "items": 644,
+ "at": "2026-12-31T07:30:05.618423+00:00",
+ "items": 643,
  "recent": 616,
- "clusters": 441,
+ "clusters": 443,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -52,7 +52,7 @@
     "tip_bpt"
    ],
    "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
-   "score": 12.1
+   "score": 11.93
   },
   {
    "groups": [
@@ -63,41 +63,48 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Son dakika Manisa'da deprem mi oldu? Az önce deprem Manisa'da nerede oldu? Manisa deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
+   "title": "Son dakika Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
    "score": 0
   },
   {
    "groups": [
+    "aa",
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "ciner"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs faciası öncesi yolcuların son görüntüleri ortaya çıktı",
-   "score": 9.0
+   "title": "İddia: Trump, İran'a yeniden saldıracak",
+   "score": 9.5
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Adana'da geri dönüşüm tesisinde çıkan yangın korkuttu",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
     "ciner",
     "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "32 ayrı suç dosyası bulunuyor: 62 yıl hapis cezası bulunan firari yakalandı",
+   "title": "Bazı illerde eğitime kar engeli",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sigara ve akaryakıtta ÖTV düzenlemesi",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki tur otobüsü kazası sonrası siyasilerden taziye mesajları",
+   "score": 7.0
   },
   {
    "groups": [
@@ -121,43 +128,33 @@
   },
   {
    "groups": [
-    "albayrak",
     "demiroren",
-    "trt"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan imzaladı: AYM’nin ilk başörtülü üyesi Şükran Doğan oldu",
+   "title": "VAR MISIN YOK MUSUN YILBAŞI ÖZEL NE ZAMAN, SAAT KAÇTA? Esra Erol'un sunduğu yılbaşı özel bölümünde hangi ünlüler yarışacak? ATV yılbaşı özel programının konukları kimler?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Geri dönüşüm tesisini alevler sardı: TOMA'lar da müdahale etti",
    "score": 7.0
   },
   {
    "groups": [
     "albayrak",
-    "ciner",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Bir kaza haberi de Kars’tan: Cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu 3 kişi öldü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bitcoin yılın son günü 51 bin doların üzerine çıktı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sigaranın ÖTV'sinde yeni düzenleme",
-   "score": 9.0
+   "title": "AYM üyeliğine Şükran Doğan seçildi",
+   "score": 7.0
   }
  ],
  "picks": [],
