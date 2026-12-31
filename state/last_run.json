@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T15:40:05.783522+00:00",
+ "at": "2026-12-31T15:50:05.764339+00:00",
  "items": 648,
  "recent": 619,
- "clusters": 459,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,19 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "ciner",
@@ -46,19 +33,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında 502 kişiden DNA örneği alındı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "bbc",
+    "ciner",
     "demiroren",
     "dogus",
-    "dw"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
+   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
@@ -70,8 +58,8 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
-   "score": 11.5
+   "title": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+   "score": 0
   },
   {
    "groups": [
@@ -81,30 +69,49 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dw",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (15)",
    "score": 0
   },
   {
    "groups": [
     "ciner",
     "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Eskişehir’de uyuşturucuyla yakalanan şüpheli tutuklandı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Uludağ'da teleski sırasında \"önüne geçme\" tartışması kavgaya dönüştü",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Son dakika... Dışişleri Bakanlığından İsrail’in Suriye’ye yönelik saldırılarına kınama",
-   "score": 11.5
+   "title": "Ilgar Dağı Geçidi ağır tonajlı araçlara kapatıldı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -118,22 +125,12 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
+    "bbc",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı",
+   "title": "2026 yılının kelimesi gerçeklik oldu",
    "score": 0
   },
   {
@@ -143,85 +140,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
-   "score": 9.0
+   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "score": 0
   },
   {
    "groups": [
     "aa",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
-   "score": 9.5
-  }
- ],
- "picks": [
-  {
-   "id": "20261231-1840-1572",
-   "headline": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde önemli mesafeler katettik",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, yayımladığı yeni yıl video mesajında \"Terörsüz Türkiye\" sürecinde önemli mesafeler katedildiğini belirtti. Erdoğan, 2026'nın ilk üç çeyreğinde ekonominin yüzde 2,6 büyüdüğünü, kasım itibarıyla yıllık ihracatın 288 milyar dolara, turizm gelirinin 66,4 milyar dolara ulaştığını açıkladı.",
-   "x_text": "Cumhurbaşkanı Erdoğan: Terörsüz Türkiye sürecinde önemli mesafeler katettik\n\nCumhurbaşkanı Erdoğan yeni yıl mesajında, 2026'nın ilk üç çeyreğinde ekonominin %2,6 büyüdüğünü ve yıllık ihracatın 288 milyar dolara ulaştığını bildirdi.\n\nKaynak: Hürriyet, Sözcü",
-   "category": "Siyaset",
-   "hashtags": [
-    "erdogan",
-    "yeniyil",
-    "turkiye",
-    "ekonomi"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Recep Tayyip Erdoğan",
-    "must": [
-     "Recep",
-     "Erdoğan"
-    ],
-    "alt": [
-     "Recep Tayyip Erdogan"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg/1920px-Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg",
-    "title": "File:Recep Tayyip Erdoğan İstanbul Fatih Fen ve Anadolu liseleri tebrik mesajı.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "AkademisyenX",
-    "w": 2448,
-    "h": 3264
-   },
-   "icon": "siyaset",
-   "sources": [
-    "Hürriyet",
-    "Sözcü",
-    "Sabah",
-    "TRT Haber",
-    "Yeni Şafak"
-   ],
-   "groups": [
-    "albayrak",
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.hurriyet.com.tr/dunya/azerbaycandan-turkiyeye-taziye-mesaji-43433103",
-    "https://www.sozcu.com.tr/azerbaycan-dan-turkiye-ye-taziye-mesaji-p395249",
-    "https://www.sabah.com.tr/gundem/2026/12/31/baskan-erdogandan-yeni-yil-mesaji-krizlerin-etkilerinden-buyuk-olcude-korunduk",
-    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html",
-    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-terorsuz-turkiye-surecinde-cok-onemli-mesafeler-katettik-968599.html",
-    "https://www.yenisafak.com/gundem/cumhurbaskani-erdogandan-yeni-yil-mesaji-turkiyeyi-savas-ve-krizlerden-uzak-tuttuk-4887477"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1840-1572.jpg",
-   "reel": "17920547811657492",
-   "ig": "17920547811657492",
-   "x": "6b3678245871fb99d5eee9dc",
-   "story": "18157918873553551"
+   "title": "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
+   "score": 9.0
   }
  ],
+ "picks": [],
  "summary": null
 }
