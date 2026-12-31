@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T06:00:05.645508+00:00",
- "items": 642,
- "recent": 613,
- "clusters": 441,
+ "at": "2026-12-31T06:10:05.594601+00:00",
+ "items": 639,
+ "recent": 610,
+ "clusters": 442,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -29,14 +29,15 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "medyascope",
+    "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Erzurum'un Tortum ilçesinde yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsünün şarampole yuvarlanması sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.",
-   "score": 15.77
+   "score": 17.6
   },
   {
    "groups": [
@@ -49,6 +50,17 @@
    "tips": [],
    "title": "Son dakika Manisa'da deprem mi oldu? Az önce deprem Manisa'da nerede oldu? Manisa deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sigara ve akaryakıtta yeni ÖTV düzenlemesi! İlk 6 ay geçerli olacak",
+   "score": 11.5
   },
   {
    "groups": [
@@ -76,34 +88,42 @@
    "groups": [
     "aa",
     "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
-   "score": 11.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bir kaza haberi de Kars’tan: Cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu 3 kişi öldü",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
     "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "31 ARALIK YILBAŞI HAVA DURUMU| Bugün Hava Nasıl Olacak? İstanbul, İzmir, Ankara Yılbaşı Hava Tahminleri: Meteoroloji Yağmur ve Kar Yağacak İlleri Açıkladı!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "medyascope",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD Büyükelçisi Barrack'tan S-400 ve F-35 açıklaması",
+   "score": 7.5
   },
   {
    "groups": [
@@ -134,26 +154,6 @@
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Sigara ve akaryakıtta ÖTV düzenlemesi",
-   "score": 9.5
   }
  ],
  "picks": [],
