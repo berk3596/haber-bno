@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T03:40:05.710231+00:00",
- "items": 647,
- "recent": 614,
+ "at": "2026-12-31T03:50:05.709901+00:00",
+ "items": 648,
+ "recent": 615,
  "clusters": 435,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 76,
+  "Hürriyet": 77,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -46,7 +46,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
+   "title": "7 ilde eğitime kar engeli",
    "score": 14.0
   },
   {
@@ -57,18 +57,7 @@
     "dogus"
    ],
    "tips": [],
-   "title": "Erzurum'da kaza! 23 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "ABD'den Türkiye'ye F-35 mesajı",
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -99,18 +88,8 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala",
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
   },
   {
    "groups": [
@@ -124,33 +103,53 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
+    "albayrak",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Grok'un eğitiminde Anthropic iddiası: Gizlice kullanıldı",
+   "title": "Kars'ta şarampole yuvarlanan araçtaki 3 kişi öldü",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
    "score": 9.0
   },
   {
    "groups": [
     "aa",
     "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
-   "score": 9.5
+   "title": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor",
+   "score": 9.0
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü",
-   "score": 7.5
+   "title": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını açıkladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Küba lideri DiazCanel'den ABD'ye Boyun eğmeyeceğiz mesajı",
+   "score": 9.0
   }
  ],
  "picks": [],
