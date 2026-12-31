@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T09:40:05.661925+00:00",
- "items": 643,
+ "at": "2026-12-31T09:50:05.588102+00:00",
+ "items": 644,
  "recent": 620,
- "clusters": 480,
+ "clusters": 482,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,22 +25,20 @@
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
-    "bbc",
-    "cumhuriyet",
     "demiroren",
-    "dw",
+    "dogus",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
-   "title": "Erzurum'un Tortum ilçesinde yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsünün şarampole yuvarlanması sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.",
-   "score": 0
+   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
+   "score": 11.52
   },
   {
    "groups": [
-    "albayrak",
     "bbc",
     "ciner",
     "cumhuriyet",
@@ -55,7 +53,6 @@
   },
   {
    "groups": [
-    "albayrak",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -64,21 +61,7 @@
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
-   "score": 13.5
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 11.68
+   "score": 0
   },
   {
    "groups": [
@@ -94,6 +77,42 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dw",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Erzurum'da tur otobüsü uçuruma yuvarlandı: 23 ölü 25 yaralı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasından geriye kalan görüntü:",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kediye tekme atan market yöneticisine ibretlik ceza",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -106,53 +125,13 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
+    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Türk basketbolunda 2026 yılı böyle geçti!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA… Erzurum’daki tur otobüsü faciasında 23 ölü! Görgü tanığı kazayı anlattı: Takla ata ata düştü!",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Geri dönüşüm tesisinde yangın",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Van'ın 3 ilçesinde tüm okullar, bir ilçede ise taşımalı eğitime kar tatili",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kediye tekme atan çalışana anlamlı ceza",
-   "score": 7.0
+   "title": "Erzurum'daki otobüs kazasından kurtulan yolcunun iddiası: \"Şoför gaza basınca duramadı\"",
+   "score": 7.5
   },
   {
    "groups": [
@@ -163,76 +142,28 @@
    "tips": [],
    "title": "2026 yılının kelimesi gerçeklik oldu",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261231-1240-7994",
-   "headline": "Cumhurbaşkanı Erdoğan yeni yıl mesajında 2026 yılı ekonomik verilerini değerlendirdi",
-   "summary": "Cumhurbaşkanı Erdoğan, yayımladığı yeni yıl mesajında Türkiye ekonomisinin 2026'nın ilk üç çeyreğinde yüzde 2,6 büyüdüğünü açıkladı. Yıllıklandırılmış milli gelirin 1,8 trilyon dolara ulaştığını belirten Erdoğan, ihracatta 288 milyar dolar seviyesinin aşıldığını ve turizm gelirlerinin 66,4 milyar dolara ulaştığını kaydetti.",
-   "x_text": "Cumhurbaşkanı Erdoğan yeni yıl mesajında 2026 verilerini paylaştı: Türkiye ekonomisi ilk 3 çeyrekte yüzde 2,6 büyüyerek 1,8 trilyon dolara ulaştı, yıllık ihracat 288 milyar doları, turizm geliri ise 66,4 milyar doları buldu.\n\nKaynak: NTV, Habertürk",
-   "category": "Siyaset",
-   "hashtags": [
-    "erdoğan",
-    "ekonomi",
-    "yeniyıl",
-    "türkiye"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Recep Tayyip Erdoğan",
-    "must": [
-     "Recep",
-     "Erdoğan"
-    ],
-    "alt": [
-     "Recep Tayyip Erdogan"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg/1920px-Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg",
-    "title": "File:Recep Tayyip Erdoğan İstanbul Fatih Fen ve Anadolu liseleri tebrik mesajı.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "AkademisyenX",
-    "w": 2448,
-    "h": 3264
-   },
-   "icon": "siyaset",
-   "sources": [
-    "NTV",
-    "Habertürk",
-    "CNN Türk",
-    "Hürriyet",
-    "Sözcü",
-    "Yeni Şafak",
-    "Cumhuriyet"
-   ],
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
+    "aa",
+    "medyascope",
+    "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-yeni-yil-mesaji-turk-ekonomisi-2026-yili-boyunca-buyumeye-devam-etti-1758132",
-    "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogandan-yeni-yil-mesaji-3939167",
-    "https://www.cnnturk.com/video/turkiye/cumhurbaskani-erdogandan-yeni-yil-mesaji-2027de-firtina-durulacak-3517780",
-    "https://www.hurriyet.com.tr/gundem/turkiyeyi-krizlerden-koruduk-cumhurbaskani-erdogandan-yeni-yil-mesaji-turk-ekonomisi-guclenmeye-devam-etti-43433012",
-    "https://www.sozcu.com.tr/cumhurbaskani-erdogan-dan-yeni-yil-mesaji-p395176",
-    "https://www.sozcu.com.tr/cumhurbaskani-erdogan-in-yeni-yil-programi-belli-oldu-p395127"
+   "title": "Trump, ABD'den Somali'ye para transferini yasaklayan kararnameyi imzaladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "turkuvaz"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1240-7994.jpg",
-   "reel": "18003883019830892",
-   "ig": "18003883019830892",
-   "x": "6b3623531ce30ac4b7645b95",
-   "story": "17984476035156166"
+   "tips": [],
+   "title": "S-400'ler hangi ülkeye gönderildi? MSB: Güvenlik nedeniyle açıklanmayacak",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
