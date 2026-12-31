@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T11:20:05.737101+00:00",
+ "at": "2026-12-31T11:30:05.769763+00:00",
  "items": 644,
- "recent": 622,
- "clusters": 480,
+ "recent": 621,
+ "clusters": 479,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -23,21 +23,6 @@
   "BPT (ipucu)": 14
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
-   "score": 0
-  },
   {
    "groups": [
     "albayrak",
@@ -63,7 +48,20 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
    "score": 0
   },
   {
@@ -84,34 +82,34 @@
    "groups": [
     "albayrak",
     "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
+    "dw",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
+   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (6)",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "bbc",
+    "cumhuriyet",
     "demiroren",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Trump imzaladı: ABD'den Çin otomobillerine 15 yıllık yasak",
-   "score": 11.5
+   "title": "SON DAKİKA… Erzurum’daki tur otobüsü faciasında 23 ölü! Görgü tanığı kazayı anlattı: Takla ata ata düştü!",
+   "score": 9.5
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
-   "score": 7.0
+   "title": "75 ildeki uyuşturucu operasyonlarında 906 şüpheli tutuklandı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -126,16 +124,6 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'da kaza yapan otobüsün son görüntüsü: Bingöl'de mola vermişler",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
     "dogus",
     "trt"
    ],
@@ -145,23 +133,33 @@
   },
   {
    "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
+    "ciner",
+    "cumhuriyet",
+    "sozcu"
    ],
    "tips": [],
-   "title": "SON DAKİKA… Erzurum’daki tur otobüsü faciasında 23 ölü! Görgü tanığı kazayı anlattı: Takla ata ata düştü!",
+   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
    "score": 7.0
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Ev, arsa ve tapu satışında yeni dönem! \"Güvenli ödeme sistemi\" 1 Ocak'ta zorunlu oluyor",
+   "title": "Emine Erdoğan'dan yeni yıl mesajı: \"İyiliğin ve hakkaniyetin çoğaldığı bir yıl olsun\"",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İç savaşın ayak sesleri mi? İsrailli bakandan şok iddia: 'Netanyahu kan istiyor'",
+   "score": 9.0
   }
  ],
  "picks": [],
