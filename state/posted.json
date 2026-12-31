@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-12-29T19:20:05.751184+03:00",
-  "at_utc": "2026-12-29T16:20:05.751184+00:00",
-  "stems": [
-   "ait",
-   "bildi",
-   "duyur",
-   "ele",
-   "gemin",
-   "geçir",
-   "googl",
-   "kodla",
-   "model",
-   "saldı",
-   "siber",
-   "skand",
-   "çalın"
-  ],
-  "breaking": false,
-  "id": "20261229-1920-2564",
-  "headline": "Google'ın bulut test ortamına siber saldırı: Gemini kodları ele geçirildi",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1920-2564.jpg",
-  "groups": 5,
-  "ig": "18447643846196570"
- },
- {
   "at": "2026-12-29T20:10:05.719472+03:00",
   "at_utc": "2026-12-29T17:10:05.719472+00:00",
   "stems": [
@@ -1466,5 +1440,28 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1840-1572.jpg",
   "groups": 5,
   "ig": "17920547811657492"
+ },
+ {
+  "at": "2026-12-31T19:20:06.357500+03:00",
+  "at_utc": "2026-12-31T16:20:06.357500+00:00",
+  "stems": [
+   "belli",
+   "duyur",
+   "günce",
+   "harca",
+   "kulüp",
+   "lig",
+   "limit",
+   "süper",
+   "takım",
+   "tff"
+  ],
+  "breaking": false,
+  "id": "20261231-1920-7403",
+  "headline": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1920-7403.jpg",
+  "groups": 3,
+  "ig": "18116057258258205"
  }
 ]

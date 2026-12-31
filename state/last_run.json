@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T16:10:42.453099+00:00",
+ "at": "2026-12-31T16:20:06.357500+00:00",
  "items": 647,
- "recent": 618,
- "clusters": 456,
+ "recent": 617,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,22 +20,9 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 16
+  "BPT (ipucu)": 17
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -52,24 +39,27 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
     "demiroren",
+    "dogus",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
     "ciner",
-    "dogus",
-    "trt"
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "score": 0
   },
   {
@@ -80,18 +70,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (15)",
    "score": 0
   },
   {
    "groups": [
+    "cumhuriyet",
     "demiroren",
-    "dogus",
-    "trt"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 7.5
+   "title": "İstanbul'da yeni yıl öncesi trafik yoğunluğu yüzde 80'e ulaştı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -120,7 +110,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı",
+   "title": "Bakan Çiftçi, yılbaşında görevli personele telsizden seslendi",
    "score": 0
   },
   {
@@ -130,18 +120,28 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
+   "title": "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
    "score": 9.0
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren"
+    "bbc",
+    "dw",
+    "trt"
    ],
    "tips": [],
-   "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
-   "score": 9.5
+   "title": "NYT: Trump, Çin otomobillerini 2042'ye kadar yasaklayan yasayı imzaladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ankara ve İstanbul'un simge noktalarına Filistin kefiyesi asıldı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -154,6 +154,64 @@
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1920-7403",
+   "headline": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
+   "summary": "TFF Kulüp Lisans Kurulu, 2026-2027 sezonu ikinci transfer dönemi öncesi harcama limitlerini güncelledi. En yüksek harcama limiti 11,69 milyar lirayla Galatasaray'ın olurken, sarı-kırmızılı kulübü 11,41 milyar lirayla Fenerbahçe takip etti. En düşük limit ise 925,6 milyon lirayla Kasımpaşa'da kaldı.",
+   "x_text": "TFF, Süper Lig'de ikinci transfer dönemi takım harcama limitlerini açıkladı. 11,69 milyar lirayla Galatasaray en yüksek harcama limitine sahip kulüp olurken, Fenerbahçe 11,41 milyar lirayla ikinci sırada yer aldı.\n\nKaynak: Hürriyet, Cumhuriyet",
+   "category": "Spor",
+   "hashtags": [
+    "süperlig",
+    "tff",
+    "futbol",
+    "transfer"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Turkish Football Federation headquarters",
+    "must": [
+     "Federation"
+    ],
+    "alt": [
+     "Riva TFF",
+     "Turkish Football Federation"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/TFFRivaFacility_%281%29.jpg/1920px-TFFRivaFacility_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:TFFRivaFacility_(1).jpg",
+    "title": "File:TFFRivaFacility (1).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "CeeGee",
+    "w": 4928,
+    "h": 3264
+   },
+   "icon": "spor",
+   "sources": [
+    "Hürriyet",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://www.hurriyet.com.tr/sporarena/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi-43433535",
+    "https://www.cumhuriyet.com.tr/spor/tff-duyurdu-1-lig-de-harcama-limitleri-belli-oldu-2569660",
+    "https://www.cumhuriyet.com.tr/spor/tff-acikladi-super-lig-kuluplerinin-harcama-limitleri-belli-oldu-2569635",
+    "https://www.aa.com.tr/tr/spor/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi/4177179"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1920-7403.jpg",
+   "reel": "18116057258258205",
+   "ig": "18116057258258205",
+   "x": "6b3681345ba8f613238c51f0"
+  }
+ ],
  "summary": null
 }
