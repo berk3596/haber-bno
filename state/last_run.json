@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T22:30:05.749864+00:00",
+ "at": "2026-12-31T22:40:05.786236+00:00",
  "items": 646,
- "recent": 623,
+ "recent": 624,
  "clusters": 474,
  "errors": {},
  "counts": {
@@ -25,6 +25,19 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "dw",
@@ -34,28 +47,6 @@
     "tip_bpt"
    ],
    "title": "Millî Muharip Uçak KAAN’ın 2026 yılının son gününde gerçekleştirdiği test uçuşundan yeni görüntüler paylaşıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
@@ -78,17 +69,6 @@
    ],
    "tips": [],
    "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "score": 0
   },
   {
@@ -123,19 +103,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 4.98
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Türkiye, 2027 yılına girdi",
-   "score": 6.0
+   "score": 4.81
   },
   {
    "groups": [
@@ -149,13 +117,43 @@
   },
   {
    "groups": [
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "ciner",
+    "dogus"
    ],
    "tips": [],
-   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu",
+   "score": 9.0
   }
  ],
  "picks": [],
