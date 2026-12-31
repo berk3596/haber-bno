@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T20:20:05.869983+00:00",
+ "at": "2026-12-31T20:30:05.905384+00:00",
  "items": 649,
- "recent": 621,
- "clusters": 468,
+ "recent": 623,
+ "clusters": 470,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -83,6 +83,18 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
+   "score": 6.98
+  },
+  {
+   "groups": [
     "aa",
     "dogus",
     "trt"
@@ -134,22 +146,12 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "cumhuriyet"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Emekli zammı için tarih belli oldu",
-   "score": 7.5
   }
  ],
  "picks": [],
