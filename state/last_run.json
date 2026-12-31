@@ -1,20 +1,18 @@
 {
- "at": "2026-12-31T05:40:05.595791+00:00",
- "items": 634,
- "recent": 602,
- "clusters": 424,
- "errors": {
-  "Sabah https://www.sabah.com.tr/rss/anasayfa.xml": "HTTPError('403 Client Error: Forbidden for url: https://www.sabah.com.tr/rss/anasayfa.xml')"
- },
+ "at": "2026-12-31T05:50:05.596465+00:00",
+ "items": 645,
+ "recent": 614,
+ "clusters": 433,
+ "errors": {},
  "counts": {
   "AA": 30,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
-  "Sabah": 0,
+  "Sabah": 10,
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
@@ -27,37 +25,43 @@
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
-    "ciner",
     "cumhuriyet",
     "demiroren",
+    "dogus",
+    "medyascope",
     "sozcu",
     "trt"
    ],
-   "tips": [],
-   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
-   "score": 14.0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Erzurum'un Tortum ilçesinde yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsünün şarampole yuvarlanması sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.",
+   "score": 19.94
   },
   {
    "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 9.5
+   "title": "Manisa'da 3.6 büyüklüğünde deprem!",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "trt"
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
    ],
    "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "title": "MSB duyurdu: S-400’ler Türkiye’den ayrıldı",
    "score": 0
   },
   {
@@ -73,17 +77,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bir kaza haberi de Kars’tan: Cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu 3 kişi öldü",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "sozcu",
@@ -95,42 +88,23 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
-    "dogus"
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
+   "title": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Mizgin Türk için taziye mesajı: Ahmet Türk'ün acısını paylaşıyorum",
    "score": 0
   },
   {
    "groups": [
-    "dogus",
+    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
+   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
    "score": 0
   },
   {
@@ -145,81 +119,45 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
+    "ciner",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da tur otobüsünün şarampole devrildiği kazada 23 kişi hayatını kaybetti: Olay yerinden görüntüler",
-   "score": 9.0
-  }
- ],
- "picks": [
+   "title": "Bazı illerde eğitime kar engeli",
+   "score": 0
+  },
   {
-   "id": "20261231-0840-8712",
-   "headline": "Ankara'da 60 yıl hapis cezası bulunan firari yakalandı",
-   "summary": "Ankara'da düzenlenen operasyonda, nitelikli yağma suçundan hakkında 60 yıl 7 ay 15 gün kesinleşmiş hapis cezası bulunan S.K. yakalandı. İşlemlerinin ardından adliyeye sevk edilen şüpheli tutuklandı.",
-   "x_text": "Ankara'da düzenlenen operasyonda, nitelikli yağma suçundan hakkında 60 yıl 7 ay 15 gün kesinleşmiş hapis cezası bulunan S.K. yakalanarak cezaevine gönderildi.\n\nKaynak: CNN Türk, Yeni Şafak",
-   "category": "Gündem",
-   "hashtags": [
-    "ankara",
-    "gündem",
-    "asayiş"
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
    ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Etimesgut Ankara",
-    "must": [
-     "Ankara"
-    ],
-    "alt": [
-     "Ankara city"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ankara%2C_Etimesgut%2C_%C5%9Ea%C5%9Fmaz_Bulvar%C4%B1.JPG/1920px-Ankara%2C_Etimesgut%2C_%C5%9Ea%C5%9Fmaz_Bulvar%C4%B1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Ankara,_Etimesgut,_%C5%9Ea%C5%9Fmaz_Bulvar%C4%B1.JPG",
-    "title": "File:Ankara, Etimesgut, Şaşmaz Bulvarı.JPG",
-    "license": "CC BY-SA 3.0",
-    "artist": "İdvadimela",
-    "w": 2560,
-    "h": 1920
-   },
-   "icon": "yargi",
-   "sources": [
-    "CNN Türk",
-    "Yeni Şafak",
-    "TRT Haber",
-    "Hürriyet",
-    "Sözcü",
-    "Cumhuriyet",
-    "Habertürk"
+   "tips": [],
+   "title": "48 saatlik ateşkes başladı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
    ],
+   "tips": [],
+   "title": "ABD'den Türkiye'ye F-35 mesajı",
+   "score": 9.0
+  },
+  {
    "groups": [
     "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.cnnturk.com/turkiye/60-yil-hapisle-araniyordu-ankarada-yakalandi-3517663",
-    "https://www.yenisafak.com/video/gundem/32-ayri-suc-dosyasi-bulunuyor-62-yil-hapis-cezasi-bulunan-firari-yakalandi-4887365",
-    "https://www.trthaber.com/haber/turkiye/ankarada-60-yil-7-ay-kesinlesmis-hapis-cezasi-bulunan-hukumlu-yakalandi-968539.html",
-    "https://www.hurriyet.com.tr/gundem/ankarada-60-yil-hapisle-aranan-hukumlu-yakalandi-43432634",
-    "https://www.sozcu.com.tr/60-yil-7-ay-cezasi-vardi-ankara-da-yakalandi-p395065",
-    "https://www.cumhuriyet.com.tr/turkiye/kirikkale-de-3-firari-hukumlu-yakalandi-2569458"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0840-8712.jpg",
-   "reel": "18114739886204869",
-   "ig": "18114739886204869",
-   "x": "6b35eb302d966fc1e3036259",
-   "story": "18127176082994177"
+   "title": "Bir kaza haberi de Kars’tan: Cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu 3 kişi öldü",
+   "score": 7.5
   }
  ],
+ "picks": [],
  "summary": null
 }
