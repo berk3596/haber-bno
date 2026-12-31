@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T09:20:05.607563+00:00",
- "items": 639,
- "recent": 617,
- "clusters": 478,
+ "at": "2026-12-31T09:30:05.636034+00:00",
+ "items": 640,
+ "recent": 618,
+ "clusters": 477,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,9 +20,39 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 15
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Erzurum'un Tortum ilçesinde yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsünün şarampole yuvarlanması sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
+   "score": 0
+  },
   {
    "groups": [
     "ciner",
@@ -38,39 +68,49 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Erzurum'un Tortum ilçesinde yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsünün şarampole yuvarlanması sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasından geriye kalan görüntü:",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında tur firmasının sahibi de yaşamını yitirmiş",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Adana'da geri dönüşüm tesisinde çıkan yangın korkuttu",
+   "score": 9.0
   },
   {
    "groups": [
@@ -85,17 +125,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Erzurum’da katliam gibi kaza... Tur otobüsü uçuruma yuvarlandı: 23 ölü, 26 yaralı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "trt"
@@ -104,27 +133,7 @@
     "tip_bpt"
    ],
    "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 7.52
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında tur firmasının sahibi de yaşamını yitirmiş",
-   "score": 7.5
+   "score": 7.35
   },
   {
    "groups": [
@@ -149,12 +158,12 @@
   {
    "groups": [
     "albayrak",
-    "sozcu",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "İletişim Başkanı Duran'dan Erzurum'daki kazada hayatını kaybedenler için başsağlığı mesajı",
-   "score": 0
+   "title": "AYM üyeliğine Şükran Doğan seçildi",
+   "score": 7.0
   }
  ],
  "picks": [],
