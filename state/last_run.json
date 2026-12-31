@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T04:30:35.003740+00:00",
- "items": 628,
- "recent": 595,
- "clusters": 422,
+ "at": "2026-12-31T04:40:05.667646+00:00",
+ "items": 646,
+ "recent": 613,
+ "clusters": 442,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 57,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,19 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 16.0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus",
@@ -50,17 +37,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
-   "score": 10.0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "demiroren",
@@ -69,6 +45,17 @@
    "tips": [],
    "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
    "score": 11.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -93,12 +80,32 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
    "score": 7.5
   },
   {
@@ -140,16 +147,6 @@
    "tips": [],
    "title": "ABD'den Türkiye'ye F-35 mesajı",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
   }
  ],
  "picks": [],
