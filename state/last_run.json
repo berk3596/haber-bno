@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T16:00:05.766776+00:00",
+ "at": "2026-12-31T16:10:05.759741+00:00",
  "items": 647,
  "recent": 618,
- "clusters": 453,
+ "clusters": 455,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -51,7 +51,6 @@
   },
   {
    "groups": [
-    "albayrak",
     "demiroren",
     "sozcu",
     "trt",
@@ -59,17 +58,6 @@
    ],
    "tips": [],
    "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
   },
   {
@@ -85,6 +73,17 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erdoğan Mehmetçiklerin yeni yılını kutladı: \"KAAN’dan KIZILELMA’ya ordumuzu donatıyoruz\"",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "trt"
@@ -92,16 +91,6 @@
    "tips": [],
    "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
-   "score": 7.0
   },
   {
    "groups": [
@@ -126,12 +115,22 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "trt"
+    "albayrak",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı",
+   "title": "Kars Harakani Havalimanı'nın yeni pisti ilk uçuşla hizmete girdi",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs faciasından kurtulan yolcu dehşet anlarını anlattı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -140,8 +139,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
-   "score": 9.0
+   "title": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı",
+   "score": 0
   },
   {
    "groups": [
