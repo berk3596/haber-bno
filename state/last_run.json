@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T04:50:05.616637+00:00",
- "items": 646,
- "recent": 613,
- "clusters": 442,
+ "at": "2026-12-31T05:00:05.618072+00:00",
+ "items": 644,
+ "recent": 611,
+ "clusters": 440,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,40 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
-   "score": 11.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "bbc",
     "ciner",
     "demiroren",
@@ -70,6 +36,28 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ankara'da 60 yıl 7 ay kesinleşmiş hapis cezası bulunan hükümlü yakalandı",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "sozcu",
@@ -77,48 +65,47 @@
    ],
    "tips": [],
    "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
-   "score": 11.5
+   "score": 0
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "sozcu",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "32 ayrı suç dosyası bulunuyor: 62 yıl hapis cezası bulunan firari yakalandı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "31 ARALIK 2026 OKULLAR TATİL Mİ? Kars, Ağrı ve Hakkari'de 31 Aralık 2026 okul var mı, yok mu? Kar tatilli olan iller!",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
-   "score": 9.5
+   "title": "Bazı illerde eğitime kar engeli",
+   "score": 0
   },
   {
    "groups": [
     "aa",
     "ciner",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
    "title": "ABD'den Türkiye'ye F-35 mesajı",
-   "score": 0
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 7.5
   },
   {
    "groups": [
@@ -149,63 +136,23 @@
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20261231-0750-5486",
-   "headline": "Adalet Bakanlığı 1000 hakim ve savcı yardımcısı alacak",
-   "summary": "Adalet Bakanı Akın Gürlek, 1000 hakim ve savcı yardımcısı alımına ilişkin sınav ilanının yayımlandığını açıkladı. ÖSYM tarafından gerçekleştirilecek yazılı yarışma sınavı 20-21 Şubat 2027 tarihlerinde yapılacak.",
-   "x_text": "Adalet Bakanı Akın Gürlek, 800 adli yargı, 100 avukatlık mesleğinden adli yargı ve 100 idari yargı olmak üzere toplam 1000 hakim ve savcı yardımcısı alınacağını duyurdu. Sınav ilanına Resmî Gazete'den ulaşılabilecek.\n\nKaynak: Yeni Şafak, Sözcü",
-   "category": "Siyaset",
-   "hashtags": [
-    "gündem",
-    "adaletbakanlığı",
-    "sınav",
-    "haber",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of Justice of Turkey building",
-    "must": [
-     "Ministry of Justice",
-     "Turkey"
-    ],
-    "alt": [
-     "Adalet Bakanligi bina",
-     "Ankara courthouse"
-    ]
-   },
-   "photo": null,
-   "icon": "yargi",
-   "sources": [
-    "Yeni Şafak",
-    "Sözcü",
-    "TRT Haber",
-    "AA"
-   ],
    "groups": [
     "aa",
-    "albayrak",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.yenisafak.com/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-4887408",
-    "https://www.sozcu.com.tr/adalet-bakanligi-bin-hakim-ve-savci-yardimcisi-alacak-p395053",
-    "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html",
-    "https://www.aa.com.tr/tr/gundem/adalet-bakani-akin-gurlek-1000-hakim-ve-savci-yardimcisini-yargi-teskilatimiza-kazandiracagiz/4176346"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0750-5486.jpg",
-   "reel": "17937329667163166",
-   "ig": "17937329667163166",
-   "x": "6b35dfa05871fb99d5ad3060",
-   "story": "18115476770246312"
+   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
+   "score": 9.5
   }
  ],
- "summary": null
+ "picks": [],
+ "summary": {
+  "kind": "sabah",
+  "count": 5,
+  "ig": "17944526754408041",
+  "x": "6b35e1862d966fc1e3ff9aeb"
+ }
 }
