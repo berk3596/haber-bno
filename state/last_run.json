@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T03:00:05.695131+00:00",
+ "at": "2026-12-31T03:10:05.718276+00:00",
  "items": 648,
  "recent": 615,
  "clusters": 435,
@@ -34,8 +34,21 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "MHP Genel Başkanı Bahçeli'den Mizgin Türk için taziye mesajı",
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 13.5
   },
   {
    "groups": [
@@ -46,7 +59,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
+   "title": "7 ilde eğitime kar engeli",
    "score": 14.0
   },
   {
@@ -57,8 +70,30 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ErzurumArtvin kara yolunda otobüs şarampole devrildi: 23 ölü",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA... Türkiye'nin S-400 hamlesi sonrası ABD'den F-35 mesajı",
+   "score": 0
   },
   {
    "groups": [
@@ -68,6 +103,26 @@
    ],
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
    "score": 0
   },
   {
@@ -83,26 +138,6 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'den Türkiye'ye F-35 mesajı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "sozcu",
     "trt"
    ],
@@ -112,42 +147,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kars'ta otomobil şarampole yuvarlandı: 3 ölü, 3 yaralı",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
    "title": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını açıkladı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "NYT: İsrail'in İran'da çoğunlukla evleri hedef alan saldırılarında en az 400 sivil hayatını kaybetti",
    "score": 9.0
   }
  ],
