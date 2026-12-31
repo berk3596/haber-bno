@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T14:00:05.755688+00:00",
- "items": 647,
- "recent": 621,
- "clusters": 467,
+ "at": "2026-12-31T14:10:05.816548+00:00",
+ "items": 646,
+ "recent": 619,
+ "clusters": 458,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -41,6 +41,7 @@
    "groups": [
     "albayrak",
     "bbc",
+    "ciner",
     "demiroren",
     "dogus",
     "dw"
@@ -74,24 +75,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "dw",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Uludağ'da teleski sırasında tekmeli, yumruklu kavga kamerada",
+   "title": "Uludağ'da teleski sırasında \"önüne geçme\" tartışması kavgaya dönüştü",
    "score": 9.5
   },
   {
@@ -106,13 +96,23 @@
   },
   {
    "groups": [
-    "albayrak",
+    "demiroren",
     "dogus",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
    "score": 0
+  },
+  {
+   "groups": [
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Milli Muharip Uçak KAAN'ın P1 prototipi ikinci kez havalandı: Başarıyla tamamlandı!",
+   "score": 7.5
   },
   {
    "groups": [
@@ -126,33 +126,33 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "YILBAŞINDA NERELER AÇIK? 31 Aralık ve 1 Ocak çalışma saatleri rehberi: 1 Ocak Cuma günü açık olan yerler tek listede - Yılbaşı tatilinde çalışma düzeni",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
-    "sozcu",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "TÜGVA Başkanı Beşinci'den Galata Köprüsü'nde düzenlenecek Filistin yürüyüşüne katılım çağrısı",
+   "title": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
    "score": 9.0
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
+    "bbc",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "MSB, Mehmetçiğin yeni yıl mesajını paylaştı",
+   "title": "2026 yılının kelimesi gerçeklik oldu",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Rojin Kabaiş soruşturmasında 502 kişiden kan ve DNA örneği alındı",
+   "score": 7.5
   }
  ],
  "picks": [],
