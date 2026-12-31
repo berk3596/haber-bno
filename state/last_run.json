@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T17:00:05.892923+00:00",
+ "at": "2026-12-31T17:10:05.885824+00:00",
  "items": 649,
  "recent": 619,
- "clusters": 448,
+ "clusters": 453,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -91,7 +91,7 @@
    ],
    "tips": [],
    "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
-   "score": 7.5
+   "score": 0
   },
   {
    "groups": [
@@ -105,13 +105,23 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Ilgar Dağı Geçidi ağır tonajlı araçlara kapatıldı",
-   "score": 7.0
+   "title": "Kars Harakani Havalimanı'nın yeni pisti hizmete alındı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "score": 0
   },
   {
    "groups": [
@@ -142,67 +152,8 @@
    "tips": [],
    "title": "NYT: Trump, Çin otomobillerini 2042'ye kadar yasaklayan yasayı imzaladı",
    "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
-   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261231-2000-5073",
-   "headline": "Dışişleri Bakanlığı, İsrail'in Suriye'deki saldırılarını kınadı",
-   "summary": "Dışişleri Bakanlığı ile İletişim Başkanı Duran, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerine yönelik saldırılarını kınadı. Açıklamada, saldırıların uluslararası hukuku ihlal ettiği vurgulanarak İsrail'e işgal ettiği Suriye topraklarından çekilme ve 1974 anlaşmasına uyma çağrısında bulunuldu.",
-   "x_text": "Dışişleri Bakanlığı, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerine yönelik saldırılarını kınadı. Açıklamada, İsrail'in 1974 Kuvvetlerin Ayrıştırılması Anlaşması'na tam olarak uyması yönündeki çağrı yinelendi.\n\nKaynak: Sabah, TRT Haber",
-   "category": "Dünya",
-   "hashtags": [
-    "israil",
-    "suriye",
-    "disisleribakanligi",
-    "dunya"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Quneitra Syria",
-    "must": [
-     "Quneitra"
-    ],
-    "alt": [
-     "Daraa Syria",
-     "Syria"
-    ]
-   },
-   "photo": null,
-   "icon": "dunya",
-   "sources": [
-    "Sabah",
-    "TRT Haber",
-    "Sözcü"
-   ],
-   "groups": [
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.sabah.com.tr/gundem/2026/12/31/disislerinden-israilin-suriyedeki-saldirilarina-kinama",
-    "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-israilin-suriyedeki-saldirilarina-tepki-968664.html",
-    "https://www.sozcu.com.tr/son-dakika-disisleri-bakanligindan-israil-in-suriye-ye-yonelik-saldirilarina-kinama-p395279"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2000-5073.jpg",
-   "reel": "17951461245374562",
-   "ig": "17951461245374562",
-   "x": "6b368adc57624d7ef74b00da"
-  }
- ],
+ "picks": [],
  "summary": null
 }
