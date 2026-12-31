@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T16:40:05.873285+00:00",
- "items": 646,
- "recent": 615,
- "clusters": 447,
+ "at": "2026-12-31T16:50:05.873351+00:00",
+ "items": 649,
+ "recent": 618,
+ "clusters": 448,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 76,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -38,19 +38,6 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "demiroren",
@@ -59,6 +46,18 @@
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -81,18 +80,28 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (15)",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
+    "cumhuriyet",
+    "demiroren",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
-   "score": 0
+   "title": "İstanbul'da yeni yıl öncesi trafik yoğunluğu yüzde 80'e ulaştı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Ilgar Dağı Geçidi ağır tonajlı araçlara kapatıldı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -103,16 +112,6 @@
    "tips": [],
    "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "2027’ye saatler kala İstanbul’da trafik çilesi! Yoğunluk yüzde 80'e ulaştı",
-   "score": 7.0
   },
   {
    "groups": [
@@ -136,23 +135,23 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
+   "title": "Gabar'da günlük petrol üretiminde rekor kırıldı",
    "score": 0
   },
   {
    "groups": [
-    "bbc",
-    "dw",
+    "albayrak",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "NYT: Trump, Çin otomobillerini 2042'ye kadar yasaklayan yasayı imzaladı",
-   "score": 0
+   "title": "Ticaret Bakanlığı ekipleri 235,7 kg uyuşturucu ele geçirdi",
+   "score": 7.5
   }
  ],
  "picks": [],
