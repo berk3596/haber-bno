@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T13:00:05.802990+00:00",
- "items": 646,
- "recent": 621,
- "clusters": 465,
+ "at": "2026-12-31T13:10:05.772618+00:00",
+ "items": 645,
+ "recent": 619,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,6 +25,8 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "albayrak",
     "ciner",
     "demiroren",
     "dogus",
@@ -32,31 +34,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "title": "MHP lideri Bahçeli'den yeni yıl mesajı! Terörsüz Türkiye açıklaması: Tarihi fırsatın heder edilmesine göz yummayacağız",
    "score": 0
   },
   {
@@ -64,32 +42,45 @@
     "albayrak",
     "ciner",
     "demiroren",
-    "dogus"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
    "score": 0
   },
   {
    "groups": [
+    "albayrak",
+    "bbc",
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "dogus",
+    "dw"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
-   "score": 9.5
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "75 ilde uyuşturucu satıcılarına operasyon: 906 tutuklama",
+   "title": "MSB duyurdu: S-400’ler Türkiye’den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
    "score": 9.5
   },
   {
@@ -101,16 +92,27 @@
    ],
    "tips": [],
    "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı ulaşım seferlerine düzenleme",
-   "score": 11.5
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "75 ildeki uyuşturucu operasyonlarında 906 şüpheli tutuklandı",
+   "score": 9.5
   },
   {
    "groups": [
     "demiroren",
-    "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında şoförle ilgili yeni iddialar. \"Gaza basınca duramadı, 31 cezası var\"",
+   "title": "İstanbul’un simgeleri kefiye kuşandı: Galata Köprüsü ve Kız Kulesi’nden Filistin’e destek",
    "score": 7.5
   },
   {
@@ -126,16 +128,6 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'da kaza yapan otobüsün son görüntüsü: Bingöl'de mola vermişler",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
     "dogus",
     "trt"
    ],
@@ -145,79 +137,25 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dw",
-    "turkuvaz"
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
-   "score": 0
-  }
- ],
- "picks": [
+   "title": "YILBAŞINDA NERELER AÇIK? 31 Aralık ve 1 Ocak çalışma saatleri rehberi: 1 Ocak Cuma günü açık olan yerler tek listede - Yılbaşı tatilinde çalışma düzeni",
+   "score": 7.0
+  },
   {
-   "id": "20261231-1600-1041",
-   "headline": "İstanbul'da Gazze yürüyüşü nedeniyle toplu ulaşımda düzenleme",
-   "summary": "İstanbul'da Galata Köprüsü'nde düzenlenecek Gazze'ye destek yürüyüşü nedeniyle İBB, Valilik kararıyla bazı yolların trafiğe kapatılacağını ve toplu ulaşım seferlerinin yeniden düzenlendiğini açıkladı. 1 Ocak saat 08.30'da başlayacak etkinlik için İETT, Metro İstanbul ve Şehir Hatları güzergahlarında değişiklik yapıldı.",
-   "x_text": "İstanbul'da Galata Köprüsü'nde düzenlenecek Gazze yürüyüşü nedeniyle yarın saat 08.30'dan itibaren bazı yollar trafiğe kapatılacak, İETT, Metro İstanbul ve Şehir Hatları seferlerinde geçici düzenlemeye gidilecek.\n\nKaynak: TRT Haber, Yeni Şafak",
-   "category": "Yerel",
-   "hashtags": [
-    "istanbul",
-    "gundem",
-    "ulasim",
-    "gazze",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Galata Bridge Istanbul",
-    "must": [
-     "Galata",
-     "Bridge",
-     "Istanbul"
-    ],
-    "alt": [
-     "Eminonu Istanbul",
-     "Galata Koprusu"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg/1920px-Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Istanbul-_Yeni_Cami_(The_New_Mosque),_Galata_Bridge._Turkey,_Southeastern_Europe.jpg",
-    "title": "File:Panoramic view of Istanbul- Yeni Cami (The New Mosque), Galata Bridge. Turkey, Southeastern Europe.jpg",
-    "license": "CC BY-SA 3.0",
-    "artist": "Mstyslav Chernov",
-    "w": 4000,
-    "h": 1784
-   },
-   "icon": "trafik",
-   "sources": [
-    "TRT Haber",
-    "Yeni Şafak",
-    "Cumhuriyet",
-    "AA"
-   ],
    "groups": [
     "aa",
-    "albayrak",
-    "cumhuriyet",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.trthaber.com/haber/turkiye/istanbulda-gazze-yuruyusu-nedeniyle-bazi-ulasim-seferlerine-duzenleme-968622.html",
-    "https://www.yenisafak.com/gundem/istanbulda-gazze-gunu-4887373",
-    "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-gazze-yuruyusu-nedeniyle-ulasim-kisitlamasi-iett-tramvay-ve-vapur-seferleri-degisti-2569569",
-    "https://www.aa.com.tr/tr/gundem/istanbulda-gazze-yuruyusu-nedeniyle-bazi-toplu-ulasim-seferlerine-gecici-duzenleme/4176972"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1600-1041.jpg",
-   "reel": "18166465378512710",
-   "ig": "18166465378512710",
-   "x": "6b3652621ce30ac4b7791dff",
-   "story": "18128131925064250"
+   "title": "TÜGVA Başkanı Beşinci'den Galata Köprüsü'nde düzenlenecek Filistin yürüyüşüne katılım çağrısı",
+   "score": 9.0
   }
  ],
+ "picks": [],
  "summary": null
 }
