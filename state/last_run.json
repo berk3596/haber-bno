@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T03:10:05.718276+00:00",
- "items": 648,
- "recent": 615,
- "clusters": 435,
+ "at": "2026-12-31T03:20:05.701448+00:00",
+ "items": 647,
+ "recent": 614,
+ "clusters": 430,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 77,
+  "Hürriyet": 76,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,20 +26,6 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -48,7 +34,19 @@
    ],
    "tips": [],
    "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 13.5
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
   },
   {
    "groups": [
@@ -59,7 +57,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde eğitime kar engeli",
+   "title": "Eğitime kar engeli... Bazı il ve ilçelerde eğitime ara verildi",
    "score": 14.0
   },
   {
@@ -75,14 +73,14 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
     "demiroren",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "ErzurumArtvin kara yolunda otobüs şarampole devrildi: 23 ölü",
-   "score": 9.5
+   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
+   "score": 11.0
   },
   {
    "groups": [
@@ -94,6 +92,17 @@
    "tips": [],
    "title": "SON DAKİKA... Türkiye'nin S-400 hamlesi sonrası ABD'den F-35 mesajı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Erzurum'da yolcu otobüsü şarampole devrildi! ölü ve yaralılar var",
+   "score": 9.5
   },
   {
    "groups": [
@@ -138,21 +147,11 @@
   {
    "groups": [
     "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor",
+   "title": "ABD basını duyurdu! Trump İran gündemiyle kabinesini topladı",
    "score": 9.0
   }
  ],
