@@ -1,33 +1,5 @@
 [
  {
-  "at": "2026-12-30T00:00:05.726963+03:00",
-  "at_utc": "2026-12-29T21:00:05.726963+00:00",
-  "stems": [
-   "ceza",
-   "dan",
-   "deki",
-   "filis",
-   "gazze",
-   "hazır",
-   "israi",
-   "mahcu",
-   "mahçu",
-   "rap",
-   "sanat",
-   "soykı",
-   "tepki",
-   "yayın",
-   "şarkı"
-  ],
-  "breaking": false,
-  "id": "20261230-0000-2880",
-  "headline": "Ceza'dan Filistin için 'Mahcup' şarkısı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0000-2880.jpg",
-  "groups": 5,
-  "ig": "17925711855502580"
- },
- {
   "at": "2026-12-30T07:00:05.871848+03:00",
   "at_utc": "2026-12-30T04:00:05.871848+00:00",
   "stems": [
@@ -1434,5 +1406,35 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2200-721.jpg",
   "groups": 3,
   "ig": "18003039420052763"
+ },
+ {
+  "at": "2027-01-01T00:00:05.913159+03:00",
+  "at_utc": "2026-12-31T21:00:05.913159+00:00",
+  "stems": [
+   "akp",
+   "açıkl",
+   "başka",
+   "belli",
+   "den",
+   "emekl",
+   "grup",
+   "güler",
+   "ilişk",
+   "kadem",
+   "maaşl",
+   "parti",
+   "tarih",
+   "tbmm",
+   "tekli",
+   "verdi",
+   "zammı"
+  ],
+  "breaking": false,
+  "id": "20270101-0000-7087",
+  "headline": "AK Parti Grup Başkanı Güler'den emekli zammı ve kademeli emeklilik açıklaması",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0000-7087.jpg",
+  "groups": 4,
+  "ig": "18102555302221454"
  }
 ]
