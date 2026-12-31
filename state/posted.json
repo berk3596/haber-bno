@@ -1461,5 +1461,36 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2040-5128.jpg",
   "groups": 3,
   "ig": "18294263926288681"
+ },
+ {
+  "at": "2026-12-31T21:20:05.868054+03:00",
+  "at_utc": "2026-12-31T18:20:05.868054+00:00",
+  "stems": [
+   "600",
+   "bakan",
+   "bayra",
+   "bin",
+   "duyur",
+   "gabar",
+   "günlü",
+   "kırıl",
+   "müjde",
+   "petro",
+   "rekor",
+   "seviy",
+   "ulaşt",
+   "ulaşı",
+   "varil",
+   "verdi",
+   "çıktı",
+   "üreti"
+  ],
+  "breaking": false,
+  "id": "20261231-2120-8946",
+  "headline": "Gabar'da günlük petrol üretimi 86 bin 600 varil ile yılın rekorunu kırdı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2120-8946.jpg",
+  "groups": 5,
+  "ig": "18130996042907552"
  }
 ]
