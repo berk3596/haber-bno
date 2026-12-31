@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T08:40:05.741351+00:00",
- "items": 642,
- "recent": 618,
- "clusters": 466,
+ "at": "2026-12-31T08:50:05.597847+00:00",
+ "items": 643,
+ "recent": 619,
+ "clusters": 469,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -27,7 +27,6 @@
    "groups": [
     "albayrak",
     "bbc",
-    "ciner",
     "cumhuriyet",
     "demiroren",
     "dw",
@@ -37,19 +36,6 @@
     "tip_bpt"
    ],
    "title": "Erzurum'un Tortum ilçesinde yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsünün şarampole yuvarlanması sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Son dakika Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
    "score": 0
   },
   {
@@ -67,14 +53,16 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
    ],
-   "tips": [],
-   "title": "Türkiye'nin dış ticaret açığı kasımda yüzde 30,1 arttı! İthalat ihracatı geride bıraktı",
-   "score": 11.5
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasından geriye kalan görüntü:",
+   "score": 0
   },
   {
    "groups": [
@@ -89,14 +77,25 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "ciner",
     "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Ankara'da 60 yıl 7 ay kesinleşmiş hapis cezası bulunan hükümlü yakalandı",
-   "score": 0
+   "title": "Türk basketbolunda 2026 yılı böyle geçti!",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Endonezya'da 6 büyüklüğünde deprem",
+   "score": 11.5
   },
   {
    "groups": [
@@ -112,22 +111,22 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
     "dogus",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
    "title": "Erzurum'daki otobüs kazasında tur firmasının sahibi de yaşamını yitirmiş",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kediye tekme atan çalışana anlamlı ceza",
    "score": 7.5
   },
   {
@@ -142,12 +141,12 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Galatasaray için 2026 yılı başarılı geçti",
+   "title": "Türkiye'nin dış ticaret açığı kasımda yüzde 30,1 arttı! İthalat ihracatı geride bıraktı",
    "score": 7.5
   },
   {
@@ -157,7 +156,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump'ın İran'a yönelik yeni saldırıları değerlendirdiği öne sürüldü",
+   "title": "İddia: Trump, İran'a yeniden saldıracak",
    "score": 7.5
   }
  ],
