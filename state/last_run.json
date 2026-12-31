@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T07:10:05.599357+00:00",
- "items": 645,
- "recent": 617,
- "clusters": 449,
+ "at": "2026-12-31T07:20:05.790625+00:00",
+ "items": 644,
+ "recent": 616,
+ "clusters": 441,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -31,13 +31,28 @@
     "cumhuriyet",
     "demiroren",
     "dw",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Erzurum'un Tortum ilçesinde yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsünün şarampole yuvarlanması sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
+   "score": 12.1
   },
   {
    "groups": [
@@ -53,32 +68,50 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "cumhuriyet",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
-   "score": 9.76
+   "tips": [],
+   "title": "Erzurum'daki otobüs faciası öncesi yolcuların son görüntüleri ortaya çıktı",
+   "score": 9.0
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Adana'da geri dönüşüm tesisinde çıkan yangın korkuttu",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "İddia: Trump, İran'a yeniden saldıracak",
-   "score": 11.5
+   "title": "32 ayrı suç dosyası bulunuyor: 62 yıl hapis cezası bulunan firari yakalandı",
+   "score": 0
   },
   {
    "groups": [
     "aa",
     "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Borsa yılın son işlem gününe yükselişle başladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
     "sozcu"
    ],
@@ -89,53 +122,22 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Geri dönüşüm tesisini alevler sardı: TOMA'lar da müdahale etti",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sigara ve akaryakıtta ÖTV düzenlemesi",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bugün okullar yarım gün mü? 31 Aralık Perşembe günü öğleden sonra ders var mı?",
-   "score": 7.5
+   "title": "Cumhurbaşkanı Erdoğan imzaladı: AYM’nin ilk başörtülü üyesi Şükran Doğan oldu",
+   "score": 7.0
   },
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "dogus"
+    "ciner",
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'daki tur otobüsü kazası sonrası siyasilerden taziye mesajları",
-   "score": 7.0
+   "title": "Bir kaza haberi de Kars’tan: Cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu 3 kişi öldü",
+   "score": 7.5
   },
   {
    "groups": [
@@ -149,13 +151,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
+    "aa",
+    "ciner",
     "trt"
    ],
    "tips": [],
-   "title": "AYM üyeliğine Şükran Doğan seçildi",
-   "score": 0
+   "title": "Sigaranın ÖTV'sinde yeni düzenleme",
+   "score": 9.0
   }
  ],
  "picks": [],
