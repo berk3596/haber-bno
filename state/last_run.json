@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T14:20:05.809875+00:00",
+ "at": "2026-12-31T14:30:05.773326+00:00",
  "items": 646,
  "recent": 619,
- "clusters": 456,
+ "clusters": 462,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -34,25 +34,13 @@
     "trt"
    ],
    "tips": [],
-   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
    "groups": [
     "aa",
+    "albayrak",
     "ciner",
     "demiroren",
     "sozcu",
@@ -60,12 +48,33 @@
    ],
    "tips": [],
    "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
-   "score": 14.0
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
     "bbc",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
     "dw",
     "turkuvaz"
@@ -76,13 +85,23 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
-    "bbc",
     "demiroren",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
+   "title": "Erdoğan Mehmetçiklerin yeni yılını kutladı: \"KAAN’dan KIZILELMA’ya ordumuzu donatıyoruz\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
    "score": 0
   },
   {
@@ -97,33 +116,13 @@
   },
   {
    "groups": [
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Milli Muharip Uçak KAAN'ın P1 prototipi ikinci kez havalandı: Başarıyla tamamlandı!",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "MİLLİ PİYANGO YILBAŞI ÇEKİLİŞİ 2027: Milyonlarca kişi için geri sayım başladı! Çekiliş Saat Kaçta, Hangi Kanalda? Büyük İkramiye Ne Kadar? Sonuçlar Ne Zaman Açıklanacak?",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
-    "demiroren",
+    "albayrak",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
-   "score": 9.0
+   "title": "Cumhurbaşkanı Erdoğan yeni yıl tatili için memleketi Rize’de",
+   "score": 0
   },
   {
    "groups": [
@@ -132,7 +131,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "MSB, Mehmetçiğin yeni yıl mesajını paylaştı",
+   "title": "MSB Mehmetçiğin yeni yıl mesajını paylaştı",
    "score": 0
   },
   {
@@ -142,7 +141,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı ulaşım seferlerine düzenleme",
+   "title": "İstanbul'da Gazze günü",
    "score": 0
   },
   {
@@ -156,70 +155,6 @@
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261231-1720-4333",
-   "headline": "Van Başsavcılığı açıkladı: Rojin Kabaiş soruşturmasında 502 kişiden DNA alındı",
-   "summary": "Van Cumhuriyet Başsavcısı Kara, yürütülen adli çalışmalara ilişkin açıklamalarda bulundu. Açıklamada, yıl içinde karar verme oranının yükseldiği ve Rojin Kabaiş'in ölümüne ilişkin soruşturma kapsamında 502 kişiden kan ve DNA örneği alındığı bildirildi.",
-   "x_text": "Van Başsavcılığı açıkladı: Rojin Kabaiş soruşturmasında 502 kişiden DNA alındı. Yıl boyunca 29 bin 750 dosya hakkında karar verildiği ve eski dosya oranının yüzde 3'e düşürüldüğü kaydedildi.\n\nKaynak: Habertürk, Milliyet",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "van",
-    "rojinkabaiş",
-    "yargı"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Van Turkey",
-    "must": [
-     "Van"
-    ],
-    "alt": [
-     "Van Courthouse",
-     "Van city"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Van_Turkey.jpg/1920px-Van_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Van_Turkey.jpg",
-    "title": "File:Van Turkey.jpg",
-    "license": "Public domain",
-    "artist": "Soviet Military Topographic Directorate",
-    "w": 2554,
-    "h": 2198
-   },
-   "icon": "yargi",
-   "sources": [
-    "Habertürk",
-    "Milliyet",
-    "TRT Haber",
-    "Sözcü",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.haberturk.com/gundem/rojin-kabais-in-olumune-iliskin-sorusturmada-502-kisiden-kan-ve-dna-ornegi-alindi-3939242",
-    "https://www.milliyet.com.tr/gundem/rojin-kabaisin-olumune-iliskin-sorusturma-yeni-gelisme-502-kisiden-kan-ve-dna-ornegi-alindi-7835620",
-    "https://www.trthaber.com/haber/turkiye/rojin-kabais-sorusturmasinda-502-kisiden-kan-ve-dna-ornegi-alindi-968642.html",
-    "https://www.sozcu.com.tr/rojin-kabais-dosyasinda-502-kisiden-dna-alindi-p395269",
-    "https://www.aa.com.tr/tr/gundem/rojin-kabaisin-olumune-iliskin-sorusturmada-502-kisiden-kan-ve-dna-ornegi-alindi/4177138"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1720-4333.jpg",
-   "reel": "18140629846801060",
-   "ig": "18140629846801060",
-   "x": "6b36655ee2ea5b4836546d1a",
-   "story": "18040940465907272"
-  }
- ],
+ "picks": [],
  "summary": null
 }
