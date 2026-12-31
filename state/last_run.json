@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T08:00:05.624871+00:00",
+ "at": "2026-12-31T08:10:05.634524+00:00",
  "items": 645,
  "recent": 619,
- "clusters": 451,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -73,18 +73,30 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bitcoin yükselişe geçti! Yılın son gününde 51 bin doları aştı",
+   "title": "Bitcoin yılın son günü 51 bin doların üzerine çıktı",
    "score": 0
   },
   {
    "groups": [
     "aa",
     "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TürkiyeAB ticaretinde yeni dönem",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Küresel piyasalarda yılın son gününde karışık seyir! Fed, dolar ve jeopolitik riskler gündemde",
-   "score": 0
+   "title": "Geri dönüşüm tesisini alevler sardı: TOMA'lar da müdahale etti",
+   "score": 9.0
   },
   {
    "groups": [
@@ -99,42 +111,32 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki tur otobüsü kazası sonrası siyasilerden taziye mesajları",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Geri dönüşüm tesisini alevler sardı: TOMA'lar da müdahale etti",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs faciası öncesi yolcuların son görüntüleri ortaya çıktı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "ciner",
     "trt"
    ],
    "tips": [],
-   "title": "Bugün hava nasıl olacak? Meteoroloji hava durumu raporunu yayımladı: Kar, yağmur, buzlanma, don, pus ve sis uyarısı (31 Aralık 2026)",
-   "score": 0
+   "title": "İddia: Trump, İran'a yeniden saldıracak",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Erzurum'daki kazada vefat edenler için başsağlığı mesajı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
+   "score": 9.0
   },
   {
    "groups": [
@@ -143,7 +145,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Endonezya 6.1 büyüklüğünde depremle sarsıldı",
+   "title": "Endonezya'da 6 büyüklüğünde deprem",
    "score": 9.0
   },
   {
