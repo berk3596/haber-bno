@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T03:50:05.709901+00:00",
+ "at": "2026-12-31T04:00:05.693983+00:00",
  "items": 648,
  "recent": 615,
- "clusters": 435,
+ "clusters": 434,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -39,6 +39,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "ciner",
     "cumhuriyet",
@@ -46,19 +58,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "7 ilde eğitime kar engeli",
+   "title": "Bazı illerde eğitime kar engeli",
    "score": 14.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 0
   },
   {
    "groups": [
@@ -70,6 +71,28 @@
    "tips": [],
    "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'den Türkiye'ye F-35 mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye’den Mozambik’teki terör saldırılarına kınama",
+   "score": 11.0
   },
   {
    "groups": [
@@ -103,55 +126,92 @@
   },
   {
    "groups": [
+    "bbc",
+    "ciner",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Kars'ta şarampole yuvarlanan araçtaki 3 kişi öldü",
+   "title": "Kars'ta şarampole yuvarlanan araçtaki üç kişi öldü, üç kişi ağır yaralandı",
    "score": 7.5
   },
   {
    "groups": [
     "aa",
-    "sozcu",
+    "albayrak",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
-   "score": 9.0
-  },
+   "title": "Ünlü isimlerden Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne katılım çağrısı: Yavaşlatılmış soykırım sürerken susamayız",
+   "score": 0
+  }
+ ],
+ "picks": [
   {
+   "id": "20261231-0700-4558",
+   "headline": "Bazı il ve ilçelerde olumsuz hava koşulları nedeniyle eğitime ara verildi",
+   "summary": "Yurtta etkili olan yoğun kar yağışı ve olumsuz hava koşulları nedeniyle Kars, Hakkari, Muş, Iğdır ve Ağrı'nın bazı il ve ilçelerinde eğitime bir gün süreyle ara verildi. Valilikler, kamu kurumlarında çalışan engelli, hamile ve kronik hastalığı bulunan personelin idari izinli sayılacağını açıkladı.",
+   "x_text": "Yurtta etkili olan yoğun kar yağışı nedeniyle bazı il ve ilçelerde eğitime bir gün ara verildi. Valilikler, engelli, hamile ve kronik rahatsızlığı bulunan kamu personelinin idari izinli sayılacağını duyurdu.\n\nKaynak: Habertürk, Hürriyet",
+   "category": "Eğitim",
+   "hashtags": [
+    "gündem",
+    "kar",
+    "eğitim",
+    "kars"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Kars winter snow",
+    "must": [
+     "Kars"
+    ],
+    "alt": [
+     "Hakkari landscape snow",
+     "Agri snowy weather"
+    ]
+   },
+   "photo": null,
+   "icon": "egitim",
+   "sources": [
+    "Habertürk",
+    "Hürriyet",
+    "TRT Haber",
+    "Cumhuriyet",
+    "AA"
+   ],
    "groups": [
     "aa",
+    "ciner",
+    "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "ABD basını: Trump kabine üyeleriyle İran konusunu görüşüyor",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.haberturk.com/gundem/bazi-illerde-egitime-kar-engeli-3939051",
+    "https://www.hurriyet.com.tr/gundem/karsta-egitime-ara-verildi-43432457",
+    "https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-968507.html",
+    "https://www.trthaber.com/haber/turkiye/isparta-ve-konyanin-bazi-ilcelerinde-egitime-kar-engeli-968057.html",
+    "https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-968507.html",
+    "https://www.cumhuriyet.com.tr/turkiye/egitime-kar-engeli-bircok-ilde-egitime-ara-verildi-2569452"
    ],
-   "tips": [],
-   "title": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını açıkladı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Küba lideri DiazCanel'den ABD'ye Boyun eğmeyeceğiz mesajı",
-   "score": 9.0
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0700-4558.jpg",
+   "reel": "18123104117044902",
+   "ig": "18123104117044902",
+   "x": "6b35d4316fcef7f14c54bcb4",
+   "story": "18124361324077134"
   }
  ],
- "picks": [],
  "summary": null
 }

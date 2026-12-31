@@ -1387,5 +1387,33 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0000-1966.jpg",
   "groups": 5,
   "ig": "18134083118304035"
+ },
+ {
+  "at": "2026-12-31T07:00:05.693983+03:00",
+  "at_utc": "2026-12-31T04:00:05.693983+00:00",
+  "stems": [
+   "ara",
+   "bazı",
+   "birço",
+   "engel",
+   "eğiti",
+   "gün",
+   "ilde",
+   "iller",
+   "ilçel",
+   "kar",
+   "konya",
+   "neden",
+   "nın",
+   "veril",
+   "ıspar"
+  ],
+  "breaking": false,
+  "id": "20261231-0700-4558",
+  "headline": "Bazı il ve ilçelerde olumsuz hava koşulları nedeniyle eğitime ara verildi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0700-4558.jpg",
+  "groups": 5,
+  "ig": "18123104117044902"
  }
 ]
