@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T16:30:06.365089+00:00",
- "items": 647,
- "recent": 617,
- "clusters": 454,
+ "at": "2026-12-31T16:40:05.873285+00:00",
+ "items": 646,
+ "recent": 615,
+ "clusters": 447,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -81,17 +81,27 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (15)",
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
    "score": 0
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
    "score": 7.5
   },
   {
@@ -101,28 +111,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "İstanbul'da yeni yıl öncesi trafik yoğunluğu yüzde 80'e ulaştı",
+   "title": "2027’ye saatler kala İstanbul’da trafik çilesi! Yoğunluk yüzde 80'e ulaştı",
    "score": 7.0
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "bbc",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "Eskişehir’de uyuşturucuyla yakalanan şüpheli tutuklandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Ilgar Dağı Geçidi ağır tonajlı araçlara kapatıldı",
-   "score": 7.0
+   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "score": 0
   },
   {
    "groups": [
@@ -131,17 +131,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
-   "score": 9.0
+   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
+   "score": 0
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren"
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
+   "title": "Cumhurbaşkanı Erdoğan Mehmetçiğin yeni yılını kutladı",
    "score": 0
   },
   {
