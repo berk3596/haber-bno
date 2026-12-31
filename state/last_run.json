@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T15:20:05.784515+00:00",
- "items": 646,
- "recent": 617,
- "clusters": 454,
+ "at": "2026-12-31T15:30:05.804836+00:00",
+ "items": 648,
+ "recent": 618,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 76,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -29,12 +29,11 @@
     "albayrak",
     "ciner",
     "cumhuriyet",
-    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş'in ölümüne ilişkin soruşturma yeni gelişme! 502 kişiden kan ve DNA örneği alındı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -47,7 +46,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
@@ -82,19 +81,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "score": 0
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "dw",
+    "ciner",
+    "cumhuriyet",
     "sozcu"
    ],
    "tips": [],
-   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
-   "score": 0
+   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
+   "score": 7.0
   },
   {
    "groups": [
@@ -108,13 +106,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
+    "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Uludağ'da teleski sırasında \"önüne geçme\" tartışması kavgaya dönüştü",
-   "score": 7.0
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
   },
   {
    "groups": [
@@ -148,13 +146,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "bbc",
+    "dw",
+    "trt"
    ],
    "tips": [],
-   "title": "Dünyadan 24 ilginç yılbaşı geleneği",
-   "score": 7.5
+   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "score": 0
   }
  ],
  "picks": [],
