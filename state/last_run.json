@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T05:10:05.621005+00:00",
- "items": 645,
- "recent": 612,
- "clusters": 438,
+ "at": "2026-12-31T05:20:05.645463+00:00",
+ "items": 646,
+ "recent": 613,
+ "clusters": 440,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,17 +25,6 @@
  "top": [
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus",
@@ -43,6 +32,17 @@
    ],
    "tips": [],
    "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
   },
   {
@@ -59,52 +59,22 @@
   {
    "groups": [
     "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'den Türkiye'ye F-35 mesajı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "ciner",
     "cumhuriyet",
     "dogus"
    ],
    "tips": [],
-   "title": "Bugün Ne Oldu? 30 Aralık 2026 haberleri",
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
    "score": 0
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "dogus"
    ],
    "tips": [],
-   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
-   "score": 9.5
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 7.5
   },
   {
    "groups": [
@@ -138,13 +108,43 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü",
-   "score": 9.0
+   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "31 ARALIK YILBAŞI HAVA DURUMU| Bugün Hava Nasıl Olacak? İstanbul, İzmir, Ankara Yılbaşı Hava Tahminleri: Meteoroloji Yağmur ve Kar Yağacak İlleri Açıkladı!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bazı illerde eğitime kar engeli",
+   "score": 0
   }
  ],
  "picks": [],
