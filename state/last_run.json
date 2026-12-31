@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T10:24:08.405545+00:00",
+ "at": "2026-12-31T10:30:05.779133+00:00",
  "items": 645,
  "recent": 619,
- "clusters": 476,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -36,22 +36,7 @@
     "tip_bpt"
    ],
    "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 11.45
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
-   "score": 0
+   "score": 11.35
   },
   {
    "groups": [
@@ -69,9 +54,11 @@
   {
    "groups": [
     "albayrak",
+    "bbc",
+    "cumhuriyet",
     "demiroren",
     "dogus",
-    "trt"
+    "dw"
    ],
    "tips": [],
    "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
@@ -80,6 +67,7 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
     "dogus",
     "sozcu",
     "trt"
@@ -90,24 +78,47 @@
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
     "cumhuriyet",
-    "dw",
-    "turkuvaz"
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "title": "Markette kedi tekmelemişti... Manidar ceza",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "bbc",
-    "demiroren",
+    "cumhuriyet",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "title": "75 ilde uyuşturucu satıcılarına operasyon: 906 tutuklama",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
    "score": 0
   },
   {
@@ -149,16 +160,6 @@
    "tips": [],
    "title": "Trump imzaladı: ABD'den Çin otomobillerine 15 yıllık yasak",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Geri dönüşüm tesisinde yangın",
-   "score": 7.0
   }
  ],
  "picks": [],
