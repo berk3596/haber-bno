@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T15:10:05.763878+00:00",
- "items": 644,
- "recent": 615,
- "clusters": 453,
+ "at": "2026-12-31T15:20:05.784515+00:00",
+ "items": 646,
+ "recent": 617,
+ "clusters": 454,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -34,7 +34,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
+   "title": "Rojin Kabaiş'in ölümüne ilişkin soruşturma yeni gelişme! 502 kişiden kan ve DNA örneği alındı",
    "score": 0
   },
   {
@@ -98,42 +98,32 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu"
+    "demiroren",
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Dünyadan 24 ilginç yılbaşı geleneği",
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
    "score": 7.5
   },
   {
    "groups": [
-    "bbc",
-    "dw",
-    "trt"
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
-   "score": 0
+   "title": "Uludağ'da teleski sırasında \"önüne geçme\" tartışması kavgaya dönüştü",
+   "score": 7.0
   },
   {
    "groups": [
     "aa",
-    "albayrak",
-    "sozcu"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Kars Harakani Havalimanı'nın yeni pisti hizmete açıldı",
+   "title": "Bakan Çiftçi, Yılbaşı Tedbirleri Değerlendirme Toplantısı'na katıldı",
    "score": 0
   },
   {
@@ -149,12 +139,22 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "trt"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "MSB, Mehmetçiğin yeni yıl mesajını paylaştı",
-   "score": 0
+   "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Dünyadan 24 ilginç yılbaşı geleneği",
+   "score": 7.5
   }
  ],
  "picks": [],
