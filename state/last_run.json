@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T13:20:05.773723+00:00",
- "items": 644,
- "recent": 618,
- "clusters": 469,
+ "at": "2026-12-31T13:30:05.784855+00:00",
+ "items": 642,
+ "recent": 615,
+ "clusters": 471,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 72,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -32,7 +32,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
@@ -44,7 +44,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "score": 0
   },
   {
@@ -85,16 +85,25 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Galata Kulesi'ne kefiye asıldı.",
-   "score": 0
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 10.0
   },
   {
    "groups": [
@@ -109,14 +118,14 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
+    "aa",
+    "albayrak",
     "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
-   "score": 9.5
+   "title": "MSB, Mehmetçiğin yeni yıl mesajını paylaştı",
+   "score": 11.0
   },
   {
    "groups": [
@@ -148,16 +157,6 @@
    "tips": [],
    "title": "Merkez Bankası rezervleri 146,4 milyar dolara yükseldi",
    "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "MHP lideri Bahçeli'den yeni yıl mesajı! Terörsüz Türkiye açıklaması: Tarihi fırsatın heder edilmesine göz yummayacağız",
-   "score": 9.0
   }
  ],
  "picks": [],
