@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T11:00:05.793996+00:00",
+ "at": "2026-12-31T11:10:05.794628+00:00",
  "items": 644,
- "recent": 621,
+ "recent": 622,
  "clusters": 474,
  "errors": {},
  "counts": {
@@ -23,6 +23,20 @@
   "BPT (ipucu)": 14
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dw",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "score": 0
+  },
   {
    "groups": [
     "albayrak",
@@ -54,19 +68,6 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "bbc",
     "cumhuriyet",
     "demiroren",
@@ -76,7 +77,19 @@
     "tip_bpt"
    ],
    "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
-   "score": 9.54
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
+   "score": 0
   },
   {
    "groups": [
@@ -97,7 +110,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "75 ilde uyuşturucu satıcılarına operasyon: 906 tutuklama",
+   "title": "75 ildeki uyuşturucu operasyonlarında 906 şüpheli tutuklandı",
    "score": 9.5
   },
   {
@@ -132,23 +145,13 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "turkuvaz"
+    "sozcu"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
-   "score": 0
+   "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
+   "score": 7.0
   },
   {
    "groups": [
@@ -161,66 +164,6 @@
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261231-1400-4451",
-   "headline": "MSB: S-400 sistemlerinin devredildiği ülke güvenlik nedeniyle açıklanmayacak",
-   "summary": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye'den gönderildiğini ve devredildiği ülkenin güvenlik gerekçesiyle açıklanmayacağını duyurdu. Bakanlık, S-400'lerin sahipliğinden çıkıldığının ABD makamlarına iletildiğini, F-35 ve yaptırımlarla ilgili süreçlerin işletilmesinin mümkün hâle geldiğini belirtti.",
-   "x_text": "MSB, S-400 hava savunma sistemlerinin Türkiye'den gönderildiğini ve devredildiği ülkenin güvenlik nedeniyle açıklanmayacağını duyurdu. Bakanlık, F-35 ve yaptırımlara dair beklentilerin ABD makamlarına iletildiğini bildirdi.\n\nKaynak: Hürriyet, Sözcü",
-   "category": "Gündem",
-   "hashtags": [
-    "s400",
-    "msb",
-    "savunma",
-    "türkiye"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Yaşar Güler",
-    "must": [
-     "Yaşar",
-     "Güler"
-    ],
-    "alt": [
-     "Yasar Guler",
-     "Turkish Ministry of National Defence"
-    ]
-   },
-   "photo": null,
-   "icon": "genel",
-   "sources": [
-    "Hürriyet",
-    "Sözcü",
-    "BBC Türkçe",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://t.me/bpthaber/106193",
-    "https://www.hurriyet.com.tr/gundem/msbden-s-400-aciklamasi-devredilen-ulke-guvenlik-nedeniyle-aciklanmayacak-43433001",
-    "https://www.sozcu.com.tr/msb-s-400-un-yeni-adresi-aciklanmayacak-p395180",
-    "https://www.bbc.com/turkce/articles/c64gg01pv700o?at_medium=RSS&at_campaign=rss",
-    "https://www.cumhuriyet.com.tr/turkiye/msb-den-kritik-s-400-aciklamasi-devredildigi-ulke-aciklanmayacak-2569525",
-    "https://www.yenisafak.com/gundem/s-400ler-hangi-ulkeye-gonderildi-msbden-kritik-aciklama-4887479"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1400-4451.jpg",
-   "reel": "18666152398047603",
-   "ig": "18666152398047603",
-   "x": "6b3636e5066df54c8205498c",
-   "story": "18250367578316225"
-  }
- ],
+ "picks": [],
  "summary": null
 }
