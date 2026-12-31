@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T22:20:05.739593+00:00",
+ "at": "2026-12-31T22:30:05.749864+00:00",
  "items": 646,
- "recent": 624,
+ "recent": 623,
  "clusters": 474,
  "errors": {},
  "counts": {
@@ -38,6 +38,17 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "ciner",
@@ -46,6 +57,17 @@
    "tips": [],
    "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "2027'nin ilk bebekleri dünyaya geldi!",
+   "score": 11.5
   },
   {
    "groups": [
@@ -71,14 +93,14 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
+    "aa",
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
-   "score": 9.5
+   "title": "Emekli zammı için tarih belli oldu",
+   "score": 0
   },
   {
    "groups": [
@@ -101,7 +123,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 5.15
+   "score": 4.98
   },
   {
    "groups": [
@@ -113,7 +135,7 @@
     "tip_bpt"
    ],
    "title": "Türkiye, 2027 yılına girdi",
-   "score": 6.17
+   "score": 6.0
   },
   {
    "groups": [
@@ -127,33 +149,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
+   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi!",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
-   "score": 9.0
   }
  ],
  "picks": [],
