@@ -157,7 +157,7 @@ def render(out: Path, headline: str, summary: str, category: str, sources: list[
         d.text((W - M - cw - 10, PH - 246), credit, font=cf, fill=(210, 214, 220))
     # kategori / son dakika
     y = PH - 130
-    tag = "SON DAKİKA" if breaking else category.upper()
+    tag = "SON DAKİKA" if breaking else category.replace("i", "İ").replace("ı", "I").upper()
     pf = _font("InterDisplay-Bold.otf", 28)
     tw = d.textlength(tag, font=pf)
     d.rounded_rectangle([M, y, M + tw + 40, y + 52], radius=26, fill=RED if breaking else ACC)

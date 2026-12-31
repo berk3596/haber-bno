@@ -13,19 +13,20 @@ SW, SH = 1080, 1920
 
 
 def story(card_path: Path, out: Path, breaking: bool = False) -> Path:
-    """Kart ortada, arkada bulanık kopyası; üstte 'YENİ HABER' / 'SON DAKİKA' etiketi."""
+    """Kart ortada, arkada bulanık kopyası; yalnız son dakikada üstte 'SON DAKİKA' etiketi (OWNER 2026-12-31)."""
     card = Image.open(card_path).convert("RGB")
     bg = card.resize((SW, int(SW * card.height / card.width))).resize((SW, SH)).filter(ImageFilter.GaussianBlur(40))
     bg = Image.blend(bg, Image.new("RGB", (SW, SH), BG), 0.55)
     c = card.resize((980, int(980 * card.height / card.width)))
-    y = (SH - c.height) // 2 + 40
+    y = (SH - c.height) // 2 + (40 if breaking else 0)
     bg.paste(c, ((SW - c.width) // 2, y))
-    d = ImageDraw.Draw(bg)
-    tag = "SON DAKİKA" if breaking else "YENİ HABER"
-    f = _font("InterDisplay-Bold.otf", 40)
-    tw = d.textlength(tag, font=f)
-    d.rounded_rectangle([(SW - tw) / 2 - 30, y - 110, (SW + tw) / 2 + 30, y - 40], radius=35, fill=RED if breaking else ACC)
-    d.text(((SW - tw) / 2, y - 100), tag, font=f, fill=FG if breaking else BG)
+    if breaking:
+        d = ImageDraw.Draw(bg)
+        tag = "SON DAKİKA"
+        f = _font("InterDisplay-Bold.otf", 40)
+        tw = d.textlength(tag, font=f)
+        d.rounded_rectangle([(SW - tw) / 2 - 30, y - 110, (SW + tw) / 2 + 30, y - 40], radius=35, fill=RED)
+        d.text(((SW - tw) / 2, y - 100), tag, font=f, fill=FG)
     out.parent.mkdir(parents=True, exist_ok=True)
     bg.save(out, quality=92)
     return out
@@ -76,7 +77,7 @@ def reel(card_path: Path, out: Path, secs: float = 9.0, mood: str = "normal") ->
     """Kartı 9:16 çerçevede yavaş yakınlaşmayla (Ken Burns) kısa videoya çevir.
     Müzik (OWNER 2026-12-29, sabit 4 parça, bno/music.py *_a seed 7): sondakika | iyi | kotu | normal; dosya yoksa sessiz."""
     frame = out.with_suffix(".frame.jpg")
-    story(card_path, frame)
+    story(card_path, frame, breaking=mood == "sondakika")
     fps = 30
     n = int(secs * fps)
     vf = (f"scale=2160:-1,zoompan=z='min(1+0.0009*on,1.08)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
