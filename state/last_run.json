@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T04:20:05.687363+00:00",
- "items": 626,
- "recent": 593,
- "clusters": 429,
+ "at": "2026-12-31T04:30:05.722986+00:00",
+ "items": 628,
+ "recent": 595,
+ "clusters": 422,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 55,
+  "Hürriyet": 57,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -29,29 +29,20 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 14.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 9.5
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 16.0
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
    "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
@@ -70,6 +61,28 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
+   "score": 11.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "32 ayrı suç dosyası bulunuyor: 62 yıl hapis cezası bulunan firari yakalandı",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -81,22 +94,22 @@
   {
    "groups": [
     "ciner",
-    "sozcu",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Erzurum-Artvin kara yolunda kaza!",
-   "score": 7.5
+   "title": "Bazı illerde eğitime kar engeli",
+   "score": 0
   },
   {
    "groups": [
+    "aa",
     "ciner",
-    "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
    "title": "ABD'den Türkiye'ye F-35 mesajı",
-   "score": 0
+   "score": 9.0
   },
   {
    "groups": [
@@ -107,6 +120,16 @@
    "tips": [],
    "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+   "score": 7.5
   },
   {
    "groups": [
@@ -127,26 +150,6 @@
    "tips": [],
    "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
    "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladı",
-   "score": 9.0
   }
  ],
  "picks": [],
