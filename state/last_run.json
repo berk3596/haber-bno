@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T20:10:05.855304+00:00",
+ "at": "2026-12-31T20:20:05.869983+00:00",
  "items": 649,
- "recent": 622,
- "clusters": 460,
+ "recent": 621,
+ "clusters": 468,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -123,13 +123,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "bbc",
+    "demiroren",
+    "dw"
    ],
    "tips": [],
-   "title": "Dünyadan 24 ilginç yılbaşı geleneği",
-   "score": 7.5
+   "title": "Trump, ABD pazarını Çin otomobillerine kapattı",
+   "score": 0
   },
   {
    "groups": [
