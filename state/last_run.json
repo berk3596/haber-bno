@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T17:10:05.885824+00:00",
+ "at": "2026-12-31T17:20:05.889896+00:00",
  "items": 649,
  "recent": 619,
- "clusters": 453,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -51,18 +51,6 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "sozcu",
     "trt",
@@ -75,13 +63,24 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "dw",
-    "turkuvaz"
+    "ciner",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -95,13 +94,23 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "albayrak",
+    "dw",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "2027’ye saatler kala İstanbul’da trafik çilesi! Yoğunluk yüzde 80'e ulaştı",
-   "score": 7.0
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Bakan Bayraktar müjdeyi verdi! Gabar'da petrol üretiminde yeni rekor",
+   "score": 9.0
   },
   {
    "groups": [
@@ -121,16 +130,6 @@
    ],
    "tips": [],
    "title": "2026 yılının kelimesi gerçeklik oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gabar'da günlük petrol üretiminde rekor kırıldı",
    "score": 0
   },
   {
