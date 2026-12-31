@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T22:00:37.389636+00:00",
+ "at": "2026-12-31T22:10:05.781952+00:00",
  "items": 646,
- "recent": 625,
- "clusters": 475,
+ "recent": 624,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -23,6 +23,19 @@
   "BPT (ipucu)": 16
  },
  "top": [
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "score": 0
+  },
   {
    "groups": [
     "albayrak",
@@ -50,25 +63,36 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
     "demiroren",
+    "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
-   "score": 9.5
+   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Emekli zammı için tarih belli oldu",
+   "score": 0
   },
   {
    "groups": [
@@ -91,19 +115,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 5.47
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Türkiye, 2027 yılına girdi",
-   "score": 6.49
+   "score": 5.31
   },
   {
    "groups": [
@@ -114,26 +126,6 @@
    "tips": [],
    "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
-   "score": 0
   },
   {
    "groups": [
@@ -152,8 +144,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
+   "title": "İletişim Başkanı Duran'dan İsrail'in Suriye'deki saldırılarına tepki",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kahramanmaraş'ta toptancılar halinde depo yangını",
+   "score": 7.5
   }
  ],
  "picks": [],
