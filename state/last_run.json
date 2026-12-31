@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T00:00:05.723952+00:00",
+ "at": "2026-12-31T01:00:05.724634+00:00",
  "items": 648,
- "recent": 618,
- "clusters": 430,
+ "recent": 617,
+ "clusters": 428,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -34,8 +34,20 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Mizgin Türk için taziye mesajı: Ahmet Türk'ün acısını paylaşıyorum",
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Eminönü’nde 18 metrelik Hanzala: Sırtı dönük çocuk Galata yürüyüşünü bekliyor",
+   "score": 11.5
   },
   {
    "groups": [
@@ -63,6 +75,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+   "score": 10.0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "demiroren",
@@ -74,25 +97,13 @@
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
     "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Fidan ve Arap Ligi Genel Sekreteri Fehmi’den bölge gündemi ve iş birliği değerlendirmesi",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 9.5
+   "title": "2026 yılının kelimesi belli oldu",
+   "score": 0
   },
   {
    "groups": [
@@ -113,16 +124,6 @@
    "tips": [],
    "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Eminönü’nde 18 metrelik Hanzala",
-   "score": 7.0
   },
   {
    "groups": [
