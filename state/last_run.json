@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T05:00:05.618072+00:00",
- "items": 644,
- "recent": 611,
- "clusters": 440,
+ "at": "2026-12-31T05:10:05.621005+00:00",
+ "items": 645,
+ "recent": 612,
+ "clusters": 438,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -47,17 +47,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ankara'da 60 yıl 7 ay kesinleşmiş hapis cezası bulunan hükümlü yakalandı",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "sozcu",
@@ -70,12 +59,12 @@
   {
    "groups": [
     "ciner",
-    "cumhuriyet",
-    "dogus"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
-   "score": 0
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -99,13 +88,23 @@
   },
   {
    "groups": [
+    "ciner",
     "cumhuriyet",
-    "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 7.5
+   "title": "Bugün Ne Oldu? 30 Aralık 2026 haberleri",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
+   "score": 9.5
   },
   {
    "groups": [
@@ -140,19 +139,14 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "sozcu"
+    "albayrak",
+    "trt"
    ],
    "tips": [],
-   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
-   "score": 9.5
+   "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü",
+   "score": 9.0
   }
  ],
  "picks": [],
- "summary": {
-  "kind": "sabah",
-  "count": 5,
-  "ig": "17944526754408041",
-  "x": "6b35e1862d966fc1e3ff9aeb"
- }
+ "summary": null
 }
