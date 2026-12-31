@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T04:40:05.667646+00:00",
+ "at": "2026-12-31T04:50:05.616637+00:00",
  "items": 646,
  "recent": 613,
  "clusters": 442,
@@ -48,6 +48,17 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bazı illerde eğitime kar engeli",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "bbc",
     "ciner",
     "demiroren",
@@ -56,6 +67,17 @@
    "tips": [],
    "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
+   "score": 11.5
   },
   {
    "groups": [
@@ -72,21 +94,31 @@
    "groups": [
     "ciner",
     "cumhuriyet",
-    "dogus"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
-   "score": 0
+   "title": "31 ARALIK 2026 OKULLAR TATİL Mİ? Kars, Ağrı ve Hakkari'de 31 Aralık 2026 okul var mı, yok mu? Kar tatilli olan iller!",
+   "score": 7.5
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "dogus"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
-   "score": 7.5
+   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'den Türkiye'ye F-35 mesajı",
+   "score": 0
   },
   {
    "groups": [
@@ -117,38 +149,63 @@
    "tips": [],
    "title": "2026 yılının kelimesi belli oldu",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'den Türkiye'ye F-35 mesajı",
-   "score": 9.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-0750-5486",
+   "headline": "Adalet Bakanlığı 1000 hakim ve savcı yardımcısı alacak",
+   "summary": "Adalet Bakanı Akın Gürlek, 1000 hakim ve savcı yardımcısı alımına ilişkin sınav ilanının yayımlandığını açıkladı. ÖSYM tarafından gerçekleştirilecek yazılı yarışma sınavı 20-21 Şubat 2027 tarihlerinde yapılacak.",
+   "x_text": "Adalet Bakanı Akın Gürlek, 800 adli yargı, 100 avukatlık mesleğinden adli yargı ve 100 idari yargı olmak üzere toplam 1000 hakim ve savcı yardımcısı alınacağını duyurdu. Sınav ilanına Resmî Gazete'den ulaşılabilecek.\n\nKaynak: Yeni Şafak, Sözcü",
+   "category": "Siyaset",
+   "hashtags": [
+    "gündem",
+    "adaletbakanlığı",
+    "sınav",
+    "haber",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Ministry of Justice of Turkey building",
+    "must": [
+     "Ministry of Justice",
+     "Turkey"
+    ],
+    "alt": [
+     "Adalet Bakanligi bina",
+     "Ankara courthouse"
+    ]
+   },
+   "photo": null,
+   "icon": "yargi",
+   "sources": [
+    "Yeni Şafak",
+    "Sözcü",
+    "TRT Haber",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.yenisafak.com/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-4887408",
+    "https://www.sozcu.com.tr/adalet-bakanligi-bin-hakim-ve-savci-yardimcisi-alacak-p395053",
+    "https://www.trthaber.com/haber/gundem/bakan-gurlek-acikladi-1000-hakim-ve-savci-yardimcisi-alinacak-968522.html",
+    "https://www.aa.com.tr/tr/gundem/adalet-bakani-akin-gurlek-1000-hakim-ve-savci-yardimcisini-yargi-teskilatimiza-kazandiracagiz/4176346"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0750-5486.jpg",
+   "reel": "17937329667163166",
+   "ig": "17937329667163166",
+   "x": "6b35dfa05871fb99d5ad3060",
+   "story": "18115476770246312"
+  }
+ ],
  "summary": null
 }
