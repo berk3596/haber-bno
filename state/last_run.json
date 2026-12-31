@@ -1,18 +1,20 @@
 {
- "at": "2026-12-31T05:20:05.645463+00:00",
- "items": 646,
- "recent": 613,
- "clusters": 440,
- "errors": {},
+ "at": "2026-12-31T05:30:05.662231+00:00",
+ "items": 637,
+ "recent": 604,
+ "clusters": 426,
+ "errors": {
+  "Sabah https://www.sabah.com.tr/rss/anasayfa.xml": "HTTPError('403 Client Error: Forbidden for url: https://www.sabah.com.tr/rss/anasayfa.xml')"
+ },
  "counts": {
   "AA": 30,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 76,
   "Milliyet": 20,
-  "Sabah": 10,
+  "Sabah": 0,
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
@@ -23,6 +25,17 @@
   "BPT (ipucu)": 15
  },
  "top": [
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+   "score": 0
+  },
   {
    "groups": [
     "albayrak",
@@ -36,14 +49,36 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
+    "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "dw"
+    "trt"
    ],
    "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
+   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan Mozambik'teki terör saldırılarına şiddetli kınama",
+   "score": 11.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bir kaza haberi de Kars’tan: Cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu 3 kişi öldü",
+   "score": 9.5
   },
   {
    "groups": [
@@ -65,6 +100,26 @@
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bazı illerde eğitime kar engeli",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD'den Türkiye'ye F-35 mesajı",
+   "score": 9.0
   },
   {
    "groups": [
@@ -95,56 +150,6 @@
    "tips": [],
    "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "31 ARALIK YILBAŞI HAVA DURUMU| Bugün Hava Nasıl Olacak? İstanbul, İzmir, Ankara Yılbaşı Hava Tahminleri: Meteoroloji Yağmur ve Kar Yağacak İlleri Açıkladı!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kabine üyelerinden Filistin'e destek yürüyüşüne ilişkin paylaşım: \"Herkes sussa biz susmayız\"",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 0
   }
  ],
  "picks": [],
