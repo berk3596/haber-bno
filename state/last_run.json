@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T08:30:05.652087+00:00",
- "items": 641,
- "recent": 617,
- "clusters": 457,
+ "at": "2026-12-31T08:40:05.741351+00:00",
+ "items": 642,
+ "recent": 618,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 70,
+  "Hürriyet": 71,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,22 +25,9 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Son dakika Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "bbc",
+    "ciner",
     "cumhuriyet",
     "demiroren",
     "dw",
@@ -55,6 +42,19 @@
   {
    "groups": [
     "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Son dakika Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "albayrak",
     "demiroren",
     "dogus",
@@ -62,21 +62,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan başsağlığı mesajı: \"Kaza tüm yönleriyle aydınlatılacak\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
+   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
    "score": 0
   },
   {
@@ -103,6 +89,49 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ankara'da 60 yıl 7 ay kesinleşmiş hapis cezası bulunan hükümlü yakalandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Taşınmaz satışlarında dolandırıcılık ve hırsızlık risklerini önlemek, kayıt dışılığı azaltmak amacıyla geliştirilen Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale gelecek.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında tur firmasının sahibi de yaşamını yitirmiş",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kediye tekme atan çalışana anlamlı ceza",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
@@ -118,48 +147,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Türk basketbolunda 2026 yılı böyle geçti!",
+   "title": "Galatasaray için 2026 yılı başarılı geçti",
    "score": 7.5
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs faciası öncesi yolcuların son görüntüleri ortaya çıktı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Adana'da geri dönüşüm tesisinde çıkan yangın korkuttu",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "ciner",
     "trt"
    ],
    "tips": [],
-   "title": "Bugün hava nasıl olacak? Meteoroloji hava durumu raporunu yayımladı: Kar, yağmur, buzlanma, don, pus ve sis uyarısı (31 Aralık 2026)",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
-   "score": 0
+   "title": "Trump'ın İran'a yönelik yeni saldırıları değerlendirdiği öne sürüldü",
+   "score": 7.5
   }
  ],
  "picks": [],

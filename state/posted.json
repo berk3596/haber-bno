@@ -1,30 +1,5 @@
 [
  {
-  "at": "2026-12-29T11:30:05.873573+03:00",
-  "at_utc": "2026-12-29T08:30:05.873573+00:00",
-  "stems": [
-   "bomba",
-   "büyük",
-   "fatih",
-   "hasar",
-   "kafed",
-   "kahve",
-   "makin",
-   "oluşt",
-   "panik",
-   "patla",
-   "sonuc",
-   "yaşan"
-  ],
-  "breaking": false,
-  "id": "20261229-1130-1490",
-  "headline": "Fatih'te bir kafede kahve makinesi patladı: Ölen ya da yaralanan olmadı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-1130-1490.jpg",
-  "groups": 4,
-  "ig": "18138719830771010"
- },
- {
   "at": "2026-12-29T12:20:05.646187+03:00",
   "at_utc": "2026-12-29T09:20:05.646187+00:00",
   "stems": [
