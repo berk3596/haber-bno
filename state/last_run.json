@@ -1,11 +1,9 @@
 {
- "at": "2026-12-31T10:10:05.630625+00:00",
- "items": 636,
- "recent": 612,
- "clusters": 474,
- "errors": {
-  "Sabah https://www.sabah.com.tr/rss/anasayfa.xml": "HTTPError('403 Client Error: Forbidden for url: https://www.sabah.com.tr/rss/anasayfa.xml')"
- },
+ "at": "2026-12-31T10:20:05.639558+00:00",
+ "items": 646,
+ "recent": 621,
+ "clusters": 481,
+ "errors": {},
  "counts": {
   "AA": 30,
   "TRT Haber": 120,
@@ -14,7 +12,7 @@
   "Habertürk": 30,
   "Hürriyet": 75,
   "Milliyet": 20,
-  "Sabah": 0,
+  "Sabah": 10,
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
@@ -27,20 +25,7 @@
  "top": [
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dw",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
-   "score": 0
-  },
-  {
-   "groups": [
+    "albayrak",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -48,7 +33,35 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: 2027'de fırtına durulacak",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
+   "score": 9.02
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
    "score": 0
   },
   {
@@ -65,29 +78,14 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
-    "dogus",
+    "demiroren",
     "sozcu"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasından geriye kalan görüntü:",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 7.18
+   "tips": [],
+   "title": "Markette kediyi tekmeleyen yöneticiye barınak temizleme cezası",
+   "score": 9.5
   },
   {
    "groups": [
@@ -122,45 +120,98 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Markette kedi tekmelemişti... Manidar ceza",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
-    "trt"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasına tanık olan isim dehşeti anlattı: 'Yolda tamponunu gördüm'",
-   "score": 7.0
+   "title": "MSB duyurdu: S-400’ler Türkiye’den ayrıldı",
+   "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
+    "demiroren",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Bugün hava nasıl olacak? Meteoroloji hava durumu raporunu yayımladı: Kar, yağmur, buzlanma, don, pus ve sis uyarısı (31 Aralık 2026)",
-   "score": 0
+   "title": "Erzurum'daki tur otobüsü kazasının görgü tanığı anlattı: İnsanların savrulduğunu gördük",
+   "score": 7.0
   },
   {
    "groups": [
     "albayrak",
     "bbc",
-    "trt"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Erzurum'da tur otobüsünün şarampole devrildiği kazada 23 kişi hayatını kaybetti: Olay yerinden görüntüler",
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "23 kişinin hayatını kaybettiği otobüs faciasında şoke eden detay! 'Takograf' oyunu ortaya çıktı",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1320-1035",
+   "headline": "Adana'da markette kediye tekme atan şüpheliye barınak temizleme şartıyla adli kontrol",
+   "summary": "Adana'nın Yüreğir ilçesinde bir markette sokak kedisini tekmeleyen şüpheli Aleyna O. gözaltına alındı. İfadesinde olayın refleks olduğunu savunan şüpheli hakkında mahkeme, 2 ay süreyle hayvan barınağında temizlik yapma şartıyla adli kontrol kararı verdi.",
+   "x_text": "Adana'da markette kediye tekme atan şüpheliye adli kontrol verildi. Yüreğir'de yaşanan olay sonrası gözaltına alınan Aleyna O.'ya mahkemece 2 ay süreyle barınakta temizlik yapma şartı getirildi.\n\nKaynak: CNN Türk, Sözcü",
+   "category": "Gündem",
+   "hashtags": [
+    "adana",
+    "yüreğir",
+    "gündem",
+    "yaşam"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Yuregir Adana",
+    "must": [
+     "Yüreğir"
+    ],
+    "alt": [
+     "Adana",
+     "Adana Turkey"
+    ]
+   },
+   "photo": null,
+   "icon": "yargi",
+   "sources": [
+    "CNN Türk",
+    "Sözcü",
+    "Habertürk",
+    "Cumhuriyet"
+   ],
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.cnnturk.com/yerel-haberler/adana/markette-kediyi-tekmeleyen-yoneticiye-barinak-temizleme-cezasi-3517823",
+    "https://www.sozcu.com.tr/kediye-tekme-atan-market-yoneticisine-ibretlik-ceza-p395136",
+    "https://www.haberturk.com/gundem/markette-kedi-tekmelemisti-manidar-ceza-3939133",
+    "https://www.cumhuriyet.com.tr/turkiye/markette-kediyi-tekmeleyen-yoneticiye-barinak-temizleme-cezasi-2569482"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1320-1035.jpg",
+   "reel": "18162348478540683",
+   "ig": "18162348478540683",
+   "x": "6b362d21066df54c82012502",
+   "story": "18118817999128271"
+  }
+ ],
  "summary": null
 }
