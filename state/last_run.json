@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T14:30:05.773326+00:00",
- "items": 646,
+ "at": "2026-12-31T14:40:05.765614+00:00",
+ "items": 647,
  "recent": 619,
- "clusters": 462,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 75,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -53,23 +53,46 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "dw",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "bbc",
     "demiroren",
     "dogus"
    ],
    "tips": [],
    "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
    "score": 0
   },
   {
@@ -85,24 +108,24 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
+    "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Erdoğan Mehmetçiklerin yeni yılını kutladı: \"KAAN’dan KIZILELMA’ya ordumuzu donatıyoruz\"",
-   "score": 0
+   "title": "Erzurum'daki tur otobüsü kazasından yaralı olarak kurtulanlar o anları anlattı",
+   "score": 9.5
   },
   {
    "groups": [
     "demiroren",
     "dogus",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
-   "score": 0
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -117,42 +140,22 @@
   {
    "groups": [
     "aa",
-    "albayrak",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan yeni yıl tatili için memleketi Rize’de",
-   "score": 0
+   "title": "Cumhurbaşkanı Erdoğan, Mehmetçik'in yeni yılını kutladı",
+   "score": 9.0
   },
   {
    "groups": [
     "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [],
-   "title": "MSB Mehmetçiğin yeni yıl mesajını paylaştı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
-    "trt"
+    "demiroren"
    ],
    "tips": [],
-   "title": "İstanbul'da Gazze günü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "NYT: Trump, Çin otomobillerini 2042'ye kadar yasaklayan yasayı imzaladı",
-   "score": 0
+   "title": "SON DAKİKA | Süper Lig harcama limitleri güncellendi",
+   "score": 9.5
   }
  ],
  "picks": [],
