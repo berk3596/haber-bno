@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T04:10:05.695017+00:00",
- "items": 642,
- "recent": 609,
- "clusters": 441,
+ "at": "2026-12-31T04:20:05.687363+00:00",
+ "items": 626,
+ "recent": 593,
+ "clusters": 429,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 55,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,12 +25,33 @@
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Cenaze dönüşü feci kaza. 3 kişi hayatını kaybetti",
+   "score": 14.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
     "sozcu",
     "trt"
+   ],
+   "tips": [],
+   "title": "Bazı illerde eğitime kar engeli",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
    "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
@@ -51,32 +72,40 @@
    "groups": [
     "ciner",
     "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bazı illerde eğitime kar engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü",
-   "score": 11.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
     "dogus"
    ],
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 31 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erzurum-Artvin kara yolunda kaza!",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD'den Türkiye'ye F-35 mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "dw"
+   ],
+   "tips": [],
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
   },
   {
@@ -91,36 +120,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Erzurum-Artvin kara yolunda kaza!",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'den Türkiye'ye F-35 mesajı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "dw"
-   ],
-   "tips": [],
-   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "sozcu"
@@ -131,13 +130,13 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Kars'ta şarampole yuvarlanan araçtaki 3 kişi öldü",
-   "score": 7.5
+   "title": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
+   "score": 9.0
   },
   {
    "groups": [
@@ -146,7 +145,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Gürlek açıkladı: 1000 hakim ve savcı yardımcısı alınacak",
+   "title": "Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladı",
    "score": 9.0
   }
  ],
