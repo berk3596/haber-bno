@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T16:50:05.873351+00:00",
+ "at": "2026-12-31T17:00:05.892923+00:00",
  "items": 649,
- "recent": 618,
+ "recent": 619,
  "clusters": 448,
  "errors": {},
  "counts": {
@@ -80,28 +80,8 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (15)",
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İstanbul'da yeni yıl öncesi trafik yoğunluğu yüzde 80'e ulaştı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Ilgar Dağı Geçidi ağır tonajlı araçlara kapatıldı",
-   "score": 7.0
   },
   {
    "groups": [
@@ -115,23 +95,23 @@
   },
   {
    "groups": [
-    "bbc",
-    "dw",
-    "trt"
+    "cumhuriyet",
+    "demiroren",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
-   "score": 0
+   "title": "2027’ye saatler kala İstanbul’da trafik çilesi! Yoğunluk yüzde 80'e ulaştı",
+   "score": 7.0
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi: Yılbaşı tedbirleri kapsamında 310 bini aşkın personel görev yapacak",
-   "score": 0
+   "title": "Ilgar Dağı Geçidi ağır tonajlı araçlara kapatıldı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -152,8 +132,77 @@
    "tips": [],
    "title": "Ticaret Bakanlığı ekipleri 235,7 kg uyuşturucu ele geçirdi",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "NYT: Trump, Çin otomobillerini 2042'ye kadar yasaklayan yasayı imzaladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi gerçeklik oldu",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-2000-5073",
+   "headline": "Dışişleri Bakanlığı, İsrail'in Suriye'deki saldırılarını kınadı",
+   "summary": "Dışişleri Bakanlığı ile İletişim Başkanı Duran, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerine yönelik saldırılarını kınadı. Açıklamada, saldırıların uluslararası hukuku ihlal ettiği vurgulanarak İsrail'e işgal ettiği Suriye topraklarından çekilme ve 1974 anlaşmasına uyma çağrısında bulunuldu.",
+   "x_text": "Dışişleri Bakanlığı, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerine yönelik saldırılarını kınadı. Açıklamada, İsrail'in 1974 Kuvvetlerin Ayrıştırılması Anlaşması'na tam olarak uyması yönündeki çağrı yinelendi.\n\nKaynak: Sabah, TRT Haber",
+   "category": "Dünya",
+   "hashtags": [
+    "israil",
+    "suriye",
+    "disisleribakanligi",
+    "dunya"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Quneitra Syria",
+    "must": [
+     "Quneitra"
+    ],
+    "alt": [
+     "Daraa Syria",
+     "Syria"
+    ]
+   },
+   "photo": null,
+   "icon": "dunya",
+   "sources": [
+    "Sabah",
+    "TRT Haber",
+    "Sözcü"
+   ],
+   "groups": [
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.sabah.com.tr/gundem/2026/12/31/disislerinden-israilin-suriyedeki-saldirilarina-kinama",
+    "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-israilin-suriyedeki-saldirilarina-tepki-968664.html",
+    "https://www.sozcu.com.tr/son-dakika-disisleri-bakanligindan-israil-in-suriye-ye-yonelik-saldirilarina-kinama-p395279"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2000-5073.jpg",
+   "reel": "17951461245374562",
+   "ig": "17951461245374562",
+   "x": "6b368adc57624d7ef74b00da"
+  }
+ ],
  "summary": null
 }

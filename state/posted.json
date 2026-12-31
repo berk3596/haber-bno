@@ -1463,5 +1463,32 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1920-7403.jpg",
   "groups": 3,
   "ig": "18116057258258205"
+ },
+ {
+  "at": "2026-12-31T20:00:05.892923+03:00",
+  "at_utc": "2026-12-31T17:00:05.892923+00:00",
+  "stems": [
+   "bakan",
+   "başka",
+   "dan",
+   "deki",
+   "duran",
+   "dışiş",
+   "ileti",
+   "israi",
+   "kınam",
+   "nden",
+   "saldı",
+   "suriy",
+   "tepki",
+   "yönel"
+  ],
+  "breaking": false,
+  "id": "20261231-2000-5073",
+  "headline": "Dışişleri Bakanlığı, İsrail'in Suriye'deki saldırılarını kınadı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2000-5073.jpg",
+  "groups": 3,
+  "ig": "17951461245374562"
  }
 ]
