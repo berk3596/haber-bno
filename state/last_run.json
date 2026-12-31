@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T19:10:05.869456+00:00",
+ "at": "2026-12-31T19:20:05.896419+00:00",
  "items": 649,
  "recent": 620,
- "clusters": 466,
+ "clusters": 464,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,7 +33,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
+   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
    "score": 0
   },
   {
@@ -45,28 +45,6 @@
    ],
    "tips": [],
    "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
   },
   {
@@ -83,46 +61,7 @@
   {
    "groups": [
     "aa",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "sozcu",
     "trt"
    ],
@@ -132,23 +71,82 @@
   },
   {
    "groups": [
-    "bbc",
-    "demiroren",
-    "dw"
+    "aa",
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Trump, ABD pazarını Çin otomobillerine kapattı",
+   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "bbc"
+    "dogus",
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
+   "tips": [],
+   "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus"
    ],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazası hakkında 30 yıllık otobüs şoförü tepki gösterdi: \"Saat 10 oldu nerede bu karayolları? Yazıklar olsun",
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Kayseri’de İHA destekli operasyon: 30 yıl kesinleşmiş cezası bulunan firari taş ocağında yakalandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erdoğan Mehmetçiklerin yeni yılını kutladı: \"KAAN’dan KIZILELMA’ya ordumuzu donatıyoruz\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı: Türkiye'yi savaş ve krizlerden uzak tuttuk",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Trump, Çin otomobillerinin ABD pazarına girişini yasaklayan yasayı imzaladı",
    "score": 0
   }
  ],
