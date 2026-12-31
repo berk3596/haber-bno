@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T19:30:05.864132+00:00",
- "items": 650,
+ "at": "2026-12-31T19:40:05.887266+00:00",
+ "items": 649,
  "recent": 621,
- "clusters": 470,
+ "clusters": 471,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 18
+  "BPT (ipucu)": 17
  },
  "top": [
   {
@@ -111,16 +111,6 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "bbc",
     "demiroren",
     "dw"
@@ -147,6 +137,16 @@
    ],
    "tips": [],
    "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
    "score": 0
   }
  ],
