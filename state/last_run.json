@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T21:50:05.879562+00:00",
- "items": 645,
- "recent": 623,
- "clusters": 470,
+ "at": "2026-12-31T22:00:05.863659+00:00",
+ "items": 646,
+ "recent": 625,
+ "clusters": 476,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,19 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "bbc",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "cumhuriyet",
@@ -45,7 +32,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
+   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
    "score": 0
   },
   {
@@ -74,14 +61,14 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
+    "bbc",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Emekli zammı için tarih belli oldu",
-   "score": 0
+   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
+   "score": 9.5
   },
   {
    "groups": [
@@ -98,11 +85,22 @@
    "groups": [
     "aa",
     "albayrak",
-    "cumhuriyet",
+    "ciner",
     "demiroren"
    ],
    "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Emekli zammı için tarih belli oldu",
    "score": 0
   },
   {
@@ -115,7 +113,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 5.65
+   "score": 5.48
   },
   {
    "groups": [
@@ -149,13 +147,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "sozcu",
+    "aa",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Kahramanmaraş'ta toptancılar halinde depo yangını",
-   "score": 7.5
+   "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
+   "score": 9.0
   }
  ],
  "picks": [],
