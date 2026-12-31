@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T22:10:05.781952+00:00",
+ "at": "2026-12-31T22:20:05.739593+00:00",
  "items": 646,
  "recent": 624,
- "clusters": 473,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,31 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "bbc",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "dw",
@@ -59,17 +34,6 @@
     "tip_bpt"
    ],
    "title": "Millî Muharip Uçak KAAN’ın 2026 yılının son gününde gerçekleştirdiği test uçuşundan yeni görüntüler paylaşıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
    "score": 0
   },
   {
@@ -85,14 +49,36 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "ciner",
-    "cumhuriyet"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Emekli zammı için tarih belli oldu",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
+   "score": 9.5
   },
   {
    "groups": [
@@ -115,7 +101,19 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 5.31
+   "score": 5.15
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Türkiye, 2027 yılına girdi",
+   "score": 6.17
   },
   {
    "groups": [
@@ -129,6 +127,26 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "2027'nin ilk bebekleri dünyaya geldi!",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
@@ -136,26 +154,6 @@
    "tips": [],
    "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İletişim Başkanı Duran'dan İsrail'in Suriye'deki saldırılarına tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kahramanmaraş'ta toptancılar halinde depo yangını",
-   "score": 7.5
   }
  ],
  "picks": [],
