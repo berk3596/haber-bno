@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T09:10:05.646270+00:00",
- "items": 643,
- "recent": 621,
- "clusters": 477,
+ "at": "2026-12-31T09:20:05.607563+00:00",
+ "items": 639,
+ "recent": 617,
+ "clusters": 478,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 73,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,12 +25,21 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "bbc",
     "ciner",
     "cumhuriyet",
     "demiroren",
-    "dw",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
     "trt"
    ],
    "tips": [
@@ -41,14 +50,16 @@
   },
   {
    "groups": [
+    "bbc",
     "cumhuriyet",
     "demiroren",
-    "dogus",
     "sozcu"
    ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
-   "score": 9.5
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
+   "score": 0
   },
   {
    "groups": [
@@ -76,13 +87,24 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "dogus"
+    "demiroren",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Erzurum’da katliam gibi kaza... Tur otobüsü uçuruma yuvarlandı: 23 ölü, 26 yaralı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasından geriye kalan görüntü:",
-   "score": 0
+   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
+   "score": 7.52
   },
   {
    "groups": [
@@ -132,26 +154,6 @@
    ],
    "tips": [],
    "title": "İletişim Başkanı Duran'dan Erzurum'daki kazada hayatını kaybedenler için başsağlığı mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AYM üyeliğine Şükran Doğan seçildi",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026 yılının kelimesi gerçeklik oldu",
    "score": 0
   }
  ],
