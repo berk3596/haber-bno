@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T17:30:05.874564+00:00",
+ "at": "2026-12-31T17:40:05.921929+00:00",
  "items": 649,
  "recent": 620,
- "clusters": 451,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -62,17 +62,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "sozcu",
     "trt",
@@ -105,26 +94,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Bakan Bayraktar müjdeyi verdi! Gabar'da petrol üretiminde yeni rekor",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kars Harakani Havalimanı'nın yeni pisti hizmete alındı",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "dw",
     "trt"
@@ -145,6 +114,16 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gabar'da günlük petrol üretiminde rekor kırıldı",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "trt"
@@ -152,8 +131,85 @@
    "tips": [],
    "title": "Ticaret Bakanlığı ekipleri 235,7 kg uyuşturucu ele geçirdi",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-2040-5128",
+   "headline": "İstanbul ve Kapadokya'daki simge yapılara Filistin kefiyesi asıldı",
+   "summary": "TÜGVA öncülüğünde 1 Ocak'ta düzenlenecek Filistin yürüyüşü öncesinde Galata Kulesi, Kız Kulesi ve Ortahisar Kalesi'ne Filistin kefiyesi asıldı. TÜGVA Genel Başkanı İbrahim Beşinci, çalışmanın bir eylem ve şahitlik çağrısı olduğunu belirtti. Yürüyüş 1 Ocak sabahı Galata Köprüsü'nde yapılacak.",
+   "x_text": "İstanbul ve Kapadokya'daki simge yapılara Filistin kefiyesi asıldı. 1 Ocak'taki Filistin yürüyüşü öncesinde Galata Kulesi, Kız Kulesi ve Ortahisar Kalesi kefiyeyle donatıldı. Katılımcılar Galata Köprüsü'nde buluşacak.\n\nKaynak: NTV, Hürriyet",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "istanbul",
+    "filistin",
+    "tügva"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Galata Tower Istanbul",
+    "must": [
+     "Galata"
+    ],
+    "alt": [
+     "Maiden's Tower Istanbul",
+     "Ortahisar Castle"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/20101106_Galata_Tower_Istanbul_Turkey_Panorama.jpg/1920px-20101106_Galata_Tower_Istanbul_Turkey_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:20101106_Galata_Tower_Istanbul_Turkey_Panorama.jpg",
+    "title": "File:20101106 Galata Tower Istanbul Turkey Panorama.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "User:Ggia",
+    "w": 14000,
+    "h": 1664
+   },
+   "icon": "genel",
+   "sources": [
+    "NTV",
+    "Hürriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/galeri-galata-kulesine-filistin-kefiyesi-asildi-1758137",
+    "https://www.hurriyet.com.tr/gundem/istanbulun-simgeleri-kefiye-kusandi-galata-koprusu-ve-kiz-kulesinden-filistine-destek-43433036",
+    "https://www.aa.com.tr/tr/gundem/kapadokyada-ortahisar-kalesine-filistine-destek-icin-kefiye-asildi/4177340"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2040-5128.jpg",
+   "reel": "18294263926288681",
+   "ig": "18294263926288681",
+   "x": "6b3693d75871fb99d5fcf39e"
+  }
+ ],
  "summary": null
 }

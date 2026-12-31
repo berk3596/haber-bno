@@ -1458,5 +1458,33 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2000-5073.jpg",
   "groups": 3,
   "ig": "17951461245374562"
+ },
+ {
+  "at": "2026-12-31T20:40:05.921929+03:00",
+  "at_utc": "2026-12-31T17:40:05.921929+00:00",
+  "stems": [
+   "asıld",
+   "deste",
+   "filis",
+   "galat",
+   "istan",
+   "kales",
+   "kapad",
+   "kefiy",
+   "kules",
+   "kuşan",
+   "köprü",
+   "kız",
+   "nden",
+   "ortah",
+   "simge"
+  ],
+  "breaking": false,
+  "id": "20261231-2040-5128",
+  "headline": "İstanbul ve Kapadokya'daki simge yapılara Filistin kefiyesi asıldı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2040-5128.jpg",
+  "groups": 3,
+  "ig": "18294263926288681"
  }
 ]
