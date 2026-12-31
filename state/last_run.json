@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T12:40:05.817244+00:00",
- "items": 643,
- "recent": 618,
+ "at": "2026-12-31T12:50:05.947951+00:00",
+ "items": 644,
+ "recent": 619,
  "clusters": 466,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,15 +25,16 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
     "demiroren",
     "dogus",
-    "sozcu"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Galata Kulesi'ne kefiye asıldı.",
    "score": 0
   },
   {
@@ -42,23 +43,10 @@
     "bbc",
     "demiroren",
     "dogus",
-    "dw",
-    "sozcu"
+    "dw"
    ],
    "tips": [],
    "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
@@ -78,6 +66,28 @@
    "groups": [
     "demiroren",
     "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
     "dw",
     "sozcu"
    ],
@@ -87,14 +97,14 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "aa",
+    "albayrak",
+    "ciner",
+    "demiroren"
    ],
    "tips": [],
-   "title": "İstanbul ve Ankara’nın simgeleri kefiye kuşandı! Galata yürüyüşü öncesi Filistin’e anlamlı destek…",
-   "score": 9.5
+   "title": "MHP lideri Bahçeli'den yeni yıl mesajı! Terörsüz Türkiye açıklaması: Tarihi fırsatın heder edilmesine göz yummayacağız",
+   "score": 11.5
   },
   {
    "groups": [
@@ -111,11 +121,12 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "dogus"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da kaza yapan otobüsün son görüntüsü: Bingöl'de mola vermişler",
-   "score": 7.5
+   "title": "75 ildeki uyuşturucu operasyonlarında 906 şüpheli tutuklandı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -129,22 +140,12 @@
   },
   {
    "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
+   "title": "MSB duyurdu: S-400’ler Türkiye’den ayrıldı",
    "score": 0
   },
   {
@@ -154,7 +155,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA! Denizli'de feci kaza: Yılbaşı planı yarım kalan iki genç futbolcu hayatını kaybetti!",
+   "title": "İki genç futbolcunun hikayeleri yarım kaldı",
    "score": 7.5
   }
  ],
