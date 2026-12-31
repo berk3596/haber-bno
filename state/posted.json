@@ -1,34 +1,5 @@
 [
  {
-  "at": "2026-12-29T22:00:05.669466+03:00",
-  "at_utc": "2026-12-29T19:00:05.669466+00:00",
-  "stems": [
-   "altın",
-   "arif",
-   "dorse",
-   "dışın",
-   "karar",
-   "kaçar",
-   "kocab",
-   "medya",
-   "provo",
-   "sosya",
-   "tahli",
-   "tutuk",
-   "tır",
-   "yakal",
-   "yurt",
-   "ünlüs"
-  ],
-  "breaking": false,
-  "id": "20261229-2200-6856",
-  "headline": "TIR dorsesinde yakalanan Arif Kocabıyık'a tahliye kararı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261229-2200-6856.jpg",
-  "groups": 4,
-  "ig": "18134523671298227"
- },
- {
   "at": "2026-12-29T22:30:05.670649+03:00",
   "at_utc": "2026-12-29T19:30:05.670649+00:00",
   "stems": [
@@ -1466,5 +1437,32 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2120-8946.jpg",
   "groups": 5,
   "ig": "18130996042907552"
+ },
+ {
+  "at": "2026-12-31T22:00:05.890927+03:00",
+  "at_utc": "2026-12-31T19:00:05.890927+00:00",
+  "stems": [
+   "abd",
+   "alarm",
+   "artan",
+   "edild",
+   "eyale",
+   "hal",
+   "ilan",
+   "neden",
+   "nin",
+   "olağa",
+   "saldı",
+   "siber",
+   "tehdi",
+   "virgi"
+  ],
+  "breaking": false,
+  "id": "20261231-2200-721",
+  "headline": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-2200-721.jpg",
+  "groups": 3,
+  "ig": "18003039420052763"
  }
 ]
