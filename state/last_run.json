@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T17:20:05.889896+00:00",
+ "at": "2026-12-31T17:30:05.874564+00:00",
  "items": 649,
- "recent": 619,
- "clusters": 452,
+ "recent": 620,
+ "clusters": 451,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -51,18 +51,6 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "ciner",
     "cumhuriyet",
     "sozcu",
@@ -74,16 +62,18 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
+    "cumhuriyet",
     "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 9.5
+   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "score": 0
   },
   {
    "groups": [
+    "demiroren",
     "sozcu",
     "trt",
     "turkuvaz"
@@ -94,13 +84,24 @@
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
     "dw",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "title": "Trump'tan Çin'i kızdıracak hamle: 2042'ye kadar yasakladı",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -134,6 +135,16 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Bayraktar: Türkiye enerji ve madencilikte yeni hedeflere ulaşacak",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "trt"
@@ -141,16 +152,6 @@
    "tips": [],
    "title": "Ticaret Bakanlığı ekipleri 235,7 kg uyuşturucu ele geçirdi",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "NYT: Trump, Çin otomobillerini 2042'ye kadar yasaklayan yasayı imzaladı",
-   "score": 0
   }
  ],
  "picks": [],
