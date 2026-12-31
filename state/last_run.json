@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T10:40:05.763138+00:00",
- "items": 645,
- "recent": 619,
- "clusters": 475,
+ "at": "2026-12-31T10:50:05.780442+00:00",
+ "items": 643,
+ "recent": 620,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 73,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 14
  },
  "top": [
   {
@@ -36,7 +36,22 @@
     "tip_bpt"
    ],
    "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 11.18
+   "score": 11.02
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
+   "score": 11.71
   },
   {
    "groups": [
@@ -48,7 +63,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Aziz Yıldırım’dan yeni yıl mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
   },
   {
@@ -61,7 +76,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Emine Erdoğan'dan Erzurum'daki trafik kazasında hayatını kaybedenler için taziye mesajı",
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
    "score": 0
   },
   {
@@ -70,13 +85,11 @@
     "bbc",
     "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "dw"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
-   "score": 9.88
+   "tips": [],
+   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı (6)",
+   "score": 0
   },
   {
    "groups": [
@@ -91,17 +104,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA… Erzurum’daki tur otobüsü faciasında 23 ölü! Görgü tanığı kazayı anlattı: Takla ata ata düştü!",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "sozcu",
@@ -113,13 +115,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Ev, arsa ve tapu satışında yeni dönem! \"Güvenli ödeme sistemi\" 1 Ocak'ta zorunlu oluyor",
-   "score": 0
+   "title": "Erzurum'daki otobüs kazasından kurtulan yolcunun iddiası: \"Şoför gaza basınca duramadı\"",
+   "score": 7.5
   },
   {
    "groups": [
@@ -133,22 +135,12 @@
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü",
+   "title": "Ev, arsa ve tapu satışında yeni dönem! \"Güvenli ödeme sistemi\" 1 Ocak'ta zorunlu oluyor",
    "score": 0
   },
   {
@@ -159,6 +151,15 @@
    ],
    "tips": [],
    "title": "2026 yılının kelimesi gerçeklik oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
    "score": 0
   }
  ],
