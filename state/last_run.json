@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T10:20:05.639558+00:00",
- "items": 646,
- "recent": 621,
- "clusters": 481,
+ "at": "2026-12-31T10:24:08.405545+00:00",
+ "items": 645,
+ "recent": 619,
+ "clusters": 476,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 75,
+  "Hürriyet": 74,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,36 @@
   "BPT (ipucu)": 15
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
+   "score": 11.45
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dw",
+    "sozcu"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
+   "score": 0
+  },
   {
    "groups": [
     "albayrak",
@@ -41,33 +71,15 @@
     "albayrak",
     "demiroren",
     "dogus",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Yarın Galata Köprüsü'nde düzenlenecek Filistin'e destek yürüyüşü öncesinde Ankara'daki Atakule'ye kefiye asıldı.",
-   "score": 9.02
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "SON DAKİKA | MSB'den S-400 açıklaması: \"Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.\"",
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "demiroren",
     "dogus",
     "sozcu",
     "trt"
@@ -78,25 +90,45 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "dw",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Markette kediyi tekmeleyen yöneticiye barınak temizleme cezası",
-   "score": 9.5
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
+    "bbc",
     "demiroren",
-    "dw"
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da tur otobüsü uçuruma devrildi: 23 ölü, 26 yaralı / Gündüz dron görüntüleriyle",
+   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA… Erzurum’daki tur otobüsü faciasında 23 ölü! Görgü tanığı kazayı anlattı: Takla ata ata düştü!",
+   "score": 7.0
   },
   {
    "groups": [
@@ -105,8 +137,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Taşınmaz satışında Güvenli Ödeme Sistemi zorunluluğu başlıyor",
+   "title": "Ev, arsa ve tapu satışında yeni dönem! \"Güvenli ödeme sistemi\" 1 Ocak'ta zorunlu oluyor",
    "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "medyascope"
+   ],
+   "tips": [],
+   "title": "Trump imzaladı: ABD'den Çin otomobillerine 15 yıllık yasak",
+   "score": 7.5
   },
   {
    "groups": [
@@ -117,101 +159,8 @@
    "tips": [],
    "title": "Geri dönüşüm tesisinde yangın",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "MSB duyurdu: S-400’ler Türkiye’den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki tur otobüsü kazasının görgü tanığı anlattı: İnsanların savrulduğunu gördük",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "23 kişinin hayatını kaybettiği otobüs faciasında şoke eden detay! 'Takograf' oyunu ortaya çıktı",
-   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20261231-1320-1035",
-   "headline": "Adana'da markette kediye tekme atan şüpheliye barınak temizleme şartıyla adli kontrol",
-   "summary": "Adana'nın Yüreğir ilçesinde bir markette sokak kedisini tekmeleyen şüpheli Aleyna O. gözaltına alındı. İfadesinde olayın refleks olduğunu savunan şüpheli hakkında mahkeme, 2 ay süreyle hayvan barınağında temizlik yapma şartıyla adli kontrol kararı verdi.",
-   "x_text": "Adana'da markette kediye tekme atan şüpheliye adli kontrol verildi. Yüreğir'de yaşanan olay sonrası gözaltına alınan Aleyna O.'ya mahkemece 2 ay süreyle barınakta temizlik yapma şartı getirildi.\n\nKaynak: CNN Türk, Sözcü",
-   "category": "Gündem",
-   "hashtags": [
-    "adana",
-    "yüreğir",
-    "gündem",
-    "yaşam"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Yuregir Adana",
-    "must": [
-     "Yüreğir"
-    ],
-    "alt": [
-     "Adana",
-     "Adana Turkey"
-    ]
-   },
-   "photo": null,
-   "icon": "yargi",
-   "sources": [
-    "CNN Türk",
-    "Sözcü",
-    "Habertürk",
-    "Cumhuriyet"
-   ],
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.cnnturk.com/yerel-haberler/adana/markette-kediyi-tekmeleyen-yoneticiye-barinak-temizleme-cezasi-3517823",
-    "https://www.sozcu.com.tr/kediye-tekme-atan-market-yoneticisine-ibretlik-ceza-p395136",
-    "https://www.haberturk.com/gundem/markette-kedi-tekmelemisti-manidar-ceza-3939133",
-    "https://www.cumhuriyet.com.tr/turkiye/markette-kediyi-tekmeleyen-yoneticiye-barinak-temizleme-cezasi-2569482"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1320-1035.jpg",
-   "reel": "18162348478540683",
-   "ig": "18162348478540683",
-   "x": "6b362d21066df54c82012502",
-   "story": "18118817999128271"
-  }
- ],
+ "picks": [],
  "summary": null
 }
