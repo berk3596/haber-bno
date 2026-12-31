@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T13:40:05.780206+00:00",
- "items": 643,
- "recent": 616,
- "clusters": 471,
+ "at": "2026-12-31T13:50:05.749459+00:00",
+ "items": 644,
+ "recent": 618,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 71,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -38,49 +38,25 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
     "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan'dan yeni yıl mesajı: Terörsüz Türkiye sürecinde çok önemli mesafeler katettik",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
     "dogus",
     "trt"
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "MSB duyurdu: S-400’ler Türkiye’den ayrıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 10.0
   },
   {
    "groups": [
@@ -97,23 +73,22 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Erzurum'daki tur otobüsü kazasından yaralı olarak kurtulanlar o anları anlattı",
+   "title": "75 ilde uyuşturucu satıcılarına operasyon: 906 tutuklama",
    "score": 9.5
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "demiroren",
-    "trt"
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
-   "title": "MSB, Mehmetçiğin yeni yıl mesajını paylaştı",
-   "score": 11.0
+   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "score": 0
   },
   {
    "groups": [
@@ -127,12 +102,42 @@
   },
   {
    "groups": [
+    "bbc",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasının sebebi ne?",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "dogus",
     "trt"
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dw",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | Erzurum’da tur otobüsüyle katliam gibi kaza: PTS kayıtları ‘ehliyet’ detayını ortaya çıkarttı! 23 ölü, 26 yaralı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA | S-400'ler hangi ülkeye gönderildi? MSB'den F-35 tedariği açıklaması",
    "score": 0
   },
   {
@@ -144,81 +149,8 @@
    "tips": [],
    "title": "O anlar kamerada! Uludağ'da kayak sırasında kanlı kavga",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Merkez Bankası rezervleri 146,4 milyar dolara yükseldi",
-   "score": 9.5
   }
  ],
- "picks": [
-  {
-   "id": "20261231-1640-3548",
-   "headline": "Erdoğan ve MSB'den Mehmetçik'e yeni yıl mesajı",
-   "summary": "Cumhurbaşkanı Erdoğan, Konya 3'üncü Ana Jet Üs Komutanlığı'ndaki askerlere telefonla bağlanarak ordunun KAAN ve KIZILELMA gibi projelerle güçlendirildiğini belirtti. Milli Savunma Bakanlığı ise yurt içi ve yurt dışında görev yapan TSK personelinin kutlama mesajlarını içeren bir video paylaştı.",
-   "x_text": "Cumhurbaşkanı Erdoğan ve MSB, Mehmetçik'in yeni yılını kutladı. Erdoğan, Türk Silahlı Kuvvetleri'nin KAAN ve KIZILELMA gibi yerli projelerle donatıldığını ifade ederken MSB, görevdeki askerlerin video mesajını yayımladı.\n\nKaynak: TRT Haber, Milliyet",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "mehmetçik",
-    "msb",
-    "yeniyıl"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Recep Tayyip Erdoğan",
-    "must": [
-     "Recep",
-     "Erdoğan"
-    ],
-    "alt": [
-     "Yaşar Güler",
-     "Turkish Armed Forces"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg/1920px-Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdo%C4%9Fan_%C4%B0stanbul_Fatih_Fen_ve_Anadolu_liseleri_tebrik_mesaj%C4%B1.jpg",
-    "title": "File:Recep Tayyip Erdoğan İstanbul Fatih Fen ve Anadolu liseleri tebrik mesajı.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "AkademisyenX",
-    "w": 2448,
-    "h": 3264
-   },
-   "icon": "siyaset",
-   "sources": [
-    "TRT Haber",
-    "Milliyet",
-    "Yeni Şafak",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.trthaber.com/haber/gundem/msb-mehmetcigin-yeni-yil-mesajini-paylasti-968624.html",
-    "https://www.milliyet.com.tr/gundem/erdogandan-mehmetcike-yeni-yil-mesajinda-kaan-ve-kizilelma-vurgusu-ordumuzu-en-iyi-kabiliyetlerle-donatmaya-calisiyoruz-7835578",
-    "https://www.yenisafak.com/gundem/erdogan-mehmetciklerin-yeni-yilini-kutladi-kaandan-kizilelmaya-ordumuzu-donatiyoruz-4887543",
-    "https://www.yenisafak.com/gundem/msb-mehmetcigin-yeni-yil-mesajini-paylasti-4887515",
-    "https://www.aa.com.tr/tr/gundem/msb-mehmetcigin-yeni-yil-mesajini-paylasti/4176960"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1640-3548.jpg",
-   "reel": "18129557536929245",
-   "ig": "18129557536929245",
-   "x": "6b365c08e2ea5b48364fe4cb",
-   "story": "17925697542494538"
-  }
- ],
+ "picks": [],
  "summary": null
 }
