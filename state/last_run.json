@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T05:50:05.596465+00:00",
- "items": 645,
- "recent": 614,
- "clusters": 433,
+ "at": "2026-12-31T06:00:05.645508+00:00",
+ "items": 642,
+ "recent": 613,
+ "clusters": 441,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 72,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 14
  },
  "top": [
   {
@@ -29,16 +29,14 @@
     "albayrak",
     "cumhuriyet",
     "demiroren",
-    "dogus",
     "medyascope",
-    "sozcu",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Erzurum'un Tortum ilçesinde yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsünün şarampole yuvarlanması sonucu 23 kişi hayatını kaybetti, 25 kişi yaralandı.",
-   "score": 19.94
+   "score": 15.77
   },
   {
    "groups": [
@@ -49,19 +47,29 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Manisa'da 3.6 büyüklüğünde deprem!",
+   "title": "Son dakika Manisa'da deprem mi oldu? Az önce deprem Manisa'da nerede oldu? Manisa deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den Ahmet Türk'e taziye mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "ciner",
     "demiroren",
     "dw"
    ],
    "tips": [],
-   "title": "MSB duyurdu: S-400’ler Türkiye’den ayrıldı",
+   "title": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
    "score": 0
   },
   {
@@ -77,6 +85,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bir kaza haberi de Kars’tan: Cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu 3 kişi öldü",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "sozcu",
@@ -88,33 +107,32 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
     "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Mizgin Türk için taziye mesajı: Ahmet Türk'ün acısını paylaşıyorum",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "60 yıl hapisle aranıyordu: Ankara'da yakalandı",
-   "score": 0
+   "title": "İstanbul'da metro seferlerine yılbaşı düzenlemesi. Bazı hatlar sabaha kadar çalışacak",
+   "score": 7.5
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "albayrak",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "31 ARALIK YILBAŞI HAVA DURUMU| Bugün Hava Nasıl Olacak? İstanbul, İzmir, Ankara Yılbaşı Hava Tahminleri: Meteoroloji Yağmur ve Kar Yağacak İlleri Açıkladı!",
+   "title": "Dışişleri Bakanı Fidan, Arap Ligi Genel Sekreteri Fehmi ile görüştü",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026 yılının kelimesi belli oldu",
    "score": 0
   },
   {
@@ -131,31 +149,11 @@
    "groups": [
     "aa",
     "ciner",
-    "trt"
+    "demiroren"
    ],
    "tips": [],
-   "title": "48 saatlik ateşkes başladı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'den Türkiye'ye F-35 mesajı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bir kaza haberi de Kars’tan: Cenazeden dönenleri taşıyan otomobilin şarampole yuvarlanması sonucu 3 kişi öldü",
-   "score": 7.5
+   "title": "Sigara ve akaryakıtta ÖTV düzenlemesi",
+   "score": 9.5
   }
  ],
  "picks": [],
