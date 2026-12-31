@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T20:30:05.905384+00:00",
+ "at": "2026-12-31T20:40:05.909996+00:00",
  "items": 649,
  "recent": 623,
  "clusters": 470,
@@ -33,7 +33,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 502 kişiden DNA örneği alındı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -45,17 +45,6 @@
    ],
    "tips": [],
    "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı. \"Türk ekonomisi 2026 yılı boyunca büyümeye devam etti\"",
    "score": 0
   },
   {
@@ -91,7 +80,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 6.98
+   "score": 6.81
   },
   {
    "groups": [
@@ -125,16 +114,6 @@
   },
   {
    "groups": [
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "demiroren",
     "dw"
@@ -146,11 +125,31 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren"
+    "ciner",
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Erzurum'da katliam gibi kaza! Tur otobüsü uçuruma düştü: 23 kişi hayatını kaybetti",
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Emekli zammı için tarih belli oldu",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "İletişim Başkanı Duran'dan İsrail'in Suriye'deki saldırılarına tepki",
    "score": 0
   }
  ],
