@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T08:50:05.597847+00:00",
+ "at": "2026-12-31T09:00:05.612451+00:00",
  "items": 643,
  "recent": 619,
- "clusters": 469,
+ "clusters": 465,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -41,6 +41,19 @@
   {
    "groups": [
     "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Son dakika Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "albayrak",
     "demiroren",
     "dogus",
@@ -48,13 +61,14 @@
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
+   "title": "Cumhurbaşkanı Erdoğan'dan başsağlığı mesajı: \"Kaza tüm yönleriyle aydınlatılacak\"",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
     "cumhuriyet",
+    "demiroren",
     "dogus",
     "sozcu"
    ],
@@ -83,19 +97,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Türk basketbolunda 2026 yılı böyle geçti!",
+   "title": "Galatasaray için 2026 yılı başarılı geçti",
    "score": 11.5
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Endonezya'da 6 büyüklüğünde deprem",
-   "score": 11.5
+   "title": "AYM üyeliğine Şükran Doğan seçildi",
+   "score": 9.5
   },
   {
    "groups": [
@@ -111,23 +125,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "ciner",
     "demiroren",
-    "dogus"
+    "trt"
    ],
    "tips": [],
-   "title": "Son dakika Osmaniye'de deprem mi oldu? Az önce deprem Osmaniye'de nerede oldu? Osmaniye deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
+   "title": "Ankara'da 60 yıl hapisle aranan hükümlü yakalandı",
    "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında tur firmasının sahibi de yaşamını yitirmiş",
-   "score": 7.5
   },
   {
    "groups": [
@@ -151,15 +155,76 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "trt"
+    "dogus",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "İddia: Trump, İran'a yeniden saldıracak",
+   "title": "Erzurum'daki otobüs kazasında tur firmasının sahibi de yaşamını yitirmiş",
    "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20261231-1200-3739",
+   "headline": "2026 Dünya Kupası'nı Arjantin'i mağlup eden İspanya kazandı",
+   "summary": "2026 FIFA Dünya Kupası finalinde İspanya, Arjantin'i uzatmalarda 1-0 mağlup ederek tarihinde ikinci kez şampiyonluğa ulaştı. ABD'de oynanan karşılaşmanın tek golünü 106. dakikada Ferran Torres kaydetti. 2026 yılında Cristiano Ronaldo, Lionel Messi ve Neymar da milli takımlarına veda kararı aldı.",
+   "x_text": "2026 FIFA Dünya Kupası finalinde İspanya, Arjantin'i uzatmalarda 1-0 yenerek şampiyon oldu. ABD'de oynanan final maçında galibiyet golünü 106. dakikada Ferran Torres attı.\n\nKaynak: TRT Haber, Habertürk",
+   "category": "Spor",
+   "hashtags": [
+    "dünyakupası",
+    "ispanya",
+    "futbol",
+    "spor"
+   ],
+   "image_hint": {
+    "kind": "team",
+    "query": "Spain national football team",
+    "must": [
+     "Spain"
+    ],
+    "alt": [
+     "Ferran Torres"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Spanish_national_football_team%2C_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Spanish_national_football_team,_1920.jpg",
+    "title": "File:Spanish national football team, 1920.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "w": 942,
+    "h": 624
+   },
+   "icon": "spor",
+   "sources": [
+    "TRT Haber",
+    "Habertürk",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.trthaber.com/haber/gundem/galatasaray-icin-2026-yili-basarili-gecti-968584.html",
+    "https://www.haberturk.com/spor/turk-basketbolunda-2026-yili-boyle-gecti-3938917",
+    "https://www.haberturk.com/spor/futbol-dunyasinda-2026-yili-boyle-gecti-dunya-kupasi-nda-ispanya-zafere-ulasti-uefa-sampiyonlar-ligi-nde-psg-kupaya-uzandi-3938898",
+    "https://www.cumhuriyet.com.tr/yazarlar/ali-apaydin/karanligin-yili-2026-2569463",
+    "https://www.aa.com.tr/tr/spor/galatasaray-icin-2026-yili-basarili-gecti/4176572"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1200-3739.jpg",
+   "reel": "18141737041735813",
+   "ig": "18141737041735813",
+   "x": "6b361a2dbb0f54f22dc4cf63",
+   "story": "18202861618400340"
+  }
+ ],
  "summary": null
 }
