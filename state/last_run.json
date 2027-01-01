@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T03:20:05.763418+00:00",
+ "at": "2027-01-01T03:30:05.820579+00:00",
  "items": 642,
  "recent": 608,
- "clusters": 473,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -50,17 +50,6 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "cumhuriyet",
@@ -83,25 +72,13 @@
   },
   {
    "groups": [
-    "aa",
-    "bbc",
-    "demiroren",
-    "turkuvaz"
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Emekli zammı için tarih belli oldu",
-   "score": 0
+   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
+   "score": 7.0
   },
   {
    "groups": [
@@ -120,7 +97,17 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
    "score": 0
   },
   {
@@ -142,6 +129,16 @@
    "tips": [],
    "title": "KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi",
+   "score": 7.0
   },
   {
    "groups": [
