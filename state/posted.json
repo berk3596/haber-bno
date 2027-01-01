@@ -1,40 +1,5 @@
 [
  {
-  "at": "2026-12-30T11:00:05.828179+03:00",
-  "at_utc": "2026-12-30T08:00:05.828179+00:00",
-  "stems": [
-   "400",
-   "abd",
-   "ayrıl",
-   "bakan",
-   "deki",
-   "den",
-   "duyur",
-   "füze",
-   "gönde",
-   "hava",
-   "ler",
-   "mektu",
-   "menzi",
-   "milli",
-   "msb",
-   "s400",
-   "savun",
-   "siste",
-   "türki",
-   "uzun",
-   "ülked",
-   "ülkem"
-  ],
-  "breaking": true,
-  "id": "20261230-1100-5276",
-  "headline": "MSB: S-400 hava savunma sistemleri Türkiye'den ayrıldı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1100-5276.jpg",
-  "groups": 9,
-  "ig": "17927757405525817"
- },
- {
   "at": "2026-12-30T11:20:05.587190+03:00",
   "at_utc": "2026-12-30T08:20:05.587190+00:00",
   "stems": [

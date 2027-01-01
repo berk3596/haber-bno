@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T08:00:05.656828+00:00",
- "items": 633,
- "recent": 602,
- "clusters": 477,
+ "at": "2027-01-01T08:10:05.719467+00:00",
+ "items": 634,
+ "recent": 603,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 21,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,38 +25,14 @@
  "top": [
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
-   "score": 0
-  },
-  {
-   "groups": [
+    "aa",
     "albayrak",
-    "demiroren",
-    "dogus",
+    "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
+   "title": "Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
    "score": 0
   },
   {
@@ -78,18 +54,52 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
+   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
    "score": 9.0
   },
   {
    "groups": [
-    "aa",
     "cumhuriyet",
+    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+   "title": "1 Ocak 2027 hava durumu: Yılın ilk gününde hava nasıl olacak? 3 günlük yılbaşı tatilinde hava nasıl olacak? 2-3 Ocak hafta sonu kar bekleniyor mu?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Hoş geldin 2027",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
    "score": 0
   },
   {
@@ -114,33 +124,23 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "1 OCAK'TA MARKETLER AÇIK MI? 1 Ocak Cuma Market Çalışma Saatleri - 1 Ocak'ta BİM, A101, ŞOK ve Migros Kaçta Açılıyor, Kaçta Kapanıyor?",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "AB dönem başkanlığı Litvanya'ya geçti",
+   "title": "AB dönem başkanlığı Litvanya'da",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Binlerce kişi Büyük Filistin Yürüyüşü öncesi toplanmaya başladı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump, Soğuk Savaş döneminden kalma Komünist Kontrol Yasasının uygulanması için kararname imzaladı",
-   "score": 0
   },
   {
    "groups": [
