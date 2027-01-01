@@ -1,11 +1,11 @@
 {
- "at": "2027-01-01T13:20:05.745165+00:00",
- "items": 637,
- "recent": 609,
- "clusters": 462,
+ "at": "2027-01-01T13:30:05.724137+00:00",
+ "items": 636,
+ "recent": 608,
+ "clusters": 455,
  "errors": {},
  "counts": {
-  "AA": 28,
+  "AA": 27,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -37,6 +37,31 @@
     "tip_bpt"
    ],
    "title": "Cumhurbaşkanı Erdoğan, Devlet Bahçeli'ye 79",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bakan Ersoy duyurdu: Kekova Batığı, BBC’nin 2026’nın en önemli bilimsel keşifleri listesinde zirvede!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
@@ -74,7 +99,7 @@
     "tip_bpt"
    ],
    "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
-   "score": 8.92
+   "score": 8.76
   },
   {
    "groups": [
@@ -85,17 +110,6 @@
    ],
    "tips": [],
    "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
    "score": 0
   },
   {
@@ -111,23 +125,34 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "sozcu"
    ],
    "tips": [],
-   "title": "BBC 2026'nın en önemli bilimsel keşiflerini yayınladı. Türkiye ilk sırada",
+   "title": "Duvara çarpan otomobilin sürücüsü öldü",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
    "score": 0
   },
   {
    "groups": [
     "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Yeni yılın ilk sabahı, Karadeniz'in soğuk sularına girdiler",
-   "score": 7.0
+   "title": "Katil İsrail yılın ilk saatlerinde Gazze'ye saldırdı: 15 Filistinli hayatını kaybetti",
+   "score": 7.5
   },
   {
    "groups": [
@@ -136,28 +161,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Marmara'da deniz tabanındaki müsilaj canlıların yaşam alanlarını tehdit ediyor",
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Malatya'da silah kaçakçılığı operasyonu; 10 gözaltı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Basketbol Süper Ligi'nde dev derbi! Fenerbahçe ile Galatasaray karşı karşıya",
-   "score": 9.5
   }
  ],
  "picks": [],
