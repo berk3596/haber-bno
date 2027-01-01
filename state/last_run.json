@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T22:10:05.653899+00:00",
+ "at": "2027-01-01T22:20:05.843302+00:00",
  "items": 638,
  "recent": 616,
- "clusters": 456,
+ "clusters": 462,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -51,18 +51,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -70,8 +58,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "title": "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 9.5
   },
   {
    "groups": [
@@ -86,14 +85,14 @@
   },
   {
    "groups": [
-    "bbc",
-    "demiroren",
+    "albayrak",
+    "cumhuriyet",
     "dogus",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
-   "score": 10.0
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
   },
   {
    "groups": [
@@ -108,14 +107,14 @@
   },
   {
    "groups": [
+    "aa",
+    "ciner",
     "demiroren",
-    "dw",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
-   "score": 10.0
+   "title": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
+   "score": 0
   },
   {
    "groups": [
@@ -132,12 +131,11 @@
    "groups": [
     "bbc",
     "demiroren",
-    "medyascope",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "score": 0
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 7.5
   },
   {
    "groups": [
