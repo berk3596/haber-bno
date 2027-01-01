@@ -1,11 +1,11 @@
 {
- "at": "2027-01-01T12:40:05.750774+00:00",
+ "at": "2027-01-01T12:50:05.750912+00:00",
  "items": 638,
- "recent": 610,
- "clusters": 480,
+ "recent": 609,
+ "clusters": 476,
  "errors": {},
  "counts": {
-  "AA": 29,
+  "AA": 28,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 17
+  "BPT (ipucu)": 18
  },
  "top": [
   {
@@ -34,56 +34,48 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "BBC 2026'nın en önemli bilimsel keşiflerini yayınladı. Türkiye ilk sırada",
+   "title": "BBC’nin 2026 yılının en önemli 7 bilimsel keşfi listesinde ilk sırada Türkiye var!",
    "score": 0
   },
   {
    "groups": [
+    "albayrak",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Cumhurbaşkanı Erdoğan, Devlet Bahçeli'ye 79",
-   "score": 11.92
+   "score": 11.75
   },
   {
    "groups": [
-    "albayrak",
     "ciner",
-    "dogus",
-    "medyascope",
-    "trt"
+    "cumhuriyet",
+    "turkuvaz"
    ],
-   "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
+   "tips": [
+    "tip_bpt"
    ],
-   "tips": [],
-   "title": "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "score": 0
+   "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
+   "score": 7.42
   },
   {
    "groups": [
@@ -97,26 +89,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Malatya'da silah kaçakçılığı operasyonu; 10 gözaltı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İzmir'de kaçakçılık operasyonunda koruma altındaki parmak maymunu ele geçirildi",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "albayrak",
     "sozcu",
     "turkuvaz"
@@ -127,13 +99,43 @@
   },
   {
    "groups": [
-    "aa",
     "demiroren",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
+   "title": "Hollanda'da havai fişek yasağının uygulandığı ilk yılbaşında 1 kişi öldü",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026'da 21 tünel ve 161 köprü tamamlandı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "bbc",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dünya gündeminin ana eksenini 2027'de seçimler ve uluslararası zirveler oluşturacak",
+   "score": 0
   },
   {
    "groups": [
@@ -142,7 +144,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Yanan depodaki hasar gün ağırınca ortaya çıktı",
+   "title": "Göçük altında kalan maden işçisini kurtarma çalışmaları sürüyor",
    "score": 7.0
   },
   {
