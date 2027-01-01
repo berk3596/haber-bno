@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T20:10:05.838492+00:00",
+ "at": "2027-01-01T20:20:05.629022+00:00",
  "items": 636,
  "recent": 611,
- "clusters": 452,
+ "clusters": 449,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -129,34 +129,35 @@
   },
   {
    "groups": [
-    "bbc",
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "medyascope",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü'nden dünyaya Gazze mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 7.5
   }
  ],
  "picks": [],
