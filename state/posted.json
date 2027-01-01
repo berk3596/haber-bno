@@ -1380,5 +1380,30 @@
   "groups": 3,
   "ig": "17877708054642870",
   "yt": "RRasJD2Lgfw"
+ },
+ {
+  "at": "2027-01-01T13:40:05.755796+03:00",
+  "at_utc": "2027-01-01T10:40:05.755796+00:00",
+  "stems": [
+   "acil",
+   "alarm",
+   "grip",
+   "hasta",
+   "her",
+   "influ",
+   "kış",
+   "pozit",
+   "servi",
+   "yakla",
+   "yoğun"
+  ],
+  "breaking": false,
+  "id": "20270101-1340-5978",
+  "headline": "Acil servislerde viral enfeksiyon artışı: Her 10 hastadan 3'ünde influenza saptandı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1340-5978.jpg",
+  "groups": 4,
+  "ig": "18114289463638344",
+  "yt": "t_ZfGmd8N1s"
  }
 ]
