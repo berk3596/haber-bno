@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T18:30:05.689892+00:00",
- "items": 638,
- "recent": 614,
- "clusters": 458,
+ "at": "2027-01-01T18:40:05.643092+00:00",
+ "items": 637,
+ "recent": 613,
+ "clusters": 455,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -38,18 +38,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -57,8 +45,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "title": "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
    "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 10.0
   },
   {
    "groups": [
@@ -84,24 +83,24 @@
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
-    "dogus"
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "ciner",
+    "albayrak",
     "cumhuriyet",
-    "demiroren"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Richarlison, Trabzon'a vardı!",
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
    "score": 0
   },
   {
@@ -121,97 +120,40 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
    "title": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
    "score": 7.5
   },
   {
    "groups": [
-    "albayrak",
+    "cumhuriyet",
     "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
    "score": 0
   },
   {
    "groups": [
     "aa",
     "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Çin'den Küba'ya elektrik desteği",
-   "score": 0
-  }
- ],
- "picks": [
-  {
-   "id": "20270101-2130-5518",
-   "headline": "Diyanet İşleri Başkanlığının 2024-2028 Stratejik Planı güncellendi",
-   "summary": "Diyanet İşleri Başkanlığı, 2024-2028 Stratejik Planı'nı güncelledi. Plana göre Kur'an kurslarının fiziki imkanları iyileştirilecek, hac ve umre organizasyonlarında israf önlenecek. Ayrıca afet süreçlerinde etkin rol alınması ve göçmenlerin topluma uyumuna yönelik çalışmaların artırılması hedefleniyor.",
-   "x_text": "Diyanet İşleri Başkanlığının 2024-2028 Stratejik Planı güncellendi. Güncellenen planda Kur'an kurslarının imkanlarının iyileştirilmesi, hac ve umrede israfın önlenmesi ve afet eğitimi gibi hedefler yer alıyor.\n\nKaynak: Sözcü, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "diyanet",
-    "stratejikplan",
-    "gundem"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Diyanet Isleri Baskanligi Ankara",
-    "must": [
-     "Diyanet"
-    ],
-    "alt": [
-     "Presidency of Religious Affairs Turkey",
-     "Diyanet"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Diyanet_Center_of_America.jpg/1920px-Diyanet_Center_of_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Diyanet_Center_of_America.jpg",
-    "title": "File:Diyanet Center of America.jpg",
-    "license": "CC BY 2.0",
-    "artist": "Anthony DePanise",
-    "w": 5568,
-    "h": 3712
-   },
-   "icon": "genel",
-   "sources": [
-    "Sözcü",
-    "TRT Haber",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.sozcu.com.tr/diyanet-in-2024-2028-stratejik-plani-guncellendi-p395503",
-    "https://www.trthaber.com/haber/gundem/diyanet-isleri-baskanliginin-stratejik-plani-guncellendi-968799.html",
-    "https://www.aa.com.tr/tr/gundem/diyanet-isleri-baskanliginin-2024-2028-stratejik-plani-guncellendi/4178086"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-2130-5518.jpg",
-   "reel": "18109674515647374",
-   "ig": "18109674515647374",
-   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
-   "x": "6b37f19357624d7ef7e50192"
+   "title": "2027'nin ilk gününde Trump ile Eisenkot arasında İran görüşmesi",
+   "score": 9.0
   }
  ],
+ "picks": [],
  "summary": null
 }
