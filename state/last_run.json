@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T20:40:05.917025+00:00",
+ "at": "2027-01-01T20:50:05.619459+00:00",
  "items": 637,
- "recent": 613,
- "clusters": 450,
+ "recent": 614,
+ "clusters": 451,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -63,6 +63,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -70,7 +82,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
    "score": 0
   },
   {
@@ -97,35 +109,24 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "medyascope",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü'nden dünyaya Gazze mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
+   "title": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
    "score": 0
   },
   {
