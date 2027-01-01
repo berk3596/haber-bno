@@ -1427,5 +1427,39 @@
   "groups": 3,
   "ig": "17892265875624994",
   "yt": "DO2Psx5gsWU"
+ },
+ {
+  "at": "2027-01-01T16:00:05.772162+03:00",
+  "at_utc": "2027-01-01T13:00:05.772162+00:00",
+  "stems": [
+   "bahçe",
+   "başka",
+   "cumhu",
+   "dan",
+   "den",
+   "detay",
+   "devle",
+   "doğum",
+   "erdoğ",
+   "genel",
+   "gönde",
+   "gül",
+   "gülle",
+   "günü",
+   "günün",
+   "jesti",
+   "kutla",
+   "kırmı",
+   "mhp",
+   "nin"
+  ],
+  "breaking": false,
+  "id": "20270101-1600-4504",
+  "headline": "Cumhurbaşkanı Erdoğan, Bahçeli'nin doğum gününü 79 kırmızı gülle kutladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1600-4504.jpg",
+  "groups": 7,
+  "ig": "18347967601260591",
+  "yt": "622z1CaG1sY"
  }
 ]
