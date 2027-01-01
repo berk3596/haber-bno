@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T17:30:05.854078+00:00",
+ "at": "2027-01-01T17:40:05.866624+00:00",
  "items": 635,
  "recent": 612,
- "clusters": 455,
+ "clusters": 453,
  "errors": {},
  "counts": {
   "AA": 29,
@@ -50,6 +50,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -57,7 +69,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
+   "title": "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
    "score": 0
   },
   {
@@ -69,7 +81,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "title": "Bozcaada feribot seferlerine 'fırtına' engeli",
    "score": 0
   },
   {
@@ -85,24 +97,24 @@
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
+    "bbc",
     "demiroren",
-    "sozcu",
-    "turkuvaz"
+    "medyascope"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+   "title": "Galata Köprüsü’nde Gazze yürüyüşü düzenlendi",
    "score": 0
   },
   {
@@ -127,32 +139,22 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
    "groups": [
-    "bbc",
     "demiroren",
-    "dogus"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Trabzonspor Richarlison'a kavuştu!",
+   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
    "score": 0
   }
  ],
