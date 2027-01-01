@@ -1,33 +1,5 @@
 [
  {
-  "at": "2026-12-30T12:00:05.621727+03:00",
-  "at_utc": "2026-12-30T09:00:05.621727+00:00",
-  "stems": [
-   "can",
-   "göçük",
-   "hayat",
-   "işçi",
-   "işçiy",
-   "kaybe",
-   "kaybı",
-   "kişi",
-   "maden",
-   "ocağı",
-   "ruhsa",
-   "ulaşı",
-   "var",
-   "zongu",
-   "çalış"
-  ],
-  "breaking": false,
-  "id": "20261230-1200-7811",
-  "headline": "Zonguldak'ta ruhsatsız maden ocağında göçük: 1 işçi hayatını kaybetti",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1200-7811.jpg",
-  "groups": 4,
-  "ig": "18143452501735344"
- },
- {
   "at": "2026-12-30T12:40:05.600277+03:00",
   "at_utc": "2026-12-30T09:40:05.600277+00:00",
   "stems": [
@@ -1421,5 +1393,35 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1120-1296.jpg",
   "groups": 3,
   "ig": "18045158213892458"
+ },
+ {
+  "at": "2027-01-01T12:00:05.869101+03:00",
+  "at_utc": "2027-01-01T09:00:05.869101+00:00",
+  "stems": [
+   "altı",
+   "başla",
+   "bisik",
+   "dikka",
+   "dönem",
+   "geldi",
+   "indir",
+   "motor",
+   "motos",
+   "priml",
+   "sahip",
+   "sigor",
+   "trafi",
+   "uygul",
+   "yüzde",
+   "zorun",
+   "şartı"
+  ],
+  "breaking": false,
+  "id": "20270101-1200-45",
+  "headline": "50 cc ve altı motorlu bisikletler için zorunlu trafik sigortası uygulaması başladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1200-45.jpg",
+  "groups": 4,
+  "ig": "17964443085319119"
  }
 ]
