@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T18:10:05.680079+00:00",
+ "at": "2027-01-01T18:20:05.650596+00:00",
  "items": 636,
  "recent": 612,
- "clusters": 460,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 29,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,9 +20,36 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 14
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "medyascope",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+   "score": 0
+  },
   {
    "groups": [
     "aa",
@@ -32,7 +59,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "title": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
    "score": 0
   },
   {
@@ -59,17 +86,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "cumhuriyet",
     "demiroren",
@@ -81,24 +97,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
+    "aa",
+    "ciner",
     "cumhuriyet",
-    "sozcu",
-    "trt"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "title": "Richarlison, Trabzon'a vardı!",
    "score": 0
   },
   {
@@ -133,22 +138,22 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
    "groups": [
+    "aa",
     "demiroren",
-    "trt",
-    "turkuvaz"
+    "sozcu"
    ],
    "tips": [],
-   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
+   "title": "Çin'den Küba'ya elektrik desteği",
    "score": 0
   }
  ],
