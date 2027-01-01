@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T04:30:06.138609+00:00",
- "items": 622,
- "recent": 588,
- "clusters": 473,
+ "at": "2027-01-01T04:40:05.825119+00:00",
+ "items": 636,
+ "recent": 602,
+ "clusters": 478,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 50,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -33,7 +33,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi!",
+   "title": "2027'nin ilk bebekleri dünyaya geldi",
    "score": 0
   },
   {
@@ -50,25 +50,14 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata'da Filistin'e destek yürüyüşü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "aa",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
-   "score": 9.5
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -78,18 +67,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
+   "title": "Rojin Kabaiş soruşturmasında 502 kişiden DNA örneği alındı",
    "score": 0
   },
   {
@@ -104,13 +82,23 @@
   },
   {
    "groups": [
+    "aa",
     "bbc",
-    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Eski yaralar yeni kararlar… 2027’de Türkiye’yi neler bekliyor",
-   "score": 0
+   "title": "Dünya 2027'yi karşılıyor: Yeni yıl coşkusu başladı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "2027'ye saatler kala Gazze'de kanlı saldırı: İsrail, çadırları hedef aldı; ölü ve yaralılar var",
+   "score": 7.5
   },
   {
    "groups": [
@@ -124,11 +112,30 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Firari hükümlü, taş ocağındaki kayaların arasında yakalandı",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "dogus"
    ],
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Galata'da Filistin'e destek yürüyüşü",
    "score": 0
   },
   {
@@ -139,15 +146,6 @@
    "tips": [],
    "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
-   "score": 5.0
   }
  ],
  "picks": [],
