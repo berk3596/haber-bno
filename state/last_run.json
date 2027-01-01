@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T04:20:06.128891+00:00",
- "items": 621,
- "recent": 587,
- "clusters": 472,
+ "at": "2027-01-01T04:30:06.138609+00:00",
+ "items": 622,
+ "recent": 588,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 49,
+  "Hürriyet": 50,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -33,7 +33,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
+   "title": "2027'nin ilk bebekleri dünyaya geldi!",
    "score": 0
   },
   {
@@ -50,14 +50,35 @@
   },
   {
    "groups": [
+    "ciner",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata'da Filistin'e destek yürüyüşü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "cumhuriyet",
-    "demiroren",
-    "dogus"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -73,65 +94,33 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
     "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "AK Parti Grup Başkanı Güler’den emekli zammı ve kademeli emeklilik açıklaması: Teklif için tarih verdi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni açıklama: 502 kişiden kan ve DNA örneği alındı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "dogus"
    ],
    "tips": [],
-   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
+    "bbc",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Kayseri’de İHA destekli operasyon: 30 yıl kesinleşmiş cezası bulunan firari taş ocağında yakalandı",
+   "title": "Eski yaralar yeni kararlar… 2027’de Türkiye’yi neler bekliyor",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "bbc",
-    "sozcu"
+    "albayrak",
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Dünya 2027'yi karşılıyor: Yeni yıl coşkusu başladı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Yeni yıla saatler kala feci kaza: 2 ölü, 7 yaralı",
-   "score": 7.5
+   "title": "Tarih verdi: AKP'li Güler'den 'emekli zammı' açıklaması",
+   "score": 0
   },
   {
    "groups": [
@@ -150,6 +139,15 @@
    "tips": [],
    "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+   "score": 5.0
   }
  ],
  "picks": [],
