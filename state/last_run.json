@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T16:20:05.621883+00:00",
+ "at": "2027-01-01T16:30:05.647187+00:00",
  "items": 638,
- "recent": 615,
- "clusters": 456,
+ "recent": 614,
+ "clusters": 455,
  "errors": {},
  "counts": {
   "AA": 28,
@@ -25,19 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "dogus",
@@ -46,6 +33,18 @@
    ],
    "tips": [],
    "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
    "score": 0
   },
   {
@@ -75,6 +74,18 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "ciner",
     "cumhuriyet",
     "demiroren"
@@ -83,6 +94,17 @@
     "tip_bpt"
    ],
    "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
    "score": 0
   },
   {
@@ -128,35 +150,73 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "dogus"
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
-  },
+   "title": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
+   "score": 9.0
+  }
+ ],
+ "picks": [
   {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "dogus"
+   "id": "20270101-1930-1331",
+   "headline": "Çin, ABD'nin saldırısı sonrası Küba'ya elektrik yardımını sürdüreceğini açıkladı",
+   "summary": "Çin'in Havana Büyükelçisi Hua Şin, 85 megavatlık güneş enerjisi santrallerini destekleyen enerji depolama ünitesinin Küba'nın elektrik şebekesine bağlandığını duyurdu. Hua, ABD'nin 28 Aralık'taki askeri saldırısını eleştirerek Çin'in Küba'ya elektrik desteğini sürdüreceğini belirtti.",
+   "x_text": "Çin, ABD'nin saldırısı sonrası Küba'ya elektrik yardımını sürdüreceğini açıkladı. Çin'in Havana Büyükelçisi Hua Şin, 85 megavatlık güneş enerjisi santrallerini destekleyen depolama ünitesinin Küba şebekesine bağlandığını bildirdi.\n\nKaynak: Sözcü, Hürriyet",
+   "category": "Dünya",
+   "hashtags": [
+    "dünya",
+    "çin",
+    "küba",
+    "abd"
    ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
-   "score": 0
-  },
-  {
+   "image_hint": {
+    "kind": "place",
+    "query": "Havana Cuba",
+    "must": [
+     "Havana"
+    ],
+    "alt": [
+     "Cuba",
+     "Havana skyline"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Havana_-_Cuba_-_Man_giving_a_V_sign_-_1326.jpg/1920px-Havana_-_Cuba_-_Man_giving_a_V_sign_-_1326.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_Man_giving_a_V_sign_-_1326.jpg",
+    "title": "File:Havana - Cuba - Man giving a V sign - 1326.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Jorge Royan",
+    "w": 4368,
+    "h": 2912
+   },
+   "icon": "dunya",
+   "sources": [
+    "Sözcü",
+    "Hürriyet",
+    "AA"
+   ],
    "groups": [
-    "ciner",
-    "cumhuriyet",
+    "aa",
+    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Bakan Şimşek'ten 2027 mesajları",
-   "score": 7.0
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.sozcu.com.tr/abd-saldirisi-sonrasi-cin-den-kuba-karari-abd-yi-rahatsiz-edecek-gelisme-p395511",
+    "https://www.hurriyet.com.tr/dunya/cinden-kubaya-elektrik-destegi-43434627",
+    "https://www.aa.com.tr/tr/dunya/cin-abdnin-saldirisi-sonrasi-kubaya-elektrik-yardimini-surdurecek/4178099"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1930-1331.jpg",
+   "reel": "18222554659359585",
+   "ig": "18222554659359585",
+   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
+   "x": "6b37d54e5491fab3503b9158"
   }
  ],
- "picks": [],
  "summary": null
 }

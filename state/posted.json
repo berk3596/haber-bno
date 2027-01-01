@@ -1,37 +1,5 @@
 [
  {
-  "at": "2026-12-30T19:30:05.630477+03:00",
-  "at_utc": "2026-12-30T16:30:05.630477+00:00",
-  "stems": [
-   "ahmet",
-   "bahçe",
-   "demiş",
-   "den",
-   "dönme",
-   "görev",
-   "göste",
-   "iki",
-   "karar",
-   "ler",
-   "makam",
-   "mhp",
-   "sonuç",
-   "süres",
-   "tepki",
-   "uzakl",
-   "uzatı",
-   "yargı",
-   "özer"
-  ],
-  "breaking": false,
-  "id": "20261230-1930-7098",
-  "headline": "Ahmet Özer'in görevden uzaklaştırılma süresi iki ay uzatıldı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1930-7098.jpg",
-  "groups": 4,
-  "ig": "18480934411185303"
- },
- {
   "at": "2026-12-30T20:10:06.145861+03:00",
   "at_utc": "2026-12-30T17:10:06.145861+00:00",
   "stems": [
@@ -1439,5 +1407,34 @@
   "groups": 5,
   "ig": "18293072227291469",
   "yt": "Z_iUUV5Wqp8"
+ },
+ {
+  "at": "2027-01-01T19:30:05.647187+03:00",
+  "at_utc": "2027-01-01T16:30:05.647187+00:00",
+  "stems": [
+   "abd",
+   "den",
+   "deste",
+   "edece",
+   "elekt",
+   "geliş",
+   "karar",
+   "küba",
+   "nin",
+   "rahat",
+   "saldı",
+   "sonra",
+   "sürdü",
+   "yardı",
+   "çin"
+  ],
+  "breaking": false,
+  "id": "20270101-1930-1331",
+  "headline": "Çin, ABD'nin saldırısı sonrası Küba'ya elektrik yardımını sürdüreceğini açıkladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1930-1331.jpg",
+  "groups": 3,
+  "ig": "18222554659359585",
+  "yt": null
  }
 ]
