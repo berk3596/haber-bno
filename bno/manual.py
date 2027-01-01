@@ -39,7 +39,7 @@ def post(d: dict, cfg: dict, name: str) -> dict:
     url = rec["image"] = publish.host_image(img, f"{pid}.jpg")
     rv = None
     try:
-        rv = extras.reel(img, ROOT / "out" / f"{pid}.mp4", mood=d.get("mood", "normal"))
+        rv = extras.reel(img, ROOT / "out" / f"{pid}.mp4", mood=d.get("mood", "normal"), question=d.get("question"))
         rec["ig"] = publish.instagram_reel(publish.host_image(rv, f"{pid}.mp4"), cap)
     except Exception as e:
         rec["reel_error"] = repr(e)[:300]

@@ -73,9 +73,25 @@ def summary_cover(out: Path, title: str, subtitle: str, headlines: list[str], wh
 MUSIC = Path(__file__).resolve().parent.parent / "assets" / "music"
 
 
-def reel(card_path: Path, out: Path, secs: float = 9.0, mood: str = "normal") -> Path:
+def question_label(text: str, out: Path) -> Path:
+    """Kartın üstündeki boşlukta turkuaz soru etiketi (saydam 1080x1920 katman)."""
+    im = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for size in (46, 42, 38, 34):
+        f = _font("InterDisplay-Bold.otf", size)
+        tw = d.textlength(text, font=f)
+        if tw <= 880:
+            break
+    d.rounded_rectangle([(SW - tw) / 2 - 36, 190, (SW + tw) / 2 + 36, 278], radius=44, fill=ACC)
+    d.text((SW / 2, 234), text, font=f, fill=BG, anchor="mm")
+    im.save(out)
+    return out
+
+
+def reel(card_path: Path, out: Path, secs: float = 9.0, mood: str = "normal", question: str | None = None) -> Path:
     """Kartı 9:16 çerçevede yavaş yakınlaşmayla (Ken Burns) kısa videoya çevir.
-    Müzik (OWNER 2026-12-29, sabit 4 parça, bno/music.py *_a seed 7): sondakika | iyi | kotu | normal; dosya yoksa sessiz."""
+    Müzik (OWNER 2026-12-29, sabit 4 parça, bno/music.py *_a seed 7): sondakika | iyi | kotu | normal; dosya yoksa sessiz.
+    question: 2. saniyede kartın üstünde beliren soru (yorum çağrısı)."""
     frame = out.with_suffix(".frame.jpg")
     story(card_path, frame, breaking=mood == "sondakika")
     fps = 30
@@ -89,9 +105,17 @@ def reel(card_path: Path, out: Path, secs: float = 9.0, mood: str = "normal") ->
         ff = "ffmpeg"
     track = MUSIC / f"{mood if mood in ('sondakika', 'iyi', 'kotu') else 'normal'}.m4a"
     audio_in = ["-i", str(track)] if track.exists() else ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+    extra, filt = [], ["-vf", vf]
+    q = out.with_suffix(".q.png")
+    if question:
+        question_label(question, q)
+        extra = ["-loop", "1", "-framerate", str(fps), "-i", str(q)]
+        filt = ["-filter_complex", f"[0:v]{vf}[v0];[2:v]format=rgba,fade=t=in:st=2:d=0.5:alpha=1[q];[v0][q]overlay=0:0,format=yuv420p[v]",
+                "-map", "[v]", "-map", "1:a"]
     subprocess.run([ff, "-loglevel", "error", "-y", "-loop", "1", "-i", str(frame),
-                    *audio_in, "-vf", vf, "-t", str(secs),
+                    *audio_in, *extra, *filt, "-t", str(secs),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-b:a", "128k", "-shortest",
                     "-movflags", "+faststart", str(out)], check=True)
+    q.unlink(missing_ok=True)
     frame.unlink(missing_ok=True)
     return out
