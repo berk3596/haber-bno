@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T17:40:05.866624+00:00",
- "items": 635,
- "recent": 612,
+ "at": "2027-01-01T17:50:05.650670+00:00",
+ "items": 636,
+ "recent": 613,
  "clusters": 453,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -39,25 +39,14 @@
   {
    "groups": [
     "aa",
-    "demiroren",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
+    "bbc",
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "medyascope",
+    "trt"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
    "score": 0
   },
   {
@@ -87,6 +76,29 @@
   {
    "groups": [
     "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'a memleketinde sevgi seli",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "dogus",
     "trt"
@@ -108,17 +120,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde Gazze yürüyüşü düzenlendi",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "dogus"
@@ -129,13 +130,23 @@
   },
   {
    "groups": [
-    "aa",
-    "dogus",
-    "trt"
+    "demiroren",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "KAAN 1'i gören öğrencilerin sevinci",
-   "score": 9.0
+   "title": "ABD’de siber saldırı! 5 eyalette OHAL ilan edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Trabzonspor’un yeni golcüsü Richarlison, formayı giydi",
+   "score": 0
   },
   {
    "groups": [
@@ -144,20 +155,69 @@
     "dogus"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de İl Koordinasyon Toplantısına başkanlık etti",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-2050-1015",
+   "headline": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti. Gençlik Konağı, Sanat Akademisi ve Müze Konağı'nı gezen Erdoğan, atölyelerdeki çalışmaları inceleyerek yetkililerden bilgi aldı.",
+   "x_text": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret ederek Gençlik Konağı, Sanat Akademisi ve Müze Konağı'ndaki çalışmaları inceledi.\n\nKaynak: Hürriyet, TRT Haber",
+   "category": "Gündem",
+   "hashtags": [
+    "rize",
+    "emineerdogan",
+    "gundem",
+    "kultur"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Emine Erdogan",
+    "must": [
+     "Emine",
+     "Erdogan"
+    ],
+    "alt": [
+     "Rize Kalesi",
+     "Rize merkez"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Emine_Erdo%C4%9Fan.jpg/1920px-Emine_Erdo%C4%9Fan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Emine_Erdo%C4%9Fan.jpg",
+    "title": "File:Emine Erdoğan.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Yasin Bulbul",
+    "w": 2178,
+    "h": 2994
+   },
+   "icon": "siyaset",
+   "sources": [
+    "Hürriyet",
+    "TRT Haber",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.hurriyet.com.tr/gundem/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-43434733",
+    "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html",
+    "https://www.aa.com.tr/tr/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti/4178172"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-2050-1015.jpg",
+   "reel": "18041230502888241",
+   "ig": "18041230502888241",
+   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
+   "x": "6b37e8315871fb99d58aa1c9"
+  }
+ ],
  "summary": null
 }

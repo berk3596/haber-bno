@@ -1428,5 +1428,27 @@
   "groups": 4,
   "ig": "17987324448174028",
   "yt": null
+ },
+ {
+  "at": "2027-01-01T20:50:05.650670+03:00",
+  "at_utc": "2027-01-01T17:50:05.650670+00:00",
+  "stems": [
+   "dan",
+   "emine",
+   "erdoğ",
+   "kültü",
+   "merke",
+   "rize",
+   "sanat",
+   "ziyar"
+  ],
+  "breaking": false,
+  "id": "20270101-2050-1015",
+  "headline": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-2050-1015.jpg",
+  "groups": 3,
+  "ig": "18041230502888241",
+  "yt": null
  }
 ]
