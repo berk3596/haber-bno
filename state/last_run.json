@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T19:20:05.846859+00:00",
+ "at": "2027-01-01T19:30:05.698522+00:00",
  "items": 635,
- "recent": 612,
- "clusters": 458,
+ "recent": 611,
+ "clusters": 457,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -58,6 +58,18 @@
    ],
    "tips": [],
    "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
    "score": 0
   },
   {
@@ -126,22 +138,12 @@
   },
   {
    "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Gazze yeni yıla katliamla uyandı! Katil İsrail'in saldırılarında 20 Filistinli hayatını kaybetti",
+   "title": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
    "score": 9.0
   },
   {
@@ -151,8 +153,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Trump ve İsrailden kritik İran görüşmesi",
-   "score": 9.0
+   "title": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+   "score": 0
   }
  ],
  "picks": [],
