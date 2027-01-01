@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T12:20:05.747384+00:00",
- "items": 640,
- "recent": 609,
- "clusters": 486,
+ "at": "2027-01-01T12:30:05.756598+00:00",
+ "items": 639,
+ "recent": 610,
+ "clusters": 487,
  "errors": {},
  "counts": {
   "AA": 29,
@@ -20,9 +20,23 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 18
+  "BPT (ipucu)": 17
  },
  "top": [
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "BBC 2026'nın en önemli bilimsel keşiflerini yayınladı. Türkiye ilk sırada",
+   "score": 0
+  },
   {
    "groups": [
     "albayrak",
@@ -37,34 +51,14 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, cuma namazını Rize'deki Sahil Camisi'nde kıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Sanat dünyasından Gazze'ye destek! Ünlü isimler 2027'nin ilk gününde Galata'ya akın etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum’daki otobüs kazasında ölen 2 kız kardeş Şırnak'ta toprağa verildi",
-   "score": 7.5
+   "title": "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
+   "score": 11.5
   },
   {
    "groups": [
@@ -75,6 +69,16 @@
    "tips": [],
    "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 7.5
   },
   {
    "groups": [
@@ -118,94 +122,35 @@
   },
   {
    "groups": [
-    "aa",
-    "trt",
+    "albayrak",
+    "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026'da 21 tünel ve 161 köprü tamamlandı",
-   "score": 9.0
+   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "trt",
-    "turkuvaz"
+    "cumhuriyet",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Bilal Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
+   "title": "Yanan depodaki hasar gün ağırınca ortaya çıktı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Kontrolden çıkan otomobil site duvarına çarptı... Sürücü kurtarılamadı",
    "score": 7.0
   }
  ],
- "picks": [
-  {
-   "id": "20270101-1520-4396",
-   "headline": "Kekova batığı, BBC'nin 2026'nın en önemli bilimsel keşifleri listesinde ilk sırada yer aldı",
-   "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya'nın Kekova Adası açıklarında keşfedilen 4 bin 700 yıllık gemi batığının, BBC'nin 2026 yılının en önemli 7 bilimsel keşfi listesinde ilk sırada yer aldığını açıkladı.",
-   "x_text": "Kekova batığı, BBC'nin 2026'nın en önemli bilimsel keşifleri listesinde ilk sırada yer aldı. Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, keşfin dünya bilim gündeminde zirvede yer aldığını duyurdu.\n\nKaynak: TRT Haber, Sabah",
-   "category": "Gündem",
-   "hashtags": [
-    "kekova",
-    "arkeoloji",
-    "bbc",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Kekova Island",
-    "must": [
-     "Kekova"
-    ],
-    "alt": [
-     "Antalya",
-     "Kekova Island Turkey"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Turkey%2C_Kekova_island%2C_near_Simena_-_panoramio.jpg/1920px-Turkey%2C_Kekova_island%2C_near_Simena_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Turkey,_Kekova_island,_near_Simena_-_panoramio.jpg",
-    "title": "File:Turkey, Kekova island, near Simena - panoramio.jpg",
-    "license": "CC BY 3.0",
-    "artist": "Alx R",
-    "w": 2048,
-    "h": 1536
-   },
-   "icon": "genel",
-   "sources": [
-    "TRT Haber",
-    "Sabah",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html",
-    "https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html",
-    "https://www.sabah.com.tr/yasam/bakan-ersoy-duyurdu-kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-zirvede-7734237",
-    "https://www.aa.com.tr/tr/kultur/kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-ilk-sirada-yer-aldi/4177951"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1520-4396.jpg",
-   "reel": "17892265875624994",
-   "ig": "17892265875624994",
-   "yt": "DO2Psx5gsWU",
-   "x": "6b379add57624d7ef7b95c0d"
-  }
- ],
+ "picks": [],
  "summary": null
 }
