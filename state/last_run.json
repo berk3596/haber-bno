@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T15:30:05.778035+00:00",
+ "at": "2027-01-01T15:31:00.273468+00:00",
  "items": 635,
  "recent": 611,
- "clusters": 449,
+ "clusters": 446,
  "errors": {},
  "counts": {
   "AA": 26,
@@ -67,6 +67,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "demiroren",
@@ -92,57 +104,13 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "demiroren",
     "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de cuma namazı kıldı",
+   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
-   "score": 10.0
   },
   {
    "groups": [
@@ -156,13 +124,43 @@
   },
   {
    "groups": [
-    "bbc",
+    "cumhuriyet",
     "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Memur ve emekli zammı için gözler 4 Ocak enflasyon verisinde",
+   "title": "Diyanet İşleri Başkanlığının Stratejik Planı güncellendi",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "score": 0
   }
  ],
  "picks": [],
