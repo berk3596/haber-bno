@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T17:10:05.650172+00:00",
- "items": 634,
- "recent": 609,
- "clusters": 454,
+ "at": "2027-01-01T17:20:05.637385+00:00",
+ "items": 635,
+ "recent": 610,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 28,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,6 +26,34 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "medyascope",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
     "dogus",
     "trt",
@@ -37,14 +65,14 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "medyascope",
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "title": "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
    "score": 0
   },
   {
@@ -61,46 +89,46 @@
   },
   {
    "groups": [
-    "bbc",
-    "demiroren",
+    "albayrak",
+    "cumhuriyet",
     "dogus",
-    "dw"
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "title": "Richarlison, Trabzon'a vardı!",
    "score": 0
   },
   {
@@ -132,82 +160,8 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
-   "score": 9.0
   }
  ],
- "picks": [
-  {
-   "id": "20270101-2010-7364",
-   "headline": "Tarım ve Orman Bakanlığı: Beyaz et arzında kesinti beklenmiyor",
-   "summary": "Tarım ve Orman Bakanlığı, birliğin üretimi durdurma açıklamasının ardından beyaz et arzında kesinti beklenmediğini duyurdu. Birliğin toplam tavuk kapasitesinin yüzde 1,1'ini temsil ettiğini belirten bakanlık, haksız fiyat artışlarına karşı denetimlerin sürdürüldüğünü bildirdi.",
-   "x_text": "Tarım ve Orman Bakanlığı: Beyaz et arzında kesinti beklenmiyor. Bakanlık, üretimi durduracağını açıklayan birliğin toplam kapasitenin %1,1'ini temsil ettiğini ve haksız fiyat artışlarına karşı piyasa denetimlerinin sürdürüldüğünü açıkladı.\n\nKaynak: CNN Türk, Sözcü",
-   "category": "Ekonomi",
-   "hashtags": [
-    "gündem",
-    "ekonomi",
-    "beyazet",
-    "tarımbakanlığı"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of Agriculture and Forestry Turkey",
-    "must": [
-     "Agriculture"
-    ],
-    "alt": [
-     "Tarim ve Orman Bakanligi",
-     "Ankara"
-    ]
-   },
-   "photo": null,
-   "icon": "ekonomi",
-   "sources": [
-    "CNN Türk",
-    "Sözcü",
-    "TRT Haber",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.cnnturk.com/turkiye/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-3519861",
-    "https://www.sozcu.com.tr/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi-p395520",
-    "https://www.trthaber.com/haber/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama-968803.html",
-    "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-2010-7364.jpg",
-   "reel": "17987324448174028",
-   "ig": "17987324448174028",
-   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
-   "x": "6b37de90392b2fb2d3cd74d8",
-   "story": "17943108513407244"
-  }
- ],
+ "picks": [],
  "summary": null
 }
