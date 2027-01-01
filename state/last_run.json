@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T22:00:05.683488+00:00",
+ "at": "2027-01-01T22:10:05.653899+00:00",
  "items": 638,
- "recent": 615,
- "clusters": 455,
+ "recent": 616,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -52,19 +52,6 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -83,7 +70,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesinde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
    "score": 0
   },
   {
@@ -110,14 +97,25 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
+    "albayrak",
     "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
+   "score": 10.0
   },
   {
    "groups": [
@@ -127,7 +125,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Avrupa'da yılbaşı kutlamalarında 4 kişi öldü, yüzlerce kişi yaralandı",
+   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
    "score": 0
   },
   {
@@ -149,16 +158,6 @@
    "tips": [],
    "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Gazze yeni yıla katliamla uyandı! Katil İsrail'in saldırılarında 20 Filistinli hayatını kaybetti",
-   "score": 9.0
   }
  ],
  "picks": [],
