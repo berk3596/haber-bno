@@ -1,11 +1,11 @@
 {
- "at": "2027-01-01T05:40:05.656227+00:00",
- "items": 635,
- "recent": 602,
- "clusters": 473,
+ "at": "2027-01-01T05:50:05.646019+00:00",
+ "items": 634,
+ "recent": 601,
+ "clusters": 477,
  "errors": {},
  "counts": {
-  "AA": 27,
+  "AA": 26,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -27,25 +27,12 @@
    "groups": [
     "aa",
     "albayrak",
-    "cumhuriyet",
+    "ciner",
     "demiroren",
-    "sozcu",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
+   "title": "Galata'da Filistin'e destek yürüyüşü",
    "score": 0
   },
   {
@@ -62,6 +49,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2027'nin ilk bebekleri dünyaya geldi!",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "sozcu",
@@ -70,6 +69,17 @@
    ],
    "tips": [],
    "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
    "score": 0
   },
   {
@@ -84,22 +94,12 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Galata'da Filistin'e destek yürüyüşü",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
+    "ciner",
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -109,18 +109,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "CANLI- Türkiye Gazze için tek yürek! Merhametin kalbi İstanbul'da atıyor",
+   "title": "7'den 70'e tek yürek! Türkiye'nin vicdanı Gazze için atıyor",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
+    "demiroren",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Kayseri’de İHA destekli operasyon: 30 yıl kesinleşmiş cezası bulunan firari taş ocağında yakalandı",
-   "score": 0
+   "title": "Gazze için Türkiye tek yürek! Binlerce kişi Galata Köprüsü'nde...",
+   "score": 7.5
   },
   {
    "groups": [
@@ -129,82 +129,30 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "TÜRKŞEKER'den 606 bin ton şeker iddialarına yanıt: Bir gramı bile kaybolmadı",
+   "title": "606 bin ton şeker kayboldu mu? TÜRKŞEKER'den açıklama geldi",
    "score": 7.0
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
+    "demiroren",
+    "turkuvaz"
    ],
-   "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni açıklama: 502 kişiden kan ve DNA örneği alındı",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Otoyol ve köprü ücretlerine zam geldi",
    "score": 0
   },
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "dw"
+    "dogus"
    ],
    "tips": [],
-   "title": "MSB, S-400’lerin devredildiği ülkeyi açıklamadı, F-35 programına dönüş için ise ABD’den adım bekliyor: ‘Stratejik hatanın bedelini ödüyoruz’",
-   "score": 7.5
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
+   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20270101-0840-5982",
-   "headline": "MSB: S-400'lerin devredildiği ülke açıklanmayacak, ABD'den somut adım bekleniyor",
-   "summary": "Milli Savunma Bakanlığı, güvenlik hassasiyetleri nedeniyle S-400'lerin devredildiği ülkenin şu aşamada açıklanmayacağını bildirdi. Bakanlık, CAATSA yaptırımlarının kaldırılması ve F-35 programına dönüş için ABD'den somut adımlar atılmasını beklediklerini açıkladı.",
-   "x_text": "MSB, güvenlik hassasiyetleri nedeniyle S-400'lerin devredildiği ülkenin şu aşamada açıklanmayacağını bildirdi. Bakanlık, CAATSA yaptırımlarının kaldırılması ve F-35 programına dönüş için ABD'den somut adımlar beklediklerini açıkladı.\n\nKaynak: Cumhuriyet, DW Türkçe",
-   "category": "Siyaset",
-   "hashtags": [
-    "gündem",
-    "siyaset",
-    "msb",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of National Defence Turkey building Ankara",
-    "must": [
-     "Ministry",
-     "National",
-     "Defence",
-     "Ankara"
-    ],
-    "alt": [
-     "MSB binaları Ankara",
-     "Turkish Ministry of Defense"
-    ]
-   },
-   "photo": null,
-   "icon": "siyaset",
-   "sources": [
-    "Cumhuriyet",
-    "DW Türkçe",
-    "Milliyet"
-   ],
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dw"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.cumhuriyet.com.tr/turkiye/msb-s-400-lerin-devredildigi-ulkeyi-aciklamadi-f-35-programina-donus-icin-ise-abd-den-adim-bekliyor-2569650",
-    "https://www.dw.com/tr/s-400-lerin-nereye-gittiği-açıklanmayacak/a-80324351?maca=tur-rss-tur-all-1495-rdf",
-    "https://www.milliyet.com.tr/gundem/msb-abdden-somut-adimlar-bekliyoruz-7836664"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0840-5982.jpg",
-   "reel": "18118178633184508",
-   "ig": "18118178633184508",
-   "x": "6b373c945871fb99d5400e78"
-  }
- ],
+ "picks": [],
  "summary": null
 }
