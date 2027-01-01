@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T21:20:57.792620+00:00",
+ "at": "2027-01-01T21:30:06.352909+00:00",
  "items": 637,
- "recent": 613,
- "clusters": 449,
+ "recent": 612,
+ "clusters": 451,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -51,30 +51,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -82,7 +58,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "title": "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
    "score": 0
   },
   {
@@ -98,14 +74,14 @@
   },
   {
    "groups": [
-    "bbc",
-    "demiroren",
+    "albayrak",
+    "cumhuriyet",
     "dogus",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
-   "score": 10.0
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
   },
   {
    "groups": [
@@ -142,12 +118,12 @@
   },
   {
    "groups": [
+    "bbc",
     "demiroren",
-    "dogus",
-    "sozcu"
+    "dogus"
    ],
    "tips": [],
-   "title": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
    "score": 7.5
   },
   {
@@ -159,6 +135,26 @@
    "tips": [],
    "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "PSG'den Kenan'a dev teklif!",
+   "score": 7.5
   }
  ],
  "picks": [],
