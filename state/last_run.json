@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T09:42:44.734881+00:00",
+ "at": "2027-01-01T09:50:05.766364+00:00",
  "items": 629,
  "recent": 598,
- "clusters": 488,
+ "clusters": 491,
  "errors": {},
  "counts": {
   "AA": 20,
@@ -39,12 +39,34 @@
   {
    "groups": [
     "aa",
-    "demiroren",
+    "albayrak",
     "trt"
    ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
    "tips": [],
-   "title": "Türkiye'nin avroyla ticareti 5 yılda 1 trilyon avroyu aştı",
-   "score": 9.0
+   "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
+   "score": 7.0
   },
   {
    "groups": [
@@ -68,17 +90,6 @@
   },
   {
    "groups": [
-    "aa",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet"
    ],
@@ -86,7 +97,7 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 4.06
+   "score": 3.94
   },
   {
    "groups": [
@@ -132,70 +143,8 @@
    "tips": [],
    "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
    "score": 5.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Kapadokya'da balonlar Gazze için havalandı",
-   "score": 5.0
   }
  ],
- "picks": [
-  {
-   "id": "20270101-1242-6746",
-   "headline": "Türkiye ile AB arasındaki gümrük işbirliği kararı yürürlüğe girdi",
-   "summary": "Ticaret Bakanlığı, Türkiye ve Avrupa Birliği'nin Yetkilendirilmiş Yükümlü Statüsü Programlarının Karşılıklı Tanınmasına ilişkin kararın 1 Ocak 2027'de yürürlüğe gireceğini açıkladı. Kararla Türk firmalarının AB gümrüklerinde güvenilir ticaret ortağı olarak tanınması ve denetimlerin kolaylaştırılması hedefleniyor.",
-   "x_text": "Ticaret Bakanlığı, Türkiye ve AB arasında Yetkilendirilmiş Yükümlü Statüsü Programlarının Karşılıklı Tanınmasına ilişkin kararın 1 Ocak 2027'de yürürlüğe gireceğini duyurdu. Kararla gümrük süreçlerinin kolaylaştırılması amaçlanıyor.\n\nKaynak: CNN Türk, TRT Haber",
-   "category": "Ekonomi",
-   "hashtags": [
-    "ekonomi",
-    "turkiye",
-    "avrupabirligi",
-    "gumruk"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of Trade building Ankara",
-    "must": [
-     "Trade"
-    ],
-    "alt": [
-     "European Commission building Brussels",
-     "European Parliament Brussels"
-    ]
-   },
-   "photo": null,
-   "icon": "ekonomi",
-   "sources": [
-    "CNN Türk",
-    "TRT Haber",
-    "Milliyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.cnnturk.com/ekonomi/turkiyenin-avroyla-ticareti-5-yilda-1-trilyon-avroyu-asti-3519641",
-    "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html",
-    "https://www.trthaber.com/haber/ekonomi/turkiyenin-euroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-euroyu-asti-968743.html",
-    "https://www.milliyet.com.tr/ekonomi/e-ticaret-buyumesi-5-trilyon-tlyi-asti-7836529",
-    "https://www.aa.com.tr/tr/ekonomi/turkiyenin-avroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-avroyu-asti/4177737"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1242-6746.jpg",
-   "reel": "17877708054642870",
-   "ig": "17877708054642870",
-   "yt": "RRasJD2Lgfw",
-   "x": "6b37760885d68a419c1f506d"
-  }
- ],
+ "picks": [],
  "summary": null
 }
