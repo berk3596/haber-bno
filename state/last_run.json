@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T16:10:05.604505+00:00",
+ "at": "2027-01-01T16:20:05.621883+00:00",
  "items": 638,
  "recent": 615,
- "clusters": 452,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 28,
@@ -25,8 +25,20 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
-    "cumhuriyet",
     "demiroren",
     "dogus",
     "trt",
@@ -39,14 +51,13 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
     "demiroren",
-    "dogus",
-    "medyascope",
-    "trt"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
    "score": 0
   },
   {
@@ -63,30 +74,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'a memleketinde sevgi seli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "cumhuriyet",
@@ -96,6 +83,17 @@
     "tip_bpt"
    ],
    "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
    "score": 0
   },
   {
@@ -150,13 +148,13 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
+    "ciner",
+    "cumhuriyet",
+    "sozcu"
    ],
    "tips": [],
-   "title": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
-   "score": 9.0
+   "title": "Bakan Şimşek'ten 2027 mesajları",
+   "score": 7.0
   }
  ],
  "picks": [],
