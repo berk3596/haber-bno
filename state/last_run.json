@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T17:50:05.650670+00:00",
+ "at": "2027-01-01T18:00:05.691693+00:00",
  "items": 636,
- "recent": 613,
- "clusters": 453,
+ "recent": 612,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 29,
@@ -25,19 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "bbc",
@@ -46,43 +33,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "title": "Galata Köprüsü’nde Gazze yürüyüşü düzenlendi",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bozcaada feribot seferlerine 'fırtına' engeli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'a memleketinde sevgi seli",
    "score": 0
   },
   {
@@ -98,17 +60,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "cumhuriyet",
     "demiroren",
@@ -116,6 +67,17 @@
    ],
    "tips": [],
    "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
    "score": 0
   },
   {
@@ -157,67 +119,43 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan Rize'de İl Koordinasyon Toplantısına başkanlık etti",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20270101-2050-1015",
-   "headline": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti. Gençlik Konağı, Sanat Akademisi ve Müze Konağı'nı gezen Erdoğan, atölyelerdeki çalışmaları inceleyerek yetkililerden bilgi aldı.",
-   "x_text": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret ederek Gençlik Konağı, Sanat Akademisi ve Müze Konağı'ndaki çalışmaları inceledi.\n\nKaynak: Hürriyet, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "rize",
-    "emineerdogan",
-    "gundem",
-    "kultur"
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
    ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Emine Erdogan",
-    "must": [
-     "Emine",
-     "Erdogan"
-    ],
-    "alt": [
-     "Rize Kalesi",
-     "Rize merkez"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Emine_Erdo%C4%9Fan.jpg/1920px-Emine_Erdo%C4%9Fan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Emine_Erdo%C4%9Fan.jpg",
-    "title": "File:Emine Erdoğan.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Yasin Bulbul",
-    "w": 2178,
-    "h": 2994
-   },
-   "icon": "siyaset",
-   "sources": [
-    "Hürriyet",
-    "TRT Haber",
-    "AA"
-   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 7.5
+  },
+  {
    "groups": [
     "aa",
-    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.hurriyet.com.tr/gundem/emine-erdogandan-rize-kultur-ve-sanat-merkezine-ziyaret-43434733",
-    "https://www.trthaber.com/haber/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti-968804.html",
-    "https://www.aa.com.tr/tr/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti/4178172"
+   "title": "KAAN 1'i gören öğrencilerin sevinci",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-2050-1015.jpg",
-   "reel": "18041230502888241",
-   "ig": "18041230502888241",
-   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
-   "x": "6b37e8315871fb99d58aa1c9"
+   "tips": [],
+   "title": "ABD saldırısı sonrası Çin’den Küba kararı: ABD’yi rahatsız edecek gelişme",
+   "score": 0
   }
  ],
- "summary": null
+ "picks": [],
+ "summary": {
+  "kind": "aksam",
+  "count": 7,
+  "ig": "18356369128252912",
+  "x": "6b37ea0f57624d7ef7e0a022"
+ }
 }
