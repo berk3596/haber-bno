@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T11:20:05.767015+00:00",
+ "at": "2027-01-01T11:30:05.758268+00:00",
  "items": 640,
- "recent": 609,
- "clusters": 485,
+ "recent": 610,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 27,
@@ -41,11 +41,23 @@
     "albayrak",
     "demiroren",
     "sozcu",
-    "trt"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, cuma namazını Rize'deki Sahil Camisi'nde kıldı",
-   "score": 9.5
+   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -69,6 +81,16 @@
   },
   {
    "groups": [
+    "aa",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "BBC’nin 2026 yılının en önemli 7 bilimsel keşfi listesinde ilk sırada Türkiye var!",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren"
@@ -79,22 +101,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "title": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
    "score": 9.0
   },
   {
@@ -136,17 +148,6 @@
    "tips": [],
    "title": "Otomobil site duvarına daldı: Sürücü hayatını kaybetti",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
-   "score": 0
   }
  ],
  "picks": [],
