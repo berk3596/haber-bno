@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-12-30T18:10:05.845268+03:00",
-  "at_utc": "2026-12-30T15:10:05.845268+00:00",
-  "stems": [
-   "ait",
-   "den",
-   "dmm",
-   "geri",
-   "iddia",
-   "ilgil",
-   "larla",
-   "savaş",
-   "somal",
-   "türki",
-   "uçakl",
-   "yalan",
-   "çekil"
-  ],
-  "breaking": false,
-  "id": "20261230-1810-9981",
-  "headline": "DMM'den Somali'deki F-16 iddialarına yalanlama",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1810-9981.jpg",
-  "groups": 3,
-  "ig": "18209321584392007"
- },
- {
   "at": "2026-12-30T18:50:05.896607+03:00",
   "at_utc": "2026-12-30T15:50:05.896607+00:00",
   "stems": [

@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T15:10:05.742740+00:00",
- "items": 636,
- "recent": 612,
+ "at": "2027-01-01T15:20:05.782803+00:00",
+ "items": 635,
+ "recent": 611,
  "clusters": 447,
  "errors": {},
  "counts": {
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -42,6 +42,19 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -55,15 +68,15 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "aa",
     "demiroren",
     "dogus",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 12.0
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 13.5
   },
   {
    "groups": [
@@ -92,31 +105,9 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
     "ciner",
     "dogus",
+    "medyascope",
     "trt"
    ],
    "tips": [],
@@ -126,35 +117,35 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
+    "cumhuriyet",
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bakan Ersoy duyurdu: Kekova Batığı, BBC’nin 2026’nın en önemli bilimsel keşifleri listesinde zirvede!",
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Duvara çarpan otomobilin sürücüsü öldü",
-   "score": 9.0
+   "title": "Cumhurbaşkanı Erdoğan Rize'de cuma namazı kıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü'ndeki Filistin buluşması dünya basınında! Yüz binlerce kişi tek yürek oldu",
+   "score": 10.0
   },
   {
    "groups": [
@@ -165,73 +156,18 @@
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
    "score": 0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20270101-1810-4410",
-   "headline": "İstanbul Tuzla'da kaçak silah operasyonu: 103 tabanca ele geçirildi",
-   "summary": "İstanbul'da yasadışı silah imalatına yönelik düzenlenen operasyonda gizli atölye deşifre edildi. Tuzla'daki depoda 103 tabanca ile çok sayıda silah parçası ele geçirilirken, 2 şüpheli gözaltına alındı.",
-   "x_text": "İstanbul Tuzla'da kaçak silah atölyesine düzenlenen operasyonda 103 tabanca ele geçirildi, 2 şüpheli gözaltına alındı.\n\nKaynak: NTV, TRT Haber",
-   "category": "Gündem",
-   "hashtags": [
-    "istanbul",
-    "tuzla",
-    "operasyon",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Tuzla Istanbul",
-    "must": [
-     "Tuzla"
-    ],
-    "alt": [
-     "Istanbul Province"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Tuzla%2C_%C4%B0stanbul_%2815012000%29.jpg/1920px-Tuzla%2C_%C4%B0stanbul_%2815012000%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Tuzla,_%C4%B0stanbul_(15012000).jpg",
-    "title": "File:Tuzla, İstanbul (15012000).jpg",
-    "license": "CC BY-SA 3.0",
-    "artist": "Evora Evora",
-    "w": 4288,
-    "h": 2416
-   },
-   "icon": "yargi",
-   "sources": [
-    "NTV",
-    "TRT Haber",
-    "Cumhuriyet",
-    "Milliyet",
-    "Yeni Şafak"
-   ],
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "bbc",
     "demiroren",
-    "dogus",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/istanbulda-silah-kacakcilarina-operasyonu-103-tabanca-ele-gecirildi-1758300",
-    "https://www.trthaber.com/haber/gundem/tuzlada-kacak-silah-imalathanesine-operasyon-968800.html",
-    "https://www.cumhuriyet.com.tr/turkiye/istanbul-tuzla-da-kacak-silah-atolyesine-operasyon-2-supheli-gozaltinda-2569839",
-    "https://www.cumhuriyet.com.tr/turkiye/malatya-da-silah-kacakcilarina-operasyon-10-gozalti-2569795",
-    "https://www.milliyet.com.tr/gundem/istanbulda-soke-eden-operasyon-gizli-silah-atolyesine-baskin-7837693",
-    "https://www.yenisafak.com/galeri/gundem/tuzlada-silah-atolyesi-olarak-kullanilan-depoya-operasyon-103-tabanca-ele-gecirildi-4887756"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1810-4410.jpg",
-   "reel": "18110220512545459",
-   "ig": "18110220512545459",
-   "yt": "WiCGXmcD1Ik",
-   "x": "6b37c2974ded4d9c91ffed7e",
-   "story": "18382486420243542"
+   "title": "Memur ve emekli zammı için gözler 4 Ocak enflasyon verisinde",
+   "score": 7.5
   }
  ],
+ "picks": [],
  "summary": null
 }
