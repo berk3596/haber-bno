@@ -253,6 +253,7 @@ def main():
                 rec["image"] = url
                 # OWNER 2026-12-29: IG'de fotoğraf gönderisi yok → her haber ana akışta Reels (aynı 9 sn kart videosu);
                 # Reels olmazsa haber kaybolmasın diye fotoğraf gönderisine düşülür. Hikâye: yalnız son dakika ya da 4+ kaynak.
+                rv = None
                 try:
                     rv = extras.reel(img, OUT / f"{pid}.mp4", mood="sondakika" if rec["breaking"] else d.get("mood", "normal"))
                     rec["reel"] = rec["ig"] = publish.instagram_reel(publish.host_image(rv, f"{pid}.mp4"), ig_cap)
@@ -262,6 +263,13 @@ def main():
                         rec["ig"] = publish.instagram(url, ig_cap)
                     except Exception as e2:
                         rec["ig_error"] = repr(e2)[:300]
+                # OWNER 2027-01-01: aynı Reels YouTube'da Shorts olarak da çıkar. Kanal bağlanana kadar sessizce atlanır.
+                if rv and CFG.get("youtube") and publish.youtube_ready():
+                    try:
+                        rec["yt"] = publish.youtube_short(rv, ("SON DAKİKA | " if rec["breaking"] else "") + d["headline"],
+                                                          ig_cap, [*d["hashtags"][:4], "haber", "haberbno"])
+                    except Exception as e:
+                        rec["yt_error"] = repr(e)[:300]
                 try:
                     rec["x"] = publish.x_via_buffer(x_txt, CFG["buffer_x_channel"], now=True, image_path=img)
                 except Exception as e:
@@ -275,14 +283,16 @@ def main():
                 body = (f"**{d['headline']}**{'  · 🔴 SON DAKİKA' if rec['breaking'] else ''}\n\n![kart]({url})\n\n{d['summary']}\n\n"
                         f"X: {x_txt}\n\nKaynaklar:\n" + "\n".join(f"- [{i['source']}]({i['link']})" for i in c["items"][:8]) +
                         f"\n\nIG Reels: {rec.get('reel') or rec.get('reel_error')}{' (yedek fotoğraf: ' + str(rec.get('ig') or rec.get('ig_error')) + ')' if 'reel_error' in rec else ''} · hikâye: {rec.get('story') or rec.get('story_error') or 'yok'}"
-                        f" · X: {rec.get('x') or rec.get('x_error')}")
+                        f" · X: {rec.get('x') or rec.get('x_error')}"
+                        + (f" · YouTube: https://youtube.com/shorts/{rec['yt']}" if rec.get("yt") else
+                           f" · YouTube: {rec['yt_error']}" if rec.get("yt_error") else ""))
                 try:
                     publish.log_issue(now.astimezone(TR).strftime("%d.%m.%Y"), body)
                 except Exception as e:
                     rec["log_error"] = repr(e)[:200]
             posted.append({"at": now.astimezone(TR).isoformat(), "at_utc": now.isoformat(), "stems": sorted(c["stems"]),
                            "breaking": rec["breaking"], "id": pid, "headline": d["headline"], "dry": DRY,
-                           "image": rec.get("image"), "groups": len(c["groups"]), "ig": rec.get("ig")})
+                           "image": rec.get("image"), "groups": len(c["groups"]), "ig": rec.get("ig"), "yt": rec.get("yt")})
             report["picks"].append(rec)
         except Exception as e:
             traceback.print_exc()

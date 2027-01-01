@@ -110,6 +110,61 @@ def instagram_reel(video_url: str, caption: str, feed: bool = True) -> str:
                                       "share_to_feed": "true" if feed else "false", "thumb_offset": "1500"}, wait_s=420))
 
 
+YT_API = "https://www.googleapis.com"
+_yt_cache: dict = {}
+
+
+def youtube_ready() -> bool:
+    return all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN_HABER"))
+
+
+def _yt_headers() -> dict:
+    """Erişim anahtarı (~1 saat geçerli, 50 dk saklanır). Kanal kontrolü: izin yanlışlıkla başka sayfamızın kanalına
+    (ör. çocuk kanalı) verildiyse oraya haber YÜKLENMEZ."""
+    if _yt_cache.get("until", 0) < time.time():
+        r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
+            "client_id": os.environ["YT_CLIENT_ID"].strip(), "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
+            "refresh_token": os.environ["YT_REFRESH_TOKEN_HABER"].strip(), "grant_type": "refresh_token"})
+        if not r.ok:
+            raise RuntimeError(f"YT token {r.status_code}: {r.text[:200]}")
+        h = {"Authorization": f"Bearer {r.json()['access_token']}"}
+        c = requests.get(f"{YT_API}/youtube/v3/channels", headers=h, timeout=30, params={"part": "snippet", "mine": "true"})
+        if not c.ok:
+            raise RuntimeError(f"YT kanal {c.status_code}: {c.text[:200]}")
+        names = [f"{i['snippet']['title']} ({i['snippet'].get('customUrl', '')})" for i in c.json().get("items", [])]
+        if not any("haber" in n.lower() for n in names):
+            raise RuntimeError(f"YT yanlış kanal: {names or 'kanal yok'} (Haber BNO bekleniyordu)")
+        _yt_cache.update(h=h, until=time.time() + 3000, channel=names[0])
+    return _yt_cache["h"]
+
+
+def youtube_channel() -> str:
+    _yt_headers()
+    return _yt_cache["channel"]
+
+
+def youtube_short(path: Path, title: str, description: str, tags: list[str]) -> str:
+    """Reels videosunu aynen YouTube'a yükle (dikey ve kısa olduğu için Shorts sayılır) → video id."""
+    h = _yt_headers()
+    clean = lambda t: t.replace("<", "").replace(">", "")   # YouTube bu iki işareti reddediyor
+    title = clean(title)
+    if len(title) > 100:
+        title = title[:99].rsplit(" ", 1)[0] + "…"
+    meta = {"snippet": {"title": title, "description": clean(description)[:4500], "tags": tags[:10],
+                        "categoryId": "25", "defaultLanguage": "tr", "defaultAudioLanguage": "tr"},
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}
+    data = path.read_bytes()
+    r = requests.post(f"{YT_API}/upload/youtube/v3/videos", timeout=60, json=meta,
+                      params={"uploadType": "resumable", "part": "snippet,status"},
+                      headers={**h, "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(data))})
+    if not r.ok:
+        raise RuntimeError(f"YT başlatma {r.status_code}: {r.text[:300]}")
+    u = requests.put(r.headers["Location"], data=data, timeout=300, headers={**h, "Content-Type": "video/mp4"})
+    if not u.ok:
+        raise RuntimeError(f"YT yükleme {u.status_code}: {u.text[:300]}")
+    return u.json()["id"]
+
+
 BUFFER_ORG = "6b313a6b756b15cfa3c0d109"
 
 

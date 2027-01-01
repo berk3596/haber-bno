@@ -1,0 +1,27 @@
+name: yt-check
+# YouTube bağlantı testi: izin hangi kanala verilmiş? HİÇBİR ŞEY YÜKLEMEZ.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN_HABER: ${{ secrets.YT_REFRESH_TOKEN_HABER }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - run: |
+          python - <<'PY'
+          import os
+          from bno import publish
+          for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN_HABER"):
+              print(k, "var" if os.environ.get(k) else "YOK")
+          print("Bağlı kanal:", publish.youtube_channel())
+          PY

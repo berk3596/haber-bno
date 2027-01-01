@@ -16,4 +16,7 @@
   değilse writer.py mood (iyi/kotu), siyaset/yargı/ekonomi hep normal; geri kalan her şey normal.
   21:00 "Bugün Ne Oldu" (5-7 haber, kaydırmalı + X), 08:00 "Güne Başlarken" (son 11 saatten 3+ haber) kaydırmalı gönderi olarak kalır. state/summaries.json.
 - Reels/hikâye üst etiketi (OWNER 2026-12-31): yalnız son dakikada "SON DAKİKA"; diğer haberlerde üst etiket YOK (tür zaten kartta yazıyor).
+- YouTube (OWNER 2027-01-01): her haberin Reels videosu aynen Shorts olarak da yüklenir (publish.youtube_short; config `youtube`).
+  Secret'lar bu repoda: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN_HABER; yoksa atlanır. Kanal adında/handle'ında "haber" yoksa yükleme yapılmaz
+  (yanlış kanal koruması). Test: yt-check.yml. Kota: videos.insert günde 100, Google Cloud projesi diğer sayfalarla ortak.
 - Tanıtım gönderisi: şimdilik YOK (OWNER). X'te gelişmeleri aynı zincire ekleme: henüz yapılmadı.

@@ -2,6 +2,7 @@
 live: true
 # Haber BNO yayın kuralları (OWNER 2026-12-27: genel gündem, tam tarafsız, günde ~10)
 buffer_x_channel: "6b313abbff36e1dda2fdf850"
+youtube: true             # OWNER 2027-01-01: aynı Reels YouTube Shorts olarak da çıkar (secret yoksa atlanır)
 rules:
   window_min: 240           # son 4 saatin haberleri kümelenir
   max_age_min: 180          # ilk görülmesinden 3 saatten eski haber yayınlanmaz
