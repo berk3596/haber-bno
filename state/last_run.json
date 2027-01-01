@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T11:30:05.758268+00:00",
+ "at": "2027-01-01T11:40:05.734573+00:00",
  "items": 640,
- "recent": 610,
- "clusters": 486,
+ "recent": 609,
+ "clusters": 488,
  "errors": {},
  "counts": {
-  "AA": 27,
+  "AA": 28,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -41,22 +41,22 @@
     "albayrak",
     "demiroren",
     "sozcu",
+    "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
-   "score": 9.0
+   "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
+   "score": 11.5
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "trt"
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
    "score": 0
   },
   {
@@ -71,13 +71,23 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "dogus"
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 7.5
+   "title": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "bbc",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dünya gündeminin ana eksenini 2027'de seçimler ve uluslararası zirveler oluşturacak",
+   "score": 0
   },
   {
    "groups": [
@@ -101,16 +111,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "sozcu"
@@ -121,22 +121,12 @@
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "sozcu"
    ],
    "tips": [],
-   "title": "Zonguldak'ta maden faciası: Göçük altında kalan maden işçisini kurtarma çalışmaları sürüyor",
+   "title": "Yanan depodaki hasar gün ağırınca ortaya çıktı",
    "score": 7.0
   },
   {
@@ -146,10 +136,89 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Otomobil site duvarına daldı: Sürücü hayatını kaybetti",
+   "title": "Kontrolden çıkan otomobil site duvarına çarptı... Sürücü kurtarılamadı",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Richarlison, Trabzon'a geliyor.",
+   "score": 2.11
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-1440-9333",
+   "headline": "Cumhurbaşkanı Erdoğan Rize'de cuma namazını kıldı, toplantı için valiliğe geçti",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ailesiyle vakit geçirmek ve istirahat etmek üzere gittiği Rize'nin Güneysu ilçesinden öğle saatlerinde Sahil Camisi'ne geçerek cuma namazını kıldı. Erdoğan, namazın ardından İl Koordinasyon Toplantısına başkanlık etmek üzere Rize Valiliğine gitti.",
+   "x_text": "Cumhurbaşkanı Erdoğan Rize'de cuma namazını kıldı, toplantı için valiliğe geçti. Rize'nin Güneysu ilçesinde bulunan Erdoğan, namaz sonrası İl Koordinasyon Toplantısına başkanlık etmek üzere Rize Valiliğine gitti.\n\nKaynak: TRT Haber, Hürriyet",
+   "category": "Siyaset",
+   "hashtags": [
+    "rize",
+    "erdogan",
+    "siyaset",
+    "gundem"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Recep Tayyip Erdoğan",
+    "must": [
+     "Recep",
+     "Erdoğan"
+    ],
+    "alt": [
+     "Recep Tayyip Erdogan",
+     "Erdogan"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg",
+    "title": "File:Turkish President Recep Tayyip Erdoğan in January 2024 (cropped).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Rory Arnold",
+    "w": 1527,
+    "h": 1976
+   },
+   "icon": "siyaset",
+   "sources": [
+    "TRT Haber",
+    "Hürriyet",
+    "Sabah",
+    "Sözcü",
+    "Milliyet",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-memleketi-rizede-968778.html",
+    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-memleketi-rizede-968778.html",
+    "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-cuma-namazi-icin-sahil-camiine-geldi-43434404",
+    "https://www.sabah.com.tr/yasam/baskan-erdogan-cuma-namazini-rize-sahil-camiinde-kildi-baba-ocaginda-sevgi-seli-7734245",
+    "https://www.sozcu.com.tr/cumhurbaskani-erdogan-cuma-namazini-rize-de-sahil-camii-nde-kildi-p395453",
+    "https://www.milliyet.com.tr/gundem/erdogan-cuma-namazini-rize-sahil-camiinde-kildi-7837522"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1440-9333.jpg",
+   "reel": "18398247583231448",
+   "ig": "18398247583231448",
+   "yt": "D2s3-IWnOAA",
+   "x": "6b37915d57624d7ef7b4d689",
+   "story": "18485221936188187"
+  }
+ ],
  "summary": null
 }
