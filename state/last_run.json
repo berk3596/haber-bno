@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T09:40:05.643077+00:00",
- "items": 630,
- "recent": 599,
- "clusters": 487,
+ "at": "2027-01-01T09:42:44.734881+00:00",
+ "items": 629,
+ "recent": 598,
+ "clusters": 488,
  "errors": {},
  "counts": {
   "AA": 20,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -38,33 +38,12 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki feci kazada yeni gelişme: Yaralı sürücü hakkında karar",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Antalya, kış döneminde 1650 futbol takımına ev sahipliği yapacak",
+   "title": "Türkiye'nin avroyla ticareti 5 yılda 1 trilyon avroyu aştı",
    "score": 9.0
   },
   {
@@ -74,18 +53,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Türkiye'nin euroyla dış ticareti yaklaşık 5 yılda 1 trilyon euroyu aştı",
+   "title": "Antalya'da kış döneminde 1650 futbol takımının kamp yapması bekleniyor",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
-   "score": 7.0
   },
   {
    "groups": [
@@ -94,7 +63,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Acil servislerde kış alarmı: Her 10 hastadan 3'ü grip",
+   "title": "Acil servislerde kış alarmı",
    "score": 7.0
   },
   {
@@ -117,7 +86,7 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 4.11
+   "score": 4.06
   },
   {
    "groups": [
@@ -130,8 +99,8 @@
   },
   {
    "groups": [
-    "dogus",
-    "dw"
+    "ciner",
+    "dogus"
    ],
    "tips": [],
    "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
@@ -145,12 +114,87 @@
    "tips": [],
    "title": "Oğlunu kurtarmak isterken can verdi",
    "score": 4.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+   "score": 5.0
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
+   "score": 5.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Kapadokya'da balonlar Gazze için havalandı",
+   "score": 5.0
   }
  ],
  "picks": [
   {
-   "title": "Antalya, kış döneminde 1650 futbol takımına ev sahipliği yapacak",
-   "skipped": "writer"
+   "id": "20270101-1242-6746",
+   "headline": "Türkiye ile AB arasındaki gümrük işbirliği kararı yürürlüğe girdi",
+   "summary": "Ticaret Bakanlığı, Türkiye ve Avrupa Birliği'nin Yetkilendirilmiş Yükümlü Statüsü Programlarının Karşılıklı Tanınmasına ilişkin kararın 1 Ocak 2027'de yürürlüğe gireceğini açıkladı. Kararla Türk firmalarının AB gümrüklerinde güvenilir ticaret ortağı olarak tanınması ve denetimlerin kolaylaştırılması hedefleniyor.",
+   "x_text": "Ticaret Bakanlığı, Türkiye ve AB arasında Yetkilendirilmiş Yükümlü Statüsü Programlarının Karşılıklı Tanınmasına ilişkin kararın 1 Ocak 2027'de yürürlüğe gireceğini duyurdu. Kararla gümrük süreçlerinin kolaylaştırılması amaçlanıyor.\n\nKaynak: CNN Türk, TRT Haber",
+   "category": "Ekonomi",
+   "hashtags": [
+    "ekonomi",
+    "turkiye",
+    "avrupabirligi",
+    "gumruk"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Ministry of Trade building Ankara",
+    "must": [
+     "Trade"
+    ],
+    "alt": [
+     "European Commission building Brussels",
+     "European Parliament Brussels"
+    ]
+   },
+   "photo": null,
+   "icon": "ekonomi",
+   "sources": [
+    "CNN Türk",
+    "TRT Haber",
+    "Milliyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.cnnturk.com/ekonomi/turkiyenin-avroyla-ticareti-5-yilda-1-trilyon-avroyu-asti-3519641",
+    "https://www.trthaber.com/haber/ekonomi/turkiye-ab-ticaretinde-yeni-donem-968385.html",
+    "https://www.trthaber.com/haber/ekonomi/turkiyenin-euroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-euroyu-asti-968743.html",
+    "https://www.milliyet.com.tr/ekonomi/e-ticaret-buyumesi-5-trilyon-tlyi-asti-7836529",
+    "https://www.aa.com.tr/tr/ekonomi/turkiyenin-avroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-avroyu-asti/4177737"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1242-6746.jpg",
+   "reel": "17877708054642870",
+   "ig": "17877708054642870",
+   "yt": "RRasJD2Lgfw",
+   "x": "6b37760885d68a419c1f506d"
   }
  ],
  "summary": null

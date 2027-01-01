@@ -1386,5 +1386,31 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1200-45.jpg",
   "groups": 4,
   "ig": "17964443085319119"
+ },
+ {
+  "at": "2027-01-01T12:42:44.734881+03:00",
+  "at_utc": "2027-01-01T09:42:44.734881+00:00",
+  "stems": [
+   "avroy",
+   "aştı",
+   "büyüm",
+   "dönem",
+   "dış",
+   "euroy",
+   "nin",
+   "ticar",
+   "trily",
+   "türki",
+   "yakla",
+   "yılda"
+  ],
+  "breaking": false,
+  "id": "20270101-1242-6746",
+  "headline": "Türkiye ile AB arasındaki gümrük işbirliği kararı yürürlüğe girdi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1242-6746.jpg",
+  "groups": 3,
+  "ig": "17877708054642870",
+  "yt": "RRasJD2Lgfw"
  }
 ]
