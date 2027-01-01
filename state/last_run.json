@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T03:40:05.782493+00:00",
+ "at": "2027-01-01T03:50:05.729629+00:00",
  "items": 642,
  "recent": 608,
- "clusters": 475,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -40,23 +40,25 @@
    "groups": [
     "aa",
     "cumhuriyet",
+    "demiroren",
     "dogus",
     "sozcu"
    ],
    "tips": [],
    "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-   "score": 11.5
+   "score": 14.0
   },
   {
    "groups": [
+    "aa",
+    "bbc",
     "demiroren",
-    "dogus",
     "sozcu",
-    "trt"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
-   "score": 0
+   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
+   "score": 14.0
   },
   {
    "groups": [
@@ -67,6 +69,28 @@
    ],
    "tips": [],
    "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
    "score": 0
   },
   {
@@ -83,17 +107,6 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
     "ciner",
     "cumhuriyet"
@@ -101,28 +114,6 @@
    "tips": [],
    "title": "Emekli zammı için tarih belli oldu",
    "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "bbc",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
-   "score": 11.5
   },
   {
    "groups": [
@@ -136,16 +127,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "sozcu",
     "trt",
     "turkuvaz"
@@ -153,6 +134,26 @@
    "tips": [],
    "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu",
+   "score": 9.0
   }
  ],
  "picks": [],
