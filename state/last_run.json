@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T12:30:05.756598+00:00",
- "items": 639,
+ "at": "2027-01-01T12:40:05.750774+00:00",
+ "items": 638,
  "recent": 610,
- "clusters": 487,
+ "clusters": 480,
  "errors": {},
  "counts": {
   "AA": 29,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -39,6 +39,20 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Cumhurbaşkanı Erdoğan, Devlet Bahçeli'ye 79",
+   "score": 11.92
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "dogus",
@@ -62,13 +76,14 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
-   "score": 7.0
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "score": 0
   },
   {
    "groups": [
@@ -78,36 +93,6 @@
    ],
    "tips": [],
    "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
    "score": 0
   },
   {
@@ -117,7 +102,17 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı",
+   "title": "Malatya'da silah kaçakçılığı operasyonu; 10 gözaltı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "İzmir'de kaçakçılık operasyonunda koruma altındaki parmak maymunu ele geçirildi",
    "score": 7.0
   },
   {
@@ -129,6 +124,16 @@
    "tips": [],
    "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
+   "score": 9.0
   },
   {
    "groups": [
