@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from bno import card, cluster, commons, extras, feeds, publish, writer
+from bno import card, cluster, commons, extras, feeds, manual, publish, writer
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
@@ -195,6 +195,11 @@ def summaries(now, posted):
 
 
 def main():
+    if not DRY:
+        try:
+            manual.process_queue(CFG)   # manager'ın elle hazırladığı haber (manual/queue/)
+        except Exception:
+            traceback.print_exc()
     now = datetime.now(timezone.utc)
     srcs = yaml.safe_load((ROOT / "sources.yaml").read_text())
     items, errs, counts = gather(srcs["sources"])
