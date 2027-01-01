@@ -1,11 +1,11 @@
 {
- "at": "2027-01-01T10:00:05.764615+00:00",
- "items": 630,
- "recent": 600,
- "clusters": 486,
+ "at": "2027-01-01T10:10:05.724108+00:00",
+ "items": 631,
+ "recent": 601,
+ "clusters": 482,
  "errors": {},
  "counts": {
-  "AA": 20,
+  "AA": 21,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,27 +25,14 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "ciner",
-    "dogus",
-    "trt"
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
-   "score": 0
+   "title": "Acil servislerde kış alarmı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -60,12 +47,65 @@
   },
   {
    "groups": [
-    "ciner",
+    "bbc",
     "cumhuriyet",
-    "sozcu"
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "Acil servislerde kış alarmı",
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Demir yolları 2026'da 294 milyon yolcu taşıdı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "1 OCAK 2027 CUMA NAMAZI SAAT KAÇTA? İl İl Cuma Saati 1 Ocak - İstanbul, Ankara ve İzmir Cuma Namazı Vakitleri: 1 Ocak 2027 Cuma Hutbesi Konusu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bilal Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
    "score": 7.0
   },
   {
@@ -80,33 +120,13 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Antalya, kış döneminde 1650 futbol takımına ev sahipliği yapacak",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bilal Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "bbc",
     "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
-   "score": 0
+   "title": "4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı",
+   "score": 7.0
   },
   {
    "groups": [
@@ -117,34 +137,16 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 3.77
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
-   "score": 0
+   "score": 3.61
   },
   {
    "groups": [
     "ciner",
-    "sozcu"
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Şüphelinin annesi, mühürlü kapıyı kırıp içeri girdi!",
+   "title": "4 il için sarı kodlu uyarı",
    "score": 5.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Oğlunu kurtarmak için canını verdi",
-   "score": 4.5
   }
  ],
  "picks": [],
