@@ -1,28 +1,5 @@
 [
  {
-  "at": "2026-12-30T17:30:05.663118+03:00",
-  "at_utc": "2026-12-30T14:30:05.663118+00:00",
-  "stems": [
-   "acı",
-   "ahmet",
-   "günü",
-   "hayat",
-   "kaybe",
-   "kızı",
-   "mizgi",
-   "türk",
-   "yaşam",
-   "yitir"
-  ],
-  "breaking": false,
-  "id": "20261230-1730-9556",
-  "headline": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ün kızı Mizgin Türk hayatını kaybetti",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1730-9556.jpg",
-  "groups": 5,
-  "ig": "17983911081139481"
- },
- {
   "at": "2026-12-30T18:10:05.845268+03:00",
   "at_utc": "2026-12-30T15:10:05.845268+00:00",
   "stems": [
