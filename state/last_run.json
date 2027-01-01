@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T13:50:05.770280+00:00",
+ "at": "2027-01-01T14:00:05.786429+00:00",
  "items": 636,
- "recent": 608,
- "clusters": 452,
+ "recent": 610,
+ "clusters": 449,
  "errors": {},
  "counts": {
   "AA": 26,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 17
+  "BPT (ipucu)": 16
  },
  "top": [
   {
@@ -44,6 +44,7 @@
     "albayrak",
     "bbc",
     "ciner",
+    "demiroren",
     "dogus",
     "medyascope",
     "trt"
@@ -62,6 +63,18 @@
    ],
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "BBC 2026'nın en önemli 7 bilimsel keşfini sıraladı! Türkiye zirvede",
    "score": 0
   },
   {
@@ -87,7 +100,18 @@
     "tip_bpt"
    ],
    "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
-   "score": 8.42
+   "score": 8.26
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de cuma namazı kıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -102,13 +126,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
-    "dogus"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
+   "title": "Göçük altında kalan maden işçisini kurtarma çalışmaları sürüyor",
+   "score": 7.0
   },
   {
    "groups": [
@@ -133,32 +157,12 @@
   {
    "groups": [
     "demiroren",
-    "sozcu",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "Marmara'da deniz tabanındaki müsilaj canlıların yaşam alanlarını tehdit ediyor",
+   "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026'da 21 tünel ve 161 köprü tamamlandı",
-   "score": 9.0
   }
  ],
  "picks": [],
