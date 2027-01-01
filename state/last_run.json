@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T13:40:05.796212+00:00",
+ "at": "2027-01-01T13:50:05.770280+00:00",
  "items": 636,
  "recent": 608,
- "clusters": 446,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 26,
@@ -41,6 +41,19 @@
   },
   {
    "groups": [
+    "albayrak",
+    "bbc",
+    "ciner",
+    "dogus",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "albayrak",
     "demiroren",
@@ -54,30 +67,6 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "dogus",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "BBC 2026'nın en önemli 7 bilimsel keşfini sıraladı! Türkiye zirvede",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu",
@@ -85,29 +74,20 @@
    ],
    "tips": [],
    "title": "Bozcaada-Geyikli hattına 'fırtına' engeli: Yarın 8 feribot seferi iptal",
-   "score": 11.5
+   "score": 0
   },
   {
    "groups": [
-    "bbc",
+    "ciner",
     "cumhuriyet",
     "demiroren",
-    "dogus"
+    "turkuvaz"
    ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "trt"
+   "tips": [
+    "tip_bpt"
    ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
+   "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
+   "score": 8.42
   },
   {
    "groups": [
@@ -122,25 +102,13 @@
   },
   {
    "groups": [
-    "ciner",
     "cumhuriyet",
-    "turkuvaz"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
-   "score": 6.59
-  },
-  {
-   "groups": [
     "demiroren",
-    "sozcu",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
-   "score": 7.5
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
   },
   {
    "groups": [
@@ -149,7 +117,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı",
+   "title": "İzmir'de koruma altındaki parmak maymun ele geçirildi",
    "score": 7.0
   },
   {
@@ -161,74 +129,38 @@
    "tips": [],
    "title": "Uluslararası öğrenciler de Filistin'e destek için Galata Köprüsü'ndeydi",
    "score": 9.0
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20270101-1640-85",
-   "headline": "Bozcaada-Geyikli hattında fırtına nedeniyle bazı feribot seferleri iptal edildi",
-   "summary": "GESTAŞ açıklamasına göre olumsuz hava koşulları nedeniyle Bozcaada-Geyikli hattında karşılıklı 8 feribot seferi gerçekleştirilemeyecek. Diğer güzergahlardaki seferlerin ise planlandığı şekilde devam edeceği bildirildi.",
-   "x_text": "Bozcaada-Geyikli hattında fırtına nedeniyle bazı feribot seferleri iptal edildi. GESTAŞ, olumsuz hava koşulları sebebiyle karşılıklı 8 seferin yapılamayacağını duyurdu.\n\nKaynak: CNN Türk, TRT Haber",
-   "category": "Yaşam",
-   "hashtags": [
-    "gündem",
-    "çanakkale",
-    "bozcaada",
-    "ulaşım"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Bozcaada",
-    "must": [
-     "Bozcaada"
-    ],
-    "alt": [
-     "Çanakkale",
-     "Geyikli"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Bozcaada_021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Bozcaada_021.jpg",
-    "title": "File:Bozcaada 021.jpg",
-    "license": "CC BY-SA 3.0",
-    "artist": "Nevit Dilmen (talk)",
-    "w": 1600,
-    "h": 1066
-   },
-   "icon": "hava",
-   "sources": [
-    "CNN Türk",
-    "TRT Haber",
-    "Sözcü",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
    "groups": [
-    "albayrak",
-    "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.cnnturk.com/turkiye/bozcaada-geyikli-hattina-firtina-engeli-yarin-8-feribot-seferi-iptal-3519783",
-    "https://www.cnnturk.com/yerel-haberler/canakkale/bozcaada-feribot-seferleri-firtina-nedeniyle-iptal-edildi-3519776",
-    "https://www.trthaber.com/haber/turkiye/bozcaada-feribot-seferleri-firtina-nedeniyle-iptal-edildi-968787.html",
-    "https://www.sozcu.com.tr/bozcaada-feribot-seferleri-firtina-nedeniyle-iptal-edildi-p395483",
-    "https://www.cumhuriyet.com.tr/turkiye/bozcaada-feribot-hattinda-bazi-seferler-iptal-edildi-2569841",
-    "https://www.yenisafak.com/galeri/gundem/kuzey-egede-firtina-engeli-cok-sayida-feribot-seferi-iptal-edildi-4887755"
+   "title": "Marmara'da deniz tabanındaki müsilaj canlıların yaşam alanlarını tehdit ediyor",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1640-85.jpg",
-   "reel": "17984838578924676",
-   "ig": "17984838578924676",
-   "yt": "FXeJEHDkNdw",
-   "x": "6b37ad8b57624d7ef7c2440a",
-   "story": "17882344236635926"
+   "tips": [],
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026'da 21 tünel ve 161 köprü tamamlandı",
+   "score": 9.0
   }
  ],
+ "picks": [],
  "summary": null
 }
