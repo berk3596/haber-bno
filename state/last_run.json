@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T21:40:05.987200+00:00",
+ "at": "2027-01-01T21:50:05.632495+00:00",
  "items": 638,
- "recent": 613,
- "clusters": 451,
+ "recent": 616,
+ "clusters": 458,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,39 +26,13 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "title": "Tarım ve Orman Bakanlığı'ndan 'beyaz et' açıklaması",
    "score": 0
   },
   {
@@ -70,7 +44,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "title": "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
    "score": 0
   },
   {
@@ -81,19 +55,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
    "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
-   "score": 10.0
   },
   {
    "groups": [
@@ -114,38 +77,41 @@
     "trt"
    ],
    "tips": [],
-   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
+   "title": "Avrupa'da yılbaşı gecesi olaylı geçti! 4 kişi öldü, 450'den fazla kişi yaralandı",
    "score": 0
   },
   {
    "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
+    "bbc",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
-   "score": 0
+   "title": "İngiltere, İran'daki personelini geri çekti",
+   "score": 9.5
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
-    "trt",
-    "turkuvaz"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
+   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "medyascope"
    ],
    "tips": [],
-   "title": "Gazze yeni yıla katliamla uyandı! Katil İsrail'in saldırılarında 20 Filistinli hayatını kaybetti",
-   "score": 9.0
+   "title": "Galata Köprüsü’nde Gazze yürüyüşü düzenlendi",
+   "score": 0
   },
   {
    "groups": [
@@ -156,6 +122,36 @@
    "tips": [],
    "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "PSG'den Kenan'a dev teklif!",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'den İsrail'in Gazze'deki saldırılarına kınama",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
+   "score": 7.5
   }
  ],
  "picks": [],
