@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T12:10:05.741151+00:00",
- "items": 638,
- "recent": 607,
- "clusters": 485,
+ "at": "2027-01-01T12:20:05.747384+00:00",
+ "items": 640,
+ "recent": 609,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 29,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -40,32 +40,11 @@
     "albayrak",
     "demiroren",
     "sozcu",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
+   "title": "Cumhurbaşkanı Erdoğan, cuma namazını Rize'deki Sahil Camisi'nde kıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 7.5
   },
   {
    "groups": [
@@ -79,13 +58,23 @@
   },
   {
    "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
    ],
    "tips": [],
-   "title": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
-   "score": 9.0
+   "title": "Erzurum’daki otobüs kazasında ölen 2 kız kardeş Şırnak'ta toprağa verildi",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
+   "score": 7.0
   },
   {
    "groups": [
@@ -130,6 +119,16 @@
   {
    "groups": [
     "aa",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
     "sozcu",
     "trt"
    ],
@@ -140,14 +139,73 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "sozcu"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Göçük altında kalan maden işçisini kurtarma çalışmaları sürüyor",
+   "title": "Bilal Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
    "score": 7.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-1520-4396",
+   "headline": "Kekova batığı, BBC'nin 2026'nın en önemli bilimsel keşifleri listesinde ilk sırada yer aldı",
+   "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya'nın Kekova Adası açıklarında keşfedilen 4 bin 700 yıllık gemi batığının, BBC'nin 2026 yılının en önemli 7 bilimsel keşfi listesinde ilk sırada yer aldığını açıkladı.",
+   "x_text": "Kekova batığı, BBC'nin 2026'nın en önemli bilimsel keşifleri listesinde ilk sırada yer aldı. Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, keşfin dünya bilim gündeminde zirvede yer aldığını duyurdu.\n\nKaynak: TRT Haber, Sabah",
+   "category": "Gündem",
+   "hashtags": [
+    "kekova",
+    "arkeoloji",
+    "bbc",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Kekova Island",
+    "must": [
+     "Kekova"
+    ],
+    "alt": [
+     "Antalya",
+     "Kekova Island Turkey"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Turkey%2C_Kekova_island%2C_near_Simena_-_panoramio.jpg/1920px-Turkey%2C_Kekova_island%2C_near_Simena_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkey,_Kekova_island,_near_Simena_-_panoramio.jpg",
+    "title": "File:Turkey, Kekova island, near Simena - panoramio.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Alx R",
+    "w": 2048,
+    "h": 1536
+   },
+   "icon": "genel",
+   "sources": [
+    "TRT Haber",
+    "Sabah",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html",
+    "https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html",
+    "https://www.sabah.com.tr/yasam/bakan-ersoy-duyurdu-kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-zirvede-7734237",
+    "https://www.aa.com.tr/tr/kultur/kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-ilk-sirada-yer-aldi/4177951"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1520-4396.jpg",
+   "reel": "17892265875624994",
+   "ig": "17892265875624994",
+   "yt": "DO2Psx5gsWU",
+   "x": "6b379add57624d7ef7b95c0d"
+  }
+ ],
  "summary": null
 }

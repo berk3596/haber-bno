@@ -1420,5 +1420,36 @@
   "groups": 5,
   "ig": "18398247583231448",
   "yt": "D2s3-IWnOAA"
+ },
+ {
+  "at": "2027-01-01T15:20:05.747384+03:00",
+  "at_utc": "2027-01-01T12:20:05.747384+00:00",
+  "stems": [
+   "2026",
+   "aldı",
+   "bakan",
+   "batığ",
+   "bbc",
+   "bilim",
+   "duyur",
+   "ersoy",
+   "kekov",
+   "keşif",
+   "liste",
+   "nin",
+   "nın",
+   "sırad",
+   "yer",
+   "zirve",
+   "öneml"
+  ],
+  "breaking": false,
+  "id": "20270101-1520-4396",
+  "headline": "Kekova batığı, BBC'nin 2026'nın en önemli bilimsel keşifleri listesinde ilk sırada yer aldı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1520-4396.jpg",
+  "groups": 3,
+  "ig": "17892265875624994",
+  "yt": "DO2Psx5gsWU"
  }
 ]
