@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T21:50:05.632495+00:00",
+ "at": "2027-01-01T22:00:05.683488+00:00",
  "items": 638,
- "recent": 616,
- "clusters": 458,
+ "recent": 615,
+ "clusters": 455,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,13 +26,52 @@
   {
    "groups": [
     "aa",
+    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan 'beyaz et' açıklaması",
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "medyascope",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
    "score": 0
   },
   {
@@ -44,7 +83,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
+   "title": "Bakan Çiftçi'den Mucur Belediyesinde memur alımına ilişkin iddiaların incelenmesi için talimat",
    "score": 0
   },
   {
@@ -55,103 +94,71 @@
     "trt"
    ],
    "tips": [],
-   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
     "demiroren",
     "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Avrupa'da yılbaşı gecesi olaylı geçti! 4 kişi öldü, 450'den fazla kişi yaralandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İngiltere, İran'daki personelini geri çekti",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde Gazze yürüyüşü düzenlendi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "PSG'den Kenan'a dev teklif!",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye'den İsrail'in Gazze'deki saldırılarına kınama",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
-   "score": 7.5
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 10.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Avrupa'da yılbaşı kutlamalarında 4 kişi öldü, yüzlerce kişi yaralandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Gazze yeni yıla katliamla uyandı! Katil İsrail'in saldırılarında 20 Filistinli hayatını kaybetti",
+   "score": 9.0
   }
  ],
  "picks": [],
