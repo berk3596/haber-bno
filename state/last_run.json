@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T07:00:05.639877+00:00",
+ "at": "2027-01-01T07:10:05.631971+00:00",
  "items": 631,
  "recent": 599,
- "clusters": 472,
+ "clusters": 474,
  "errors": {},
  "counts": {
   "AA": 23,
@@ -25,26 +25,14 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2027'nin ilk gününde akaryakıt tabelaları değişti",
-   "score": 0
-  },
-  {
-   "groups": [
+    "bbc",
     "ciner",
     "cumhuriyet",
-    "dogus",
-    "dw"
+    "dogus"
    ],
    "tips": [],
    "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
-   "score": 9.5
+   "score": 0
   },
   {
    "groups": [
@@ -90,12 +78,12 @@
   {
    "groups": [
     "albayrak",
-    "trt",
-    "turkuvaz"
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
-   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
-   "score": 7.0
+   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "score": 0
   },
   {
    "groups": [
@@ -109,12 +97,22 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet"
+    "albayrak",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2027'nin ilk gününde akaryakıt tabelaları değişti",
    "score": 0
   },
   {
@@ -149,58 +147,6 @@
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20270101-1000-7773",
-   "headline": "Erzurum'da 23 kişinin öldüğü otobüs kazasında yaralı sürücü hakkında gözaltı kararı",
-   "summary": "Erzurum'un Tortum ilçesinde 23 kişinin öldüğü, 26 kişinin yaralandığı otobüs kazasına ilişkin soruşturmada, aracı kullandığı PTS kayıtlarıyla belirlenen sürücü Ömer Akın hakkında gözaltı kararı verildi. İlk belirlemelerde aracı, kazada hayatını kaybeden tur şirketi sahibinin kullandığı bildirilmişti.",
-   "x_text": "Erzurum'un Tortum ilçesinde 23 kişinin hayatını kaybettiği otobüs kazasında, kaza anında direksiyon başında olduğu PTS kayıtlarıyla tespit edilen yaralı sürücü Ömer Akın hakkında tedavisinin ardından gözaltı kararı verildi.\n\nKaynak: NTV, Habertürk",
-   "category": "Gündem",
-   "hashtags": [
-    "erzurum",
-    "kaza",
-    "tortum",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Tortum Erzurum",
-    "must": [
-     "Tortum"
-    ],
-    "alt": [
-     "Erzurum"
-    ]
-   },
-   "photo": null,
-   "icon": "trafik",
-   "sources": [
-    "NTV",
-    "Habertürk",
-    "Cumhuriyet",
-    "DW Türkçe"
-   ],
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/erzurumda-23-kisinin-oldugu-kazada-sofor-hakkinda-gozalti-karari-1758209",
-    "https://www.haberturk.com/gundem/erzurum-daki-otobus-kazasinda-yeni-gelisme-yarali-sofor-icin-gozalti-karari-son-gelismeler-3939317",
-    "https://www.cumhuriyet.com.tr/turkiye/erzurum-daki-feci-kazada-yeni-gelisme-yarali-surucu-hakkinda-gozalti-karari-2569720",
-    "https://www.dw.com/tr/erzurum-daki-facia-23-kişinin-öldüğü-kazada-neler-biliniyor/a-80323907?maca=tur-rss-tur-all-1495-rdf"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1000-7773.jpg",
-   "reel": "18121266101606958",
-   "ig": "18121266101606958",
-   "x": "6b374faa85d68a419c109257",
-   "story": "18009032463012462"
-  }
- ],
+ "picks": [],
  "summary": null
 }
