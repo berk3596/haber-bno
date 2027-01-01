@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T18:40:05.643092+00:00",
- "items": 637,
+ "at": "2027-01-01T18:50:05.854834+00:00",
+ "items": 636,
  "recent": 613,
- "clusters": 455,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 13
  },
  "top": [
   {
@@ -46,6 +46,18 @@
    ],
    "tips": [],
    "title": "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
    "score": 0
   },
   {
@@ -83,25 +95,25 @@
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "cumhuriyet",
-    "sozcu",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
-   "score": 0
+   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "score": 11.5
   },
   {
    "groups": [
@@ -125,33 +137,23 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
    "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2027'nin ilk gününde Trump ile Eisenkot arasında İran görüşmesi",
-   "score": 9.0
+   "title": "Denize balıklama atlayan yat kaptanı yaralandı",
+   "score": 7.0
   }
  ],
  "picks": [],
