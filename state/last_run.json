@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T14:00:05.786429+00:00",
+ "at": "2027-01-01T14:10:05.745845+00:00",
  "items": 636,
  "recent": 610,
- "clusters": 449,
+ "clusters": 448,
  "errors": {},
  "counts": {
   "AA": 26,
@@ -41,16 +41,41 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
     "bbc",
-    "ciner",
     "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
+   "score": 12.59
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
     "dogus",
     "medyascope",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
    "score": 0
   },
   {
@@ -67,18 +92,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "BBC 2026'nın en önemli 7 bilimsel keşfini sıraladı! Türkiye zirvede",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
@@ -86,21 +99,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bozcaada-Geyikli hattına 'fırtına' engeli: Yarın 8 feribot seferi iptal",
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
+    "bbc",
     "cumhuriyet",
     "demiroren",
-    "turkuvaz"
+    "dogus"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
-   "score": 8.26
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
   },
   {
    "groups": [
@@ -126,33 +137,23 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Göçük altında kalan maden işçisini kurtarma çalışmaları sürüyor",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İzmir'de koruma altındaki parmak maymun ele geçirildi",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
+    "ciner",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Uluslararası öğrenciler de Filistin'e destek için Galata Köprüsü'ndeydi",
-   "score": 9.0
+   "title": "Spor camiası Filistin için tek yürek oldu!",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "score": 7.5
   },
   {
    "groups": [
