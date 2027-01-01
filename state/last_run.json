@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T05:20:05.628820+00:00",
+ "at": "2027-01-01T05:30:05.652983+00:00",
  "items": 636,
  "recent": 603,
  "clusters": 477,
  "errors": {},
  "counts": {
-  "AA": 30,
+  "AA": 29,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -129,7 +129,7 @@
     "dw"
    ],
    "tips": [],
-   "title": "MSB: ABD’den somut adımlar bekliyoruz",
+   "title": "MSB, S-400’lerin devredildiği ülkeyi açıklamadı, F-35 programına dönüş için ise ABD’den adım bekliyor",
    "score": 7.5
   },
   {
