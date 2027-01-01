@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T15:31:00.273468+00:00",
- "items": 635,
- "recent": 611,
- "clusters": 446,
+ "at": "2027-01-01T15:40:07.275620+00:00",
+ "items": 637,
+ "recent": 613,
+ "clusters": 449,
  "errors": {},
  "counts": {
-  "AA": 26,
+  "AA": 27,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -42,6 +42,19 @@
   {
    "groups": [
     "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 16.0
+  },
+  {
+   "groups": [
+    "aa",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -51,42 +64,6 @@
     "tip_bpt"
    ],
    "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
-   "score": 13.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
@@ -103,14 +80,70 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Memur ve emekli zammı için gözler 4 Ocak enflasyon verisinde",
+   "score": 10.0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "sozcu",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de cuma namazı kıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü'ndeki Filistin buluşması dünya basınında! Yüz binlerce kişi tek yürek oldu",
+   "score": 10.0
   },
   {
    "groups": [
@@ -124,43 +157,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Diyanet İşleri Başkanlığının Stratejik Planı güncellendi",
-   "score": 9.0
-  },
-  {
-   "groups": [
     "demiroren",
-    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
-   "score": 0
+   "title": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
+   "score": 9.0
   }
  ],
  "picks": [],
