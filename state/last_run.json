@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T08:20:05.654854+00:00",
- "items": 633,
- "recent": 602,
- "clusters": 481,
+ "at": "2027-01-01T08:30:05.613909+00:00",
+ "items": 632,
+ "recent": 601,
+ "clusters": 487,
  "errors": {},
  "counts": {
   "AA": 20,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,7 +25,19 @@
  "top": [
   {
    "groups": [
-    "aa",
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "demiroren",
@@ -60,24 +72,25 @@
   },
   {
    "groups": [
+    "albayrak",
     "bbc",
     "cumhuriyet",
-    "demiroren",
-    "dw"
+    "trt"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
+   "title": "2027'nin ilk bebekleri dünyaya geldi",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "aa",
     "demiroren",
     "trt"
    ],
-   "tips": [],
-   "title": "Hoş geldin 2027",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
    "score": 0
   },
   {
@@ -92,23 +105,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
-    "albayrak",
-    "demiroren"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "TÜGVA Başkanı Beşinci'den Gazze mesajı: Sizi asla yalnız bırakmayacağız",
-   "score": 9.0
+   "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
+   "score": 9.5
   },
   {
    "groups": [
@@ -118,7 +121,7 @@
    ],
    "tips": [],
    "title": "Futbolda ara transfer dönemi başladı",
-   "score": 9.0
+   "score": 0
   },
   {
    "groups": [
@@ -132,68 +135,25 @@
   },
   {
    "groups": [
-    "aa",
+    "ciner",
     "cumhuriyet",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Trump, Soğuk Savaş döneminden kalma Komünist Kontrol Yasasının uygulanması için kararname imzaladı",
-   "score": 0
+   "title": "Acil servislerde kış alarmı: Her 10 hastadan 3'ü grip",
+   "score": 7.0
   },
   {
    "groups": [
-    "aa",
     "cumhuriyet",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
-   "score": 0
+   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
+   "score": 7.0
   }
  ],
- "picks": [
-  {
-   "id": "20270101-1120-1296",
-   "headline": "Futbolda ara transfer dönemi başladı",
-   "summary": "Futbolda 2026-2027 sezonu ikinci transfer ve tescil dönemi 1 Ocak itibarıyla başladı. Türkiye Futbol Federasyonu Yönetim Kurulunun kararına göre kulüpler, 5 Şubat Cuma gününe kadar kadrolarına yeni oyuncular katabilecek.",
-   "x_text": "Futbolda ara transfer dönemi başladı: Türkiye Futbol Federasyonu kararıyla başlayan 2026-2027 sezonu ikinci transfer ve tescil dönemi, 5 Şubat Cuma günü sona erecek.\n\nKaynak: TRT Haber, Cumhuriyet",
-   "category": "Spor",
-   "hashtags": [
-    "spor",
-    "futbol",
-    "transfer"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "spor",
-   "sources": [
-    "TRT Haber",
-    "Cumhuriyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.trthaber.com/haber/spor/futbolda-ara-transfer-donemi-basladi-968741.html",
-    "https://www.cumhuriyet.com.tr/spor/futbolda-ara-transfer-donemi-resmen-basladi-2569758",
-    "https://www.aa.com.tr/tr/spor/futbolda-ara-transfer-donemi-basladi/4177695"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1120-1296.jpg",
-   "reel": "18045158213892458",
-   "ig": "18045158213892458",
-   "x": "6b37623c1ce30ac4b7ea4f2f"
-  }
- ],
+ "picks": [],
  "summary": null
 }
