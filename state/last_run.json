@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T15:20:05.782803+00:00",
+ "at": "2027-01-01T15:30:05.778035+00:00",
  "items": 635,
  "recent": 611,
- "clusters": 447,
+ "clusters": 449,
  "errors": {},
  "counts": {
   "AA": 26,
@@ -37,19 +37,6 @@
     "tip_bpt"
    ],
    "title": "Cumhurbaşkanı Erdoğan, Devlet Bahçeli'ye 79",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
    "score": 0
   },
   {
@@ -92,18 +79,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "dogus",
@@ -127,6 +102,17 @@
   },
   {
    "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "demiroren",
     "sozcu",
@@ -138,13 +124,24 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
+    "bbc",
     "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Galata Köprüsü'ndeki Filistin buluşması dünya basınında! Yüz binlerce kişi tek yürek oldu",
+   "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
    "score": 10.0
   },
   {
