@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T20:20:05.629022+00:00",
- "items": 636,
- "recent": 611,
- "clusters": 449,
+ "at": "2027-01-01T20:30:05.848887+00:00",
+ "items": 637,
+ "recent": 612,
+ "clusters": 456,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -74,17 +74,6 @@
   },
   {
    "groups": [
-    "aa",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "cumhuriyet",
     "dogus",
@@ -108,17 +97,6 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -129,35 +107,54 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "medyascope",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü'nden dünyaya Gazze mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
+    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "sozcu"
    ],
    "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Gazze yeni yıla katliamla uyandı! Katil İsrail'in saldırılarında 20 Filistinli hayatını kaybetti",
+   "score": 9.0
   }
  ],
  "picks": [],
