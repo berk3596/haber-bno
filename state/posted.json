@@ -1,27 +1,5 @@
 [
  {
-  "at": "2026-12-30T08:40:05.601681+03:00",
-  "at_utc": "2026-12-30T05:40:05.601681+00:00",
-  "stems": [
-   "abd",
-   "adet",
-   "f16",
-   "hava",
-   "pistt",
-   "savaş",
-   "uçağı",
-   "çarpı",
-   "üssün"
-  ],
-  "breaking": false,
-  "id": "20261230-0840-4357",
-  "headline": "Abd'de hava üssündeki pistte iki F-16 savaş uçağı çarpıştı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0840-4357.jpg",
-  "groups": 4,
-  "ig": "18033029840925880"
- },
- {
   "at": "2026-12-30T09:20:05.578660+03:00",
   "at_utc": "2026-12-30T06:20:05.578660+00:00",
   "stems": [
@@ -1441,5 +1419,39 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0750-8715.jpg",
   "groups": 5,
   "ig": "17924720337514296"
+ },
+ {
+  "at": "2027-01-01T08:40:05.656227+03:00",
+  "at_utc": "2027-01-01T05:40:05.656227+00:00",
+  "stems": [
+   "400",
+   "abd",
+   "adım",
+   "adıml",
+   "açıkl",
+   "bedel",
+   "bekli",
+   "den",
+   "devre",
+   "dönüş",
+   "gitti",
+   "hatan",
+   "ise",
+   "lerin",
+   "msb",
+   "nerey",
+   "progr",
+   "somut",
+   "strat",
+   "ödüyo",
+   "ülkey"
+  ],
+  "breaking": false,
+  "id": "20270101-0840-5982",
+  "headline": "MSB: S-400'lerin devredildiği ülke açıklanmayacak, ABD'den somut adım bekleniyor",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0840-5982.jpg",
+  "groups": 3,
+  "ig": "18118178633184508"
  }
 ]
