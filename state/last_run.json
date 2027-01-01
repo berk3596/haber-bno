@@ -1,11 +1,11 @@
 {
- "at": "2027-01-01T09:10:05.722207+00:00",
- "items": 631,
+ "at": "2027-01-01T09:20:05.625046+00:00",
+ "items": 630,
  "recent": 599,
- "clusters": 483,
+ "clusters": 486,
  "errors": {},
  "counts": {
-  "AA": 19,
+  "AA": 18,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -23,19 +23,6 @@
   "BPT (ipucu)": 17
  },
  "top": [
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
-   "score": 0
-  },
   {
    "groups": [
     "albayrak",
@@ -57,7 +44,18 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
+   "title": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki feci kazada yeni gelişme: Yaralı sürücü hakkında karar",
    "score": 0
   },
   {
@@ -73,32 +71,32 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Antalya, kış döneminde 1650 futbol takımına ev sahipliği yapacak",
+   "title": "Türkiye'nin avroyla ticareti 5 yılda 1 trilyon avroyu aştı",
    "score": 9.0
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Türkiye'nin euroyla dış ticareti yaklaşık 5 yılda 1 trilyon euroyu aştı",
+   "title": "Antalya'da kış döneminde 1650 futbol takımının kamp yapması bekleniyor",
    "score": 9.0
   },
   {
@@ -113,27 +111,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Motorine 1,70 TL indirim geldi.",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet"
    ],
@@ -141,7 +118,7 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 4.61
+   "score": 4.44
   },
   {
    "groups": [
@@ -151,6 +128,24 @@
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
    "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Oğlunu kurtarmak isterken can verdi",
+   "score": 4.5
   }
  ],
  "picks": [],
