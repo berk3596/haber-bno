@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T20:50:05.619459+00:00",
+ "at": "2027-01-01T21:00:05.631373+00:00",
  "items": 637,
  "recent": 614,
- "clusters": 451,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -52,6 +52,19 @@
   {
    "groups": [
     "albayrak",
+    "bbc",
+    "demiroren",
+    "medyascope",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -63,18 +76,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -82,7 +83,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
+   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
    "score": 0
   },
   {
@@ -115,18 +116,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
    "score": 0
   },
   {
@@ -159,8 +149,66 @@
    "tips": [],
    "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
+   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270102-0000-1550",
+   "headline": "Avrupa'daki yılbaşı kutlamalarında 4 kişi hayatını kaybetti, en az 450 kişi yaralandı",
+   "summary": "Avrupa ülkelerindeki yılbaşı kutlamalarında meydana gelen havai fişek kazaları ve olaylarda Almanya'da 2, Hollanda ve Çekya'da birer kişi yaşamını yitirdi. İtalya, Almanya, Fransa, Slovakya, Avusturya ve Hollanda'da en az 450 kişi yaralandı. Güvenlik güçlerine yönelik saldırıların da yaşandığı gecede yüzlerce kişi gözaltına alındı.",
+   "x_text": "Avrupa'daki yılbaşı kutlamalarında meydana gelen havai fişek kazaları ve çıkan olaylarda 4 kişi hayatını kaybetti, en az 450 kişi yaralandı. Çok sayıda ülkede yüzlerce kişi gözaltına alındı.\n\nKaynak: TRT Haber, Milliyet",
+   "category": "Dünya",
+   "hashtags": [
+    "avrupa",
+    "yılbaşı",
+    "dünya"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "dunya",
+   "sources": [
+    "TRT Haber",
+    "Milliyet",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.trthaber.com/haber/dunya/avusturyada-yilbasi-kutlamalarinda-en-az-30-kisi-yaralandi-968790.html",
+    "https://www.milliyet.com.tr/dunya/avrupada-yilbasi-kutlamalarinda-4-kisi-oldu-yuzlerce-kisi-yaralandi-7837839",
+    "https://www.cumhuriyet.com.tr/dunya/avrupa-da-yilbasi-gecesi-olayli-gecti-4-kisi-oldu-450-den-fazla-kisi-yaralandi-2569943",
+    "https://www.aa.com.tr/tr/dunya/avrupada-yilbasi-kutlamalarinda-4-kisi-oldu-yuzlerce-kisi-yaralandi/4178278"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-0000-1550.jpg",
+   "reel": "17962275345290933",
+   "ig": "17962275345290933",
+   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
+   "x": "6b381422392b2fb2d3e85cce",
+   "story": "18132074221910768"
+  }
+ ],
  "summary": null
 }
