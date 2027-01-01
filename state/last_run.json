@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T03:10:05.736899+00:00",
+ "at": "2027-01-01T03:20:05.763418+00:00",
  "items": 642,
  "recent": 608,
- "clusters": 476,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -38,18 +38,6 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-   "score": 14.0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "cumhuriyet",
@@ -59,6 +47,17 @@
    "tips": [],
    "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
+   "score": 11.5
   },
   {
    "groups": [
@@ -84,14 +83,14 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
+    "bbc",
     "demiroren",
-    "sozcu",
-    "trt"
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
-   "score": 9.5
+   "title": "Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi",
+   "score": 11.5
   },
   {
    "groups": [
@@ -103,17 +102,6 @@
    "tips": [],
    "title": "Emekli zammı için tarih belli oldu",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "bbc",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi",
-   "score": 11.5
   },
   {
    "groups": [
@@ -132,17 +120,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
    "score": 0
   },
   {
@@ -153,6 +131,26 @@
    ],
    "tips": [],
    "title": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
    "score": 0
   }
  ],
