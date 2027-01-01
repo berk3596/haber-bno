@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T09:50:05.766364+00:00",
- "items": 629,
- "recent": 598,
- "clusters": 491,
+ "at": "2027-01-01T10:00:05.764615+00:00",
+ "items": 630,
+ "recent": 600,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 20,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -27,20 +27,8 @@
    "groups": [
     "aa",
     "albayrak",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [
     "tip_bpt"
@@ -50,33 +38,25 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "albayrak",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
+    "ciner",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Antalya'da kış döneminde 1650 futbol takımının kamp yapması bekleniyor",
-   "score": 9.0
+   "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Yaralı şoför için gözaltı kararı... Son gelişmeler",
+   "score": 0
   },
   {
    "groups": [
@@ -90,6 +70,46 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Antalya, kış döneminde 1650 futbol takımına ev sahipliği yapacak",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Bilal Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet"
    ],
@@ -97,7 +117,7 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 3.94
+   "score": 3.77
   },
   {
    "groups": [
@@ -111,11 +131,11 @@
   {
    "groups": [
     "ciner",
-    "dogus"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
-   "score": 0
+   "title": "Şüphelinin annesi, mühürlü kapıyı kırıp içeri girdi!",
+   "score": 5.0
   },
   {
    "groups": [
@@ -123,26 +143,8 @@
     "dogus"
    ],
    "tips": [],
-   "title": "Oğlunu kurtarmak isterken can verdi",
+   "title": "Oğlunu kurtarmak için canını verdi",
    "score": 4.5
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
-   "score": 5.0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-   "score": 5.0
   }
  ],
  "picks": [],
