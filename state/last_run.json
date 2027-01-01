@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T09:20:05.625046+00:00",
+ "at": "2027-01-01T09:30:05.619870+00:00",
  "items": 630,
  "recent": 599,
- "clusters": 486,
+ "clusters": 488,
  "errors": {},
  "counts": {
-  "AA": 18,
+  "AA": 19,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -27,24 +27,11 @@
    "groups": [
     "albayrak",
     "ciner",
-    "demiroren",
     "dogus",
     "trt"
    ],
    "tips": [],
    "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
    "score": 0
   },
   {
@@ -55,7 +42,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Erzurum'daki feci kazada yeni gelişme: Yaralı sürücü hakkında karar",
+   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
    "score": 0
   },
   {
@@ -71,13 +58,24 @@
   },
   {
    "groups": [
-    "aa",
     "demiroren",
-    "trt"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Türkiye'nin avroyla ticareti 5 yılda 1 trilyon avroyu aştı",
-   "score": 9.0
+   "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
+   "score": 0
   },
   {
    "groups": [
@@ -96,7 +94,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Antalya'da kış döneminde 1650 futbol takımının kamp yapması bekleniyor",
+   "title": "TürkiyeAB ticaretinde yeni dönem",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Antalya, kış döneminde 1650 futbol takımına ev sahipliği yapacak",
    "score": 9.0
   },
   {
@@ -106,7 +114,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Acil servislerde kış alarmı: Her 10 hastadan 3'ü grip",
+   "title": "Acil servislerde kış yoğunluğu: 'Her 10 hastadan yaklaşık 3'ü influenza pozitif'",
    "score": 7.0
   },
   {
@@ -118,7 +126,7 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 4.44
+   "score": 4.27
   },
   {
    "groups": [
@@ -137,15 +145,6 @@
    "tips": [],
    "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Oğlunu kurtarmak isterken can verdi",
-   "score": 4.5
   }
  ],
  "picks": [],
