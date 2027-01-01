@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T10:52:19.742370+00:00",
+ "at": "2027-01-01T11:00:05.751540+00:00",
  "items": 636,
- "recent": 606,
- "clusters": 487,
+ "recent": 605,
+ "clusters": 485,
  "errors": {},
  "counts": {
-  "AA": 24,
+  "AA": 25,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -38,19 +38,6 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -73,6 +60,18 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu"
@@ -83,12 +82,22 @@
   },
   {
    "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "title": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
    "score": 9.0
   },
   {
@@ -103,6 +112,16 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Otomobil site duvarına daldı: Sürücü hayatını kaybetti",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet"
    ],
@@ -110,7 +129,7 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 2.9
+   "score": 2.77
   },
   {
    "groups": [
@@ -129,24 +148,6 @@
    "tips": [],
    "title": "4 il için sarı kodlu uyarı",
    "score": 5.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Oğlunu kurtarmak için canını verdi",
-   "score": 4.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Yaralı şoför için gözaltı kararı... Son gelişmeler",
-   "score": 0
   }
  ],
  "picks": [],
