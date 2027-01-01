@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T10:20:05.739222+00:00",
- "items": 631,
- "recent": 600,
- "clusters": 483,
+ "at": "2027-01-01T10:30:05.750568+00:00",
+ "items": 632,
+ "recent": 602,
+ "clusters": 479,
  "errors": {},
  "counts": {
   "AA": 22,
@@ -20,29 +20,35 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 17
+  "BPT (ipucu)": 18
  },
  "top": [
   {
    "groups": [
+    "aa",
+    "albayrak",
     "bbc",
+    "demiroren",
+    "medyascope",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus"
    ],
    "tips": [],
    "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
    "score": 0
   },
   {
@@ -64,20 +70,8 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Acil servislerde kış alarmı",
+   "title": "Acil servislerde kış yoğunluğu",
    "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
-   "score": 0
   },
   {
    "groups": [
@@ -88,26 +82,6 @@
    "tips": [],
    "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Demir yolları 294 milyon yolcuya hizmet verdi",
-   "score": 9.0
   },
   {
    "groups": [
@@ -128,7 +102,7 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 3.44
+   "score": 3.27
   },
   {
    "groups": [
@@ -141,14 +115,46 @@
   },
   {
    "groups": [
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "dogus"
    ],
    "tips": [],
    "title": "Oğlunu kurtarmak isterken can verdi",
    "score": 4.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+   "score": 5.0
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
+   "score": 5.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "title": "Acil servislerde kış yoğunluğu",
+   "skipped": "writer"
+  }
+ ],
  "summary": null
 }
