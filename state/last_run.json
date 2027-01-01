@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T22:30:05.895761+00:00",
- "items": 637,
- "recent": 615,
- "clusters": 459,
+ "at": "2027-01-01T22:40:05.629062+00:00",
+ "items": 638,
+ "recent": 617,
+ "clusters": 461,
  "errors": {},
  "counts": {
   "AA": 28,
@@ -20,9 +20,22 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 16
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+   "score": 0
+  },
   {
    "groups": [
     "cumhuriyet",
@@ -44,20 +57,21 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
+   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
+    "aa",
+    "cumhuriyet",
     "demiroren",
-    "medyascope",
     "trt"
    ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İran'ın Meşhed kentinde üç ayrı patlama meydana geldiği bildirildi.",
+   "score": 11.12
   },
   {
    "groups": [
@@ -72,67 +86,47 @@
   },
   {
    "groups": [
+    "bbc",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 10.0
+  },
+  {
+   "groups": [
     "albayrak",
-    "cumhuriyet",
+    "demiroren",
     "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye'den İsrail'in Gazze'deki saldırılarına kınama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Avrupa'da yılbaşı kutlamalarında 4 kişi öldü, yüzlerce kişi yaralandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
+    "bbc",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
-   "score": 0
+   "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
+   "score": 11.5
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
     "demiroren",
-    "dogus"
+    "trt"
    ],
    "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
-   "score": 7.5
+   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
+   "score": 0
   },
   {
    "groups": [
@@ -146,13 +140,23 @@
   },
   {
    "groups": [
-    "demiroren",
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
-   "score": 0
+   "title": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
+   "score": 9.0
   }
  ],
  "picks": [],
