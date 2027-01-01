@@ -1,35 +1,5 @@
 [
  {
-  "at": "2026-12-30T11:20:05.587190+03:00",
-  "at_utc": "2026-12-30T08:20:05.587190+00:00",
-  "stems": [
-   "2026",
-   "arttı",
-   "artış",
-   "aylık",
-   "azald",
-   "endek",
-   "fiyat",
-   "hizme",
-   "işsiz",
-   "kasım",
-   "oranı",
-   "tüik",
-   "yükse",
-   "yüzde",
-   "yıllı",
-   "üfe",
-   "üreti"
-  ],
-  "breaking": false,
-  "id": "20261230-1120-9094",
-  "headline": "TÜİK kasım ayı işsizlik oranını yüzde 9,3 olarak açıkladı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1120-9094.jpg",
-  "groups": 4,
-  "ig": "17983804278172398"
- },
- {
   "at": "2026-12-30T12:00:05.621727+03:00",
   "at_utc": "2026-12-30T09:00:05.621727+00:00",
   "stems": [
@@ -1432,5 +1402,24 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1040-6206.jpg",
   "groups": 3,
   "ig": "18668796466034149"
+ },
+ {
+  "at": "2027-01-01T11:20:05.654854+03:00",
+  "at_utc": "2027-01-01T08:20:05.654854+00:00",
+  "stems": [
+   "ara",
+   "başla",
+   "dönem",
+   "futbo",
+   "resme",
+   "trans"
+  ],
+  "breaking": false,
+  "id": "20270101-1120-1296",
+  "headline": "Futbolda ara transfer dönemi başladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1120-1296.jpg",
+  "groups": 3,
+  "ig": "18045158213892458"
  }
 ]
