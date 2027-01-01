@@ -1,11 +1,11 @@
 {
- "at": "2027-01-01T22:20:05.843302+00:00",
- "items": 638,
- "recent": 616,
- "clusters": 462,
+ "at": "2027-01-01T22:30:05.895761+00:00",
+ "items": 637,
+ "recent": 615,
+ "clusters": 459,
  "errors": {},
  "counts": {
-  "AA": 30,
+  "AA": 28,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -20,12 +20,11 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 14
+  "BPT (ipucu)": 15
  },
  "top": [
   {
    "groups": [
-    "aa",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -34,19 +33,6 @@
    ],
    "tips": [],
    "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
    "score": 0
   },
   {
@@ -64,13 +50,14 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
+    "bbc",
     "demiroren",
-    "dogus"
+    "medyascope",
+    "trt"
    ],
    "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 9.5
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
   },
   {
    "groups": [
@@ -96,24 +83,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
+   "title": "Türkiye'den İsrail'in Gazze'deki saldırılarına kınama",
    "score": 0
   },
   {
@@ -124,8 +100,29 @@
     "trt"
    ],
    "tips": [],
-   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
+   "title": "Avrupa'da yılbaşı kutlamalarında 4 kişi öldü, yüzlerce kişi yaralandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 7.5
   },
   {
    "groups": [
