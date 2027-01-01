@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-12-30T22:10:05.838456+03:00",
-  "at_utc": "2026-12-30T19:10:05.838456+00:00",
-  "stems": [
-   "artır",
-   "banka",
-   "bddk",
-   "dan",
-   "den",
-   "değer",
-   "düzen",
-   "işlem",
-   "kredi",
-   "limit",
-   "paras",
-   "sınır",
-   "yükse"
-  ],
-  "breaking": false,
-  "id": "20261230-2210-3007",
-  "headline": "BDDK, bankaların değerleme ve kredi işlemlerindeki sınırları yükseltti",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-2210-3007.jpg",
-  "groups": 3,
-  "ig": "18162017623546132"
- },
- {
   "at": "2026-12-31T00:00:05.679666+03:00",
   "at_utc": "2026-12-30T21:00:05.679666+00:00",
   "stems": [
