@@ -1435,5 +1435,33 @@
   "groups": 7,
   "ig": "18347967601260591",
   "yt": "622z1CaG1sY"
+ },
+ {
+  "at": "2027-01-01T16:40:05.796212+03:00",
+  "at_utc": "2027-01-01T13:40:05.796212+00:00",
+  "stems": [
+   "bazı",
+   "bozca",
+   "edild",
+   "ege",
+   "engel",
+   "ferib",
+   "fırtı",
+   "geyik",
+   "hattı",
+   "iptal",
+   "kuzey",
+   "neden",
+   "sayıd",
+   "sefer"
+  ],
+  "breaking": false,
+  "id": "20270101-1640-85",
+  "headline": "Bozcaada-Geyikli hattında fırtına nedeniyle bazı feribot seferleri iptal edildi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1640-85.jpg",
+  "groups": 5,
+  "ig": "17984838578924676",
+  "yt": "FXeJEHDkNdw"
  }
 ]

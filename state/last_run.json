@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T13:30:05.724137+00:00",
+ "at": "2027-01-01T13:40:05.796212+00:00",
  "items": 636,
  "recent": 608,
- "clusters": 455,
+ "clusters": 446,
  "errors": {},
  "counts": {
-  "AA": 27,
+  "AA": 26,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -42,19 +42,6 @@
   {
    "groups": [
     "aa",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Bakan Ersoy duyurdu: Kekova Batığı, BBC’nin 2026’nın en önemli bilimsel keşifleri listesinde zirvede!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "albayrak",
     "demiroren",
     "dogus",
@@ -78,6 +65,18 @@
   },
   {
    "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "BBC 2026'nın en önemli 7 bilimsel keşfini sıraladı! Türkiye zirvede",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "cumhuriyet",
     "demiroren",
@@ -87,19 +86,6 @@
    "tips": [],
    "title": "Bozcaada-Geyikli hattına 'fırtına' engeli: Yarın 8 feribot seferi iptal",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "turkuvaz"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
-   "score": 8.76
   },
   {
    "groups": [
@@ -120,7 +106,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
    "score": 0
   },
   {
@@ -136,23 +122,15 @@
   },
   {
    "groups": [
-    "albayrak",
-    "sozcu",
+    "ciner",
+    "cumhuriyet",
     "turkuvaz"
    ],
-   "tips": [],
-   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
+   "tips": [
+    "tip_bpt"
    ],
-   "tips": [],
-   "title": "Katil İsrail yılın ilk saatlerinde Gazze'ye saldırdı: 15 Filistinli hayatını kaybetti",
-   "score": 7.5
+   "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
+   "score": 6.59
   },
   {
    "groups": [
@@ -163,8 +141,94 @@
    "tips": [],
    "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uluslararası öğrenciler de Filistin'e destek için Galata Köprüsü'ndeydi",
+   "score": 9.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-1640-85",
+   "headline": "Bozcaada-Geyikli hattında fırtına nedeniyle bazı feribot seferleri iptal edildi",
+   "summary": "GESTAŞ açıklamasına göre olumsuz hava koşulları nedeniyle Bozcaada-Geyikli hattında karşılıklı 8 feribot seferi gerçekleştirilemeyecek. Diğer güzergahlardaki seferlerin ise planlandığı şekilde devam edeceği bildirildi.",
+   "x_text": "Bozcaada-Geyikli hattında fırtına nedeniyle bazı feribot seferleri iptal edildi. GESTAŞ, olumsuz hava koşulları sebebiyle karşılıklı 8 seferin yapılamayacağını duyurdu.\n\nKaynak: CNN Türk, TRT Haber",
+   "category": "Yaşam",
+   "hashtags": [
+    "gündem",
+    "çanakkale",
+    "bozcaada",
+    "ulaşım"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Bozcaada",
+    "must": [
+     "Bozcaada"
+    ],
+    "alt": [
+     "Çanakkale",
+     "Geyikli"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Bozcaada_021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Bozcaada_021.jpg",
+    "title": "File:Bozcaada 021.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nevit Dilmen (talk)",
+    "w": 1600,
+    "h": 1066
+   },
+   "icon": "hava",
+   "sources": [
+    "CNN Türk",
+    "TRT Haber",
+    "Sözcü",
+    "Cumhuriyet",
+    "Yeni Şafak"
+   ],
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.cnnturk.com/turkiye/bozcaada-geyikli-hattina-firtina-engeli-yarin-8-feribot-seferi-iptal-3519783",
+    "https://www.cnnturk.com/yerel-haberler/canakkale/bozcaada-feribot-seferleri-firtina-nedeniyle-iptal-edildi-3519776",
+    "https://www.trthaber.com/haber/turkiye/bozcaada-feribot-seferleri-firtina-nedeniyle-iptal-edildi-968787.html",
+    "https://www.sozcu.com.tr/bozcaada-feribot-seferleri-firtina-nedeniyle-iptal-edildi-p395483",
+    "https://www.cumhuriyet.com.tr/turkiye/bozcaada-feribot-hattinda-bazi-seferler-iptal-edildi-2569841",
+    "https://www.yenisafak.com/galeri/gundem/kuzey-egede-firtina-engeli-cok-sayida-feribot-seferi-iptal-edildi-4887755"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1640-85.jpg",
+   "reel": "17984838578924676",
+   "ig": "17984838578924676",
+   "yt": "FXeJEHDkNdw",
+   "x": "6b37ad8b57624d7ef7c2440a",
+   "story": "17882344236635926"
+  }
+ ],
  "summary": null
 }
