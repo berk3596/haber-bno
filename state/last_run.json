@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T19:40:05.645651+00:00",
+ "at": "2027-01-01T19:50:05.633822+00:00",
  "items": 637,
  "recent": 613,
  "clusters": 455,
@@ -52,19 +52,6 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -72,6 +59,18 @@
    ],
    "tips": [],
    "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
    "score": 0
   },
   {
@@ -98,14 +97,25 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
+   "score": 10.0
   },
   {
    "groups": [
@@ -137,16 +147,6 @@
    "tips": [],
    "title": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
   },
   {
    "groups": [
