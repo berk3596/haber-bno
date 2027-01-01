@@ -1405,5 +1405,43 @@
   "groups": 4,
   "ig": "18114289463638344",
   "yt": "t_ZfGmd8N1s"
+ },
+ {
+  "id": "20270101-1350-m",
+  "headline": "Yeni yılda köprü, pasaport ve MTV zamlandı: İşte 1 Ocak'tan geçerli tutarlar",
+  "manual": true,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1350-m.jpg",
+  "ig": "17927961159464740",
+  "yt": "gQPh9petAsI",
+  "x": "6b3785604ded4d9c91e39c06",
+  "at": "2027-01-01T13:50:05.967801+03:00",
+  "at_utc": "2027-01-01T10:50:05.967801+00:00",
+  "breaking": false,
+  "dry": false,
+  "manual_file": "20270101-yeni-yil-zamlari.json",
+  "groups": 3,
+  "stems": [
+   "2027",
+   "değer",
+   "ehliy",
+   "geçer",
+   "geçiş",
+   "harç",
+   "köprü",
+   "mtv",
+   "ocak",
+   "otoyo",
+   "pasap",
+   "tan",
+   "tarif",
+   "tutar",
+   "yenid",
+   "yıl",
+   "yılda",
+   "zamla",
+   "zamlı",
+   "ücret",
+   "ımeı"
+  ]
  }
 ]

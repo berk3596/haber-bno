@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T10:40:05.755796+00:00",
- "items": 634,
- "recent": 604,
- "clusters": 488,
+ "at": "2027-01-01T10:52:19.742370+00:00",
+ "items": 636,
+ "recent": 606,
+ "clusters": 487,
  "errors": {},
  "counts": {
-  "AA": 23,
+  "AA": 24,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -33,7 +33,31 @@
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Acil servislerde kış alarmı",
    "score": 0
   },
   {
@@ -49,29 +73,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Acil servislerde kış alarmı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu"
@@ -82,22 +83,12 @@
   },
   {
    "groups": [
-    "albayrak",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
    "score": 9.0
   },
   {
@@ -119,7 +110,7 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 3.11
+   "score": 2.9
   },
   {
    "groups": [
@@ -133,11 +124,11 @@
   {
    "groups": [
     "ciner",
-    "dogus"
+    "cumhuriyet"
    ],
    "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
-   "score": 0
+   "title": "4 il için sarı kodlu uyarı",
+   "score": 5.0
   },
   {
    "groups": [
@@ -145,59 +136,19 @@
     "dogus"
    ],
    "tips": [],
-   "title": "Oğlunu kurtarmak isterken can verdi",
+   "title": "Oğlunu kurtarmak için canını verdi",
    "score": 4.5
-  }
- ],
- "picks": [
+  },
   {
-   "id": "20270101-1340-5978",
-   "headline": "Acil servislerde viral enfeksiyon artışı: Her 10 hastadan 3'ünde influenza saptandı",
-   "summary": "AÜ Hastanesi Acil Servisi'nde solunum yolu enfeksiyonu şikayetlerinde artış yaşandığı bildirildi. Dr. Süleyman İbze, örnek alınan her 10 hastadan 3'ünde influenza, 2'sinde koronavirüs ve 2'sinde rinovirüs görüldüğünü açıkladı. Prof. Dr. Ata Nevzat Yalçın ise vakalarda geçmişe kıyasla yüzde 5-6 artış olduğunu belirtti.",
-   "x_text": "Acil servislerde solunum yolu enfeksiyonu şikayetleri arttı. Dr. Süleyman İbze, örnek alınan her 10 hastadan yaklaşık 3'ünde influenza, 2'sinde koronavirüs, 2'sinde ise rinovirüs tespit edildiğini açıkladı.\n\nKaynak: Habertürk, Sözcü",
-   "category": "Sağlık",
-   "hashtags": [
-    "sağlık",
-    "grip",
-    "koronavirüs",
-    "hastane"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "saglik",
-   "sources": [
-    "Habertürk",
-    "Sözcü",
-    "CNN Türk",
-    "Cumhuriyet"
-   ],
    "groups": [
     "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
+    "dogus"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.haberturk.com/saglik/acil-servislerde-kis-alarmi-3939359",
-    "https://www.sozcu.com.tr/acil-servislerde-kis-alarmi-her-10-hastadan-3-u-grip-p395382",
-    "https://www.cnnturk.com/yerel-haberler/antalya/acil-servislerde-kis-yogunlugu-3519667",
-    "https://www.cumhuriyet.com.tr/turkiye/acil-servislerde-kis-yogunlugu-her-10-hastadan-yaklasik-3-u-influenza-pozitif-2569747"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1340-5978.jpg",
-   "reel": "18114289463638344",
-   "ig": "18114289463638344",
-   "yt": "t_ZfGmd8N1s",
-   "x": "6b3782ccbb0f54f22d5e6d41",
-   "story": "17973388824220493"
+   "title": "Yaralı şoför için gözaltı kararı... Son gelişmeler",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
