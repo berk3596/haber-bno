@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-12-30T18:50:05.896607+03:00",
-  "at_utc": "2026-12-30T15:50:05.896607+00:00",
-  "stems": [
-   "153",
-   "darbe",
-   "ilde",
-   "işlem",
-   "kişi",
-   "mücad",
-   "opera",
-   "organ",
-   "suç",
-   "suçla",
-   "tutuk",
-   "örgüt",
-   "şüphe"
-  ],
-  "breaking": false,
-  "id": "20261230-1850-2981",
-  "headline": "Yedi ilde organize suç operasyonu: 81 şüpheli tutuklandı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1850-2981.jpg",
-  "groups": 4,
-  "ig": "18116861753218973"
- },
- {
   "at": "2026-12-30T19:30:05.630477+03:00",
   "at_utc": "2026-12-30T16:30:05.630477+00:00",
   "stems": [
@@ -1438,5 +1412,32 @@
   "groups": 5,
   "ig": "18110220512545459",
   "yt": "WiCGXmcD1Ik"
+ },
+ {
+  "at": "2027-01-01T18:50:06.318825+03:00",
+  "at_utc": "2027-01-01T15:50:06.318825+00:00",
+  "stems": [
+   "depre",
+   "edild",
+   "hafta",
+   "ilçes",
+   "karar",
+   "murad",
+   "neden",
+   "okull",
+   "salla",
+   "sonra",
+   "tatil",
+   "uzatı",
+   "van"
+  ],
+  "breaking": false,
+  "id": "20270101-1850-7666",
+  "headline": "Van'ın Muradiye ilçesinde depremler sonrası eğitime bir hafta ara verildi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1850-7666.jpg",
+  "groups": 5,
+  "ig": "18293072227291469",
+  "yt": "Z_iUUV5Wqp8"
  }
 ]

@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T15:40:07.275620+00:00",
- "items": 637,
- "recent": 613,
- "clusters": 449,
+ "at": "2027-01-01T15:50:06.318825+00:00",
+ "items": 636,
+ "recent": 612,
+ "clusters": 447,
  "errors": {},
  "counts": {
   "AA": 27,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -41,16 +41,17 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
+    "albayrak",
+    "bbc",
+    "ciner",
     "demiroren",
     "dogus",
-    "trt",
-    "turkuvaz"
+    "medyascope",
+    "trt"
    ],
    "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
-   "score": 16.0
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "score": 0
   },
   {
    "groups": [
@@ -68,26 +69,38 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
+    "aa",
+    "demiroren",
     "dogus",
-    "medyascope",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 13.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
    "score": 0
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "bbc",
     "demiroren",
-    "trt"
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
    "score": 0
   },
   {
@@ -114,36 +127,14 @@
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Memur ve emekli zammı için gözler 4 Ocak enflasyon verisinde",
-   "score": 10.0
-  },
-  {
-   "groups": [
     "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de cuma namazı kıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
+    "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Galata Köprüsü'ndeki Filistin buluşması dünya basınında! Yüz binlerce kişi tek yürek oldu",
-   "score": 10.0
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "score": 0
   },
   {
    "groups": [
@@ -164,8 +155,84 @@
    "tips": [],
    "title": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Memur ve emekli zammı için gözler 4 Ocak enflasyon verisinde",
+   "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-1850-7666",
+   "headline": "Van'ın Muradiye ilçesinde depremler sonrası eğitime bir hafta ara verildi",
+   "summary": "Van'ın Muradiye ilçesinde yaşanan depremlerin ardından tüm resmi ve özel okullar 4-8 Ocak tarihlerinde tatil edildi. Kaymakamlık, engelli, hamile, kronik hasta ve küçük çocuğu olan kamu personelinin idari izinli sayılacağını bildirdi. İlçe ayrıca afet bölgesi ilan edildi.",
+   "x_text": "Van'ın Muradiye ilçesinde meydana gelen depremler nedeniyle tüm eğitim kurumlarında eğitime 4-8 Ocak tarihlerinde ara verildi. Belirli kamu personeli de idari izinli sayılacak.\n\nKaynak: NTV, Sabah",
+   "category": "Eğitim",
+   "hashtags": [
+    "van",
+    "muradiye",
+    "deprem",
+    "eğitim"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Muradiye Van",
+    "must": [
+     "Muradiye"
+    ],
+    "alt": [
+     "Van Turkey"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/65500_G%C3%B6recek-Muradiye-Van%2C_Turkey_-_panoramio_%282%29.jpg/1920px-65500_G%C3%B6recek-Muradiye-Van%2C_Turkey_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:65500_G%C3%B6recek-Muradiye-Van,_Turkey_-_panoramio_(2).jpg",
+    "title": "File:65500 Görecek-Muradiye-Van, Turkey - panoramio (2).jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ben Bender",
+    "w": 2048,
+    "h": 1148
+   },
+   "icon": "deprem",
+   "sources": [
+    "NTV",
+    "Sabah",
+    "CNN Türk",
+    "TRT Haber",
+    "Milliyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi-1758303",
+    "https://www.sabah.com.tr/yasam/van-57-ve-54-ile-sallanmisti-muradiyede-okullar-bir-hafta-daha-tatil-edildi-7734336",
+    "https://www.cnnturk.com/turkiye/muradiyede-deprem-karari-okullar-1-hafta-tatil-3519838",
+    "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-968801.html",
+    "https://www.milliyet.com.tr/gundem/van-muradiyede-okullar-1-hafta-tatil-edildi-7837720",
+    "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-edildi/4178138"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1850-7666.jpg",
+   "reel": "18293072227291469",
+   "ig": "18293072227291469",
+   "yt": "Z_iUUV5Wqp8",
+   "x": "6b37cb75bb0f54f22d806979",
+   "story": "18139311913664857"
+  }
+ ],
  "summary": null
 }
