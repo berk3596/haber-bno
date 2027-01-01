@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T02:00:05.721405+00:00",
+ "at": "2027-01-01T03:00:05.804421+00:00",
  "items": 642,
- "recent": 609,
- "clusters": 479,
+ "recent": 608,
+ "clusters": 478,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -53,21 +53,11 @@
     "albayrak",
     "ciner",
     "cumhuriyet",
-    "dogus"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
    "score": 0
   },
   {
@@ -78,7 +68,18 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
    "score": 0
   },
   {
@@ -89,18 +90,27 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi",
+   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
    "score": 11.5
   },
   {
    "groups": [
     "albayrak",
     "ciner",
-    "cumhuriyet",
-    "sozcu"
+    "dogus"
    ],
    "tips": [],
-   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
+   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
    "score": 0
   },
   {
@@ -115,12 +125,22 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
    "score": 0
   },
   {
@@ -130,28 +150,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "KAAN yılın son gününde de gökyüzündeydi... İlk kez iniş takımları kapalı uçtu",
+   "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Dışişleri’nden İsrail’in Suriye’deki saldırılarına kınama!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
-   "score": 0
   }
  ],
  "picks": [],
