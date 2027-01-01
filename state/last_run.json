@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T11:10:05.738352+00:00",
- "items": 637,
- "recent": 606,
- "clusters": 486,
+ "at": "2027-01-01T11:20:05.767015+00:00",
+ "items": 640,
+ "recent": 609,
+ "clusters": 485,
  "errors": {},
  "counts": {
   "AA": 27,
@@ -10,14 +10,14 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
   "Medyascope": 12,
-  "BBC Türkçe": 14,
+  "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
   "BPT (ipucu)": 18
@@ -38,16 +38,14 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "trt",
-    "turkuvaz"
+    "demiroren",
+    "sozcu",
+    "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
-   "score": 0
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, cuma namazını Rize'deki Sahil Camisi'nde kıldı",
+   "score": 9.5
   },
   {
    "groups": [
@@ -67,7 +65,7 @@
    ],
    "tips": [],
    "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
+   "score": 7.5
   },
   {
    "groups": [
@@ -76,18 +74,8 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Acil servislerde kış yoğunluğu",
+   "title": "Acil servislerde kış alarmı",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
-   "score": 9.0
   },
   {
    "groups": [
@@ -96,17 +84,47 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bilal Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
+   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
    "score": 7.0
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Erdoğan, cuma namazını Rize Sahil Camii'nde kıldı",
+   "title": "4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Zonguldak'ta maden faciası: Göçük altında kalan maden işçisini kurtarma çalışmaları sürüyor",
    "score": 7.0
   },
   {
@@ -116,37 +134,18 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Otomobil site duvarına çarptı! Genç sürücü kurtarılamadı",
+   "title": "Otomobil site duvarına daldı: Sürücü hayatını kaybetti",
    "score": 7.0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Kahramanmaraş’ta depodaki yangının bilançosu gün ağarınca ortaya çıktı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet"
+    "aa",
+    "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
-   "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 2.61
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
    "score": 0
   }
  ],
