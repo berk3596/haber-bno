@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T19:00:05.629087+00:00",
- "items": 637,
- "recent": 613,
- "clusters": 456,
+ "at": "2027-01-01T19:10:05.671791+00:00",
+ "items": 636,
+ "recent": 612,
+ "clusters": 458,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,38 +26,13 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "bbc",
     "demiroren",
     "medyascope",
     "trt"
    ],
    "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
    "score": 0
   },
   {
@@ -95,6 +70,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "cumhuriyet",
     "demiroren",
@@ -102,6 +88,28 @@
    ],
    "tips": [],
    "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
    "score": 0
   },
   {
@@ -137,25 +145,70 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
     "demiroren",
-    "dogus"
+    "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
-   "score": 0
+   "title": "2027'nin ilk gününde Trump ile Eisenkot arasında İran görüşmesi",
+   "score": 9.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-2210-2699",
+   "headline": "Bakan Çiftçi'den Mucur Belediyesi'ndeki memur alımı iddialarına inceleme talimatı",
+   "summary": "İçişleri Bakanı Mustafa Çiftçi, Kırşehir'in Mucur Belediyesi'ndeki memur alımına ilişkin iddiaların tüm yönleriyle incelenmesi için talimat verdiğini açıkladı. Gazeteci Edip Üzen'in paylaşımı üzerine açıklama yapan Çiftçi, yüksek puanlı adayların başvurularının reddedilme gerekçelerinin mercek altına alınacağını bildirdi.",
+   "x_text": "Bakan Çiftçi'den Mucur Belediyesi'ndeki memur alımı iddialarına inceleme talimatı\n\nİçişleri Bakanı Mustafa Çiftçi, Kırşehir'in Mucur Belediyesi'ndeki memur alımında yüksek puanlı adayların elendiği iddialarının inceleneceğini açıkladı.\n\nKaynak: TRT Haber, Cumhuriyet",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "mucur",
+    "kırşehir",
+    "içişleribakanlığı"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Mustafa Çiftçi",
+    "must": [
+     "Mustafa",
+     "Çiftçi"
+    ],
+    "alt": [
+     "Kırşehir",
+     "Mucur"
+    ]
+   },
+   "photo": null,
+   "icon": "siyaset",
+   "sources": [
+    "TRT Haber",
+    "Cumhuriyet",
+    "Milliyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.trthaber.com/haber/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-968810.html",
+    "https://www.cumhuriyet.com.tr/turkiye/cumhur-ittifaki-ortagi-belediyede-torpil-iddiasi-bakan-ciftci-den-inceleme-talimati-2569929",
+    "https://www.milliyet.com.tr/gundem/bakan-ciftciden-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-7837816",
+    "https://www.aa.com.tr/tr/gundem/bakan-ciftci-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-verdi/4178253"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-2210-2699.jpg",
+   "reel": "17959703157339477",
+   "ig": "17959703157339477",
+   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
+   "x": "6b37fae4392b2fb2d3dcef66",
+   "story": "18132167602908757"
+  }
+ ],
  "summary": null
 }

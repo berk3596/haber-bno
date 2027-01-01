@@ -1416,5 +1416,36 @@
   "groups": 3,
   "ig": "18109674515647374",
   "yt": null
+ },
+ {
+  "at": "2027-01-01T22:10:05.671791+03:00",
+  "at_utc": "2027-01-01T19:10:05.671791+00:00",
+  "stems": [
+   "alımı",
+   "bakan",
+   "beled",
+   "cumhu",
+   "den",
+   "iddia",
+   "ilişk",
+   "incel",
+   "ittif",
+   "memur",
+   "mucur",
+   "nde",
+   "ortağ",
+   "talim",
+   "torpi",
+   "verdi",
+   "çiftç"
+  ],
+  "breaking": false,
+  "id": "20270101-2210-2699",
+  "headline": "Bakan Çiftçi'den Mucur Belediyesi'ndeki memur alımı iddialarına inceleme talimatı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-2210-2699.jpg",
+  "groups": 4,
+  "ig": "17959703157339477",
+  "yt": null
  }
 ]
