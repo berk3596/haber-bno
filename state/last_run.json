@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T22:40:05.629062+00:00",
- "items": 638,
- "recent": 617,
- "clusters": 461,
+ "at": "2027-01-01T22:50:05.831868+00:00",
+ "items": 636,
+ "recent": 614,
+ "clusters": 455,
  "errors": {},
  "counts": {
-  "AA": 28,
+  "AA": 26,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 16
+  "BPT (ipucu)": 17
  },
  "top": [
   {
@@ -38,18 +38,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -57,7 +45,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
+   "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
    "score": 0
   },
   {
@@ -71,7 +59,7 @@
     "tip_bpt"
    ],
    "title": "İran'ın Meşhed kentinde üç ayrı patlama meydana geldiği bildirildi.",
-   "score": 11.12
+   "score": 10.96
   },
   {
    "groups": [
@@ -82,6 +70,17 @@
    ],
    "tips": [],
    "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
    "score": 0
   },
   {
@@ -99,11 +98,22 @@
    "groups": [
     "albayrak",
     "demiroren",
-    "dogus",
+    "medyascope",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
    "score": 0
   },
   {
@@ -114,8 +124,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
+   "title": "Rusya Ukrayna arasındaki ateşkes sona erdi",
    "score": 11.5
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Son dakika...ABD basını yazdı: Trump İran'a saldıracak: İngiltere büyükelçilik personelini İran'dan çekti",
+   "score": 9.5
   },
   {
    "groups": [
@@ -125,38 +146,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "title": "Avrupa'da yılbaşı gecesi olaylı geçti! 4 kişi öldü, 450'den fazla kişi yaralandı",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "dogus",
-    "trt"
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
-   "score": 9.0
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 7.5
   }
  ],
  "picks": [],
