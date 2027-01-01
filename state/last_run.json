@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T12:00:05.769020+00:00",
+ "at": "2027-01-01T12:10:05.741151+00:00",
  "items": 638,
  "recent": 607,
  "clusters": 485,
@@ -44,7 +44,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+   "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
    "score": 0
   },
   {
@@ -69,16 +69,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Acil servislerde kış alarmı",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "demiroren",
     "trt"
@@ -94,7 +84,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Bakan Ersoy duyurdu: Kekova Batığı, BBC’nin 2026’nın en önemli bilimsel keşifleri listesinde zirvede!",
+   "title": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
    "score": 9.0
   },
   {
@@ -146,6 +136,16 @@
    "tips": [],
    "title": "2026'da 21 tünel ve 161 köprü tamamlandı",
    "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Göçük altında kalan maden işçisini kurtarma çalışmaları sürüyor",
+   "score": 7.0
   }
  ],
  "picks": [],
