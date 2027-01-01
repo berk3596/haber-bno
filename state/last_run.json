@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T07:10:05.631971+00:00",
- "items": 631,
- "recent": 599,
- "clusters": 474,
+ "at": "2027-01-01T07:20:05.609627+00:00",
+ "items": 632,
+ "recent": 600,
+ "clusters": 475,
  "errors": {},
  "counts": {
-  "AA": 23,
+  "AA": 22,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,10 +28,46 @@
     "bbc",
     "ciner",
     "cumhuriyet",
-    "dogus"
+    "dogus",
+    "dw"
    ],
    "tips": [],
    "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2027'nin ilk bebekleri dünyaya geldi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
    "score": 0
   },
   {
@@ -42,17 +78,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
    "score": 0
   },
   {
@@ -67,33 +93,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
+    "ciner",
     "cumhuriyet",
     "dogus"
    ],
    "tips": [],
-   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gazze yürüyüşü başladı! Binlerce kişi akın etti",
-   "score": 7.5
   },
   {
    "groups": [
@@ -107,23 +113,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
+    "albayrak",
+    "ciner",
     "trt"
    ],
    "tips": [],
-   "title": "2027'nin ilk gününde akaryakıt tabelaları değişti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gazze için Türkiye tek yürek! Binlerce vatandaş Galata Köprüsü'nde...",
-   "score": 0
+   "title": "Binlerce kişi Büyük Filistin Yürüyüşü öncesi toplanmaya başladı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -138,12 +134,21 @@
   {
    "groups": [
     "cumhuriyet",
+    "demiroren",
     "sozcu"
    ],
-   "tips": [
-    "tip_bpt"
+   "tips": [],
+   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet"
    ],
-   "title": "Otoyol ve köprü ücretlerine zam geldi",
+   "tips": [],
+   "title": "Akın Gürlek'ten 'Erdoğan'lı yeni yıl mesajı: AKP sloganıyla kutladı",
    "score": 0
   }
  ],
