@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T21:10:05.625501+00:00",
+ "at": "2027-01-01T21:20:05.634560+00:00",
  "items": 637,
  "recent": 613,
  "clusters": 448,
@@ -25,6 +25,19 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan, MHP lideri Bahçeli'nin doğum gününü kutladı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -39,23 +52,9 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "bbc",
     "demiroren",
     "medyascope",
-    "sozcu",
     "trt"
    ],
    "tips": [],
@@ -83,18 +82,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
    "score": 0
   },
   {
@@ -105,7 +93,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "title": "Konya'da çöken binada 3 kişi hayatını kaybetmişti! Yapı denetim sorumlusu tutuklandı",
    "score": 10.0
   },
   {
@@ -122,12 +110,12 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
     "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
+   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
    "score": 0
   },
   {
@@ -138,28 +126,39 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "title": "Kuzey Ege'de fırtına engeli: Çok sayıda feribot seferi iptal edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
    "score": 0
   },
   {
    "groups": [
     "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "dogus",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "title": "Siber saldırılar ABD'yi alarma geçirdi! 5 eyalette OHAL ilan edildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "PSG'den Kenan Yıldız'a servet: Maaşı ve imza parası belli oldu!",
+   "score": 7.5
   }
  ],
  "picks": [],
