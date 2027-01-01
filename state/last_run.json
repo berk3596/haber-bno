@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T03:00:05.804421+00:00",
+ "at": "2027-01-01T03:10:05.736899+00:00",
  "items": 642,
  "recent": 608,
- "clusters": 478,
+ "clusters": 476,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -33,7 +33,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
+   "title": "2027'nin ilk bebekleri dünyaya geldi!",
    "score": 15.5
   },
   {
@@ -62,24 +62,46 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
     "ciner",
-    "demiroren",
-    "sozcu"
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
     "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
+   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "Emekli zammı için tarih belli oldu",
    "score": 0
   },
   {
@@ -90,17 +112,27 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Dünya 2027'ye merhaba diyor! Avustralya yeni yıla girdi",
+   "title": "Dünya 2027'ye merhaba diyor! Yeni Zelanda yeni yıla girdi",
    "score": 11.5
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "dogus"
+    "demiroren",
+    "dogus",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
+   "title": "KAAN P1 ikinci uçuşunu gerçekleştirdi",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "score": 0
   },
   {
@@ -116,42 +148,12 @@
   {
    "groups": [
     "demiroren",
-    "dogus",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "KAAN P1 ikinci uçuşunu gerçekleştirdi",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+   "title": "Bakan Bayraktar duyurdu... Gabar'da günlük petrol üretiminde rekor kırıldı",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
-   "score": 9.0
   }
  ],
  "picks": [],
