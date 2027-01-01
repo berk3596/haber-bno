@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T09:30:05.619870+00:00",
+ "at": "2027-01-01T09:40:05.643077+00:00",
  "items": 630,
  "recent": 599,
- "clusters": 488,
+ "clusters": 487,
  "errors": {},
  "counts": {
-  "AA": 19,
+  "AA": 20,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,8 +25,10 @@
  "top": [
   {
    "groups": [
+    "aa",
     "albayrak",
     "ciner",
+    "demiroren",
     "dogus",
     "trt"
    ],
@@ -42,60 +44,18 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
+   "title": "Erzurum'daki feci kazada yeni gelişme: Yaralı sürücü hakkında karar",
    "score": 0
   },
   {
    "groups": [
-    "aa",
     "albayrak",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
    "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
-   "score": 11.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "TürkiyeAB ticaretinde yeni dönem",
-   "score": 9.0
   },
   {
    "groups": [
@@ -109,13 +69,44 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'nin euroyla dış ticareti yaklaşık 5 yılda 1 trilyon euroyu aştı",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "sozcu"
    ],
    "tips": [],
-   "title": "Acil servislerde kış yoğunluğu: 'Her 10 hastadan yaklaşık 3'ü influenza pozitif'",
+   "title": "Acil servislerde kış alarmı: Her 10 hastadan 3'ü grip",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
+   "score": 0
   },
   {
    "groups": [
@@ -126,7 +117,7 @@
     "tip_bpt"
    ],
    "title": "Richarlison, Trabzon'a geliyor.",
-   "score": 4.27
+   "score": 4.11
   },
   {
    "groups": [
@@ -145,8 +136,22 @@
    "tips": [],
    "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Oğlunu kurtarmak isterken can verdi",
+   "score": 4.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "title": "Antalya, kış döneminde 1650 futbol takımına ev sahipliği yapacak",
+   "skipped": "writer"
+  }
+ ],
  "summary": null
 }
