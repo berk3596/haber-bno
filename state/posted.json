@@ -1,25 +1,5 @@
 [
  {
-  "at": "2026-12-30T10:40:05.607413+03:00",
-  "at_utc": "2026-12-30T07:40:05.607413+00:00",
-  "stems": [
-   "ayı",
-   "açıkl",
-   "belli",
-   "gücü",
-   "işsiz",
-   "kasım",
-   "rakam"
-  ],
-  "breaking": false,
-  "id": "20261230-1040-3050",
-  "headline": "Kasım ayı işsizlik rakamları açıklandı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-1040-3050.jpg",
-  "groups": 3,
-  "ig": "18154731199602898"
- },
- {
   "at": "2026-12-30T11:00:05.828179+03:00",
   "at_utc": "2026-12-30T08:00:05.828179+00:00",
   "stems": [
@@ -1461,5 +1441,31 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1000-7773.jpg",
   "groups": 4,
   "ig": "18121266101606958"
+ },
+ {
+  "at": "2027-01-01T10:40:05.628499+03:00",
+  "at_utc": "2027-01-01T07:40:05.628499+00:00",
+  "stems": [
+   "dönem",
+   "imzal",
+   "kalma",
+   "karar",
+   "komün",
+   "kontr",
+   "nın",
+   "savaş",
+   "soğuk",
+   "tan",
+   "trump",
+   "uygul",
+   "yasas"
+  ],
+  "breaking": false,
+  "id": "20270101-1040-6206",
+  "headline": "Trump, Soğuk Savaş döneminden kalma Komünist Kontrol Yasası'nı imzaladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1040-6206.jpg",
+  "groups": 3,
+  "ig": "18668796466034149"
  }
 ]

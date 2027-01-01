@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T07:30:05.616452+00:00",
+ "at": "2027-01-01T07:40:05.628499+00:00",
  "items": 632,
- "recent": 600,
- "clusters": 474,
+ "recent": 601,
+ "clusters": 475,
  "errors": {},
  "counts": {
   "AA": 21,
@@ -25,6 +25,19 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "ciner",
     "cumhuriyet",
@@ -38,13 +51,13 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "dogus",
+    "bbc",
+    "cumhuriyet",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde",
+   "title": "2027'nin ilk bebekleri dünyaya geldi",
    "score": 0
   },
   {
@@ -67,17 +80,6 @@
    ],
    "tips": [],
    "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
    "score": 0
   },
   {
@@ -107,18 +109,8 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
+   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Binlerce kişi Büyük Filistin Yürüyüşü öncesi toplanmaya başladı",
-   "score": 7.5
   },
   {
    "groups": [
@@ -142,15 +134,82 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
-    "cumhuriyet"
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Motorine 1,70 TL indirim geldi.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
-   "title": "Akın Gürlek'ten 'Erdoğan'lı yeni yıl mesajı: AKP sloganıyla kutladı",
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-1040-6206",
+   "headline": "Trump, Soğuk Savaş döneminden kalma Komünist Kontrol Yasası'nı imzaladı",
+   "summary": "ABD Başkanı Donald Trump, Soğuk Savaş döneminde yürülüğe giren Komünist Kontrol Yasası'nın uygulanması için kararname imzaladı. Trump, kararnameyle yabancı kaynaklı veya aşırılıkçı örgütlerin yönetim sistemini devirmeye çalışmasını önlemeyi amaladıklarını belirtti.",
+   "x_text": "ABD Başkanı Donald Trump, Soğuk Savaş döneminden kalma Komünist Kontrol Yasası'nın uygulanması için kararname imzaladını duyurdu.\n\nKaynak: TRT Haber, Cumhuriyet",
+   "category": "Dünya",
+   "hashtags": [
+    "dünya",
+    "abd",
+    "donaldtrump",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Donald Trump",
+    "must": [
+     "Donald",
+     "Trump"
+    ],
+    "alt": [
+     "White House Washington"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1920px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait.jpg",
+    "title": "File:Donald Trump official portrait.jpg",
+    "license": "Public domain",
+    "artist": "Shealeah Craighead",
+    "w": 2250,
+    "h": 2850
+   },
+   "icon": "dunya",
+   "sources": [
+    "TRT Haber",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi-968715.html",
+    "https://www.cumhuriyet.com.tr/dunya/trump-tan-soguk-savas-kararnamesi-komunist-kontrol-yasasi-ni-imzaladi-2569733",
+    "https://www.aa.com.tr/tr/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi/4177622"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1040-6206.jpg",
+   "reel": "18668796466034149",
+   "ig": "18668796466034149",
+   "x": "6b3758d9392b2fb2d3923753"
+  }
+ ],
  "summary": null
 }
