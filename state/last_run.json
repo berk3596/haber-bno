@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T16:00:05.667370+00:00",
- "items": 637,
- "recent": 613,
- "clusters": 448,
+ "at": "2027-01-01T16:10:05.604505+00:00",
+ "items": 638,
+ "recent": 615,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 28,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,17 +26,14 @@
   {
    "groups": [
     "aa",
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Cumhurbaşkanı Erdoğan, Devlet Bahçeli'ye 79",
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "score": 0
   },
   {
@@ -54,97 +51,52 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bozcaada feribot seferlerine 'fırtına' engeli",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'a memleketinde sevgi seli",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "ciner",
     "cumhuriyet",
-    "demiroren",
-    "turkuvaz"
+    "demiroren"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
-   "score": 11.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Göçük altında kalan maden işçisini kurtarma çalışmaları sürüyor",
-   "score": 9.0
   },
   {
    "groups": [
@@ -164,6 +116,46 @@
    ],
    "tips": [],
    "title": "KAAN 1'i gören öğrencilerin sevinci",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
    "score": 9.0
   }
  ],
