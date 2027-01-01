@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T18:00:05.691693+00:00",
+ "at": "2027-01-01T18:10:05.680079+00:00",
  "items": 636,
  "recent": 612,
- "clusters": 461,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 29,
@@ -26,25 +26,13 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde Gazze yürüyüşü düzenlendi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
    "score": 0
   },
   {
@@ -56,6 +44,28 @@
    ],
    "tips": [],
    "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
@@ -82,42 +92,23 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "ciner",
     "dogus"
    ],
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD’de siber saldırı! 5 eyalette OHAL ilan edildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Trabzonspor’un yeni golcüsü Richarlison, formayı giydi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de İl Koordinasyon Toplantısına başkanlık etti",
    "score": 0
   },
   {
@@ -142,20 +133,25 @@
   },
   {
    "groups": [
-    "aa",
+    "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "dogus"
    ],
    "tips": [],
-   "title": "ABD saldırısı sonrası Çin’den Küba kararı: ABD’yi rahatsız edecek gelişme",
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
    "score": 0
   }
  ],
  "picks": [],
- "summary": {
-  "kind": "aksam",
-  "count": 7,
-  "ig": "18356369128252912",
-  "x": "6b37ea0f57624d7ef7e0a022"
- }
+ "summary": null
 }
