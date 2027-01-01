@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T08:30:05.613909+00:00",
+ "at": "2027-01-01T08:40:05.632957+00:00",
  "items": 632,
  "recent": 601,
- "clusters": 487,
+ "clusters": 483,
  "errors": {},
  "counts": {
   "AA": 20,
@@ -25,19 +25,6 @@
  "top": [
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "dw"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "ciner",
     "demiroren",
@@ -46,6 +33,30 @@
    ],
    "tips": [],
    "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
+   "score": 13.0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2027'nin ilk bebekleri dünyaya geldi",
    "score": 0
   },
   {
@@ -61,46 +72,23 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
     "cumhuriyet",
+    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
+   "title": "Yılbaşı gecesi hava nasıl olacak?",
    "score": 0
   },
   {
    "groups": [
     "ciner",
-    "dogus",
+    "cumhuriyet",
     "sozcu"
    ],
    "tips": [],
-   "title": "Oğlunu kurtarmak isterken can verdi",
+   "title": "Acil servislerde kış alarmı",
    "score": 7.0
   },
   {
@@ -112,6 +100,16 @@
    "tips": [],
    "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
    "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "TürkiyeAB ticaretinde yeni dönem",
+   "score": 9.0
   },
   {
    "groups": [
@@ -135,16 +133,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Acil servislerde kış alarmı: Her 10 hastadan 3'ü grip",
-   "score": 7.0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "sozcu"
@@ -152,6 +140,16 @@
    "tips": [],
    "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
+   "score": 0
   }
  ],
  "picks": [],
