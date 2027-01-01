@@ -1,11 +1,11 @@
 {
- "at": "2027-01-01T09:00:05.869101+00:00",
- "items": 632,
- "recent": 601,
- "clusters": 482,
+ "at": "2027-01-01T09:10:05.722207+00:00",
+ "items": 631,
+ "recent": 599,
+ "clusters": 483,
  "errors": {},
  "counts": {
-  "AA": 20,
+  "AA": 19,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,6 +25,19 @@
  "top": [
   {
    "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "ciner",
     "demiroren",
@@ -32,18 +45,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "dw"
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Yaralı şoför için gözaltı kararı... Son gelişmeler",
+   "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
    "score": 0
   },
   {
@@ -59,40 +73,6 @@
   },
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2027'nin ilk bebeği Van'da dünyaya geldi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "sozcu"
@@ -103,12 +83,32 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Antalya, kış döneminde 1650 futbol takımına ev sahipliği yapacak",
+   "score": 9.0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'nin euroyla dış ticareti yaklaşık 5 yılda 1 trilyon euroyu aştı",
+   "score": 9.0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "sozcu"
    ],
    "tips": [],
-   "title": "Acil servislerde kış alarmı",
+   "title": "Acil servislerde kış alarmı: Her 10 hastadan 3'ü grip",
    "score": 7.0
   },
   {
@@ -123,83 +123,36 @@
   },
   {
    "groups": [
-    "bbc",
     "cumhuriyet",
     "demiroren"
    ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında hayatını kaybetmişti: Mardin'de toprağa verildi",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Motorine 1,70 TL indirim geldi.",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "trt"
+    "ciner",
+    "cumhuriyet"
    ],
-   "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
-   "score": 0
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Richarlison, Trabzon'a geliyor.",
+   "score": 4.61
   },
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Meteoroloji açıkladı: 1 Ocak 2027 hava durumu raporu... Bugün hava nasıl olacak?",
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20270101-1200-45",
-   "headline": "50 cc ve altı motorlu bisikletler için zorunlu trafik sigortası uygulaması başladı",
-   "summary": "1 Ocak 2027 itibarıyla 50 cc ve altındaki benzinli motorlu bisikletler ile azami hızı 45 km/s'yi aşmayan elektrikli modellere zorunlu trafik sigortası şartı getirildi. Sigorta primlerinde motosikletlere göre yüzde 40 indirim uygulanacağı bildirildi. Sigortasız araçlara idari para cezası verilecek ve araçlar trafikten men edilecek.",
-   "x_text": "50 cc ve altı motorlu bisikletler ile belirli elektrikli modellere zorunlu trafik sigortası uygulaması başladı. Primlerde motosikletlere kıyasla %40 indirim uygulanacak, sigortasız araçlar idari para cezası alarak trafikten men edilecek.\n\nKaynak: Sabah, Sözcü",
-   "category": "Ekonomi",
-   "hashtags": [
-    "sigorta",
-    "motosiklet",
-    "trafik",
-    "ekonomi"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "ekonomi",
-   "sources": [
-    "Sabah",
-    "Sözcü",
-    "CNN Türk",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.sabah.com.tr/ekonomi/50-cc-ve-alti-motosiklet-sahipleri-dikkat-zorunlu-trafik-sigortasi-donemi-basladi-primlerde-yuzde-40-indirim-7734143",
-    "https://www.sozcu.com.tr/trafikte-yeni-donem-basladi-o-motosikletlere-sigorta-sarti-geldi-p395400",
-    "https://www.cnnturk.com/yerel-haberler/ankara/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-3519609",
-    "https://www.aa.com.tr/tr/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi/4177735"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1200-45.jpg",
-   "reel": "17964443085319119",
-   "ig": "17964443085319119",
-   "x": "6b376bc6bb0f54f22d54fbdf",
-   "story": "18107382839409003"
-  }
- ],
+ "picks": [],
  "summary": null
 }
