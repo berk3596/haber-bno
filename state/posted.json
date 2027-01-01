@@ -1432,5 +1432,37 @@
   "groups": 5,
   "ig": "18153891109560209",
   "yt": "BsEOPvgqsQE"
+ },
+ {
+  "at": "2027-01-01T18:10:05.742740+03:00",
+  "at_utc": "2027-01-01T15:10:05.742740+00:00",
+  "stems": [
+   "103",
+   "atöly",
+   "baskı",
+   "depoy",
+   "ele",
+   "geçir",
+   "gizli",
+   "gözal",
+   "imala",
+   "istan",
+   "kaçak",
+   "kulla",
+   "malat",
+   "opera",
+   "silah",
+   "taban",
+   "tuzla",
+   "şüphe"
+  ],
+  "breaking": false,
+  "id": "20270101-1810-4410",
+  "headline": "İstanbul Tuzla'da kaçak silah operasyonu: 103 tabanca ele geçirildi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1810-4410.jpg",
+  "groups": 5,
+  "ig": "18110220512545459",
+  "yt": "WiCGXmcD1Ik"
  }
 ]
