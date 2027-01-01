@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T07:20:05.609627+00:00",
+ "at": "2027-01-01T07:30:05.616452+00:00",
  "items": 632,
  "recent": 600,
- "clusters": 475,
+ "clusters": 474,
  "errors": {},
  "counts": {
-  "AA": 22,
+  "AA": 21,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -49,18 +49,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -79,6 +67,17 @@
    ],
    "tips": [],
    "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2027'nin ilk bebekleri dünyaya geldi",
    "score": 0
   },
   {
@@ -108,7 +107,7 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
+   "title": "Erdoğan: Filistin'i yok edemeyeceksiniz, bağımsızlık ateşini söndüremeyeceksiniz",
    "score": 7.0
   },
   {
