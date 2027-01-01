@@ -1419,5 +1419,27 @@
   "groups": 3,
   "ig": "18041230502888241",
   "yt": null
+ },
+ {
+  "at": "2027-01-01T21:30:05.689892+03:00",
+  "at_utc": "2027-01-01T18:30:05.689892+00:00",
+  "stems": [
+   "2024",
+   "2028",
+   "başka",
+   "diyan",
+   "günce",
+   "işler",
+   "planı",
+   "strat"
+  ],
+  "breaking": false,
+  "id": "20270101-2130-5518",
+  "headline": "Diyanet İşleri Başkanlığının 2024-2028 Stratejik Planı güncellendi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-2130-5518.jpg",
+  "groups": 3,
+  "ig": "18109674515647374",
+  "yt": null
  }
 ]
