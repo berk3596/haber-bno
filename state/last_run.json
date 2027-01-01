@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T03:50:57.225367+00:00",
+ "at": "2027-01-01T04:00:06.143075+00:00",
  "items": 642,
  "recent": 608,
- "clusters": 475,
+ "clusters": 481,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -51,6 +51,18 @@
   {
    "groups": [
     "aa",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "bbc",
     "demiroren",
     "sozcu",
@@ -65,43 +77,10 @@
     "albayrak",
     "ciner",
     "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "AK Parti Grup Başkanı Güler’den emekli zammı ve kademeli emeklilik açıklaması: Teklif için tarih verdi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
     "sozcu"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında yeni açıklama: 502 kişiden kan ve DNA örneği alındı",
+   "title": "Rojin Kabaiş soruşturmasında 502 kişiden DNA örneği alındı",
    "score": 0
   },
   {
@@ -113,6 +92,26 @@
    "tips": [],
    "title": "KAAN P1 ikinci uçuşunu gerçekleştirdi",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki kaza sonrası ilk görüntüler ortaya çıktı",
+   "score": 0
   },
   {
    "groups": [
@@ -155,6 +154,72 @@
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-0700-5840",
+   "headline": "2027 yılının ilk bebekleri Türkiye genelinde dünyaya geldi",
+   "summary": "Türkiye genelinde 2027 yılının ilk dakikalarında yeni bebekler dünyaya geldi. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi Sarıyer Yerleşkesi'ndeki yeni yılın ilk bebeklerini ziyaret etti.",
+   "x_text": "Türkiye genelinde 2027 yılının ilk bebekleri dünyaya gözlerini açtı. Aile ve Sosyal Hizmetler Bakanı Göktaş yeni doğan bebekleri hastanede ziyaret etti.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Yaşam",
+   "hashtags": [
+    "gündem",
+    "bebek",
+    "haber",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Sisli Hamidiye Etfal Egitim ve Arastirma Hastanesi",
+    "must": [
+     "Hastanesi"
+    ],
+    "alt": [
+     "Sisli Hamidiye Etfal Hospital"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%C5%9Ei%C5%9Fli_Etfal_E%C4%9Fitim_ve_Ara%C5%9Ft%C4%B1rma_Hastanesi.jpg/1920px-%C5%9Ei%C5%9Fli_Etfal_E%C4%9Fitim_ve_Ara%C5%9Ft%C4%B1rma_Hastanesi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%9Ei%C5%9Fli_Etfal_E%C4%9Fitim_ve_Ara%C5%9Ft%C4%B1rma_Hastanesi.jpg",
+    "title": "File:Şişli Etfal Eğitim ve Araştırma Hastanesi.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Vano111ru",
+    "w": 4477,
+    "h": 3426
+   },
+   "icon": "genel",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "Cumhuriyet",
+    "CNN Türk",
+    "Yeni Şafak",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html",
+    "https://www.sozcu.com.tr/2027-nin-ilk-bebekleri-p395322",
+    "https://www.cumhuriyet.com.tr/turkiye/2027-nin-ilk-bebegi-van-da-dunyaya-geldi-2569717",
+    "https://www.cnnturk.com/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-3518597",
+    "https://www.yenisafak.com/gundem/2027nin-ilk-bebegi-vanda-dunyaya-gelen-deren-talya-oldu-4887625",
+    "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0700-5840.jpg",
+   "reel": "18114195506362888",
+   "ig": "18114195506362888",
+   "x": "6b372587392b2fb2d37fef77",
+   "story": "18136737031694024"
+  }
+ ],
  "summary": null
 }

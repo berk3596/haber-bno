@@ -1,42 +1,5 @@
 [
  {
-  "at": "2026-12-30T07:00:05.871848+03:00",
-  "at_utc": "2026-12-30T04:00:05.871848+00:00",
-  "stems": [
-   "altın",
-   "bakan",
-   "başvu",
-   "birim",
-   "birle",
-   "değiş",
-   "dijit",
-   "gazet",
-   "geliy",
-   "hakla",
-   "hasta",
-   "kurul",
-   "ndan",
-   "nde",
-   "refor",
-   "resmi",
-   "sağlı",
-   "siste",
-   "tek",
-   "yapıl",
-   "yayım",
-   "yönet",
-   "çalış",
-   "çatı"
-  ],
-  "breaking": false,
-  "id": "20261230-0700-8668",
-  "headline": "Hasta Hakları Yönetmeliği değişti: Dijital başvuru sistemi kurulacak",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0700-8668.jpg",
-  "groups": 5,
-  "ig": "18103023530400274"
- },
- {
   "at": "2026-12-30T07:50:05.653891+03:00",
   "at_utc": "2026-12-30T04:50:05.653891+00:00",
   "stems": [
@@ -1436,5 +1399,29 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0000-7087.jpg",
   "groups": 4,
   "ig": "18102555302221454"
+ },
+ {
+  "at": "2027-01-01T07:00:06.143075+03:00",
+  "at_utc": "2027-01-01T04:00:06.143075+00:00",
+  "stems": [
+   "2027",
+   "bebek",
+   "bebeğ",
+   "deren",
+   "dünya",
+   "geldi",
+   "gelen",
+   "nin",
+   "talya",
+   "van",
+   "yılın"
+  ],
+  "breaking": false,
+  "id": "20270101-0700-5840",
+  "headline": "2027 yılının ilk bebekleri Türkiye genelinde dünyaya geldi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0700-5840.jpg",
+  "groups": 6,
+  "ig": "18114195506362888"
  }
 ]
