@@ -1,11 +1,11 @@
 {
- "at": "2027-01-01T06:10:05.891872+00:00",
- "items": 633,
- "recent": 600,
+ "at": "2027-01-01T06:20:05.650073+00:00",
+ "items": 631,
+ "recent": 599,
  "clusters": 477,
  "errors": {},
  "counts": {
-  "AA": 26,
+  "AA": 24,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -23,18 +23,6 @@
   "BPT (ipucu)": 16
  },
  "top": [
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
-   "score": 0
-  },
   {
    "groups": [
     "albayrak",
@@ -55,7 +43,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi",
+   "title": "Türkiye Gazze'nin sesi oluyor: Binlerce kişi Galata Köprüsü'nde",
    "score": 9.5
   },
   {
@@ -100,6 +88,16 @@
   },
   {
    "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren"
@@ -130,6 +128,16 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "606 bin ton şeker kayboldu mu? TÜRKŞEKER'den açıklama geldi",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "demiroren",
     "turkuvaz"
    ],
@@ -138,17 +146,71 @@
    ],
    "title": "Otoyol ve köprü ücretlerine zam geldi",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
-   "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-0920-2669",
+   "headline": "Galata Köprüsü'nde Gazze'ye destek yürüyüşü düzenlendi",
+   "summary": "Yeni yılın ilk sabahında Ayasofya, Sultanahmet, Fatih, Süleymaniye ve Yeni Cami'de kılınan sabah namazının ardından binlerce vatandaş Galata Köprüsü'ne yürüdü. Bakanlar ve protokol üyelerinin de katıldığı yürüyüşte Gazze'ye destek sloganları atıldı.",
+   "x_text": "Galata Köprüsü'nde Gazze'ye destek yürüyüşü düzenlendi. Sabah namazının ardından toplanan binlerce vatandaş, Türk ve Filistin bayraklarıyla köprüye doğru yürüdü.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Gündem",
+   "hashtags": [
+    "gündem",
+    "istanbul",
+    "galataköprüsü",
+    "haber"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Galata Bridge Istanbul",
+    "must": [
+     "Galata"
+    ],
+    "alt": [
+     "Galata Köprüsü"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg/1920px-Panoramic_view_of_Istanbul-_Yeni_Cami_%28The_New_Mosque%29%2C_Galata_Bridge._Turkey%2C_Southeastern_Europe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Istanbul-_Yeni_Cami_(The_New_Mosque),_Galata_Bridge._Turkey,_Southeastern_Europe.jpg",
+    "title": "File:Panoramic view of Istanbul- Yeni Cami (The New Mosque), Galata Bridge. Turkey, Southeastern Europe.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Mstyslav Chernov",
+    "w": 4000,
+    "h": 1784
+   },
+   "icon": "genel",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "Yeni Şafak",
+    "CNN Türk",
+    "Hürriyet"
+   ],
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html",
+    "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html",
+    "https://www.sozcu.com.tr/gazze-icin-turkiye-tek-yurek-vatandaslar-galata-koprusu-ne-akin-ediyor-p395331",
+    "https://www.yenisafak.com/video/gundem/gazze-icin-galata-koprusunde-tarihi-bulusma-4887672",
+    "https://www.cnnturk.com/turkiye/live-7den-70e-tek-yurek-turkiyenin-vicdani-gazze-icin-atiyor-3519190",
+    "https://www.hurriyet.com.tr/gundem/live-galata-koprusunde-tarihi-bulusma-istanbul-bir-kez-daha-gazzenin-sesi-43434076"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0920-2669.jpg",
+   "reel": "18038834237881393",
+   "ig": "18038834237881393",
+   "x": "6b37460757624d7ef796ff3a",
+   "story": "17934066123184638"
+  }
+ ],
  "summary": null
 }

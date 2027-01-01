@@ -1,32 +1,5 @@
 [
  {
-  "at": "2026-12-30T09:20:05.578660+03:00",
-  "at_utc": "2026-12-30T06:20:05.578660+00:00",
-  "stems": [
-   "anlar",
-   "geçir",
-   "halı",
-   "hayat",
-   "kalp",
-   "kamer",
-   "kaybe",
-   "kişi",
-   "kopar",
-   "krizi",
-   "kurta",
-   "maçın",
-   "saha",
-   "sahad"
-  ],
-  "breaking": false,
-  "id": "20261230-0920-7650",
-  "headline": "Antalya'da halı saha maçında kalp krizi geçiren Ali Ünal hayatını kaybetti",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0920-7650.jpg",
-  "groups": 4,
-  "ig": "18157834369470372"
- },
- {
   "at": "2026-12-30T10:00:05.626223+03:00",
   "at_utc": "2026-12-30T07:00:05.626223+00:00",
   "stems": [
@@ -1453,5 +1426,38 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0840-5982.jpg",
   "groups": 3,
   "ig": "18118178633184508"
+ },
+ {
+  "at": "2027-01-01T09:20:05.650073+03:00",
+  "at_utc": "2027-01-01T06:20:05.650073+00:00",
+  "stems": [
+   "atıyo",
+   "binle",
+   "buluş",
+   "den",
+   "galat",
+   "gazze",
+   "istan",
+   "kez",
+   "kişi",
+   "köprü",
+   "nde",
+   "nin",
+   "oluyo",
+   "sesi",
+   "tarih",
+   "tek",
+   "türki",
+   "vatan",
+   "vicda",
+   "yürek"
+  ],
+  "breaking": false,
+  "id": "20270101-0920-2669",
+  "headline": "Galata Köprüsü'nde Gazze'ye destek yürüyüşü düzenlendi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0920-2669.jpg",
+  "groups": 4,
+  "ig": "18038834237881393"
  }
 ]
