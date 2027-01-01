@@ -1,8 +1,8 @@
 {
- "at": "2026-12-31T23:00:05.729027+00:00",
- "items": 646,
- "recent": 624,
- "clusters": 476,
+ "at": "2027-01-01T00:00:05.772467+00:00",
+ "items": 642,
+ "recent": 618,
+ "clusters": 469,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 74,
+  "Hürriyet": 70,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,19 @@
   "BPT (ipucu)": 16
  },
  "top": [
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2027'nin ilk bebekleri dünyaya geldi!",
+   "score": 15.5
+  },
   {
    "groups": [
     "demiroren",
@@ -38,19 +51,6 @@
   },
   {
    "groups": [
-    "aa",
-    "bbc",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Türkiye, 2027 yılına girdi",
-   "score": 10.0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "sozcu",
@@ -62,14 +62,14 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "ciner",
-    "dogus"
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
-   "score": 0
+   "title": "1 OCAK'TA KÖPRÜLER VE OTOYOLLAR ÜCRETSİZ Mİ? Yeni yılda köprü ve otoyol geçiş ücretleri ne kadar olacak? 15 Temmuz Şehitler, FSM ve Yavuz Sultan Selim köprüleri bedava mı?",
+   "score": 9.5
   },
   {
    "groups": [
@@ -106,17 +106,6 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi!",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu"
@@ -125,7 +114,7 @@
     "tip_bpt"
    ],
    "title": "Yılbaşı ikramiyesinde 1.000.000.000 TL’lik büyük ikramiyeyi kazanan numara belli oldu: — 3 - 6 - 4 - 7 - 5 - 3 - 9.",
-   "score": 4.48
+   "score": 0
   },
   {
    "groups": [
@@ -139,12 +128,22 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
+    "albayrak",
+    "ciner",
+    "dogus"
    ],
    "tips": [],
-   "title": "Galata Kulesi ile Kız Kulesi'ne Filistin kefiyesi asıldı",
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet"
+   ],
+   "tips": [],
+   "title": "'Yağma'cı yakalandı! 60 yıl kesinleşmiş cezası vardı",
    "score": 0
   },
   {
