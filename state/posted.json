@@ -1,31 +1,5 @@
 [
  {
-  "at": "2026-12-30T07:50:05.653891+03:00",
-  "at_utc": "2026-12-30T04:50:05.653891+00:00",
-  "stems": [
-   "adana",
-   "alınd",
-   "baskı",
-   "depo",
-   "fabri",
-   "görün",
-   "gözal",
-   "imala",
-   "kaçak",
-   "opera",
-   "sigar",
-   "üreti",
-   "şüphe"
-  ],
-  "breaking": false,
-  "id": "20261230-0750-7016",
-  "headline": "Adana'da kaçak sigara imalathanesine operasyon: 32 şüpheli gözaltına alındı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261230-0750-7016.jpg",
-  "groups": 5,
-  "ig": "18084350978724912"
- },
- {
   "at": "2026-12-30T08:40:05.601681+03:00",
   "at_utc": "2026-12-30T05:40:05.601681+00:00",
   "stems": [
@@ -1423,5 +1397,49 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0700-5840.jpg",
   "groups": 6,
   "ig": "18114195506362888"
+ },
+ {
+  "at": "2027-01-01T07:50:05.818271+03:00",
+  "at_utc": "2027-01-01T04:50:05.818271+00:00",
+  "stems": [
+   "2027",
+   "alını",
+   "amort",
+   "belli",
+   "bilet",
+   "birde",
+   "buldu",
+   "büyük",
+   "ekran",
+   "fazla",
+   "hangi",
+   "ikram",
+   "kazan",
+   "kaç",
+   "kez",
+   "kişiy",
+   "lik",
+   "milli",
+   "milya",
+   "numar",
+   "nun",
+   "piyan",
+   "sahib",
+   "sonuç",
+   "sorgu",
+   "tesel",
+   "yılba",
+   "çekil",
+   "çeyre",
+   "çıkac",
+   "özel"
+  ],
+  "breaking": false,
+  "id": "20270101-0750-8715",
+  "headline": "Milli Piyango yılbaşı çekilişinde 1 milyar TL'lik büyük ikramiye 3647539'a çıktı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0750-8715.jpg",
+  "groups": 5,
+  "ig": "17924720337514296"
  }
 ]

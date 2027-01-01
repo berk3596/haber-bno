@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T04:40:05.825119+00:00",
- "items": 636,
- "recent": 602,
- "clusters": 478,
+ "at": "2027-01-01T04:50:05.818271+00:00",
+ "items": 637,
+ "recent": 603,
+ "clusters": 485,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -51,6 +51,7 @@
   {
    "groups": [
     "aa",
+    "albayrak",
     "sozcu",
     "trt",
     "turkuvaz"
@@ -67,7 +68,17 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında 502 kişiden DNA örneği alındı",
+   "title": "Başsavcıdan Rojin Kabaiş soruşturması açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Galata'da Filistin'e destek yürüyüşü",
    "score": 0
   },
   {
@@ -92,32 +103,12 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "2027'ye saatler kala Gazze'de kanlı saldırı: İsrail, çadırları hedef aldı; ölü ve yaralılar var",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "aa",
     "albayrak",
     "cumhuriyet"
    ],
    "tips": [],
    "title": "Tarih verdi: AKP'li Güler'den 'emekli zammı' açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Firari hükümlü, taş ocağındaki kayaların arasında yakalandı",
    "score": 0
   },
   {
@@ -135,8 +126,8 @@
     "dogus"
    ],
    "tips": [],
-   "title": "Galata'da Filistin'e destek yürüyüşü",
-   "score": 0
+   "title": "Oğlunu kurtarmak isterken can verdi",
+   "score": 4.5
   },
   {
    "groups": [
@@ -146,8 +137,69 @@
    "tips": [],
    "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
    "score": 0
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+   "score": 5.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-0750-8715",
+   "headline": "Milli Piyango yılbaşı çekilişinde 1 milyar TL'lik büyük ikramiye 3647539'a çıktı",
+   "summary": "Milli Piyango 2027 Yılbaşı Özel Çekilişi'nde 1 milyar TL'lik büyük ikramiye, Milli Piyango Online üzerinden alınan 3647539 numaralı çeyrek bilete isabet etti. Diğer biletlerin satılmaması nedeniyle ikramiyenin tamamı tek talihliye verilecek. Çekilişte amorti kazandıran numaralar ise 4 ve 5 oldu.",
+   "x_text": "Milli Piyango yılbaşı çekilişinde 1 milyar TL'lik büyük ikramiye 3647539 numaralı bilete çıktı. Çeyrek bilete isabet eden ikramiyenin tamamı, diğer biletler satılmadığı için tek talihliye ödenecek. Amorti numaraları 4 ve 5 olarak açıklandı.\n\nKaynak: NTV, Sözcü",
+   "category": "Gündem",
+   "hashtags": [
+    "millipiyango",
+    "yılbaşı",
+    "çekiliş",
+    "gündem"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "genel",
+   "sources": [
+    "NTV",
+    "Sözcü",
+    "Cumhuriyet",
+    "CNN Türk",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikramiye-numaralari-belli-oluyor-1758144",
+    "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikramiye-numaralari-belli-oluyor-1758144",
+    "https://www.sozcu.com.tr/milli-piyango-bilet-sorgulama-2027-yilbasi-cekilisi-sonuclari-ve-kazanan-numaralar-p395291",
+    "https://www.cumhuriyet.com.tr/turkiye/2027-milli-piyango-yilbasi-cekilis-sonuclari-belli-oldu-iste-kazanan-numaralar-2569709",
+    "https://www.cnnturk.com/ekonomi/son-dakika-1-milyar-tl-sahibini-buldu-iste-milli-piyango-yilbasi-cekilisi-buyuk-ikramiye-amorti-ve-teselli-numaralari-3518494",
+    "https://www.cnnturk.com/ekonomi/2027-milli-piyango-yilbasi-cekilisinde-buyuk-ikramiye-ne-kadar-oldu-kac-kisiye-hangi-biletlere-ne-kadar-ikramiye-cikacak-buyuk-3511245"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-0750-8715.jpg",
+   "reel": "17924720337514296",
+   "ig": "17924720337514296",
+   "x": "6b3731094ded4d9c91c3113b",
+   "story": "18093105335289528"
+  }
+ ],
  "summary": null
 }
