@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T20:30:05.848887+00:00",
+ "at": "2027-01-01T20:40:05.917025+00:00",
  "items": 637,
- "recent": 612,
- "clusters": 456,
+ "recent": 613,
+ "clusters": 450,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -51,6 +51,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -74,14 +86,14 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
+    "bbc",
+    "demiroren",
     "dogus",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 10.0
   },
   {
    "groups": [
@@ -96,6 +108,28 @@
   },
   {
    "groups": [
+    "albayrak",
+    "medyascope",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü'nden dünyaya Gazze mesajı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -104,17 +138,6 @@
    "tips": [],
    "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
-   "score": 9.5
   },
   {
    "groups": [
@@ -135,26 +158,6 @@
    "tips": [],
    "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Gazze yeni yıla katliamla uyandı! Katil İsrail'in saldırılarında 20 Filistinli hayatını kaybetti",
-   "score": 9.0
   }
  ],
  "picks": [],
