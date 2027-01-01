@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T13:10:05.743023+00:00",
- "items": 639,
- "recent": 612,
- "clusters": 469,
+ "at": "2027-01-01T13:20:05.745165+00:00",
+ "items": 637,
+ "recent": 609,
+ "clusters": 462,
  "errors": {},
  "counts": {
   "AA": 28,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -27,7 +27,6 @@
    "groups": [
     "aa",
     "albayrak",
-    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -38,32 +37,6 @@
     "tip_bpt"
    ],
    "title": "Cumhurbaşkanı Erdoğan, Devlet Bahçeli'ye 79",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "BBC 2026'nın en önemli bilimsel keşiflerini yayınladı. Türkiye ilk sırada",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
    "score": 0
   },
   {
@@ -80,6 +53,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bozcaada-Geyikli hattına 'fırtına' engeli: Yarın 8 feribot seferi iptal",
+   "score": 11.5
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -89,7 +74,29 @@
     "tip_bpt"
    ],
    "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
-   "score": 9.09
+   "score": 8.92
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
+   "score": 0
   },
   {
    "groups": [
@@ -99,7 +106,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "BBC 2026'nın en önemli bilimsel keşiflerini yayınladı. Türkiye ilk sırada",
    "score": 0
   },
   {
@@ -111,6 +128,16 @@
    "tips": [],
    "title": "Yeni yılın ilk sabahı, Karadeniz'in soğuk sularına girdiler",
    "score": 7.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Marmara'da deniz tabanındaki müsilaj canlıların yaşam alanlarını tehdit ediyor",
+   "score": 7.5
   },
   {
    "groups": [
@@ -131,36 +158,6 @@
    "tips": [],
    "title": "Basketbol Süper Ligi'nde dev derbi! Fenerbahçe ile Galatasaray karşı karşıya",
    "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı",
-   "score": 7.0
   }
  ],
  "picks": [],
