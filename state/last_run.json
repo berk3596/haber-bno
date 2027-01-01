@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T14:10:05.745845+00:00",
- "items": 636,
- "recent": 610,
- "clusters": 448,
+ "at": "2027-01-01T14:20:05.777436+00:00",
+ "items": 634,
+ "recent": 608,
+ "clusters": 450,
  "errors": {},
  "counts": {
   "AA": 26,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 68,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,22 @@
   "BPT (ipucu)": 16
  },
  "top": [
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "medyascope",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "score": 0
+  },
   {
    "groups": [
     "aa",
@@ -42,19 +58,6 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
     "ciner",
     "cumhuriyet",
     "demiroren",
@@ -64,19 +67,7 @@
     "tip_bpt"
    ],
    "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
-   "score": 12.59
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "dogus",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
-   "score": 0
+   "score": 12.42
   },
   {
    "groups": [
@@ -99,7 +90,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "title": "Kuzey Ege'de fırtına engeli: Çok sayıda feribot seferi iptal edildi",
    "score": 0
   },
   {
@@ -116,13 +107,13 @@
   {
    "groups": [
     "albayrak",
+    "cumhuriyet",
     "demiroren",
-    "sozcu",
-    "turkuvaz"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de cuma namazı kıldı",
-   "score": 0
+   "title": "Zonguldak'ta maden faciası: Göçük altında kalan maden işçisini kurtarma çalışmaları sürüyor",
+   "score": 9.0
   },
   {
    "groups": [
@@ -132,28 +123,28 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Duvara çarpan otomobilin sürücüsü öldü",
+   "title": "Otomobil site duvarına daldı: Sürücü hayatını kaybetti",
    "score": 9.0
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Spor camiası Filistin için tek yürek oldu!",
-   "score": 7.5
+   "title": "İzmir'de ele geçirilen canlı herkesi şaşırttı: Koruma altında bulunuyor",
+   "score": 7.0
   },
   {
    "groups": [
+    "aa",
     "demiroren",
-    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
-   "score": 7.5
+   "title": "Uluslararası öğrenciler de Filistin'e destek için Galata Köprüsü'ndeydi",
+   "score": 0
   },
   {
    "groups": [
@@ -164,8 +155,86 @@
    "tips": [],
    "title": "AB'de ilk: Yunanistan'da 15 yaş altına sosyal medya yasağı başladı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2026'da 21 tünel ve 161 köprü tamamlandı",
+   "score": 9.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270101-1720-7313",
+   "headline": "Trabzonspor'un yeni transferi Richarlison Trabzon'a geldi",
+   "summary": "Trabzonspor'un Tottenham'dan 2,5+1 yıllığına kadrosuna kattığı Brezilyalı futbolcu Richarlison, Trabzon'a geldi. 8 milyon euro bonservis bedeliyle transfer edilen 29 yaşındaki oyuncunun, 2 Ocak Cumartesi günü imza törenine katılacağı ve 22 numaralı formayı giyeceği açıklandı.",
+   "x_text": "Trabzonspor'un Tottenham'dan 2,5+1 yıllığına transfer ettiği Brezilyalı futbolcu Richarlison, Trabzon'a geldi. 8 milyon euro bonservis bedeliyle kadroya katılan 29 yaşındaki forvet, 22 numaralı formayı giyecek.\n\nKaynak: Habertürk, Sabah",
+   "category": "Spor",
+   "hashtags": [
+    "spor",
+    "trabzonspor",
+    "richarlison",
+    "transfer"
+   ],
+   "image_hint": {
+    "kind": "person",
+    "query": "Richarlison",
+    "must": [
+     "Richarlison"
+    ],
+    "alt": [
+     "Richarlison Tottenham",
+     "Richarlison Brazil"
+    ]
+   },
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Prefeito_Andr%C3%A9_Fagundes_homenageia_o_jogador_Richarlison_br.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "page": "https://commons.wikimedia.org/wiki/File:Prefeito_Andr%C3%A9_Fagundes_homenageia_o_jogador_Richarlison_br.webp",
+    "title": "File:Prefeito André Fagundes homenageia o jogador Richarlison br.webp",
+    "license": "CC BY-SA 4.0",
+    "artist": "User:Stage2024",
+    "w": 1100,
+    "h": 808
+   },
+   "icon": "spor",
+   "sources": [
+    "Habertürk",
+    "Sabah",
+    "Hürriyet",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "turkuvaz"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://t.me/bpthaber/106241",
+    "https://www.haberturk.com/spor/son-dakika-richarlison-trabzon-a-geldi-3939382",
+    "https://www.sabah.com.tr/spor/futbol/2027/01/01/richarlison-formayi-giydi-yola-cikti-trabzonspor-yeni-golcusune-kavusuyor",
+    "https://www.hurriyet.com.tr/sporarena/richarlison-trabzona-vardi-43434513",
+    "https://www.cumhuriyet.com.tr/spor/yildiz-futbolcu-sehre-geldi-trabzonspor-richarlison-a-kavustu-2569837",
+    "https://www.aa.com.tr/tr/spor/trabzonsporun-yeni-transferi-richarlison-trabzonda/4178065"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1720-7313.jpg",
+   "reel": "18153891109560209",
+   "ig": "18153891109560209",
+   "yt": "BsEOPvgqsQE",
+   "x": "6b37b68a4ded4d9c91f9fcaa",
+   "story": "18124038022795423"
+  }
+ ],
  "summary": null
 }

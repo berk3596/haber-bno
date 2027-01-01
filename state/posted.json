@@ -1429,5 +1429,31 @@
   "groups": 5,
   "ig": "17984838578924676",
   "yt": "FXeJEHDkNdw"
+ },
+ {
+  "at": "2027-01-01T17:20:05.777436+03:00",
+  "at_utc": "2027-01-01T14:20:05.777436+00:00",
+  "stems": [
+   "andre",
+   "birli",
+   "futbo",
+   "geldi",
+   "kavuş",
+   "onana",
+   "richa",
+   "trabz",
+   "trans",
+   "vardı",
+   "yıldı",
+   "şehre"
+  ],
+  "breaking": false,
+  "id": "20270101-1720-7313",
+  "headline": "Trabzonspor'un yeni transferi Richarlison Trabzon'a geldi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1720-7313.jpg",
+  "groups": 5,
+  "ig": "18153891109560209",
+  "yt": "BsEOPvgqsQE"
  }
 ]
