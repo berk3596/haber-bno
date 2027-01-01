@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T14:50:05.750788+00:00",
- "items": 634,
- "recent": 609,
- "clusters": 447,
+ "at": "2027-01-01T15:00:05.788028+00:00",
+ "items": 635,
+ "recent": 610,
+ "clusters": 452,
  "errors": {},
  "counts": {
   "AA": 26,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -56,6 +56,18 @@
   {
    "groups": [
     "albayrak",
+    "ciner",
+    "dogus",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -80,48 +92,13 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "dogus",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bozcaada-Geyikli hattına 'fırtına' engeli: Yarın 8 feribot seferi iptal",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
    "score": 0
   },
   {
@@ -137,14 +114,36 @@
   },
   {
    "groups": [
-    "ciner",
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
     "demiroren",
     "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Spor camiası Filistin için tek yürek oldu!",
-   "score": 10.0
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "score": 0
   },
   {
    "groups": [
@@ -159,16 +158,20 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
+    "aa",
+    "ciner",
+    "dogus"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de cuma namazı kıldı",
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Ocak 2027",
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "skipped": "writer"
+  }
+ ],
  "summary": null
 }
