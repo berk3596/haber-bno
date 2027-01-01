@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T16:40:05.861305+00:00",
- "items": 638,
- "recent": 613,
- "clusters": 455,
+ "at": "2027-01-01T16:50:05.632068+00:00",
+ "items": 637,
+ "recent": 611,
+ "clusters": 454,
  "errors": {},
  "counts": {
   "AA": 28,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 69,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,8 +26,21 @@
   {
    "groups": [
     "albayrak",
-    "ciner",
+    "cumhuriyet",
     "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "ciner",
     "dogus",
     "medyascope",
     "trt"
@@ -47,18 +60,6 @@
    "tips": [],
    "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
-   "score": 13.5
   },
   {
    "groups": [
@@ -97,14 +98,47 @@
   },
   {
    "groups": [
-    "albayrak",
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Erdoğan, Bahçeli’nin doğum gününü 79 kırmızı gülle kutladı",
+   "title": "Tarım ve Orman Bakanlığı'ndan \"beyaz et\" açıklaması",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü'ndeki Filistin buluşması dünya basınında! Yüz binlerce kişi tek yürek oldu",
+   "score": 10.0
   },
   {
    "groups": [
@@ -125,36 +159,6 @@
    "tips": [],
    "title": "KAAN 1'i gören öğrencilerin sevinci",
    "score": 9.0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
-   "score": 0
   }
  ],
  "picks": [],
