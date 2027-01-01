@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T08:40:05.632957+00:00",
- "items": 632,
- "recent": 601,
- "clusters": 483,
+ "at": "2027-01-01T08:50:05.610682+00:00",
+ "items": 633,
+ "recent": 602,
+ "clusters": 486,
  "errors": {},
  "counts": {
   "AA": 20,
@@ -20,14 +20,13 @@
   "BBC Türkçe": 18,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 16
+  "BPT (ipucu)": 17
  },
  "top": [
   {
    "groups": [
     "albayrak",
     "ciner",
-    "demiroren",
     "dogus",
     "trt"
    ],
@@ -39,36 +38,23 @@
    "groups": [
     "aa",
     "albayrak",
-    "demiroren",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
    "title": "Necmeddin Bilal Erdoğan: Filistin'i yok edemeyeceksiniz",
-   "score": 13.0
+   "score": 11.0
   },
   {
    "groups": [
-    "albayrak",
-    "bbc",
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "trt"
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-   "score": 0
+   "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
+   "score": 11.5
   },
   {
    "groups": [
@@ -78,8 +64,50 @@
     "trt"
    ],
    "tips": [],
-   "title": "Yılbaşı gecesi hava nasıl olacak?",
+   "title": "1 Ocak 2027 hava durumu: Yılın ilk gününde hava nasıl olacak? 3 günlük yılbaşı tatilinde hava nasıl olacak? 2-3 Ocak hafta sonu kar bekleniyor mu?",
    "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Hoş geldin 2027",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "1 OCAK'TA MARKETLER AÇIK MI? 1 Ocak Cuma Market Çalışma Saatleri - 1 Ocak'ta BİM, A101, ŞOK ve Migros Kaçta Açılıyor, Kaçta Kapanıyor?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
+   "score": 7.0
   },
   {
    "groups": [
@@ -90,16 +118,6 @@
    "tips": [],
    "title": "Acil servislerde kış alarmı",
    "score": 7.0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
-   "score": 9.5
   },
   {
    "groups": [
@@ -123,32 +141,13 @@
   },
   {
    "groups": [
-    "aa",
     "demiroren",
     "trt"
    ],
-   "tips": [],
-   "title": "AB dönem başkanlığı Litvanya'ya geçti",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
+   "tips": [
+    "tip_bpt"
    ],
-   "tips": [],
-   "title": "Park halindeki otomobilin camına yorgun mermi isabet etti",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Erzurum'daki otobüs kazasında yeni gelişme: Yaralı şoför hakkında karar verildi! Hayatını kaybedenlere son veda",
+   "title": "Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne 670.000 kişi katıldı",
    "score": 0
   }
  ],
