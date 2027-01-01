@@ -1436,5 +1436,28 @@
   "groups": 3,
   "ig": "18222554659359585",
   "yt": null
+ },
+ {
+  "at": "2027-01-01T20:10:05.650172+03:00",
+  "at_utc": "2027-01-01T17:10:05.650172+00:00",
+  "stems": [
+   "arzı",
+   "açıkl",
+   "bakan",
+   "beyaz",
+   "ilişk",
+   "ndan",
+   "orman",
+   "tarım",
+   "üreti"
+  ],
+  "breaking": false,
+  "id": "20270101-2010-7364",
+  "headline": "Tarım ve Orman Bakanlığı: Beyaz et arzında kesinti beklenmiyor",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-2010-7364.jpg",
+  "groups": 4,
+  "ig": "17987324448174028",
+  "yt": null
  }
 ]
