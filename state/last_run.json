@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T19:30:05.698522+00:00",
- "items": 635,
- "recent": 611,
- "clusters": 457,
+ "at": "2027-01-01T19:40:05.645651+00:00",
+ "items": 637,
+ "recent": 613,
+ "clusters": 455,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,19 @@
   "BPT (ipucu)": 13
  },
  "top": [
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "score": 0
+  },
   {
    "groups": [
     "albayrak",
@@ -38,14 +51,15 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
-    "dogus",
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "medyascope",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
    "score": 0
   },
   {
@@ -58,18 +72,6 @@
    ],
    "tips": [],
    "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
    "score": 0
   },
   {
@@ -96,13 +98,13 @@
   },
   {
    "groups": [
-    "albayrak",
+    "aa",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
    "score": 0
   },
   {
@@ -113,8 +115,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
-   "score": 0
+   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
+   "score": 11.5
   },
   {
    "groups": [
@@ -138,22 +140,22 @@
   },
   {
    "groups": [
-    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
-   "score": 9.0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+   "title": "ABD'de siber güvenlik endişeleri artıyor: 5 eyalette OHAL ilan edildi! Acil durum yetkileri devrede",
    "score": 0
   }
  ],
