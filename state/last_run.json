@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T13:00:05.772162+00:00",
- "items": 638,
- "recent": 611,
- "clusters": 472,
+ "at": "2027-01-01T13:10:05.743023+00:00",
+ "items": 639,
+ "recent": 612,
+ "clusters": 469,
  "errors": {},
  "counts": {
   "AA": 28,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 68,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -27,6 +27,7 @@
    "groups": [
     "aa",
     "albayrak",
+    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -37,7 +38,21 @@
     "tip_bpt"
    ],
    "title": "Cumhurbaşkanı Erdoğan, Devlet Bahçeli'ye 79",
-   "score": 17.58
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "BBC 2026'nın en önemli bilimsel keşiflerini yayınladı. Türkiye ilk sırada",
+   "score": 0
   },
   {
    "groups": [
@@ -54,13 +69,13 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
-    "demiroren",
+    "ciner",
+    "dogus",
     "medyascope",
     "trt"
    ],
    "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
    "score": 0
   },
   {
@@ -74,165 +89,80 @@
     "tip_bpt"
    ],
    "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'a Andre Onana ile birlikte geldi.",
-   "score": 9.26
+   "score": 9.09
   },
   {
    "groups": [
     "albayrak",
-    "ciner",
-    "dogus",
+    "bbc",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'dan dünyaya Gazze mesajı. Yüz binlerce kişi Galata Köprüsü'nde toplandı",
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
    "score": 0
   },
   {
    "groups": [
-    "albayrak",
     "cumhuriyet",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
+   "title": "Yeni yılın ilk sabahı, Karadeniz'in soğuk sularına girdiler",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Malatya'da silah kaçakçılığı operasyonu; 10 gözaltı",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Basketbol Süper Ligi'nde dev derbi! Fenerbahçe ile Galatasaray karşı karşıya",
    "score": 9.5
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Başkan Erdoğan cuma namazını Rize Sahil Camii'nde kıldı! Baba ocağında sevgi seli",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Azerbaycan'dan Türkiye'ye taziye mesajı",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
    "title": "4’üncü kattan düşen Özge Koca'nın ölümüne ilişkin soruşturmada yeni gelişme: Mühürlü eve girdi, gözaltına alındı",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "BBC 2026'nın en önemli bilimsel keşiflerini yayınladı. Türkiye ilk sırada",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "bbc",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "2026'da 21 tünel ve 161 köprü tamamlandı",
-   "score": 9.0
+   "score": 7.0
   }
  ],
- "picks": [
-  {
-   "id": "20270101-1600-4504",
-   "headline": "Cumhurbaşkanı Erdoğan, Bahçeli'nin doğum gününü 79 kırmızı gülle kutladı",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, 79'uncu yaşına giren MHP Genel Başkanı Devlet Bahçeli'ye 79 adet kırmızı gül göndererek doğum gününü kutladı. MHP'den yapılan açıklamada, iki liderin telefon görüşmesinde 2027 yılı için barış ve huzur temennisinde bulunduğu belirtildi.",
-   "x_text": "Cumhurbaşkanı Erdoğan, MHP lideri Devlet Bahçeli'nin 79'uncu yaş gününü 79 adet kırmızı gül göndererek kutladı. İki liderin telefon görüşmesinde 2027 yılı için barış ve huzur temennisinde bulunduğu bildirildi.\n\nKaynak: NTV, TRT Haber",
-   "category": "Siyaset",
-   "hashtags": [
-    "siyaset",
-    "erdogan",
-    "bahceli",
-    "gundem"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Devlet Bahçeli",
-    "must": [
-     "Devlet",
-     "Bahçeli"
-    ],
-    "alt": [
-     "Recep Tayyip Erdoğan"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Devlet_Bah%C3%A7eli_VOA_2015_(cropped).jpg",
-    "title": "File:Devlet Bahçeli VOA 2015 (cropped).jpg",
-    "license": "Public domain",
-    "artist": "Yıldız Yazıcıoğlu",
-    "w": 953,
-    "h": 1271
-   },
-   "icon": "siyaset",
-   "sources": [
-    "NTV",
-    "TRT Haber",
-    "Sözcü",
-    "CNN Türk",
-    "Milliyet",
-    "Yeni Şafak",
-    "Cumhuriyet",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://t.me/bpthaber/106240",
-    "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-bahceliye-dogum-gunu-icin-79-gul-1758288",
-    "https://www.ntv.com.tr/turkiye/mhpden-devlet-bahceliye-dogum-gunu-kutlamasi-1758253",
-    "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-mhp-genel-baskani-bahcelinin-dogum-gununu-kutladi-968786.html",
-    "https://www.sozcu.com.tr/erdogan-bahceli-nin-dogum-gununu-79-kirmizi-gulle-kutladi-p395489",
-    "https://www.cnnturk.com/turkiye/son-dakika-cumhurbaskani-erdogan-devlet-bahcelinin-dogum-gununu-kutladi-3519765"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270101-1600-4504.jpg",
-   "reel": "18347967601260591",
-   "ig": "18347967601260591",
-   "yt": "622z1CaG1sY",
-   "x": "6b37a4177dc5efb27338ce7d",
-   "story": "18132351076920021"
-  }
- ],
+ "picks": [],
  "summary": null
 }
