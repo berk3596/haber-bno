@@ -1,16 +1,16 @@
 {
- "at": "2027-01-01T22:50:05.831868+00:00",
- "items": 636,
- "recent": 614,
- "clusters": 455,
+ "at": "2027-01-01T23:00:05.667018+00:00",
+ "items": 635,
+ "recent": 615,
+ "clusters": 458,
  "errors": {},
  "counts": {
-  "AA": 26,
+  "AA": 23,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 69,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -38,42 +38,7 @@
   },
   {
    "groups": [
-    "aa",
     "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "İran'ın Meşhed kentinde üç ayrı patlama meydana geldiği bildirildi.",
-   "score": 10.96
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "sozcu",
@@ -85,20 +50,22 @@
   },
   {
    "groups": [
-    "bbc",
+    "aa",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
-    "sozcu"
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
-   "score": 10.0
+   "title": "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
+   "score": 0
   },
   {
    "groups": [
     "albayrak",
     "demiroren",
     "medyascope",
+    "sozcu",
     "trt"
    ],
    "tips": [],
@@ -113,7 +80,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
+   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
    "score": 0
   },
   {
@@ -124,19 +91,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Rusya Ukrayna arasındaki ateşkes sona erdi",
+   "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
    "score": 11.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Son dakika...ABD basını yazdı: Trump İran'a saldıracak: İngiltere büyükelçilik personelini İran'dan çekti",
-   "score": 9.5
   },
   {
    "groups": [
@@ -146,8 +102,20 @@
     "trt"
    ],
    "tips": [],
-   "title": "Avrupa'da yılbaşı gecesi olaylı geçti! 4 kişi öldü, 450'den fazla kişi yaralandı",
+   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İran'ın Meşhed kentinde üç ayrı patlama meydana geldiği bildirildi.",
+   "score": 6.79
   },
   {
    "groups": [
@@ -158,6 +126,36 @@
    "tips": [],
    "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 0
   }
  ],
  "picks": [],
