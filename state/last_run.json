@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T05:00:05.869852+00:00",
+ "at": "2027-01-01T05:10:05.635567+00:00",
  "items": 636,
- "recent": 602,
- "clusters": 481,
+ "recent": 603,
+ "clusters": 473,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -26,6 +26,19 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2027'nin ilk bebekleri dünyaya geldi!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -33,6 +46,18 @@
    ],
    "tips": [],
    "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "ciner",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "1 OCAK GALATA KÖPRÜSÜ GAZZE YÜRÜYÜŞÜ SAAT KAÇTA, NEREDE? Trafiğe Kapanacak Yollar ve Toplu Taşıma Düzenlemesi - Filistin Yürüyüş Güzergahı ve Toplanma Noktaları",
    "score": 0
   },
   {
@@ -49,45 +74,52 @@
   },
   {
    "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "dogus"
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "Devlet Bahçeli'den yeni yıl mesajı",
+   "title": "7'den 70'e tek yürek! Türkiye'nin vicdanı Gazze için atıyor",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Hava Durumu (01-01-2027)",
    "score": 0
   },
   {
    "groups": [
     "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "2027'nin ilk bebekleri dünyaya geldi",
+   "title": "Siyasilerden yeni yıl mesajları: Adalet, Teknoloji ve Dünya Barışı Vurgusu",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Oğlunu kurtarmak isterken can verdi",
+   "score": 7.0
   },
   {
    "groups": [
     "albayrak",
     "ciner",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Rojin Kabaiş soruşturmasında 502 kişiden DNA örneği alındı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
     "dogus"
    ],
    "tips": [],
-   "title": "Galata'da Filistin'e destek yürüyüşü",
+   "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "score": 0
   },
   {
@@ -102,33 +134,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "CANLI- Türkiye Gazze için tek yürek! Merhametin kalbi İstanbul'da atıyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
     "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "dw"
    ],
    "tips": [],
-   "title": "2027'ye saatler kala Gazze'de kanlı saldırı: İsrail, çadırları hedef aldı; ölü ve yaralılar var",
+   "title": "MSB: ABD’den somut adımlar bekliyoruz",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "bbc",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Dünya 2027'yi karşılıyor: Yeni yıl coşkusu başladı",
-   "score": 9.5
   },
   {
    "groups": [
@@ -139,23 +151,8 @@
    "tips": [],
    "title": "AK Parti Grup Başkanı Güler’den emekli zammı ve kademeli emeklilik açıklaması: Teklif için tarih verdi",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet"
-   ],
-   "tips": [],
-   "title": "Kayseri’de İHA destekli operasyon: 30 yıl kesinleşmiş cezası bulunan firari taş ocağında yakalandı",
-   "score": 0
   }
  ],
  "picks": [],
- "summary": {
-  "kind": "sabah",
-  "count": 5,
-  "ig": "18124013470778767",
-  "x": "6b37332485d68a419c05fad1"
- }
+ "summary": null
 }
