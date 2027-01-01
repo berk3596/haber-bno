@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T04:10:06.339313+00:00",
- "items": 633,
- "recent": 599,
- "clusters": 476,
+ "at": "2027-01-01T04:20:06.128891+00:00",
+ "items": 621,
+ "recent": 587,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 61,
+  "Hürriyet": 49,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
