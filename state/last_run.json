@@ -1,8 +1,8 @@
 {
- "at": "2027-01-01T21:20:05.634560+00:00",
+ "at": "2027-01-01T21:20:57.792620+00:00",
  "items": 637,
  "recent": 613,
- "clusters": 448,
+ "clusters": 449,
  "errors": {},
  "counts": {
   "AA": 30,
@@ -25,19 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan, MHP lideri Bahçeli'nin doğum gününü kutladı",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -52,13 +39,14 @@
   {
    "groups": [
     "albayrak",
-    "bbc",
+    "cumhuriyet",
     "demiroren",
-    "medyascope",
+    "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
    "score": 0
   },
   {
@@ -75,6 +63,18 @@
   },
   {
    "groups": [
+    "albayrak",
+    "bbc",
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "cumhuriyet",
     "demiroren",
@@ -82,29 +82,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Konya'da çöken binada 3 kişi hayatını kaybetmişti! Yapı denetim sorumlusu tutuklandı",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı, İsrail'in Gazze'deki saldırılarını en güçlü şekilde kınadı",
+   "title": "Bakan Çiftçi'den Mucur Belediyesi'nde memur alımına ilişkin iddiaların incelenmesi için talimat",
    "score": 0
   },
   {
@@ -120,13 +98,24 @@
   },
   {
    "groups": [
+    "bbc",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 10.0
+  },
+  {
+   "groups": [
     "albayrak",
-    "cumhuriyet",
-    "sozcu",
+    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Kuzey Ege'de fırtına engeli: Çok sayıda feribot seferi iptal edildi",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
@@ -142,23 +131,34 @@
   },
   {
    "groups": [
-    "demiroren",
-    "trt",
-    "turkuvaz"
+    "albayrak",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Siber saldırılar ABD'yi alarma geçirdi! 5 eyalette OHAL ilan edildi",
+   "title": "Bozcaada feribot seferleri fırtına nedeniyle iptal edildi",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "PSG'den Kenan Yıldız'a servet: Maaşı ve imza parası belli oldu!",
+   "title": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 0
   }
  ],
  "picks": [],
