@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T14:10:05.898130+00:00",
+ "at": "2027-01-02T14:20:05.892879+00:00",
  "items": 617,
  "recent": 595,
  "clusters": 425,
  "errors": {},
  "counts": {
-  "AA": 12,
+  "AA": 11,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 67,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -47,12 +47,39 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından Türk hava sahası iddiasına yalanlama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "dw",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Dışişleri Bakanlığı: \"ABD ve İsrail'in İran'a yönelik saldırıları ile İran'ın mukabil saldırılarının daha yıkıcı bir savaşa yol açma ihtimalinden derin endişe duyuyoruz",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
    "score": 0
   },
   {
@@ -70,31 +97,6 @@
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "dogus",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Dışişleri Bakanlığı: \"ABD ve İsrail'in İran'a yönelik saldırıları ile İran'ın mukabil saldırılarının daha yıkıcı bir savaşa yol açma ihtimalinden derin endişe duyuyoruz",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "demiroren",
     "dogus",
@@ -102,17 +104,6 @@
    ],
    "tips": [],
    "title": "Bakan Uraloğlu: 12 uçağımız yerde bulunmaktadır",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 0
   },
   {
@@ -139,13 +130,12 @@
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
+    "albayrak",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 0
   },
   {
@@ -160,6 +150,16 @@
   },
   {
    "groups": [
+    "bbc",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "ciner",
     "trt"
@@ -169,69 +169,6 @@
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20270102-1710-8519",
-   "headline": "Bakan Uraloğlu: Bölgede 12 Türk uçağı yerde bekliyor",
-   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, bölgedeki hava sahası kapanmaları sebebiyle 12 Türk uçağının yerde bulunduğunu açıkladı. Uraloğlu, uçakların 7'sinin Irak, 2'sinin Suriye, 2'sinin Kuveyt ve 1'inin BAE'de olduğunu, gerekli tedbirlerin alındığını bildirdi.",
-   "x_text": "Bakan Uraloğlu, bölgedeki hava sahası kapanmaları nedeniyle 12 Türk uçağının yerde beklediğini açıkladı. Uçakların 7'si Irak, 2'si Suriye, 2'si Kuveyt ve 1'i BAE'de bulunuyor.\n\nKaynak: NTV, CNN Türk",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "havacılık",
-    "uçuş",
-    "türkiye"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Abdulkadir Uraloğlu",
-    "must": [
-     "Abdulkadir",
-     "Uraloğlu"
-    ],
-    "alt": [
-     "Abdulkadir Uraloglu"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Abdulkadir_Uralo%C4%9Flu_in_Brussel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Abdulkadir_Uralo%C4%9Flu_in_Brussel_(cropped).jpg",
-    "title": "File:Abdulkadir Uraloğlu in Brussel (cropped).jpg",
-    "license": "CC BY 4.0",
-    "artist": "Lukasz Kobus",
-    "w": 1262,
-    "h": 1687
-   },
-   "icon": "genel",
-   "sources": [
-    "NTV",
-    "CNN Türk",
-    "Habertürk",
-    "Sözcü",
-    "Hürriyet"
-   ],
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/bakan-uraloglu-12-ucagimiz-yerde-bulunmaktadir-1758424",
-    "https://www.cnnturk.com/turkiye/hava-sahalari-kapandi-bakan-uraloglu-duyurdu-12-turk-ucagi-bolgede-yerde-3520156",
-    "https://www.haberturk.com/ekonomi/bakan-abdulkadir-uraloglu-iran-a-yonelik-saldirilarin-ardindan-bolgedeki-12-turk-ucaginin-son-durumunu-acikladi-3939643",
-    "https://www.sozcu.com.tr/orta-dogu-da-hava-sahalari-kapandi-12-turk-ucagi-bolgede-yerde-kaldi-p395675",
-    "https://www.hurriyet.com.tr/gundem/bakan-uraloglu-acikladi-bolgede-12-turk-ucagi-yerde-bekliyor-43435283"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1710-8519.jpg",
-   "reel": "17973089262207160",
-   "ig": "17973089262207160",
-   "x": "6b3905896f411e80c7176e50",
-   "story": "18144801220645825"
-  }
- ],
+ "picks": [],
  "summary": null
 }

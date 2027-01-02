@@ -1,33 +1,5 @@
 [
  {
-  "at": "2026-12-31T17:20:05.809875+03:00",
-  "at_utc": "2026-12-31T14:20:05.809875+00:00",
-  "stems": [
-   "502",
-   "alınd",
-   "açıkl",
-   "başsa",
-   "dna",
-   "dosya",
-   "geliş",
-   "ilişk",
-   "kabai",
-   "kan",
-   "kişid",
-   "rojin",
-   "soruş",
-   "ölümü",
-   "örneğ"
-  ],
-  "breaking": false,
-  "id": "20261231-1720-4333",
-  "headline": "Van Başsavcılığı açıkladı: Rojin Kabaiş soruşturmasında 502 kişiden DNA alındı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1720-4333.jpg",
-  "groups": 5,
-  "ig": "18140629846801060"
- },
- {
   "at": "2026-12-31T18:00:05.769505+03:00",
   "at_utc": "2026-12-31T15:00:05.769505+00:00",
   "stems": [
