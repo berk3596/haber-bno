@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T06:40:05.866209+00:00",
- "items": 613,
- "recent": 580,
- "clusters": 444,
+ "at": "2027-01-02T06:50:05.695661+00:00",
+ "items": 612,
+ "recent": 579,
+ "clusters": 443,
  "errors": {},
  "counts": {
   "AA": 3,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,7 +26,7 @@
   {
    "groups": [
     "bbc",
-    "cumhuriyet",
+    "ciner",
     "demiroren",
     "trt"
    ],
@@ -38,24 +38,13 @@
   },
   {
    "groups": [
+    "aa",
     "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
    "score": 0
   },
   {
@@ -67,28 +56,6 @@
    ],
    "tips": [],
    "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
    "score": 0
   },
   {
@@ -105,6 +72,16 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
@@ -115,32 +92,52 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İzmir'de aracıyla drift atan sürücüye 434 bin 622 lira ceza uygulandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
+    "ciner",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Bursa’da minibüs ile hafif ticari araç çarpıştı: 2 yaralı",
-   "score": 7.0
+   "title": "Trump: Mücteba Hamaney, bu geceki saldırılarda ölmüş olabilir",
+   "score": 7.5
   },
   {
    "groups": [
-    "cumhuriyet",
+    "bbc",
+    "ciner",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "\"Tüm bombaların anası atıldı\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Hava Durumu (02-01-2027)",
+   "title": "BBC 2026'nın en önemli 7 bilimsel keşfini sıraladı! Türkiye zirvede",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Çelik: Gazze'de masumlara yapılan saldırıları lanetliyoruz",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
@@ -150,14 +147,65 @@
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA... Trump: Mücteba Hamaney yüzde 70 öldü",
+   "title": "Drift atan sürücüye ceza yağdı",
    "score": 7.5
   }
  ],
  "picks": [
   {
-   "title": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
-   "skipped": "writer"
+   "id": "20270102-0950-7099",
+   "headline": "İzmir'de drift atan sürücüye 434 bin 622 lira ceza verildi",
+   "summary": "Karacaoğlan Mahallesi'nde aracıyla drift atan Ö.Ö., dur ihtarına uymayıp ekiplerin üzerine sürerek kaçtı. Yakalanan sürücüye 434 bin 622 lira para cezası kesilirken, ehliyetine 120 gün süreyle el konuldu ve aracı trafikten menedildi.",
+   "x_text": "İzmir'de drift atarak polisin dur ihtarına uymayan ve aracını ekiplerin üzerine süren sürücüye 434 bin 622 lira para cezası kesildi.\n\nKaynak: Sözcü, CNN Türk",
+   "category": "Yaşam",
+   "hashtags": [
+    "gündem",
+    "izmir",
+    "trafik"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Izmir street",
+    "must": [
+     "Izmir"
+    ],
+    "alt": [
+     "Karacaoğlan İzmir"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Izmir_Shopping_street_in_Kar%C5%9F%C4%B1yaka_4043.jpg/1920px-Izmir_Shopping_street_in_Kar%C5%9F%C4%B1yaka_4043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Izmir_Shopping_street_in_Kar%C5%9F%C4%B1yaka_4043.jpg",
+    "title": "File:Izmir Shopping street in Karşıyaka 4043.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Dosseman",
+    "w": 4119,
+    "h": 2746
+   },
+   "icon": "trafik",
+   "sources": [
+    "Sözcü",
+    "CNN Türk",
+    "TRT Haber"
+   ],
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.sozcu.com.tr/drift-atan-surucuye-ceza-yagdi-p395596",
+    "https://www.cnnturk.com/yerel-haberler/izmir/izmirde-araciyla-drift-atan-surucuye-434-bin-622-lira-ceza-uygulandi-3520025",
+    "https://www.trthaber.com/haber/turkiye/izmirde-araciyla-drift-atan-surucuye-ceza-yagdi-968867.html"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-0950-7099.jpg",
+   "reel": "18161147728520421",
+   "ig": "18161147728520421",
+   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
+   "x": "6b389e675491fab35091f2ae"
   }
  ],
  "summary": null

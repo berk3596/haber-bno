@@ -1368,5 +1368,31 @@
   "groups": 4,
   "ig": "18349292359259839",
   "yt": null
+ },
+ {
+  "at": "2027-01-02T09:50:05.695661+03:00",
+  "at_utc": "2027-01-02T06:50:05.695661+00:00",
+  "stems": [
+   "434",
+   "622",
+   "aracı",
+   "atan",
+   "bin",
+   "ceza",
+   "drift",
+   "izmir",
+   "lira",
+   "sürüc",
+   "uygul",
+   "yağdı"
+  ],
+  "breaking": false,
+  "id": "20270102-0950-7099",
+  "headline": "İzmir'de drift atan sürücüye 434 bin 622 lira ceza verildi",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-0950-7099.jpg",
+  "groups": 3,
+  "ig": "18161147728520421",
+  "yt": null
  }
 ]
