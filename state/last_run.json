@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T08:53:27.860381+00:00",
- "items": 623,
- "recent": 594,
- "clusters": 469,
+ "at": "2027-01-02T09:00:05.911325+00:00",
+ "items": 622,
+ "recent": 593,
+ "clusters": 472,
  "errors": {},
  "counts": {
-  "AA": 15,
+  "AA": 16,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -34,28 +34,6 @@
     "tip_bpt"
    ],
    "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD ve İsrail, İran'ı vurdu: Türkiye-İran sınırında son durum ne?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
    "score": 0
   },
   {
@@ -85,6 +63,16 @@
    "groups": [
     "demiroren",
     "dogus",
+    "dw"
+   ],
+   "tips": [],
+   "title": "ABD ve İsrail, İran'ı vurdu: Türkiye-İran sınırında son durum ne?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
@@ -104,12 +92,12 @@
   {
    "groups": [
     "albayrak",
-    "dogus",
-    "sozcu"
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
-   "title": "İstanbul'un 7 ilçesinde elektrik kesintisi: Saat 09.00'da başlayacak 17.00'ye kadar sürecek",
-   "score": 7.5
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 0
   },
   {
    "groups": [
@@ -149,6 +137,16 @@
    ],
    "tips": [],
    "title": "MEMUR ZAMMI OCAK 2027 | Memura en az 100 bin TL! Polis, öğretmen, doktor... İşte 3'lü maaş hesaplama tablosu",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uzunköprü'de devrilen motosikletteki 2 kişi yaralandı",
    "score": 7.5
   }
  ],

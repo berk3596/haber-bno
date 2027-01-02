@@ -1,29 +1,5 @@
 [
  {
-  "at": "2026-12-31T12:00:05.612451+03:00",
-  "at_utc": "2026-12-31T09:00:05.612451+00:00",
-  "stems": [
-   "2026",
-   "baske",
-   "başar",
-   "böyle",
-   "dünya",
-   "futbo",
-   "galat",
-   "geçti",
-   "karan",
-   "türk",
-   "yılı"
-  ],
-  "breaking": false,
-  "id": "20261231-1200-3739",
-  "headline": "2026 Dünya Kupası'nı Arjantin'i mağlup eden İspanya kazandı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1200-3739.jpg",
-  "groups": 4,
-  "ig": "18141737041735813"
- },
- {
   "at": "2026-12-31T12:40:05.661925+03:00",
   "at_utc": "2026-12-31T09:40:05.661925+00:00",
   "stems": [
