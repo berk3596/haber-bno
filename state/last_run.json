@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T03:50:05.616454+00:00",
- "items": 618,
- "recent": 582,
- "clusters": 446,
+ "at": "2027-01-02T04:00:05.677199+00:00",
+ "items": 619,
+ "recent": 583,
+ "clusters": 447,
  "errors": {},
  "counts": {
-  "AA": 5,
+  "AA": 6,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,14 +25,36 @@
  "top": [
   {
    "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Son Dakika:... Trump: Mücteba Hamaney % 70 öldü",
+   "title": "Trump: Mücteba Hamaney yüzde 70 öldü",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
+   "score": 11.5
   },
   {
    "groups": [
@@ -77,16 +99,6 @@
   },
   {
    "groups": [
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "demiroren",
     "dogus"
@@ -127,16 +139,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "ciner",
     "demiroren",
     "trt"
@@ -146,6 +148,11 @@
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "title": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
+   "skipped": "writer"
+  }
+ ],
  "summary": null
 }
