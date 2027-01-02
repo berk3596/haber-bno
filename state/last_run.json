@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T14:40:05.636996+00:00",
+ "at": "2027-01-02T14:40:38.390150+00:00",
  "items": 616,
  "recent": 595,
- "clusters": 424,
+ "clusters": 423,
  "errors": {},
  "counts": {
   "AA": 12,
@@ -72,7 +72,6 @@
    "groups": [
     "ciner",
     "cumhuriyet",
-    "demiroren",
     "dogus",
     "trt"
    ],
@@ -94,39 +93,6 @@
    ],
    "title": "Ulaştırma ve Altyapı Bakanı Uraloğlu, 12 Türk uçağının savaş bölgesindeki ülkelerde yerde beklediğini açıkladı",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "AK Parti Sözcüsü Ömer Çelik'ten ABD ve İsrail'in İran saldırılarına tepki: Diplomasi dışında çözüm yok",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Türkiye'den ABD, İsrail ve İran'a acil çağrı: Ateşkes ilan edin",
-   "score": 11.5
   },
   {
    "groups": [
@@ -158,18 +124,47 @@
     "trt"
    ],
    "tips": [],
-   "title": "İran: Abadan Petrokimya Tesisine düzenlenen saldırıda 4 kişi hayatını kaybetti, 20 kişi yaralandı",
+   "title": "İran Sağlık Bakanlığı: ABD ve İsrail'in düzenlediği saldırılarda 97 kişi hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "AK Parti Sözcüsü Ömer Çelik'ten ABD ve İsrail'in İran saldırılarına tepki: Diplomasi dışında çözüm yok",
    "score": 0
   },
   {
    "groups": [
     "aa",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Türkiye'den ABD, İsrail ve İran'a acil çağrı: Ateşkes ilan edin",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "cumhuriyet",
-    "dw",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
+   "title": "Bahçeli'den açıklama: Öfkeyle kalkan zararla oturur",
    "score": 0
   }
  ],
