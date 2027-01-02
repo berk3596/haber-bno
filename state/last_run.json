@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T13:40:05.653978+00:00",
- "items": 616,
- "recent": 595,
- "clusters": 446,
+ "at": "2027-01-02T13:50:05.655550+00:00",
+ "items": 614,
+ "recent": 593,
+ "clusters": 435,
  "errors": {},
  "counts": {
-  "AA": 12,
+  "AA": 11,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,7 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
     "albayrak",
     "ciner",
     "cumhuriyet",
@@ -45,30 +44,7 @@
    "groups": [
     "aa",
     "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Türkiye'den ABD, İsrail ve İran'a acil çağrı: Ateşkes ilan edin",
-   "score": 0
-  },
-  {
-   "groups": [
+    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
@@ -80,14 +56,51 @@
   },
   {
    "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "dogus",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Dışişleri Bakanlığı: \"ABD ve İsrail'in İran'a yönelik saldırıları ile İran'ın mukabil saldırılarının daha yıkıcı bir savaşa yol açma ihtimalinden derin endişe duyuyoruz",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Bahçeli'den açıklama: Öfkeyle kalkan zararla oturur",
+   "title": "Bahçeli: Öfkeyle kalkan zararla oturur",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Türkiye'den ABD, İsrail ve İran'a acil çağrı: Ateşkes ilan edin",
+   "score": 9.5
   },
   {
    "groups": [
@@ -102,29 +115,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "‘ABD uçakları, Türk hava sahasını kullandı' iddialarına MSB kaynaklarından yanıt: Görseller gerçeği yansıtmıyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -133,17 +123,17 @@
     "tip_bpt"
    ],
    "title": "İsrail basınının öldürüldüğünü iddia ettiği Devrim Muhafızları Komutanı Ahmed Vahidi, İran devlet televizyonunda canlı yayında konuştu",
-   "score": 6.42
+   "score": 6.25
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
    "title": "Bakan Uraloğlu: 12 uçağımız yerde bulunmaktadır",
-   "score": 0
+   "score": 7.5
   },
   {
    "groups": [
@@ -157,13 +147,23 @@
   },
   {
    "groups": [
-    "ciner",
     "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Tartıştığı sevgilisini boğan kadın, tutuklandı",
+   "title": "Ağrı Valiliğinden Gürbulak Gümrük Kapısı açıklaması",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Gökçeada ve Bozcaada hattında feribot seferleri iptal edildi",
+   "score": 0
   }
  ],
  "picks": [],

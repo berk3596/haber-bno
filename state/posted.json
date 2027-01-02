@@ -1,35 +1,5 @@
 [
  {
-  "at": "2026-12-31T16:40:05.780206+03:00",
-  "at_utc": "2026-12-31T13:40:05.780206+00:00",
-  "stems": [
-   "dan",
-   "donat",
-   "erdoğ",
-   "iyi",
-   "kaan",
-   "kabil",
-   "kutla",
-   "kızıl",
-   "mehme",
-   "mesaj",
-   "msb",
-   "ordum",
-   "payla",
-   "vurgu",
-   "yıl",
-   "yılın",
-   "çalış"
-  ],
-  "breaking": false,
-  "id": "20261231-1640-3548",
-  "headline": "Erdoğan ve MSB'den Mehmetçik'e yeni yıl mesajı",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1640-3548.jpg",
-  "groups": 4,
-  "ig": "18129557536929245"
- },
- {
   "at": "2026-12-31T17:20:05.809875+03:00",
   "at_utc": "2026-12-31T14:20:05.809875+00:00",
   "stems": [
