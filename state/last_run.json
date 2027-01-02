@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T06:10:05.627294+00:00",
- "items": 611,
- "recent": 578,
- "clusters": 445,
+ "at": "2027-01-02T06:20:05.650628+00:00",
+ "items": 614,
+ "recent": 581,
+ "clusters": 444,
  "errors": {},
  "counts": {
   "AA": 3,
@@ -10,14 +10,14 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
   "Medyascope": 12,
-  "BBC Türkçe": 16,
+  "BBC Türkçe": 17,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
   "BPT (ipucu)": 18
@@ -25,13 +25,13 @@
  "top": [
   {
    "groups": [
-    "aa",
     "ciner",
-    "sozcu",
+    "cumhuriyet",
+    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
    "score": 0
   },
   {
@@ -47,6 +47,17 @@
   },
   {
    "groups": [
+    "aa",
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "cumhuriyet",
     "medyascope"
@@ -55,18 +66,6 @@
     "tip_bpt"
    ],
    "title": "İsrail kaynakları, İran'ın dini lideri Mücteba Hamaney'in Meşhed'de bombalanan binada bulunduğunu iddia ediyor.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
    "score": 0
   },
   {
@@ -103,16 +102,6 @@
    "groups": [
     "cumhuriyet",
     "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
     "sozcu"
    ],
    "tips": [],
@@ -126,7 +115,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
+   "title": "Manisa'da ova evinde şüpheli ölüm! Yeni yılı kutlamak için gitmişti: Erkek arkadaşı gözaltına alındı",
    "score": 7.5
   },
   {
@@ -136,7 +125,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "BBC 2026'nın en önemli 7 bilimsel keşfini sıraladı! Türkiye zirvede",
+   "title": "2026’nın en önemli keşfi Kekova batığı",
    "score": 0
   },
   {
@@ -148,6 +137,16 @@
    "tips": [],
    "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
   }
  ],
  "picks": [],
