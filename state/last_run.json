@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T06:20:05.650628+00:00",
- "items": 614,
- "recent": 581,
+ "at": "2027-01-02T06:30:05.718080+00:00",
+ "items": 613,
+ "recent": 580,
  "clusters": 444,
  "errors": {},
  "counts": {
-  "AA": 3,
+  "AA": 2,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,13 +25,15 @@
  "top": [
   {
    "groups": [
-    "ciner",
+    "bbc",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
    "score": 0
   },
   {
@@ -82,6 +84,16 @@
    "groups": [
     "cumhuriyet",
     "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
     "trt"
    ],
    "tips": [],
@@ -100,32 +112,12 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Hulusi Akar'ın avukatından iddialara yanıt",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Manisa'da ova evinde şüpheli ölüm! Yeni yılı kutlamak için gitmişti: Erkek arkadaşı gözaltına alındı",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "ciner",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "2026’nın en önemli keşfi Kekova batığı",
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
    "score": 0
   },
   {
@@ -147,6 +139,16 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Manisa'da ova evinde şüpheli ölüm! Yeni yılı kutlamak için gitmişti: Erkek arkadaşı gözaltına alındı",
+   "score": 7.5
   }
  ],
  "picks": [],
