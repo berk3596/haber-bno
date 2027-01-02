@@ -1336,5 +1336,34 @@
   "ig": "18115059644570369",
   "yt": "86G-qgWkv5k",
   "x": "6b38e0814ded4d9c917c2eb6"
+ },
+ {
+  "at": "2027-01-02T15:10:05.695621+03:00",
+  "at_utc": "2027-01-02T12:10:05.695621+00:00",
+  "stems": [
+   "abbas",
+   "arakç",
+   "bakan",
+   "duyur",
+   "dışiş",
+   "erakç",
+   "fidan",
+   "görüş",
+   "hakan",
+   "iran",
+   "iranl",
+   "kayna",
+   "mevki",
+   "telef"
+  ],
+  "breaking": false,
+  "id": "20270102-1510-8144",
+  "headline": "Dışişleri Bakanı Fidan İranlı mevkidaşıyla görüştü",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1510-8144.jpg",
+  "groups": 6,
+  "ig": "18112563746529295",
+  "yt": null,
+  "x": "6b38e9c95491fab350b36a8d"
  }
 ]
