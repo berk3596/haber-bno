@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T08:20:05.826973+00:00",
- "items": 617,
- "recent": 586,
- "clusters": 455,
+ "at": "2027-01-02T08:30:06.132928+00:00",
+ "items": 621,
+ "recent": 592,
+ "clusters": 459,
  "errors": {},
  "counts": {
-  "AA": 12,
+  "AA": 16,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 62,
+  "Hürriyet": 63,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,30 +20,19 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 18
+  "BPT (ipucu)": 17
  },
  "top": [
   {
    "groups": [
-    "bbc",
-    "ciner",
+    "cumhuriyet",
     "demiroren",
-    "sozcu",
+    "dogus",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "\"Tüm bombaların anası atıldı\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
+   "title": "ABD ve İsrail, İran'ı vurdu: Türkiye-İran sınırında son durum ne?",
    "score": 0
   },
   {
@@ -55,6 +44,28 @@
    ],
    "tips": [],
    "title": "AKINCI’dan MORFOZ XR ile tam isabet",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
    "score": 0
   },
   {
@@ -83,8 +94,8 @@
   },
   {
    "groups": [
-    "ciner",
     "cumhuriyet",
+    "demiroren",
     "dogus"
    ],
    "tips": [],
@@ -104,21 +115,11 @@
   {
    "groups": [
     "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
+   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
    "score": 0
   },
   {
