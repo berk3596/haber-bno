@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T13:30:05.880075+00:00",
- "items": 617,
- "recent": 594,
- "clusters": 449,
+ "at": "2027-01-02T13:40:05.653978+00:00",
+ "items": 616,
+ "recent": 595,
+ "clusters": 446,
  "errors": {},
  "counts": {
-  "AA": 11,
+  "AA": 12,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 12
  },
  "top": [
   {
@@ -45,8 +45,6 @@
    "groups": [
     "aa",
     "albayrak",
-    "ciner",
-    "cumhuriyet",
     "demiroren",
     "dogus",
     "sozcu",
@@ -58,6 +56,19 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Türkiye'den ABD, İsrail ve İran'a acil çağrı: Ateşkes ilan edin",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "sozcu",
@@ -65,17 +76,6 @@
    ],
    "tips": [],
    "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından Türk hava sahası iddiasına yalanlama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 0
   },
   {
@@ -113,6 +113,30 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İsrail basınının öldürüldüğünü iddia ettiği Devrim Muhafızları Komutanı Ahmed Vahidi, İran devlet televizyonunda canlı yayında konuştu",
+   "score": 6.42
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
@@ -123,102 +147,25 @@
   },
   {
    "groups": [
-    "demiroren",
+    "albayrak",
     "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Anıl Şirin öldü mü? Anıl Şirin kimdir, hastalığı nedir?",
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 0
   },
   {
    "groups": [
-    "bbc",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
-   "score": 0
-  },
-  {
-   "groups": [
+    "ciner",
     "cumhuriyet",
-    "dw",
-    "trt"
+    "demiroren"
    ],
    "tips": [],
-   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İsrail'in engellediği İran füzelerinin parçalarının bir kısmı Suriye'nin farklı bölgelerine düştü",
+   "title": "Tartıştığı sevgilisini boğan kadın, tutuklandı",
    "score": 7.5
   }
  ],
- "picks": [
-  {
-   "id": "20270102-1630-4169",
-   "headline": "Suriye semalarında imha edilen İran füzelerinin parçaları üç bölgeye düştü",
-   "summary": "İsrail hava savunma sistemleri tarafından imha edilen İran füzelerinin parçaları Suriye'nin Humus, İdlib ve Dera bölgelerine düştü. Can kaybı veya yaralanma yaşanmadığı açıklanırken, Suriye güney hava koridorlarını ve Şam Uluslararası Havalimanı'ndaki operasyonları 24 saatliğine askıya aldı.",
-   "x_text": "Suriye semalarında imha edilen İran füzelerinin parçaları üç bölgeye düştü. Herhangi bir can kaybı yaşanmazken Suriye, güney hava koridorları ile Şam Uluslararası Havalimanı'nı 24 saatliğine geçici olarak uçuşlara kapattı.\n\nKaynak: TRT Haber, Sözcü",
-   "category": "Dünya",
-   "hashtags": [
-    "suriye",
-    "iran",
-    "israil",
-    "dunya"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Damascus International Airport",
-    "must": [
-     "Damascus"
-    ],
-    "alt": [
-     "Syria"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Damascus-international-airport-january-2007.jpg/1920px-Damascus-international-airport-january-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Damascus-international-airport-january-2007.jpg",
-    "title": "File:Damascus-international-airport-january-2007.jpg",
-    "license": "CC BY 2.0",
-    "artist": "Yazan Badran",
-    "w": 2816,
-    "h": 1584
-   },
-   "icon": "dunya",
-   "sources": [
-    "TRT Haber",
-    "Sözcü",
-    "Milliyet"
-   ],
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.trthaber.com/haber/dunya/israilin-engelledigi-iran-fuzelerinin-parcalarinin-bir-kismi-suriyenin-farkli-bolgelerine-dustu-968997.html",
-    "https://www.sozcu.com.tr/suriye-semalarinda-fuze-hareketliligi-parcalar-uc-bolgeye-dustu-p395698",
-    "https://www.milliyet.com.tr/gundem/iran-fuzeleri-havada-imha-edildi-parcalari-suriyeye-dustu-7838178"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1630-4169.jpg",
-   "reel": "17979059910191951",
-   "ig": "17979059910191951",
-   "yt": "_qHzVpvvQ-Y",
-   "x": "6b38fc4257624d7ef757206b"
-  }
- ],
+ "picks": [],
  "summary": null
 }
