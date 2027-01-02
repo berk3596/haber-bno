@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T13:50:05.655550+00:00",
- "items": 614,
+ "at": "2027-01-02T14:00:05.904352+00:00",
+ "items": 615,
  "recent": 593,
- "clusters": 435,
+ "clusters": 431,
  "errors": {},
  "counts": {
   "AA": 11,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -57,6 +57,29 @@
   {
    "groups": [
     "aa",
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Türkiye'den saldırılara ilişkin süratle ateşkes ve diplomasi çağrısı",
+   "score": 13.5
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus",
@@ -70,14 +93,13 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
-    "demiroren",
+    "cumhuriyet",
     "dogus",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 0
   },
   {
@@ -93,24 +115,13 @@
   },
   {
    "groups": [
-    "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Türkiye'den ABD, İsrail ve İran'a acil çağrı: Ateşkes ilan edin",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "bbc",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
+   "title": "Memur ve emeklinin gözü 4 Ocak'ta açıklanacak enflasyon rakamlarında",
    "score": 0
   },
   {
@@ -123,27 +134,17 @@
     "tip_bpt"
    ],
    "title": "İsrail basınının öldürüldüğünü iddia ettiği Devrim Muhafızları Komutanı Ahmed Vahidi, İran devlet televizyonunda canlı yayında konuştu",
-   "score": 6.25
+   "score": 6.09
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "sozcu"
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "Bakan Uraloğlu: 12 uçağımız yerde bulunmaktadır",
+   "title": "Adana'da korkunç olay! Genç kadın tartıştığı sevgilisini boğdu",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 0
   },
   {
    "groups": [
