@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T03:10:45.957657+00:00",
- "items": 617,
- "recent": 584,
- "clusters": 449,
+ "at": "2027-01-02T03:20:06.134419+00:00",
+ "items": 618,
+ "recent": 585,
+ "clusters": 448,
  "errors": {},
  "counts": {
-  "AA": 4,
+  "AA": 5,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,17 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 11.5
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -43,6 +32,16 @@
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -56,16 +55,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye'den İsrail'in Gazze'deki saldırılarına kınama",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "bbc",
     "demiroren",
     "sozcu"
@@ -73,36 +62,6 @@
    "tips": [],
    "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "PSG'den Kenan'a dev teklif!",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Van 5,7 ve 5,4 ile sallanmıştı: Muradiye'de okullar bir hafta daha tatil edildi",
-   "score": 0
   },
   {
    "groups": [
@@ -126,6 +85,16 @@
   },
   {
    "groups": [
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "score": 0
+  },
+  {
+   "groups": [
     "albayrak",
     "dogus",
     "trt"
@@ -143,6 +112,36 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "PSG'den Kenan'a dev teklif!",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AB'de ilk: Yunanistan'dan sosyal medya kararı",
+   "score": 7.5
   }
  ],
  "picks": [],
