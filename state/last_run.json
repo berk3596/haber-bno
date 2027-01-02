@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T04:10:05.604117+00:00",
- "items": 609,
- "recent": 573,
- "clusters": 447,
+ "at": "2027-01-02T04:20:05.628822+00:00",
+ "items": 603,
+ "recent": 567,
+ "clusters": 442,
  "errors": {},
  "counts": {
   "AA": 6,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 59,
+  "Hürriyet": 53,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,18 +25,6 @@
  "top": [
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "\"ABD ordusu İran'a saldırı başlattı\"",
-   "score": 12.0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "sozcu",
@@ -44,7 +32,7 @@
    ],
    "tips": [],
    "title": "Fordo Nükleer Tesisi saldırıya uğradı",
-   "score": 11.5
+   "score": 0
   },
   {
    "groups": [
@@ -56,6 +44,39 @@
    "tips": [],
    "title": "\"Tüm bombaların anası atıldı\"",
    "score": 11.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'den İsrail'in Gazze'deki saldırılarına kınama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
+   "score": 10.0
   },
   {
    "groups": [
@@ -80,13 +101,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
+    "ciner",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 7.5
+   "title": "\"ABD ordusu İran'a saldırı başlattı\"",
+   "score": 0
   },
   {
    "groups": [
@@ -95,48 +116,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
    "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
-   "score": 7.5
   },
   {
    "groups": [
@@ -146,76 +127,29 @@
    ],
    "tips": [],
    "title": "Son Dakika! İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Said Celili ve ailesi, saldırılarda hayatını kaybetti",
-   "score": 9.0
-  }
- ],
- "picks": [
+   "score": 0
+  },
   {
-   "id": "20270102-0710-4925",
-   "headline": "ABD ve İsrail İran'a ortak saldırı başlattı",
-   "summary": "ABD ve İsrail orduları, başkent Tahran dahil İran genelindeki hedeflere ortak saldırı düzenledi. ABD Başkanı Donald Trump operasyonu doğrularken, İsrail ordusu saldırıların 'Gerçek İttifak' adıyla yapıldığını bildirdi. İran devlet televizyonu ise misilleme saldırılarının başladığını duyurdu.",
-   "x_text": "ABD ve İsrail, Tahran dahil İran'daki birçok noktaya ortak hava ve füze saldırısı başlattı. Trump operasyonu doğrularken, İran ordusu misilleme başlattığını duyurdu.\n\nKaynak: Habertürk, Sabah",
-   "category": "Dünya",
-   "hashtags": [
-    "iran",
-    "abd",
-    "israil",
-    "dünya"
-   ],
-   "image_hint": {
-    "kind": "place",
-    "query": "Tehran skyline",
-    "must": [
-     "Tehran"
-    ],
-    "alt": [
-     "Tehran Iran",
-     "Azadi Tower Tehran"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2018-09-26_Iran%2C_Tehran%2C_Azadi_Tower_%283%29.jpg/1920px-2018-09-26_Iran%2C_Tehran%2C_Azadi_Tower_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:2018-09-26_Iran,_Tehran,_Azadi_Tower_(3).jpg",
-    "title": "File:2018-09-26 Iran, Tehran, Azadi Tower (3).jpg",
-    "license": "CC BY 4.0",
-    "artist": "Laurens R. Krol",
-    "w": 4288,
-    "h": 2848
-   },
-   "icon": "dunya",
-   "sources": [
-    "Habertürk",
-    "Sabah",
-    "CNN Türk",
-    "Hürriyet",
-    "Cumhuriyet",
-    "TRT Haber"
-   ],
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt",
-    "turkuvaz"
+    "bbc",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.haberturk.com/dunya/iran-in-meshed-kentinde-3-patlama-sesi-duyuldu-3939528",
-    "https://www.sabah.com.tr/yasam/canli-son-dakika-trump-irana-saldiri-sinyali-vermisti-tahran-ve-meshedde-pes-pese-patlamalar-7734630",
-    "https://www.cnnturk.com/dunya/son-dakika-haberi-iran-israile-fuze-saldirisi-baslatti-3519983",
-    "https://www.hurriyet.com.tr/dunya/live-abd-irana-yeniden-saldirabilir-turkiyeden-savasi-durdurma-atagi-43434749",
-    "https://www.cumhuriyet.com.tr/dunya/israil-den-suriye-ve-lubnan-in-guneyine-saldirilar-2569971",
-    "https://www.trthaber.com/haber/dunya/iran-devlet-televizyonu-israile-yeni-fuze-saldirilari-baslatildigini-duyurdu-968824.html"
+   "title": "Rusya Ukrayna arasındaki ateşkes sona erdi",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "sozcu",
+    "trt"
    ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-0710-4925.jpg",
-   "reel": "18036978233686168",
-   "ig": "18036978233686168",
-   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
-   "x": "6b387968392b2fb2d3121534",
-   "story": "17934532110436152"
+   "tips": [],
+   "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
+   "score": 0
   }
  ],
+ "picks": [],
  "summary": null
 }
