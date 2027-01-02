@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T08:00:05.849218+00:00",
+ "at": "2027-01-02T08:10:05.762681+00:00",
  "items": 615,
  "recent": 584,
  "clusters": 446,
  "errors": {},
  "counts": {
-  "AA": 9,
+  "AA": 8,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 63,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -28,24 +28,12 @@
     "bbc",
     "cumhuriyet",
     "demiroren",
-    "dw",
-    "medyascope",
     "trt"
    ],
-   "tips": [],
-   "title": "ABD ve İsrail İran’a yeniden saldırdı: Mücteba Hamaney hedefte, Tahran misilleme başlattı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
+   "tips": [
+    "tip_bpt"
    ],
-   "tips": [],
-   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
+   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
    "score": 0
   },
   {
@@ -72,13 +60,24 @@
   },
   {
    "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
+   "title": "Manisa'da ova evinde şüpheli ölüm! Yeni yılı kutlamak için gitmişti: Erkek arkadaşı gözaltına alındı",
    "score": 0
   },
   {
@@ -154,6 +153,66 @@
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270102-1110-9679",
+   "headline": "Akıncı'dan Morfoz XR ile 113 kilometre menzil rekoru",
+   "summary": "Sinop'ta gerçekleştirilen test atışında Baykar üretimi Akıncı TİHA'dan bırakılan MK-82 sınıfı mühimmat, Aselsan'ın Morfoz XR güdüm kitiyle 113 kilometre menzile ulaşarak hedefi tam isabetle vurdu.",
+   "x_text": "Akıncı TİHA'dan Sinop'ta gerçekleştirilen test atışında, Aselsan yapımı Morfoz XR güdüm kitiyle ilk kez 113 kilometre menzile ulaşıldı ve hedef tam isabetle vuruldu.\n\nKaynak: CNN Türk, NTV",
+   "category": "Teknoloji",
+   "hashtags": [
+    "teknoloji",
+    "savunmasanayii",
+    "sinop",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Sinop Turkey",
+    "must": [
+     "Sinop"
+    ],
+    "alt": [
+     "Bayraktar Akıncı"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sinop%2C_Turkey_211312321.jpg/1920px-Sinop%2C_Turkey_211312321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinop,_Turkey_211312321.jpg",
+    "title": "File:Sinop, Turkey 211312321.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Clara S.",
+    "w": 4320,
+    "h": 3240
+   },
+   "icon": "genel",
+   "sources": [
+    "CNN Türk",
+    "NTV",
+    "Sözcü",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.cnnturk.com/turkiye/akincidan-morfoz-xr-ile-tam-isabet-3520038",
+    "https://www.ntv.com.tr/turkiye/galeri-akincidan-morfoz-xr-ile-tam-isabet-1758374",
+    "https://www.sozcu.com.tr/akinci-dan-morfoz-xr-ile-tam-isabet-p395612",
+    "https://www.aa.com.tr/tr/bilim-teknoloji/akincidan-morfoz-xr-ile-tam-isabet/4179300"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1110-9679.jpg",
+   "reel": "17902638942616436",
+   "ig": "17902638942616436",
+   "x": "6b38b1ab7dc5efb273b04ee2",
+   "story": "18141854938737925"
+  }
+ ],
  "summary": null
 }
