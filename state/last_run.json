@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T03:00:05.878392+00:00",
+ "at": "2027-01-02T03:10:05.906149+00:00",
  "items": 617,
- "recent": 585,
- "clusters": 452,
+ "recent": 584,
+ "clusters": 450,
  "errors": {},
  "counts": {
   "AA": 4,
@@ -25,6 +25,30 @@
  "top": [
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İran, İsrail ve ABD'nin saldırılarının ardından hava sahasını yerel saatle 08.00'a kadar uçuşlara kapattı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu",
@@ -32,6 +56,17 @@
    ],
    "tips": [],
    "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   },
   {
@@ -54,16 +89,6 @@
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
    "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 7.5
   },
   {
    "groups": [
@@ -117,33 +142,13 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "PSG'den Kenan Yıldız'a servet: Maaşı ve imza parası belli oldu!",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
+    "aa",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "AB'de ilk: Yunanistan'dan sosyal medya kararı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
+   "title": "İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Said Celili, ailesiyle birlikte ABDİsrail saldırılarında hayatını kaybetti",
+   "score": 9.0
   }
  ],
  "picks": [],
