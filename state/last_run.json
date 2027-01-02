@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T09:50:05.874815+00:00",
- "items": 622,
- "recent": 596,
- "clusters": 474,
+ "at": "2027-01-02T10:00:05.782870+00:00",
+ "items": 620,
+ "recent": 595,
+ "clusters": 476,
  "errors": {},
  "counts": {
   "AA": 17,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 15
+  "BPT (ipucu)": 14
  },
  "top": [
   {
@@ -38,32 +38,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "bbc",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "İsrail ordu sözcüsü Effie Defrin: \"İran lideri Mücteba Hamaney, Meşhed kentinde hedef alındı.\"",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "demiroren",
@@ -73,17 +47,6 @@
     "tip_bpt"
    ],
    "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 0
   },
   {
@@ -120,13 +83,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
+    "albayrak",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Uzunköprü'de devrilen motosikletteki 2 kişi yaralandı",
-   "score": 7.5
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 0
   },
   {
    "groups": [
@@ -152,11 +115,42 @@
    "groups": [
     "bbc",
     "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "medyascope",
     "sozcu"
    ],
    "tips": [],
-   "title": "Tüm bombaların anası (MOAB) nedir? İşte ABD'nin İran'a attğı GBU-43/B bombasının özellikleri ve gücü",
+   "title": "ABD’nin İran’da kullandığı “bombaların anası” GBU-43/B hakkında neler biliniyor?",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İsrail ordu sözcüsü Effie Defrin: \"İran lideri Mücteba Hamaney, Meşhed kentinde hedef alındı.\"",
+   "score": 5.93
   }
  ],
  "picks": [],
