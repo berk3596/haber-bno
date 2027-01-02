@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T02:00:05.840248+00:00",
- "items": 616,
- "recent": 592,
- "clusters": 457,
+ "at": "2027-01-02T03:00:05.878392+00:00",
+ "items": 617,
+ "recent": 585,
+ "clusters": 452,
  "errors": {},
  "counts": {
-  "AA": 3,
+  "AA": 4,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,18 +25,6 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu",
@@ -48,14 +36,14 @@
   },
   {
    "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
+    "aa",
+    "ciner",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
+   "title": "İran, ABD ve İsrail hedeflerine yönelik saldırıların süreceğini bildirdi",
+   "score": 11.5
   },
   {
    "groups": [
@@ -70,8 +58,8 @@
   {
    "groups": [
     "albayrak",
-    "dogus",
-    "sozcu"
+    "cumhuriyet",
+    "dogus"
    ],
    "tips": [],
    "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
@@ -86,6 +74,16 @@
    "tips": [],
    "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
    "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 7.5
   },
   {
    "groups": [
@@ -111,40 +109,40 @@
    "groups": [
     "albayrak",
     "demiroren",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-   "score": 7.0
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+   "score": 0
   },
   {
    "groups": [
     "ciner",
-    "sozcu",
-    "trt"
+    "cumhuriyet",
+    "demiroren"
    ],
    "tips": [],
-   "title": "ABD ordusu: İrana yönelik saldırılar devam ediyor",
+   "title": "PSG'den Kenan Yıldız'a servet: Maaşı ve imza parası belli oldu!",
    "score": 7.5
   },
   {
    "groups": [
-    "bbc",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
     "demiroren",
+    "dw",
     "trt"
    ],
    "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
+   "title": "AB'de ilk: Yunanistan'dan sosyal medya kararı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
    "score": 0
   }
  ],
