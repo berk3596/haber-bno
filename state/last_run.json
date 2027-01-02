@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T09:10:05.847711+00:00",
+ "at": "2027-01-02T09:20:05.858670+00:00",
  "items": 619,
  "recent": 591,
- "clusters": 471,
+ "clusters": 472,
  "errors": {},
  "counts": {
   "AA": 16,
@@ -38,24 +38,36 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
+    "demiroren",
     "dogus",
-    "dw"
+    "dw",
+    "trt"
    ],
    "tips": [],
    "title": "ABD ve İsrail, İran'ı vurdu: Türkiye-İran sınırında son durum ne?",
    "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Süper Kupa yarı final maçlarının hakemleri belli oldu!",
+   "score": 12.0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da toptancılar Ramazan öncesi fiyatları sabitledi",
+   "score": 11.5
   },
   {
    "groups": [
@@ -80,12 +92,12 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 0
+   "title": "İstanbul'un 7 ilçesinde elektrik kesintisi: Saat 09.00'da başlayacak 17.00'ye kadar sürecek",
+   "score": 7.5
   },
   {
    "groups": [
@@ -100,12 +112,22 @@
   {
    "groups": [
     "ciner",
-    "sozcu",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da toptancılar Ramazan öncesi fiyatları sabitledi",
-   "score": 7.5
+   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
+   "score": 0
   },
   {
    "groups": [
@@ -119,33 +141,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "MEMUR ZAMMI OCAK 2027 | Memura en az 100 bin TL! Polis, öğretmen, doktor... İşte 3'lü maaş hesaplama tablosu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
+    "aa",
     "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-   "score": 0
+   "title": "İsrail ordu sözcüsü, Meşhed kentinde İran lideri Mücteba Hamaney'i hedef aldıklarını açıkladı",
+   "score": 9.0
   }
  ],
  "picks": [],
