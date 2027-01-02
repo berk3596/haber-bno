@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T08:30:06.132928+00:00",
- "items": 621,
- "recent": 592,
- "clusters": 459,
+ "at": "2027-01-02T08:40:06.661388+00:00",
+ "items": 622,
+ "recent": 593,
+ "clusters": 466,
  "errors": {},
  "counts": {
   "AA": 16,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 63,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -37,6 +37,18 @@
   },
   {
    "groups": [
+    "bbc",
+    "demiroren",
+    "medyascope",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD’nin İran’da kullandığı “bombaların anası” GBU-43/B hakkında neler biliniyor?",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
     "demiroren",
     "dogus",
@@ -45,17 +57,6 @@
    "tips": [],
    "title": "AKINCI’dan MORFOZ XR ile tam isabet",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası",
-   "score": 9.5
   },
   {
    "groups": [
@@ -94,23 +95,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "aa",
     "demiroren",
-    "dogus"
+    "trt"
    ],
    "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-   "score": 7.5
+   "title": "Ardahan'ın Göle ilçesi sıfırın altında 26,9 dereceyle Türkiye'nin en soğuk yeri oldu",
+   "score": 9.0
   },
   {
    "groups": [
@@ -119,28 +110,38 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
-   "score": 0
+   "title": "İstanbul'da ATV faciası! 1'i çocuk 2 kişi öldü",
+   "score": 7.5
   },
   {
    "groups": [
+    "ciner",
     "cumhuriyet",
-    "demiroren",
-    "trt"
+    "demiroren"
    ],
    "tips": [],
-   "title": "2 OCAK 2027 HAVA DURUMU! Kuvvetli Yağış Mı Geliyor? Bugün Hava Nasıl Olacak_ 2 Ocak 2027 MGM Hava Durumu Raporu",
-   "score": 0
+   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+   "score": 7.5
   },
   {
    "groups": [
-    "demiroren",
+    "ciner",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İzmir'de aracıyla drift atan sürücüye 434 bin 622 lira ceza uygulandı",
+   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası",
+   "score": 7.5
   },
   {
    "groups": [
