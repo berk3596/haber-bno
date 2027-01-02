@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T03:20:06.134419+00:00",
+ "at": "2027-01-02T03:30:06.129217+00:00",
  "items": 618,
- "recent": 585,
- "clusters": 448,
+ "recent": 584,
+ "clusters": 449,
  "errors": {},
  "counts": {
   "AA": 5,
@@ -25,6 +25,28 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 11.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -32,16 +54,6 @@
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 7.5
   },
   {
    "groups": [
@@ -65,13 +77,43 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
+    "ciner",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Trabzonspor Richarlison'a kavuştu!",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "PSG'den Kenan'a dev teklif!",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van 5,7 ve 5,4 ile sallanmıştı: Muradiye'de okullar bir hafta daha tatil edildi",
+   "score": 0
   },
   {
    "groups": [
@@ -81,16 +123,6 @@
    ],
    "tips": [],
    "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "score": 0
   },
   {
@@ -112,36 +144,6 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
    "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "PSG'den Kenan'a dev teklif!",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "AB'de ilk: Yunanistan'dan sosyal medya kararı",
-   "score": 7.5
   }
  ],
  "picks": [],
