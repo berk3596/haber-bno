@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T01:00:05.638181+00:00",
- "items": 617,
- "recent": 597,
- "clusters": 453,
+ "at": "2027-01-02T02:00:05.840248+00:00",
+ "items": 616,
+ "recent": 592,
+ "clusters": 457,
  "errors": {},
  "counts": {
-  "AA": 4,
+  "AA": 3,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -37,17 +37,6 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "dogus",
     "sozcu",
@@ -59,17 +48,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
-   "score": 10.0
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
     "dogus",
@@ -78,6 +56,26 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 7.5
   },
   {
    "groups": [
@@ -121,22 +119,12 @@
   },
   {
    "groups": [
-    "demiroren",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
+    "ciner",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İran devlet televizyonu, İsrail'e yeni füze saldırıları başlatıldığını duyurdu",
+   "title": "ABD ordusu: İrana yönelik saldırılar devam ediyor",
    "score": 7.5
   },
   {
@@ -148,6 +136,16 @@
    "tips": [],
    "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan katil İsrail'in Gazze'ye yönelik saldırılarına tepki",
+   "score": 0
   }
  ],
  "picks": [],
