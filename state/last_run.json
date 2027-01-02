@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T10:10:05.671950+00:00",
- "items": 619,
- "recent": 594,
- "clusters": 474,
+ "at": "2027-01-02T10:20:05.898900+00:00",
+ "items": 618,
+ "recent": 593,
+ "clusters": 471,
  "errors": {},
  "counts": {
-  "AA": 16,
+  "AA": 15,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,6 +25,8 @@
  "top": [
   {
    "groups": [
+    "aa",
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -33,7 +35,7 @@
    ],
    "tips": [],
    "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından \"Türk hava sahası\" iddiasına yalanlama",
-   "score": 0
+   "score": 18.0
   },
   {
    "groups": [
@@ -56,7 +58,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "İşte Süper Kupa yarı final maçlarının hakemleri!",
+   "title": "SON DAKİKA | Süper Kupa maçlarının hakemleri belli oldu",
    "score": 0
   },
   {
@@ -68,7 +70,7 @@
    ],
    "tips": [],
    "title": "İstanbul'da toptancılar Ramazan öncesi fiyatları sabitledi",
-   "score": 11.5
+   "score": 0
   },
   {
    "groups": [
@@ -123,13 +125,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "bbc",
+    "medyascope",
     "trt"
    ],
    "tips": [],
-   "title": "Sarıyer'de yürek yakan kaza: ATV duvara çarptı, 1'i çocuk 2 kişi hayatını kaybetti",
-   "score": 7.5
+   "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+   "score": 0
   },
   {
    "groups": [
@@ -143,63 +145,15 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dw",
-    "trt"
+    "bbc",
+    "medyascope",
+    "sozcu"
    ],
    "tips": [],
-   "title": "İran'da Ahvaz çevresindeki 2 nokta yeniden hedef alındı",
+   "title": "ABD’nin İran’da kullandığı “bombaların anası” GBU-43/B hakkında neler biliniyor?",
    "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20270102-1310-8602",
-   "headline": "İstanbul'da gıda toptancıları ramazan sonuna kadar fiyatları sabitledi",
-   "summary": "İstanbul Gıda Toptancıları Çarşısı esnafı, ramazan ayı sonuna kadar temel gıda maddelerinde fiyatları sabitleme kararı aldı. İGTOT Yönetim Kurulu Başkanı Mustafa Karlı, çarşıdaki 1124 esnafın tamamının karara uyduğunu ve zam yapılmayacağını bildirdi.",
-   "x_text": "İstanbul Gıda Toptancıları Çarşısı esnafı, ramazan ayı sonuna kadar temel gıda ürünlerinde fiyat sabitleme kararı aldı. İGTOT Başkanı Mustafa Karlı, 1124 esnafın zam yapmama kararına uyduğunu açıkladı.\n\nKaynak: Habertürk, TRT Haber",
-   "category": "Ekonomi",
-   "hashtags": [
-    "ekonomi",
-    "istanbul",
-    "ramazan",
-    "gıda"
-   ],
-   "image_hint": {
-    "kind": "none",
-    "query": "",
-    "must": [],
-    "alt": []
-   },
-   "photo": null,
-   "icon": "ekonomi",
-   "sources": [
-    "Habertürk",
-    "TRT Haber",
-    "Sözcü",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.haberturk.com/ekonomi/istanbul-daki-gida-toptancilari-ramazan-ayi-boyunca-fiyatlari-sabitledi-3939576",
-    "https://www.trthaber.com/haber/ekonomi/istanbuldaki-gida-toptancilari-ramazanda-temel-gida-fiyatlarini-sabitledi-968921.html",
-    "https://www.sozcu.com.tr/istanbul-daki-gida-toptancilari-ramazan-ayi-boyunca-fiyatlari-sabitledi-p395629",
-    "https://www.aa.com.tr/tr/ekonomi/istanbuldaki-gida-toptancilari-ramazan-ayi-boyunca-fiyatlari-sabitledi/4179365"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1310-8602.jpg",
-   "reel": "18118412966130211",
-   "ig": "18118412966130211",
-   "x": "6b38cd455871fb99d5ec49e6",
-   "story": "18186684664442085"
-  }
- ],
+ "picks": [],
  "summary": null
 }

@@ -1,30 +1,5 @@
 [
  {
-  "at": "2026-12-31T13:20:05.639558+03:00",
-  "at_utc": "2026-12-31T10:20:05.639558+00:00",
-  "stems": [
-   "atan",
-   "barın",
-   "ceza",
-   "cezas",
-   "ibret",
-   "kedi",
-   "kediy",
-   "manid",
-   "marke",
-   "tekme",
-   "temiz",
-   "yönet"
-  ],
-  "breaking": false,
-  "id": "20261231-1320-1035",
-  "headline": "Adana'da markette kediye tekme atan şüpheliye barınak temizleme şartıyla adli kontrol",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-1320-1035.jpg",
-  "groups": 4,
-  "ig": "18162348478540683"
- },
- {
   "at": "2026-12-31T14:00:05.793996+03:00",
   "at_utc": "2026-12-31T11:00:05.793996+00:00",
   "stems": [
