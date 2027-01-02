@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T08:50:05.615572+00:00",
+ "at": "2027-01-02T08:53:27.860381+00:00",
  "items": 623,
  "recent": 594,
- "clusters": 470,
+ "clusters": 469,
  "errors": {},
  "counts": {
   "AA": 15,
@@ -25,7 +25,19 @@
  "top": [
   {
    "groups": [
-    "cumhuriyet",
+    "bbc",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "dw",
@@ -48,6 +60,17 @@
   },
   {
    "groups": [
+    "ciner",
+    "cumhuriyet",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "cumhuriyet",
     "medyascope"
@@ -56,18 +79,6 @@
     "tip_bpt"
    ],
    "title": "İsrail kaynakları, İran'ın dini lideri Mücteba Hamaney'in Meşhed'de bombalanan binada bulunduğunu iddia ediyor.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
    "score": 0
   },
   {
@@ -93,12 +104,12 @@
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 0
+   "title": "İstanbul'un 7 ilçesinde elektrik kesintisi: Saat 09.00'da başlayacak 17.00'ye kadar sürecek",
+   "score": 7.5
   },
   {
    "groups": [
@@ -132,82 +143,15 @@
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
     "cumhuriyet",
-    "demiroren"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [],
-   "title": "SON DAKİKA ABD-İSRAİL-İRAN SAVAŞ HABERLERİ! ABD ve İsrail'den İran'a saldırı! Füzeler peş peşe ateşleniyor: 'Tahran'daki kritik isim hayatını kaybetti'",
-   "score": 0
+   "title": "MEMUR ZAMMI OCAK 2027 | Memura en az 100 bin TL! Polis, öğretmen, doktor... İşte 3'lü maaş hesaplama tablosu",
+   "score": 7.5
   }
  ],
- "picks": [
-  {
-   "id": "20270102-1150-6260",
-   "headline": "İsrail Başbakanı Eisenkot, İran'a harekatın amacını açıkladı",
-   "summary": "İsrail Başbakanı Gadi Eisenkot, ABD ile ortaklaşa başlatılan 'True Covenant' harekatının amacının İran'ın nükleer ve askeri kapasitesine zarar vermek olduğunu bildirdi. Eisenkot, diplomatik yolların tükendiğini ifade etti. Tahran yönetimi ise karşı saldırı başlattığını duyurdu.",
-   "x_text": "İsrail Başbakanı Eisenkot, İran'a harekatın amacını açıkladı: ABD ile başlatılan 'True Covenant' harekatının İran'ın nükleer ve askeri kapasitesine zarar vermeyi hedeflediği bildirildi. İran ise karşı saldırı başlattı.\n\nKaynak: Cumhuriyet, TRT Haber",
-   "category": "Dünya",
-   "hashtags": [
-    "israil",
-    "iran",
-    "dunya",
-    "abd"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Gadi Eisenkot",
-    "must": [
-     "Gadi",
-     "Eisenkot"
-    ],
-    "alt": [
-     "Eisenkot"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/1920px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
-    "title": "File:Gadi Eisenkot 2 (cropped2).jpg",
-    "license": "CC BY-SA 3.0",
-    "artist": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
-    "w": 3838,
-    "h": 5075
-   },
-   "icon": "dunya",
-   "sources": [
-    "Cumhuriyet",
-    "TRT Haber",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-3.5-flash",
-   "links": [
-    "https://www.cumhuriyet.com.tr/dunya/israil-basbakani-eisenkot-iran-a-saldirinin-amacini-acikladi-2569976",
-    "https://www.trthaber.com/haber/dunya/israil-basbakani-eisenkot-irana-saldirilara-iliskin-guvenlik-yetkilileriyle-durum-degerlendirmesi-yapacak-968912.html",
-    "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-irana-saldirilara-iliskin-guvenlik-yetkilileriyle-durum-degerlendirmesi-yapacak/4179424"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1150-6260.jpg",
-   "reel": "18132859936912831",
-   "ig": "18132859936912831",
-   "x": "6b38baeb5491fab3509d9eb1"
-  }
- ],
+ "picks": [],
  "summary": null
 }
