@@ -269,7 +269,9 @@ def main():
                     except Exception as e2:
                         rec["ig_error"] = repr(e2)[:300]
                 # OWNER 2027-01-01: aynı Reels YouTube'da Shorts olarak da çıkar. Kanal bağlanana kadar sessizce atlanır.
-                if rv and CFG.get("youtube") and publish.youtube_ready():
+                # Yeni kanalın yükleme sınırı düşük: hak güne yayılır (youtube_slot).
+                if rv and CFG.get("youtube") and publish.youtube_ready() and \
+                        publish.youtube_slot(posted, CFG.get("youtube_max_24h", 10), rec["breaking"], len(c["groups"])):
                     try:
                         rec["yt"] = publish.youtube_short(rv, ("SON DAKİKA | " if rec["breaking"] else "") + d["headline"],
                                                           ig_cap, [*d["hashtags"][:4], "haber", "haberbno"])
