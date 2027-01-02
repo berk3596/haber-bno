@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T13:10:05.654650+00:00",
+ "at": "2027-01-02T13:20:05.645564+00:00",
  "items": 617,
  "recent": 595,
- "clusters": 452,
+ "clusters": 450,
  "errors": {},
  "counts": {
   "AA": 11,
@@ -48,7 +48,6 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "dw",
     "sozcu",
     "trt"
    ],
@@ -61,10 +60,23 @@
     "aa",
     "albayrak",
     "demiroren",
-    "dogus"
+    "dogus",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
    "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 0
   },
   {
@@ -75,7 +87,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "Bahçeli: Öfkeyle kalkan zararla oturur",
+   "title": "Bahçeli'den açıklama: Öfkeyle kalkan zararla oturur",
    "score": 0
   },
   {
@@ -87,18 +99,6 @@
    ],
    "tips": [],
    "title": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "İsrail ordu sözcüsü Effie Defrin: \"İran lideri Mücteba Hamaney, Meşhed kentinde hedef alındı.\"",
    "score": 0
   },
   {
@@ -135,31 +135,32 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "Adana'da korkunç olay! Genç kadın tartıştığı sevgilisini boğdu",
+   "title": "Tartıştığı sevgilisini boğan kadın, tutuklandı",
    "score": 7.5
   },
   {
    "groups": [
-    "cumhuriyet",
-    "dogus"
+    "bbc",
+    "medyascope",
+    "trt"
    ],
    "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
+   "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
    "score": 0
   }
  ],
