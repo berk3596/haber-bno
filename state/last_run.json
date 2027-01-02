@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T05:40:05.619011+00:00",
+ "at": "2027-01-02T05:50:05.771601+00:00",
  "items": 612,
  "recent": 578,
  "clusters": 451,
@@ -26,8 +26,8 @@
   {
    "groups": [
     "bbc",
-    "cumhuriyet",
     "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
@@ -119,16 +119,6 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "demiroren",
     "trt"
@@ -146,6 +136,16 @@
    "tips": [],
    "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
   }
  ],
  "picks": [
