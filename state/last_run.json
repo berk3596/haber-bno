@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T05:10:05.854833+00:00",
+ "at": "2027-01-02T05:20:05.619778+00:00",
  "items": 614,
  "recent": 579,
- "clusters": 451,
+ "clusters": 447,
  "errors": {},
  "counts": {
   "AA": 4,
@@ -25,13 +25,14 @@
  "top": [
   {
    "groups": [
-    "bbc",
+    "aa",
     "cumhuriyet",
     "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "title": "SON DAKİKA ABD-İSRAİL-İRAN SAVAŞ HABERLERİ! ABD ve İsrail'den İran'a saldırı! Füzeler peş peşe ateşleniyor: 'Tahran'daki kritik isim hayatını kaybetti'",
    "score": 0
   },
   {
@@ -99,6 +100,16 @@
   },
   {
    "groups": [
+    "bbc",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "sozcu"
@@ -136,16 +147,6 @@
    "tips": [],
    "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
   }
  ],
  "picks": [
