@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T14:20:05.892879+00:00",
+ "at": "2027-01-02T14:30:05.709173+00:00",
  "items": 617,
  "recent": 595,
  "clusters": 425,
@@ -51,16 +51,29 @@
     "trt"
    ],
    "tips": [],
+   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
    "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından Türk hava sahası iddiasına yalanlama",
    "score": 0
   },
   {
    "groups": [
-    "bbc",
     "ciner",
     "cumhuriyet",
+    "demiroren",
     "dogus",
-    "dw",
     "trt"
    ],
    "tips": [
@@ -72,65 +85,19 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
     "demiroren",
     "sozcu",
     "trt",
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Türkiye'den ABD, İsrail ve İran'a acil çağrı: Ateşkes ilan edin",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bakan Uraloğlu: 12 uçağımız yerde bulunmaktadır",
+   "title": "Peş peşe açıklamalar: Türkiye'den ABD, İsrail ve İran'a ateşkes ve diplomasi çağrısı",
    "score": 0
   },
   {
    "groups": [
     "albayrak",
-    "ciner",
     "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "AK Parti Sözcüsü Ömer Çelik'ten ABD ve İsrail'in İran saldırılarına tepki: Diplomasi dışında çözüm yok",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den açıklama: Öfkeyle kalkan zararla oturur",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
     "dogus",
     "sozcu"
    ],
@@ -140,13 +107,56 @@
   },
   {
    "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "\"Eisenkot ve Trump, Florida'da anlaşmıştı\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli: Öfkeyle kalkan zararla oturur",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ağrı Valiliğinden Gürbulak Gümrük Kapısı açıklaması",
+   "score": 9.5
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "Tartıştığı sevgilisini boğan kadın, tutuklandı",
+   "title": "Adana'da korkunç olay! Genç kadın tartıştığı sevgilisini boğdu",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
+   "score": 0
   },
   {
    "groups": [
@@ -155,17 +165,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "trt"
-   ],
-   "tips": [],
-   "title": "\"Eisenkot ve Trump, Florida'da anlaşmıştı\"",
+   "title": "Memur ve emeklinin gözü 4 Ocak'ta açıklanacak enflasyon rakamlarında",
    "score": 0
   }
  ],
