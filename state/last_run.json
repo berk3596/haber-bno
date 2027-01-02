@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T12:50:05.679980+00:00",
+ "at": "2027-01-02T13:00:05.686372+00:00",
  "items": 613,
- "recent": 592,
- "clusters": 452,
+ "recent": 591,
+ "clusters": 450,
  "errors": {},
  "counts": {
-  "AA": 10,
+  "AA": 9,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -42,11 +42,11 @@
   },
   {
    "groups": [
-    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "dw",
     "sozcu",
     "trt"
    ],
@@ -56,11 +56,12 @@
   },
   {
    "groups": [
+    "aa",
     "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
    "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
@@ -86,7 +87,7 @@
    ],
    "tips": [],
    "title": "Bahçeli'den açıklama: Öfkeyle kalkan zararla oturur",
-   "score": 10.0
+   "score": 0
   },
   {
    "groups": [
@@ -101,13 +102,13 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
-    "dogus"
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
    "title": "Bakan Uraloğlu: 12 uçağımız yerde bulunmaktadır",
-   "score": 0
+   "score": 7.5
   },
   {
    "groups": [
@@ -131,13 +132,23 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+   "title": "Ağrı Valiliğinden Gürbulak Gümrük Kapısı açıklaması",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+   "score": 0
   },
   {
    "groups": [
@@ -148,79 +159,8 @@
    "tips": [],
    "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dw",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20270102-1550-5008",
-   "headline": "Bahçeli'den İran'a saldırılara tepki: Öfkeyle kalkan zararla oturur",
-   "summary": "MHP Genel Başkanı Devlet Bahçeli, ABD ve İsrail'in İran'a yönelik saldırılarına tepki gösterdi. Bahçeli, diplomasi yerine çatışmanın tercih edilmesinin kaygı verici olduğunu belirterek sağduyu çağrısında bulundu.",
-   "x_text": "MHP Genel Başkanı Devlet Bahçeli, ABD ve İsrail'in İran'a yönelik saldırılarını kınadı. Bahçeli, diplomasi yerine çatışmanın tercih edilmesinin kaygı verici olduğunu belirtti.\n\nKaynak: CNN Türk, Habertürk",
-   "category": "Siyaset",
-   "hashtags": [
-    "siyaset",
-    "bahçeli",
-    "iran",
-    "gündem"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Devlet Bahçeli",
-    "must": [
-     "Devlet",
-     "Bahçeli"
-    ],
-    "alt": [
-     "Turkish politician Devlet Bahçeli"
-    ]
-   },
-   "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devlet_Bah%C3%A7eli_VOA_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "page": "https://commons.wikimedia.org/wiki/File:Devlet_Bah%C3%A7eli_VOA_2015_(cropped).jpg",
-    "title": "File:Devlet Bahçeli VOA 2015 (cropped).jpg",
-    "license": "Public domain",
-    "artist": "Yıldız Yazıcıoğlu",
-    "w": 953,
-    "h": 1271
-   },
-   "icon": "siyaset",
-   "sources": [
-    "CNN Türk",
-    "Habertürk",
-    "TRT Haber",
-    "Cumhuriyet"
-   ],
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.cnnturk.com/turkiye/bahceliden-aciklama-ofkeyle-kalkan-zararla-oturur-3520143",
-    "https://www.haberturk.com/gundem/devlet-bahceli-ofkeyle-kalkan-zararla-oturur-3939629",
-    "https://www.trthaber.com/haber/gundem/bahceliden-irana-saldirilara-tepki-ofkeyle-kalkan-zararla-oturur-968996.html",
-    "https://www.cumhuriyet.com.tr/siyaset/son-dakika-bahceli-den-iran-a-saldirilara-tepki-ofkeyle-kalkan-zararla-oturur-2570080"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1550-5008.jpg",
-   "reel": "18117697880224113",
-   "ig": "18117697880224113",
-   "x": "6b38f33557624d7ef7528fe0",
-   "story": "17971753047246134"
-  }
- ],
+ "picks": [],
  "summary": null
 }
