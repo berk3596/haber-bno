@@ -1337,5 +1337,30 @@
   "ig": "18132859936912831",
   "yt": null,
   "x": "6b38baeb5491fab3509d9eb1"
+ },
+ {
+  "at": "2027-01-02T12:30:05.870576+03:00",
+  "at_utc": "2027-01-02T09:30:05.870576+00:00",
+  "stems": [
+   "açıkl",
+   "belli",
+   "final",
+   "hakem",
+   "kupa",
+   "maçla",
+   "süper",
+   "turkc",
+   "yarı",
+   "yönet"
+  ],
+  "breaking": false,
+  "id": "20270102-1230-8301",
+  "headline": "Süper Kupa yarı final maçlarının hakemleri belli oldu",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1230-8301.jpg",
+  "groups": 4,
+  "ig": "18161165587550878",
+  "yt": null,
+  "x": "6b38c40d85d68a419cb26b5f"
  }
 ]

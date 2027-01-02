@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T09:20:05.858670+00:00",
- "items": 619,
+ "at": "2027-01-02T09:30:05.870576+00:00",
+ "items": 618,
  "recent": 591,
- "clusters": 472,
+ "clusters": 470,
  "errors": {},
  "counts": {
-  "AA": 16,
+  "AA": 15,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -38,14 +38,14 @@
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
     "dogus",
-    "dw",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "ABD ve İsrail, İran'ı vurdu: Türkiye-İran sınırında son durum ne?",
-   "score": 0
+   "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından \"Türk hava sahası\" iddiasına yalanlama",
+   "score": 9.5
   },
   {
    "groups": [
@@ -55,7 +55,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Süper Kupa yarı final maçlarının hakemleri belli oldu!",
+   "title": "SON DAKİKA | Süper Kupa maçlarının hakemleri belli oldu",
    "score": 12.0
   },
   {
@@ -68,6 +68,29 @@
    "tips": [],
    "title": "İstanbul'da toptancılar Ramazan öncesi fiyatları sabitledi",
    "score": 11.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İsrail ordu sözcüsü Effie Defrin: \"İran lideri Mücteba Hamaney, Meşhed kentinde hedef alındı.\"",
+   "score": 8.93
   },
   {
    "groups": [
@@ -101,6 +124,16 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Uzunköprü'de devrilen motosikletteki 2 kişi yaralandı",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "ciner",
     "demiroren",
     "sozcu"
@@ -113,43 +146,61 @@
    "groups": [
     "ciner",
     "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
     "trt"
    ],
    "tips": [],
    "title": "Fordo Nükleer Tesisi saldırıya uğradı",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Uzunköprü'de devrilen motosikletteki 2 kişi yaralandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İsrail ordu sözcüsü, Meşhed kentinde İran lideri Mücteba Hamaney'i hedef aldıklarını açıkladı",
-   "score": 9.0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270102-1230-8301",
+   "headline": "Süper Kupa yarı final maçlarının hakemleri belli oldu",
+   "summary": "Turkcell Süper Kupa yarı final karşılaşmalarını yönetecek hakemler açıklandı. TFF verilerine göre 4 Ocak'taki Galatasaray-Konyaspor maçında Ozan Ergün, 5 Ocak'taki Trabzonspor-Fenerbahçe mücadelesinde ise Oğuzhan Çakır düdük çalacak.",
+   "x_text": "Turkcell Süper Kupa yarı final maçlarının hakemleri belli oldu. Galatasaray-Konyaspor mücadelesini Ozan Ergün, Trabzonspor-Fenerbahçe karşılaşmasını ise Oğuzhan Çakır yönetecek.\n\nKaynak: CNN Türk, Habertürk",
+   "category": "Spor",
+   "hashtags": [
+    "süperkupa",
+    "futbol",
+    "tff",
+    "hakem"
+   ],
+   "image_hint": {
+    "kind": "none",
+    "query": "",
+    "must": [],
+    "alt": []
+   },
+   "photo": null,
+   "icon": "spor",
+   "sources": [
+    "CNN Türk",
+    "Habertürk",
+    "Cumhuriyet",
+    "AA"
+   ],
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-latest",
+   "links": [
+    "https://www.cnnturk.com/spor/futbol/son-dakika-super-kupa-maclarinin-hakemi-belli-oldu-3520089",
+    "https://www.haberturk.com/spor/son-dakika-super-kupa-yari-final-maclarinin-hakemleri-belli-oldu-3939590",
+    "https://www.cumhuriyet.com.tr/spor/super-kupa-da-yari-final-maclarinin-hakemleri-aciklandi-2570035",
+    "https://www.aa.com.tr/tr/spor/turkcell-super-kupada-yari-final-maclarini-yonetecek-hakemler-aciklandi/4179552"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1230-8301.jpg",
+   "reel": "18161165587550878",
+   "ig": "18161165587550878",
+   "x": "6b38c40d85d68a419cb26b5f",
+   "story": "18122037083041403"
+  }
+ ],
  "summary": null
 }
