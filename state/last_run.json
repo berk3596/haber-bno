@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T06:00:05.622082+00:00",
+ "at": "2027-01-02T06:10:05.627294+00:00",
  "items": 611,
  "recent": 578,
- "clusters": 448,
+ "clusters": 445,
  "errors": {},
  "counts": {
   "AA": 3,
@@ -25,20 +25,6 @@
  "top": [
   {
    "groups": [
-    "bbc",
-    "ciner",
-    "cumhuriyet",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "sozcu",
@@ -57,7 +43,31 @@
    ],
    "tips": [],
    "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 9.5
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "medyascope"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İsrail kaynakları, İran'ın dini lideri Mücteba Hamaney'in Meşhed'de bombalanan binada bulunduğunu iddia ediyor.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
+   "score": 0
   },
   {
    "groups": [
@@ -113,6 +123,16 @@
    "groups": [
     "ciner",
     "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
     "trt"
    ],
    "tips": [],
@@ -128,91 +148,8 @@
    "tips": [],
    "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
-   "score": 9.0
   }
  ],
- "picks": [
-  {
-   "id": "20270102-0900-1710",
-   "headline": "Ev hapsindeki Fatma Betül Sayan Kaya'nın AVM'de görüldüğü iddialarına soruşturma",
-   "summary": "Ev hapsi bulunan Fatma Betül Sayan Kaya'nın AVM'de görüldüğü iddialarının asılsız olduğu belirtilerek paylaşımlara soruşturma başlatıldı. Adalet Bakanı Akın Gürlek, paylaşımların provokasyon olduğunu ve hukuki sürecin takipçisi olacaklarını açıkladı.",
-   "x_text": "Ev hapsindeki Fatma Betül Sayan Kaya'nın AVM'de görüldüğü iddialarının asılsız olduğu belirtilerek paylaşımlara soruşturma başlatıldı. Adalet Bakanı Akın Gürlek, iddiaları gündeme getirenlere tepki gösterdi.\n\nKaynak: NTV, Sözcü",
-   "category": "Siyaset",
-   "hashtags": [
-    "gündem",
-    "siyaset",
-    "fatmabetülsayankaya",
-    "haberbno"
-   ],
-   "image_hint": {
-    "kind": "person",
-    "query": "Fatma Betül Sayan Kaya",
-    "must": [
-     "Fatma",
-     "Betül"
-    ],
-    "alt": [
-     "Fatma Betül Sayan Kaya portrait"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Fatma_Bet%C3%BCl_Sayan_Kaya%2C_on_the_right%2C_and_Christos_Stylianides.jpg/1920px-Fatma_Bet%C3%BCl_Sayan_Kaya%2C_on_the_right%2C_and_Christos_Stylianides.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:Fatma_Bet%C3%BCl_Sayan_Kaya,_on_the_right,_and_Christos_Stylianides.jpg",
-    "title": "File:Fatma Betül Sayan Kaya, on the right, and Christos Stylianides.jpg",
-    "license": "CC BY 4.0",
-    "artist": "Necati Savaş, EC - Audiovisual Service",
-    "w": 3624,
-    "h": 2472
-   },
-   "icon": "yargi",
-   "sources": [
-    "NTV",
-    "Sözcü",
-    "Cumhuriyet",
-    "Yeni Şafak"
-   ],
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-lite-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/fatma-betul-sayanin-avmde-goruldugunu-iddia-eden-paylasimlara-sorusturma-1758335",
-    "https://www.sozcu.com.tr/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi-p395535",
-    "https://www.cumhuriyet.com.tr/turkiye/fatma-betul-sayan-kaya-iddiasinin-ardindan-gurlek-ten-comez-e-sorusturma-yaniti-2569967",
-    "https://www.cumhuriyet.com.tr/turkiye/comez-den-dikkat-ceken-iddia-ev-hapsindeki-fatma-betul-sayan-kaya-avm-de-mi-geziyor-2569908",
-    "https://www.yenisafak.com/gundem/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi-avm-iddiasina-sorusturma-4887816"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-0900-1710.jpg",
-   "reel": "18349292359259839",
-   "ig": "18349292359259839",
-   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
-   "x": "6b3892d657624d7ef7291d24",
-   "story": "18116598221224315"
-  }
- ],
+ "picks": [],
  "summary": null
 }
