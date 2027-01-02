@@ -1337,5 +1337,29 @@
   "ig": "18112563746529295",
   "yt": null,
   "x": "6b38e9c95491fab350b36a8d"
+ },
+ {
+  "at": "2027-01-02T15:50:05.679980+03:00",
+  "at_utc": "2027-01-02T12:50:05.679980+00:00",
+  "stems": [
+   "bahçe",
+   "den",
+   "iran",
+   "kalka",
+   "oturu",
+   "saldı",
+   "tepki",
+   "zarar",
+   "öfkey"
+  ],
+  "breaking": false,
+  "id": "20270102-1550-5008",
+  "headline": "Bahçeli'den İran'a saldırılara tepki: Öfkeyle kalkan zararla oturur",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1550-5008.jpg",
+  "groups": 4,
+  "ig": "18117697880224113",
+  "yt": null,
+  "x": "6b38f33557624d7ef7528fe0"
  }
 ]
