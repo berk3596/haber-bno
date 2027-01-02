@@ -118,12 +118,13 @@ def youtube_ready() -> bool:
     return all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN_HABER"))
 
 
-def youtube_slot(posted: list[dict], cap: int, priority: bool, groups: int) -> bool:
-    """Kanal başına YouTube sınırı (yeni kanalda 24 saatte 10; 2027-01-01'de ölçüldü). Hak güne yayılır, son dakika/elle haber önceliklidir.
+def slot(posted: list[dict], key: str, cap: int, priority: bool, groups: int) -> bool:
+    """key "yt" ya da "x": platforma son 24 saatte çıkanlara göre bu haber de çıksın mı.
+    Kanal başına YouTube sınırı (yeni kanalda 24 saatte 10; 2027-01-01'de ölçüldü). Hak güne yayılır, son dakika/elle haber önceliklidir.
     cap >= 30 → sınır yok say. Son dakika için 2 hak ayrılır; normal haberde arası: 5+ kaynak 60 dk, diğerleri 120 dk."""
     if cap >= 30 or priority:
         return True
-    ages = sorted((time.time() - datetime.fromisoformat(p["at_utc"]).timestamp()) / 60 for p in posted if p.get("yt"))
+    ages = sorted((time.time() - datetime.fromisoformat(p["at_utc"]).timestamp()) / 60 for p in posted if p.get(key))
     used = sum(a < 24 * 60 + 5 for a in ages)
     return used < cap - 2 and (not ages or ages[0] >= (60 if groups >= 5 else 120) - 5)
 

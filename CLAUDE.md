@@ -19,7 +19,9 @@
 - YouTube (OWNER 2027-01-01): her haberin Reels videosu aynen Shorts olarak da yüklenir (publish.youtube_short; config `youtube`).
   Secret'lar bu repoda: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN_HABER; yoksa atlanır. Kanal adında/handle'ında "haber" yoksa yükleme yapılmaz
   (yanlış kanal koruması). Test: yt-check.yml. Kota: videos.insert günde 100, Google Cloud projesi diğer sayfalarla ortak.
-  Asıl sınır KANALDA: yeni kanal 10 yüklemeden sonra "exceeded the number of videos" verdi (2027-01-01) → config youtube_max_24h, publish.youtube_slot
+  Asıl sınır KANALDA: yeni kanal 10 yüklemeden sonra "exceeded the number of videos" verdi (2027-01-01) → config youtube_max_24h, publish.slot
   (son dakika öncelikli, kalanı ~2 saatte bir). Kanal kimlik/geçmişle gelişmiş özellik alınca 30 yap.
+- X erişimi (2027-01-02): 28 Ara-2 Oca gönderileri neredeyse 0 gösterim aldı → günde ~10 seçme haber (config x_max_24h, publish.slot). Ölçüm: debug.yml module=bno.x_stats.
+  Otomatik yanıt/beğeni/takip X kurallarına aykırı, YAPILMAZ; yanıtları OWNER elle yazar.
 - Elle haber (isteğe bağlı `question`: videoda 2. saniyede beliren soru): manual/queue/<gün>-<konu>.json (`day` alanı şart) → nöbet döngüsü ~10 dk içinde Reels+Shorts+X çıkarır; önce manual.yml ile önizle (dosya önce manual/ altında, onaylanınca queue/ altına taşınır).
 - Tanıtım gönderisi: şimdilik YOK (OWNER). X'te gelişmeleri aynı zincire ekleme: henüz yapılmadı.

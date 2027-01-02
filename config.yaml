@@ -4,6 +4,7 @@ live: true
 buffer_x_channel: "6b313abbff36e1dda2fdf850"
 youtube: true             # OWNER 2027-01-01: aynı Reels YouTube Shorts olarak da çıkar (secret yoksa atlanır)
 youtube_max_24h: 10       # kanalın YouTube yükleme sınırı; kanal gelişmiş özellikleri alınca 30 yap (= her haber)
+x_max_24h: 12             # X'te günde en fazla ~10 seçme haber + son dakikalar (30 yap = hepsi)
 rules:
   window_min: 240           # son 4 saatin haberleri kümelenir
   max_age_min: 180          # ilk görülmesinden 3 saatten eski haber yayınlanmaz
