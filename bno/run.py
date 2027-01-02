@@ -277,12 +277,10 @@ def main():
                                                           ig_cap, [*d["hashtags"][:4], "haber", "haberbno"])
                     except Exception as e:
                         rec["yt_error"] = repr(e)[:300]
-                # X 2027-01-02: 25 gönderi/gün ≈ 0 gösterim → yalnız güçlü haberler (bkz. CLAUDE.md)
-                if publish.slot(posted, "x", CFG.get("x_max_24h", 12), rec["breaking"], len(c["groups"])):
-                    try:
-                        rec["x"] = publish.x_via_buffer(x_txt, CFG["buffer_x_channel"], now=True, image_path=img)
-                    except Exception as e:
-                        rec["x_error"] = repr(e)[:300]
+                try:
+                    rec["x"] = publish.x_via_buffer(x_txt, CFG["buffer_x_channel"], now=True, image_path=img)
+                except Exception as e:
+                    rec["x_error"] = repr(e)[:300]
                 if rec.get("ig") and (rec["breaking"] or len(c["groups"]) >= 4):
                     try:
                         st = extras.story(img, OUT / f"{pid}-story.jpg", breaking=rec["breaking"])
@@ -292,7 +290,7 @@ def main():
                 body = (f"**{d['headline']}**{'  · 🔴 SON DAKİKA' if rec['breaking'] else ''}\n\n![kart]({url})\n\n{d['summary']}\n\n"
                         f"X: {x_txt}\n\nKaynaklar:\n" + "\n".join(f"- [{i['source']}]({i['link']})" for i in c["items"][:8]) +
                         f"\n\nIG Reels: {rec.get('reel') or rec.get('reel_error')}{' (yedek fotoğraf: ' + str(rec.get('ig') or rec.get('ig_error')) + ')' if 'reel_error' in rec else ''} · hikâye: {rec.get('story') or rec.get('story_error') or 'yok'}"
-                        f" · X: {rec.get('x') or rec.get('x_error') or 'atlandı (günlük seçki)'}"
+                        f" · X: {rec.get('x') or rec.get('x_error')}"
                         + (f" · YouTube: https://youtube.com/shorts/{rec['yt']}" if rec.get("yt") else
                            f" · YouTube: {rec['yt_error']}" if rec.get("yt_error") else ""))
                 try:
