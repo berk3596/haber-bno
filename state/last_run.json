@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T13:20:05.645564+00:00",
+ "at": "2027-01-02T13:30:05.880075+00:00",
  "items": 617,
- "recent": 595,
- "clusters": 450,
+ "recent": 594,
+ "clusters": 449,
  "errors": {},
  "counts": {
   "AA": 11,
@@ -45,6 +45,7 @@
    "groups": [
     "aa",
     "albayrak",
+    "ciner",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -52,20 +53,18 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından Türk hava sahası iddiasına yalanlama",
+   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
    "score": 0
   },
   {
    "groups": [
-    "aa",
-    "albayrak",
     "demiroren",
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
+   "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından Türk hava sahası iddiasına yalanlama",
    "score": 0
   },
   {
@@ -103,14 +102,13 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
+    "demiroren",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
+   "tips": [],
+   "title": "‘ABD uçakları, Türk hava sahasını kullandı' iddialarına MSB kaynaklarından yanıt: Görseller gerçeği yansıtmıyor",
    "score": 0
   },
   {
@@ -135,16 +133,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Tartıştığı sevgilisini boğan kadın, tutuklandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
     "bbc",
     "medyascope",
     "trt"
@@ -162,8 +150,75 @@
    "tips": [],
    "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İsrail'in engellediği İran füzelerinin parçalarının bir kısmı Suriye'nin farklı bölgelerine düştü",
+   "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270102-1630-4169",
+   "headline": "Suriye semalarında imha edilen İran füzelerinin parçaları üç bölgeye düştü",
+   "summary": "İsrail hava savunma sistemleri tarafından imha edilen İran füzelerinin parçaları Suriye'nin Humus, İdlib ve Dera bölgelerine düştü. Can kaybı veya yaralanma yaşanmadığı açıklanırken, Suriye güney hava koridorlarını ve Şam Uluslararası Havalimanı'ndaki operasyonları 24 saatliğine askıya aldı.",
+   "x_text": "Suriye semalarında imha edilen İran füzelerinin parçaları üç bölgeye düştü. Herhangi bir can kaybı yaşanmazken Suriye, güney hava koridorları ile Şam Uluslararası Havalimanı'nı 24 saatliğine geçici olarak uçuşlara kapattı.\n\nKaynak: TRT Haber, Sözcü",
+   "category": "Dünya",
+   "hashtags": [
+    "suriye",
+    "iran",
+    "israil",
+    "dunya"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Damascus International Airport",
+    "must": [
+     "Damascus"
+    ],
+    "alt": [
+     "Syria"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Damascus-international-airport-january-2007.jpg/1920px-Damascus-international-airport-january-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Damascus-international-airport-january-2007.jpg",
+    "title": "File:Damascus-international-airport-january-2007.jpg",
+    "license": "CC BY 2.0",
+    "artist": "Yazan Badran",
+    "w": 2816,
+    "h": 1584
+   },
+   "icon": "dunya",
+   "sources": [
+    "TRT Haber",
+    "Sözcü",
+    "Milliyet"
+   ],
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.trthaber.com/haber/dunya/israilin-engelledigi-iran-fuzelerinin-parcalarinin-bir-kismi-suriyenin-farkli-bolgelerine-dustu-968997.html",
+    "https://www.sozcu.com.tr/suriye-semalarinda-fuze-hareketliligi-parcalar-uc-bolgeye-dustu-p395698",
+    "https://www.milliyet.com.tr/gundem/iran-fuzeleri-havada-imha-edildi-parcalari-suriyeye-dustu-7838178"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1630-4169.jpg",
+   "reel": "17979059910191951",
+   "ig": "17979059910191951",
+   "yt": "_qHzVpvvQ-Y",
+   "x": "6b38fc4257624d7ef757206b"
+  }
+ ],
  "summary": null
 }
