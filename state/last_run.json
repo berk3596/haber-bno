@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T05:20:05.619778+00:00",
- "items": 614,
- "recent": 579,
- "clusters": 447,
+ "at": "2027-01-02T05:30:05.651623+00:00",
+ "items": 612,
+ "recent": 577,
+ "clusters": 446,
  "errors": {},
  "counts": {
-  "AA": 4,
+  "AA": 3,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,29 +26,7 @@
   {
    "groups": [
     "aa",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA ABD-İSRAİL-İRAN SAVAŞ HABERLERİ! ABD ve İsrail'den İran'a saldırı! Füzeler peş peşe ateşleniyor: 'Tahran'daki kritik isim hayatını kaybetti'",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "aa",
+    "bbc",
     "ciner",
     "sozcu",
     "trt"
@@ -70,6 +48,28 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -85,7 +85,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "SON DAKİKA... Trump: Mücteba Hamaney yüzde 70 öldü",
+   "title": "Trump: Mücteba Hamaney, bu geceki saldırılarda ölmüş olabilir",
    "score": 7.5
   },
   {
@@ -95,28 +95,8 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD basınından dikkat çeken iddia: İran'a yönelik saldırılar günlerce sürebilir",
+   "title": "BBC 2026'nın en önemli 7 bilimsel keşfini sıraladı! Türkiye zirvede",
    "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Hulusi Akar'ın avukatından iddialara yanıt",
-   "score": 7.0
   },
   {
    "groups": [
@@ -125,7 +105,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
    "score": 0
   },
   {
@@ -147,6 +127,26 @@
    "tips": [],
    "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
+   "score": 0
   }
  ],
  "picks": [
