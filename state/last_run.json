@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T00:00:05.800380+00:00",
- "items": 615,
+ "at": "2027-01-02T01:00:05.638181+00:00",
+ "items": 617,
  "recent": 597,
  "clusters": 453,
  "errors": {},
  "counts": {
-  "AA": 2,
+  "AA": 4,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -25,18 +25,6 @@
  "top": [
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
     "albayrak",
     "demiroren",
     "dogus",
@@ -50,35 +38,46 @@
   {
    "groups": [
     "albayrak",
-    "demiroren",
-    "medyascope",
-    "sozcu",
-    "trt"
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Galata Köprüsü’nde tarihi buluşma… İstanbul bir kez daha Gazze’nin sesi | Destek yürüyüşüne katılan kişi sayısı açıklandı",
-   "score": 0
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 9.5
   },
   {
    "groups": [
     "cumhuriyet",
-    "demiroren",
+    "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
    "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 10.0
   },
   {
    "groups": [
     "albayrak",
-    "cumhuriyet",
-    "dogus"
+    "demiroren",
+    "dogus",
+    "trt"
    ],
    "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 7.5
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
   },
   {
    "groups": [
@@ -89,16 +88,6 @@
    "tips": [],
    "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
    "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
-   "score": 7.5
   },
   {
    "groups": [
@@ -122,32 +111,42 @@
   },
   {
    "groups": [
+    "albayrak",
     "demiroren",
-    "trt",
-    "turkuvaz"
+    "trt"
    ],
    "tips": [],
-   "title": "Siber saldırılar ABD'yi alarma geçirdi! 5 eyalette OHAL ilan edildi",
+   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "sozcu",
+    "trt"
    ],
    "tips": [],
-   "title": "PSG'den Kenan Yıldız'a servet: Maaşı ve imza parası belli oldu!",
+   "title": "İran devlet televizyonu, İsrail'e yeni füze saldırıları başlatıldığını duyurdu",
    "score": 7.5
   },
   {
    "groups": [
-    "demiroren",
-    "dw",
+    "bbc",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "AB'de ilk: Yunanistan'dan sosyal medya kararı",
+   "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
    "score": 7.5
   }
  ],
