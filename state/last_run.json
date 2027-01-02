@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T11:10:05.681369+00:00",
- "items": 613,
- "recent": 590,
+ "at": "2027-01-02T11:20:05.651140+00:00",
+ "items": 614,
+ "recent": 591,
  "clusters": 470,
  "errors": {},
  "counts": {
-  "AA": 11,
+  "AA": 12,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -30,6 +30,7 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
+    "sozcu",
     "trt"
    ],
    "tips": [],
@@ -38,14 +39,27 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
+    "demiroren",
     "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 0
+   "title": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası",
+   "score": 9.5
   },
   {
    "groups": [
@@ -60,18 +74,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
-   "score": 0
-  },
-  {
-   "groups": [
     "demiroren",
     "dogus",
     "sozcu"
@@ -79,16 +81,6 @@
    "tips": [],
    "title": "Anıl Şirin öldü mü? Anıl Şirin kimdir, hastalığı nedir?",
    "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası",
-   "score": 7.5
   },
   {
    "groups": [
@@ -103,21 +95,11 @@
   {
    "groups": [
     "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İstanbul'da toptancılar Ramazan öncesi fiyatları sabitledi",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+   "title": "İran'a yönelik saldırılar... Hava sahaları kapandı, uçaklar İstanbul'a döndü",
    "score": 7.5
   },
   {
@@ -127,17 +109,17 @@
     "trt"
    ],
    "tips": [],
-   "title": "Hakkari'de 201 kilogram uyuşturucu ele geçirildi, 4 şüpheli yakalandı",
-   "score": 7.5
+   "title": "SON DAKİKA ABD-İSRAİL-İRAN SAVAŞ HABERLERİ! ABD-İsrail saldırısında öldüğü iddia edilmişti! Mücteba Hamaney yaşıyor mu? İran'dan ilk açıklama",
+   "score": 0
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
+    "ciner",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Tahran'da 6 çocuk hayatını kaybetti",
+   "title": "İstanbul'da toptancılar Ramazan öncesi fiyatları sabitledi",
    "score": 0
   },
   {
@@ -148,6 +130,25 @@
    ],
    "tips": [],
    "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
    "score": 0
   }
  ],
