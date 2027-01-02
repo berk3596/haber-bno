@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T03:10:05.906149+00:00",
+ "at": "2027-01-02T03:10:45.957657+00:00",
  "items": 617,
  "recent": 584,
- "clusters": 450,
+ "clusters": 449,
  "errors": {},
  "counts": {
   "AA": 4,
@@ -25,59 +25,13 @@
  "top": [
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "İran, İsrail ve ABD'nin saldırılarının ardından hava sahasını yerel saatle 08.00'a kadar uçuşlara kapattı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
-    "ciner",
+    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İran, ABD ve İsrail hedeflerine yönelik saldırıların süreceğini bildirdi",
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
    "score": 11.5
   },
   {
@@ -97,17 +51,47 @@
     "trt"
    ],
    "tips": [],
-   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'den İsrail'in Gazze'deki saldırılarına kınama",
+   "score": 7.5
   },
   {
    "groups": [
     "bbc",
     "demiroren",
-    "dogus"
+    "sozcu"
    ],
    "tips": [],
-   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "PSG'den Kenan'a dev teklif!",
    "score": 7.5
   },
   {
@@ -117,7 +101,27 @@
     "turkuvaz"
    ],
    "tips": [],
-   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "title": "Van 5,7 ve 5,4 ile sallanmıştı: Muradiye'de okullar bir hafta daha tatil edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
    "score": 0
   },
   {
@@ -139,16 +143,6 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Said Celili, ailesiyle birlikte ABDİsrail saldırılarında hayatını kaybetti",
-   "score": 9.0
   }
  ],
  "picks": [],
