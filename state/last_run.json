@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T10:50:05.846566+00:00",
- "items": 617,
- "recent": 594,
- "clusters": 472,
+ "at": "2027-01-02T11:00:05.634213+00:00",
+ "items": 616,
+ "recent": 592,
+ "clusters": 471,
  "errors": {},
  "counts": {
-  "AA": 14,
+  "AA": 13,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -26,28 +26,27 @@
   {
    "groups": [
     "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından \"Türk hava sahası\" iddiasına yalanlama",
-   "score": 18.0
-  },
-  {
-   "groups": [
-    "aa",
     "ciner",
     "demiroren",
+    "dw",
     "trt"
    ],
    "tips": [
     "tip_bpt"
    ],
    "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "albayrak",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "‘ABD uçakları, Türk hava sahasını kullandı' iddialarına MSB kaynaklarından yanıt: Görseller gerçeği yansıtmıyor",
    "score": 0
   },
   {
@@ -65,42 +64,10 @@
    "groups": [
     "ciner",
     "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İstanbul'da ATV faciası! 1'i çocuk 2 kişi öldü",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "SON DAKİKA | Süper Kupa maçlarının hakemleri belli oldu",
+   "title": "İşte Süper Kupa yarı final maçlarının hakemleri!",
    "score": 0
   },
   {
@@ -135,6 +102,36 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Anıl Şirin öldü mü? Anıl Şirin kimdir, hastalığı nedir?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Sarıyer'de yürek yakan kaza: ATV duvara çarptı, 1'i çocuk 2 kişi hayatını kaybetti",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "bbc",
     "medyascope",
     "trt"
@@ -145,86 +142,15 @@
   },
   {
    "groups": [
+    "bbc",
     "cumhuriyet",
-    "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Hakkari'de 201 kilogram uyuşturucu ele geçirildi, 4 şüpheli yakalandı",
-   "score": 7.5
+   "title": "İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti",
+   "score": 0
   }
  ],
- "picks": [
-  {
-   "id": "20270102-1350-2752",
-   "headline": "MSB kaynakları: ABD ve İsrail'in İran saldırılarında Türk hava sahası kullanılmadı",
-   "summary": "Milli Savunma Bakanlığı kaynakları, ABD ve İsrail'in İran'a yönelik operasyonlarında Türk hava sahasının kullanıldığı iddialarını ve bu yöndeki görselleri yalanladı. Bakanlık, bölgedeki gelişmelerin yakından takip edildiğini bildirdi.",
-   "x_text": "MSB kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasının kullanıldığı iddialarını yalanladı: \"Uçakların bizim hava sahamızı kullandığını gösteren görseller gerçeği yansıtmamaktadır.\"\n\nKaynak: NTV, CNN Türk",
-   "category": "Gündem",
-   "hashtags": [
-    "gündem",
-    "msb",
-    "türkiye",
-    "iran"
-   ],
-   "image_hint": {
-    "kind": "building",
-    "query": "Ministry of National Defense Ankara",
-    "must": [
-     "Ministry",
-     "Defense"
-    ],
-    "alt": [
-     "Milli Savunma Bakanlığı",
-     "Ankara"
-    ]
-   },
-   "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/U.S._Secretary_of_Defense_Chuck_Hagel%2C_center_left%2C_meets_with_Turkish_Minister_of_National_Defense_Ismet_Yilmaz%2C_center_right%2C_at_the_Ministry_of_National_Defense_in_Ankara%2C_Turkey%2C_Sept_140908-D-NI589-829.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "page": "https://commons.wikimedia.org/wiki/File:U.S._Secretary_of_Defense_Chuck_Hagel,_center_left,_meets_with_Turkish_Minister_of_National_Defense_Ismet_Yilmaz,_center_right,_at_the_Ministry_of_National_Defense_in_Ankara,_Turkey,_Sept_140908-D-NI589-829.jpg",
-    "title": "File:U.S. Secretary of Defense Chuck Hagel, center left, meets with Turkish Minister of National Defense Ismet Yilmaz, center right, at the Ministry of National Defense in Ankara, Turkey, Sept 140908-D-NI589-829.jpg",
-    "license": "Public domain",
-    "artist": "Glenn Fawcett",
-    "w": 4928,
-    "h": 3280
-   },
-   "icon": "dunya",
-   "sources": [
-    "NTV",
-    "CNN Türk",
-    "TRT Haber",
-    "Sözcü",
-    "Hürriyet",
-    "Cumhuriyet",
-    "Yeni Şafak",
-    "AA"
-   ],
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "breaking": false,
-   "model": "gemini-flash-latest",
-   "links": [
-    "https://www.ntv.com.tr/turkiye/galeri-abd-ve-israil-irani-vurdu-msb-kaynaklarindan-turk-hava-sahasi-iddiasina-yalanlama-1758392",
-    "https://www.ntv.com.tr/turkiye/galeri-abd-ve-israil-irani-vurdu-turkiye-iran-sinirinda-son-durum-ne-1758378",
-    "https://www.cnnturk.com/turkiye/msb-kaynaklari-irana-saldirilarda-turk-hava-sahasi-kullanilmadi-3520093",
-    "https://www.trthaber.com/haber/gundem/msb-kaynaklari-saldirilarda-turk-hava-sahasi-kullanilmadi-968934.html",
-    "https://www.trthaber.com/haber/gundem/msb-kaynaklari-saldirilarda-turk-hava-sahasi-kullanilmadi-968934.html",
-    "https://www.sozcu.com.tr/msb-den-hava-sahasi-iddialarina-aciklama-p395642"
-   ],
-   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1350-2752.jpg",
-   "reel": "17964846048337292",
-   "ig": "17964846048337292",
-   "x": "6b38d6c97dc5efb273c0560b",
-   "story": "17932560096449082"
-  }
- ],
+ "picks": [],
  "summary": null
 }
