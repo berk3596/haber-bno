@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T05:00:05.922707+00:00",
+ "at": "2027-01-02T05:10:05.854833+00:00",
  "items": 614,
- "recent": 578,
- "clusters": 449,
+ "recent": 579,
+ "clusters": 451,
  "errors": {},
  "counts": {
-  "AA": 5,
+  "AA": 4,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,6 +23,17 @@
   "BPT (ipucu)": 18
  },
  "top": [
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 0
+  },
   {
    "groups": [
     "albayrak",
@@ -58,17 +69,6 @@
   },
   {
    "groups": [
-    "aa",
-    "bbc",
-    "cumhuriyet",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Son dakika... ABD ve İsrail, İran'ı vurdu... Tahran misilleme saldırıları düzenliyor",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -95,16 +95,6 @@
    ],
    "tips": [],
    "title": "ABD basınından dikkat çeken iddia: İran'a yönelik saldırılar günlerce sürebilir",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
    "score": 0
   },
   {
@@ -146,6 +136,16 @@
    "tips": [],
    "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
   }
  ],
  "picks": [
@@ -154,10 +154,5 @@
    "skipped": "writer"
   }
  ],
- "summary": {
-  "kind": "sabah",
-  "count": 4,
-  "ig": "18225378643348466",
-  "x": "6b3884c157624d7ef7237060"
- }
+ "summary": null
 }
