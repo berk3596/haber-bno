@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T04:20:05.628822+00:00",
- "items": 603,
- "recent": 567,
- "clusters": 442,
+ "at": "2027-01-02T04:30:05.860292+00:00",
+ "items": 596,
+ "recent": 560,
+ "clusters": 436,
  "errors": {},
  "counts": {
   "AA": 6,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 53,
+  "Hürriyet": 46,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,25 +25,15 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "ciner",
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
+   "title": "Son dakika... ABD ve İsrail, İran'ı vurdu... Tahran misilleme saldırıları düzenliyor",
    "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "ciner",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "\"Tüm bombaların anası atıldı\"",
-   "score": 11.5
   },
   {
    "groups": [
@@ -69,25 +59,25 @@
   },
   {
    "groups": [
-    "bbc",
-    "demiroren",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
-   "score": 10.0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
+    "aa",
+    "ciner",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Son Dakika:... Trump: Mücteba Hamaney % 70 öldü",
-   "score": 10.0
+   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "\"Tüm bombaların anası atıldı\"",
+   "score": 11.5
   },
   {
    "groups": [
@@ -106,7 +96,7 @@
     "trt"
    ],
    "tips": [],
-   "title": "\"ABD ordusu İran'a saldırı başlattı\"",
+   "title": "ABD basınından dikkat çeken iddia: İran'a yönelik saldırılar günlerce sürebilir",
    "score": 0
   },
   {
@@ -121,32 +111,42 @@
   },
   {
    "groups": [
-    "aa",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Son Dakika! İran basını: Eski Ulusal Güvenlik Yüksek Konseyi Genel Sekreteri Said Celili ve ailesi, saldırılarda hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
-    "sozcu",
-    "trt"
+    "demiroren",
+    "sozcu"
    ],
    "tips": [],
-   "title": "Rusya Ukrayna arasındaki ateşkes sona erdi",
+   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
    "score": 7.5
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi’den memur alımına ilişkin inceleme talimatı",
+   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   }
  ],
