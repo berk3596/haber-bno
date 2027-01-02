@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T07:10:05.634243+00:00",
- "items": 611,
- "recent": 580,
- "clusters": 441,
+ "at": "2027-01-02T07:20:05.845986+00:00",
+ "items": 612,
+ "recent": 581,
+ "clusters": 439,
  "errors": {},
  "counts": {
-  "AA": 4,
+  "AA": 5,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -26,25 +26,14 @@
   {
    "groups": [
     "bbc",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
     "cumhuriyet",
     "demiroren",
-    "medyascope",
     "trt"
    ],
-   "tips": [],
-   "title": "ABD ve İsrail İran’a yeniden saldırdı: Mücteba Hamaney hedefte, Tahran misilleme başlattı",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
    "score": 0
   },
   {
@@ -60,13 +49,24 @@
   },
   {
    "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
+   "title": "Manisa'da ova evinde şüpheli ölüm! Yeni yılı kutlamak için gitmişti: Erkek arkadaşı gözaltına alındı",
    "score": 9.5
   },
   {
@@ -104,6 +104,36 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Çelik: Gazze'de masumlara yapılan saldırıları lanetliyoruz",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -120,36 +150,6 @@
    ],
    "tips": [],
    "title": "İzmir'de aracıyla drift atan sürücüye 434 bin 622 lira ceza uygulandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bursa’da minibüs ile hafif ticari araç çarpıştı: 2 yaralı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA... Trump: Mücteba Hamaney yüzde 70 öldü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
    "score": 0
   }
  ],
