@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T07:50:05.646311+00:00",
- "items": 617,
- "recent": 586,
- "clusters": 438,
+ "at": "2027-01-02T08:00:05.849218+00:00",
+ "items": 615,
+ "recent": 584,
+ "clusters": 446,
  "errors": {},
  "counts": {
   "AA": 9,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 63,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -26,17 +26,6 @@
   {
    "groups": [
     "bbc",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dw",
@@ -45,6 +34,18 @@
    ],
    "tips": [],
    "title": "ABD ve İsrail İran’a yeniden saldırdı: Mücteba Hamaney hedefte, Tahran misilleme başlattı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
    "score": 0
   },
   {
@@ -66,19 +67,8 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "AKINCI'dan MORFOZ XR ile tam isabet",
+   "title": "AKINCI’dan MORFOZ XR ile tam isabet",
    "score": 12.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 0
   },
   {
    "groups": [
@@ -88,7 +78,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "Manisa'da ova evinde şüpheli ölüm! Yeni yılı kutlamak için gitmişti: Erkek arkadaşı gözaltına alındı",
+   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
    "score": 0
   },
   {
@@ -105,18 +95,6 @@
   },
   {
    "groups": [
-    "bbc",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
@@ -124,6 +102,26 @@
    "tips": [],
    "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "2 OCAK 2027 HAVA DURUMU! Kuvvetli Yağış Mı Geliyor? Bugün Hava Nasıl Olacak_ 2 Ocak 2027 MGM Hava Durumu Raporu",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İzmir'de aracıyla drift atan sürücüye 434 bin 622 lira ceza uygulandı",
+   "score": 0
   },
   {
    "groups": [
