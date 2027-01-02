@@ -1,33 +1,5 @@
 [
  {
-  "at": "2026-12-31T07:00:05.693983+03:00",
-  "at_utc": "2026-12-31T04:00:05.693983+00:00",
-  "stems": [
-   "ara",
-   "bazı",
-   "birço",
-   "engel",
-   "eğiti",
-   "gün",
-   "ilde",
-   "iller",
-   "ilçel",
-   "kar",
-   "konya",
-   "neden",
-   "nın",
-   "veril",
-   "ıspar"
-  ],
-  "breaking": false,
-  "id": "20261231-0700-4558",
-  "headline": "Bazı il ve ilçelerde olumsuz hava koşulları nedeniyle eğitime ara verildi",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0700-4558.jpg",
-  "groups": 5,
-  "ig": "18123104117044902"
- },
- {
   "at": "2026-12-31T07:50:05.616637+03:00",
   "at_utc": "2026-12-31T04:50:05.616637+00:00",
   "stems": [
@@ -1413,6 +1385,48 @@
   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-0000-1550.jpg",
   "groups": 4,
   "ig": "17962275345290933",
+  "yt": null
+ },
+ {
+  "at": "2027-01-02T07:10:05.604117+03:00",
+  "at_utc": "2027-01-02T04:10:05.604117+00:00",
+  "stems": [
+   "abd",
+   "atağı",
+   "başla",
+   "den",
+   "devle",
+   "doğu",
+   "durdu",
+   "duyur",
+   "füze",
+   "güney",
+   "haber",
+   "iran",
+   "israi",
+   "lübna",
+   "nin",
+   "nokta",
+   "ordus",
+   "orta",
+   "patla",
+   "saldı",
+   "savaş",
+   "suriy",
+   "telev",
+   "tepki",
+   "türki",
+   "uçakl",
+   "vurdu",
+   "yenid"
+  ],
+  "breaking": false,
+  "id": "20270102-0710-4925",
+  "headline": "ABD ve İsrail İran'a ortak saldırı başlattı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-0710-4925.jpg",
+  "groups": 5,
+  "ig": "18036978233686168",
   "yt": null
  }
 ]
