@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T07:20:05.845986+00:00",
- "items": 612,
- "recent": 581,
- "clusters": 439,
+ "at": "2027-01-02T07:30:05.628073+00:00",
+ "items": 614,
+ "recent": 583,
+ "clusters": 441,
  "errors": {},
  "counts": {
-  "AA": 5,
+  "AA": 6,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 65,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -25,48 +25,13 @@
  "top": [
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Manisa'da ova evinde şüpheli ölüm! Yeni yılı kutlamak için gitmişti: Erkek arkadaşı gözaltına alındı",
+   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
    "score": 9.5
   },
   {
@@ -83,6 +48,28 @@
   {
    "groups": [
     "bbc",
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "\"Tüm bombaların anası atıldı\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD ve İsrail İran'a yeniden saldırmaya başladı... Türkiye'den savaşı durdurma atağı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
     "cumhuriyet",
     "medyascope"
    ],
@@ -90,6 +77,28 @@
     "tip_bpt"
    ],
    "title": "İsrail kaynakları, İran'ın dini lideri Mücteba Hamaney'in Meşhed'de bombalanan binada bulunduğunu iddia ediyor.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
    "score": 0
   },
   {
@@ -134,25 +143,81 @@
   },
   {
    "groups": [
-    "cumhuriyet",
+    "ciner",
     "demiroren",
-    "trt"
+    "sozcu"
    ],
    "tips": [],
-   "title": "2 OCAK 2027 HAVA DURUMU! Kuvvetli Yağış Mı Geliyor? Bugün Hava Nasıl Olacak_ 2 Ocak 2027 MGM Hava Durumu Raporu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İzmir'de aracıyla drift atan sürücüye 434 bin 622 lira ceza uygulandı",
-   "score": 0
+   "title": "Trump: Mücteba Hamaney, bu geceki saldırılarda ölmüş olabilir",
+   "score": 7.5
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270102-1030-6824",
+   "headline": "Manisa'da yeni yıl kutlamasında şüpheli ölüm",
+   "summary": "Manisa'nın Kırkağaç ilçesinde yeni yılı kutlamak için gittiği ova evinde fenalaşan Aslı Beytekin hayatını kaybetti. Olayla ilgili soruşturma kapsamında erkek arkadaşı E.G. gözaltına alındı.",
+   "x_text": "Manisa'nın Kırkağaç ilçesinde yeni yıl kutlaması için gidilen ova evinde fenalaşarak hayatını kaybeden Aslı Beytekin'in ölümü şüpheli bulundu. Olayla ilgili erkek arkadaşı E.G. gözaltına alındı.\n\nKaynak: Habertürk, Hürriyet",
+   "category": "Gündem",
+   "hashtags": [
+    "manisa",
+    "kırkağaç",
+    "aslıbeytekin",
+    "gündem",
+    "haberbno"
+   ],
+   "image_hint": {
+    "kind": "place",
+    "query": "Kırkağaç Manisa",
+    "must": [
+     "Kırkağaç",
+     "Manisa"
+    ],
+    "alt": [
+     "Manisa",
+     "Kırkağaç ilçe"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Historic_Traditional_Residential_Architecture_Kirkagac_Manisa.jpg/1920px-Historic_Traditional_Residential_Architecture_Kirkagac_Manisa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Historic_Traditional_Residential_Architecture_Kirkagac_Manisa.jpg",
+    "title": "File:Historic Traditional Residential Architecture Kirkagac Manisa.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Fatih Renkligil",
+    "w": 4000,
+    "h": 3000
+   },
+   "icon": "genel",
+   "sources": [
+    "Habertürk",
+    "Hürriyet",
+    "Milliyet",
+    "Sözcü",
+    "Cumhuriyet"
+   ],
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-flash-lite-latest",
+   "links": [
+    "https://www.haberturk.com/gundem/yeni-yil-kutlamasinda-supheli-olum-sevgilisi-gozaltinda-3939545",
+    "https://www.hurriyet.com.tr/gundem/manisada-ova-evinde-supheli-olum-yeni-yili-kutlamak-icin-gitmisti-erkek-arkadasi-gozaltina-alindi-43434893",
+    "https://www.milliyet.com.tr/gundem/ova-evinde-supheli-olum-erkek-arkadasi-gozaltinda-7837981",
+    "https://www.sozcu.com.tr/ova-evinde-supheli-olum-erkek-arkadasi-gozaltina-alindi-p395582",
+    "https://www.cumhuriyet.com.tr/turkiye/manisa-da-yeni-yil-kutlamasinda-supheli-kadin-olumu-1-gozalti-2570002"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1030-6824.jpg",
+   "reel": "18001976706062834",
+   "ig": "18001976706062834",
+   "yt_error": "RuntimeError('YT başlatma 400: {\\n  \"error\": {\\n    \"code\": 400,\\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\\n    \"errors\": [\\n      {\\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\\n        \"domain\": \"youtube.video\",\\n        \"r",
+   "x": "6b38a7fa85d68a419ca62d77",
+   "story": "18112827059649939"
+  }
+ ],
  "summary": null
 }

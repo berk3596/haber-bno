@@ -1364,5 +1364,35 @@
   "groups": 3,
   "ig": "18161147728520421",
   "yt": null
+ },
+ {
+  "at": "2027-01-02T10:30:05.628073+03:00",
+  "at_utc": "2027-01-02T07:30:05.628073+00:00",
+  "stems": [
+   "alınd",
+   "arkad",
+   "erkek",
+   "evind",
+   "gitmi",
+   "gözal",
+   "kadın",
+   "kutla",
+   "manis",
+   "ova",
+   "sevgi",
+   "yıl",
+   "yılı",
+   "ölüm",
+   "ölümü",
+   "şüphe"
+  ],
+  "breaking": false,
+  "id": "20270102-1030-6824",
+  "headline": "Manisa'da yeni yıl kutlamasında şüpheli ölüm",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1030-6824.jpg",
+  "groups": 4,
+  "ig": "18001976706062834",
+  "yt": null
  }
 ]
