@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T12:30:05.658231+00:00",
- "items": 613,
- "recent": 589,
- "clusters": 455,
+ "at": "2027-01-02T12:40:05.666558+00:00",
+ "items": 612,
+ "recent": 591,
+ "clusters": 448,
  "errors": {},
  "counts": {
-  "AA": 10,
+  "AA": 9,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 12
  },
  "top": [
   {
@@ -31,7 +31,8 @@
     "demiroren",
     "dogus",
     "sozcu",
-    "trt"
+    "trt",
+    "turkuvaz"
    ],
    "tips": [
     "tip_bpt"
@@ -57,12 +58,35 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
     "dogus",
     "sozcu"
    ],
    "tips": [],
    "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den açıklama: Öfkeyle kalkan zararla oturur",
+   "score": 10.0
   },
   {
    "groups": [
@@ -73,16 +97,6 @@
    ],
    "tips": [],
    "title": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
    "score": 0
   },
   {
@@ -112,7 +126,7 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "Adana'da korkunç olay! Genç kadın tartıştığı sevgilisini boğdu",
+   "title": "Tartıştığı sevgilisini boğan kadın, tutuklandı",
    "score": 7.5
   },
   {
@@ -127,32 +141,22 @@
   },
   {
    "groups": [
-    "bbc",
-    "cumhuriyet",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İran Sağlık Bakanlığı: ABD ve İsrail'in düzenlediği saldırılarda 97 kişi hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
-   "score": 0
-  },
-  {
-   "groups": [
     "aa",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+   "title": "İran basını duyurdu! ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA ABD-İSRAİL-İRAN SAVAŞ HABERLERİ! ABD-İsrail saldırısında öldüğü iddia edilmişti! Mücteba Hamaney yaşıyor mu? İran'dan ilk açıklama",
    "score": 0
   }
  ],
