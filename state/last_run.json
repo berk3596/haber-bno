@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T09:00:05.911325+00:00",
- "items": 622,
- "recent": 593,
- "clusters": 472,
+ "at": "2027-01-02T09:10:05.847711+00:00",
+ "items": 619,
+ "recent": 591,
+ "clusters": 471,
  "errors": {},
  "counts": {
   "AA": 16,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 62,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 17
+  "BPT (ipucu)": 16
  },
  "top": [
   {
@@ -49,19 +49,7 @@
   },
   {
    "groups": [
-    "bbc",
     "cumhuriyet",
-    "medyascope"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "İsrail kaynakları, İran'ın dini lideri Mücteba Hamaney'in Meşhed'de bombalanan binada bulunduğunu iddia ediyor.",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
     "dogus",
     "dw"
    ],
@@ -121,12 +109,12 @@
   },
   {
    "groups": [
-    "ciner",
     "cumhuriyet",
-    "demiroren"
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+   "title": "Uzunköprü'de devrilen motosikletteki 2 kişi yaralandı",
    "score": 7.5
   },
   {
@@ -141,13 +129,23 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
+    "bbc",
+    "medyascope",
     "trt"
    ],
    "tips": [],
-   "title": "Uzunköprü'de devrilen motosikletteki 2 kişi yaralandı",
-   "score": 7.5
+   "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
+   "score": 0
   }
  ],
  "picks": [],
