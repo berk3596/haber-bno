@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T09:40:05.668542+00:00",
- "items": 620,
- "recent": 592,
- "clusters": 472,
+ "at": "2027-01-02T09:50:05.874815+00:00",
+ "items": 622,
+ "recent": 596,
+ "clusters": 474,
  "errors": {},
  "counts": {
-  "AA": 15,
+  "AA": 17,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 16
+  "BPT (ipucu)": 15
  },
  "top": [
   {
@@ -29,18 +29,16 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "dw",
     "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından \"Türk hava sahası\" iddiasına yalanlama",
-   "score": 0
+   "score": 14.0
   },
   {
    "groups": [
     "bbc",
-    "ciner",
     "cumhuriyet",
     "demiroren",
     "trt"
@@ -54,12 +52,49 @@
   {
    "groups": [
     "aa",
+    "bbc",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "İsrail ordu sözcüsü Effie Defrin: \"İran lideri Mücteba Hamaney, Meşhed kentinde hedef alındı.\"",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "ciner",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "Süper Kupa yarı final maçlarının hakemleri belli oldu!",
+   "title": "SON DAKİKA | Süper Kupa maçlarının hakemleri belli oldu",
    "score": 0
   },
   {
@@ -85,12 +120,12 @@
   },
   {
    "groups": [
-    "ciner",
+    "cumhuriyet",
     "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "İstanbul'da ATV faciası! 1'i çocuk 2 kişi öldü",
+   "title": "Uzunköprü'de devrilen motosikletteki 2 kişi yaralandı",
    "score": 7.5
   },
   {
@@ -105,43 +140,13 @@
   },
   {
    "groups": [
+    "aa",
     "ciner",
-    "cumhuriyet",
-    "trt"
+    "medyascope"
    ],
    "tips": [],
-   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Uzunköprü'de devrilen motosikletteki 2 kişi yaralandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Hakkari'de 201 kilogram uyuşturucu ele geçirildi, 4 şüpheli yakalandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "bbc",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
-   "score": 0
+   "title": "Trump İran için karar aşamasında",
+   "score": 9.0
   },
   {
    "groups": [
@@ -150,7 +155,7 @@
     "sozcu"
    ],
    "tips": [],
-   "title": "ABD’nin İran’da kullandığı “bombaların anası” GBU-43/B hakkında neler biliniyor?",
+   "title": "Tüm bombaların anası (MOAB) nedir? İşte ABD'nin İran'a attğı GBU-43/B bombasının özellikleri ve gücü",
    "score": 0
   }
  ],
