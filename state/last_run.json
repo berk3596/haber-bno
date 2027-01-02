@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T14:40:38.390150+00:00",
- "items": 616,
- "recent": 595,
- "clusters": 423,
+ "at": "2027-01-02T14:50:05.775036+00:00",
+ "items": 612,
+ "recent": 591,
+ "clusters": 422,
  "errors": {},
  "counts": {
-  "AA": 12,
+  "AA": 11,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 66,
+  "Hürriyet": 63,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -47,20 +47,7 @@
     "cumhuriyet",
     "demiroren",
     "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
+    "dw",
     "sozcu",
     "trt"
    ],
@@ -70,8 +57,22 @@
   },
   {
    "groups": [
+    "aa",
+    "albayrak",
     "ciner",
     "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "AK Parti Sözcüsü Ömer Çelik'ten ABD ve İsrail'in İran saldırılarına tepki: Diplomasi dışında çözüm yok",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
     "dogus",
     "trt"
    ],
@@ -79,6 +80,18 @@
     "tip_bpt"
    ],
    "title": "Dışişleri Bakanlığı: \"ABD ve İsrail'in İran'a yönelik saldırıları ile İran'ın mukabil saldırılarının daha yıkıcı bir savaşa yol açma ihtimalinden derin endişe duyuyoruz",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "dogus",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
    "score": 0
   },
   {
@@ -96,17 +109,6 @@
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "ABD Başkanı Trump'tan açıklamalar",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "aa",
     "ciner",
     "cumhuriyet",
@@ -120,11 +122,31 @@
    "groups": [
     "albayrak",
     "cumhuriyet",
-    "demiroren",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "İran Sağlık Bakanlığı: ABD ve İsrail'in düzenlediği saldırılarda 97 kişi hayatını kaybetti",
+   "title": "Gökçeada ve Bozcaada hattında feribot seferleri iptal edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Anıl Şirin öldü mü? Anıl Şirin kimdir, hastalığı nedir?",
    "score": 0
   },
   {
@@ -139,35 +161,73 @@
   },
   {
    "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren"
+    "bbc",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "AK Parti Sözcüsü Ömer Çelik'ten ABD ve İsrail'in İran saldırılarına tepki: Diplomasi dışında çözüm yok",
+   "title": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
    "score": 0
-  },
+  }
+ ],
+ "picks": [
   {
+   "id": "20270102-1750-5063",
+   "headline": "Türkiye'den ABD, İsrail ve İran'a acil ateşkes çağrısı",
+   "summary": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a yönelik hava saldırıları ile İran'ın misillemelerine ilişkin açıklama yaptı. Türkiye'nin her türlü savaşa karşı olduğu vurgulanan açıklamada, taraflara süratle ateşkes ilan etmeleri, barış müzakerelerine dönmeleri ve diplomasiye fırsat tanımaları çağrısı yapıldı.",
+   "x_text": "Türkiye'den ABD, İsrail ve İran'a acil ateşkes çağrısı\n\nDışişleri Bakanlığı, tırmanan gerilimin ardından taraflara süratle ateşkes ilan etme ve barış müzakerelerine geri dönme çağrısında bulundu.\n\nKaynak: CNN Türk, Sözcü",
+   "category": "Dünya",
+   "hashtags": [
+    "gündem",
+    "ateşkes",
+    "dışişleri",
+    "dünya"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Ministry of Foreign Affairs Turkey Ankara building",
+    "must": [
+     "Foreign",
+     "Affairs"
+    ],
+    "alt": [
+     "Turkish Ministry of Foreign Affairs",
+     "Dışişleri Bakanlığı Ankara"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ministry_of_Foreign_Affairs_of_Turkey_main_building.jpg/1920px-Ministry_of_Foreign_Affairs_of_Turkey_main_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Foreign_Affairs_of_Turkey_main_building.jpg",
+    "title": "File:Ministry of Foreign Affairs of Turkey main building.jpg",
+    "license": "CC0",
+    "artist": "FactFindersEnigma",
+    "w": 8064,
+    "h": 6048
+   },
+   "icon": "dunya",
+   "sources": [
+    "CNN Türk",
+    "Sözcü",
+    "AA"
+   ],
    "groups": [
     "aa",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Türkiye'den ABD, İsrail ve İran'a acil çağrı: Ateşkes ilan edin",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.cnnturk.com/dunya/turkiyeden-abd-israil-ve-irana-acil-cagri-ateskes-ilan-edin-3520154",
+    "https://www.sozcu.com.tr/disisleri-bakanligi-ndan-iran-a-yonelik-abd-israil-saldirisina-iliskin-ilk-aciklama-p395699",
+    "https://www.aa.com.tr/tr/gundem/turkiyeden-abd-israil-ve-irana-ateskes-cagrisi/4180137"
    ],
-   "tips": [],
-   "title": "Bahçeli'den açıklama: Öfkeyle kalkan zararla oturur",
-   "score": 0
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1750-5063.jpg",
+   "reel": "18159979432537290",
+   "ig": "18159979432537290",
+   "x": "6b390f6e5491fab350c58226"
   }
  ],
- "picks": [],
  "summary": null
 }

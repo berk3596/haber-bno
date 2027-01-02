@@ -1336,5 +1336,35 @@
   "ig": "17973089262207160",
   "yt": null,
   "x": "6b3905896f411e80c7176e50"
+ },
+ {
+  "at": "2027-01-02T17:50:05.775036+03:00",
+  "at_utc": "2027-01-02T14:50:05.775036+00:00",
+  "stems": [
+   "abd",
+   "acil",
+   "ateşk",
+   "den",
+   "dönün",
+   "dışiş",
+   "edin",
+   "ilan",
+   "iran",
+   "israi",
+   "masas",
+   "müzak",
+   "nden",
+   "türki",
+   "çağrı"
+  ],
+  "breaking": false,
+  "id": "20270102-1750-5063",
+  "headline": "Türkiye'den ABD, İsrail ve İran'a acil ateşkes çağrısı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1750-5063.jpg",
+  "groups": 3,
+  "ig": "18159979432537290",
+  "yt": null,
+  "x": "6b390f6e5491fab350c58226"
  }
 ]
