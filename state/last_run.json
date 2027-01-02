@@ -1,7 +1,7 @@
 {
- "at": "2027-01-02T03:30:06.129217+00:00",
+ "at": "2027-01-02T03:40:06.222592+00:00",
  "items": 618,
- "recent": 584,
+ "recent": 583,
  "clusters": 449,
  "errors": {},
  "counts": {
@@ -25,28 +25,6 @@
  "top": [
   {
    "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 9.5
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -57,62 +35,22 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 7.5
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Trabzonspor Richarlison'a kavuştu!",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "PSG'den Kenan'a dev teklif!",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "dogus",
-    "trt",
-    "turkuvaz"
-   ],
-   "tips": [],
-   "title": "Van 5,7 ve 5,4 ile sallanmıştı: Muradiye'de okullar bir hafta daha tatil edildi",
+   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
    "score": 0
   },
   {
@@ -123,6 +61,26 @@
    ],
    "tips": [],
    "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "demiroren",
+    "dogus"
+   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "dogus",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "score": 0
   },
   {
@@ -144,6 +102,46 @@
    "tips": [],
    "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD basınından dikkat çeken iddia: İran'a yönelik saldırılar günlerce sürebilir",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "PSG'den Kenan'a dev teklif!",
+   "score": 7.5
   }
  ],
  "picks": [],
