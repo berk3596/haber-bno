@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T11:40:05.657960+00:00",
- "items": 611,
- "recent": 587,
- "clusters": 462,
+ "at": "2027-01-02T11:50:05.652358+00:00",
+ "items": 613,
+ "recent": 589,
+ "clusters": 460,
  "errors": {},
  "counts": {
   "AA": 10,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 62,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -39,6 +39,17 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 0
+  },
+  {
+   "groups": [
     "bbc",
     "cumhuriyet",
     "demiroren",
@@ -46,30 +57,6 @@
    ],
    "tips": [],
    "title": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "medyascope",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "İsrail ordu sözcüsü Effie Defrin: \"İran lideri Mücteba Hamaney, Meşhed kentinde hedef alındı.\"",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
-    "dw",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
    "score": 0
   },
   {
@@ -84,33 +71,13 @@
   },
   {
    "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren"
    ],
    "tips": [],
-   "title": "Adana'da korkunç olay! Genç kadın tartıştığı sevgilisini boğdu",
+   "title": "Tartıştığı sevgilisini boğan kadın, tutuklandı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "İşte Süper Kupa yarı final maçlarının hakemleri!",
-   "score": 0
   },
   {
    "groups": [
@@ -139,8 +106,28 @@
     "trt"
    ],
    "tips": [],
-   "title": "İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti",
+   "title": "İran Sağlık Bakanlığı: ABD ve İsrail'in düzenlediği saldırılarda 97 kişi hayatını kaybetti",
    "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
+   "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Dışişleri Bakanı Fidan, İranlı mevkidaşı Arakçi ile görüştü",
+   "score": 7.0
   },
   {
    "groups": [
@@ -151,6 +138,17 @@
    "tips": [],
    "title": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
    "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Keçiörengücü Başkanı Sedat Tahiroğlu: — \"Galatasaray Başkanı Dursun Özbek, Barış Alper'in olası transferinde bizim hangi rakama razı olacağımızı sordu",
+   "score": 2.16
   }
  ],
  "picks": [],
