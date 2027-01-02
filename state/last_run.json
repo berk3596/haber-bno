@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T12:20:05.656701+00:00",
- "items": 612,
+ "at": "2027-01-02T12:30:05.658231+00:00",
+ "items": 613,
  "recent": 589,
- "clusters": 457,
+ "clusters": 455,
  "errors": {},
  "counts": {
   "AA": 10,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 63,
+  "Hürriyet": 64,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -42,6 +42,7 @@
   {
    "groups": [
     "aa",
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "dogus",
@@ -76,15 +77,23 @@
   },
   {
    "groups": [
-    "ciner",
-    "dw",
+    "albayrak",
+    "dogus",
     "trt"
    ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
+   "tips": [],
+   "title": "Bahçeli'den ABD ve İsrail'in İran'a saldırılarına açıklama: İtidal ve diplomasi hakim kılınmalı",
    "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Bakan Uraloğlu: 12 uçağımız yerde bulunmaktadır",
+   "score": 7.5
   },
   {
    "groups": [
@@ -103,27 +112,27 @@
     "demiroren"
    ],
    "tips": [],
-   "title": "İran'a yönelik saldırılar... Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+   "title": "Adana'da korkunç olay! Genç kadın tartıştığı sevgilisini boğdu",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
    "score": 7.5
   },
   {
    "groups": [
     "bbc",
-    "ciner",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
-   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+   "title": "İran Sağlık Bakanlığı: ABD ve İsrail'in düzenlediği saldırılarda 97 kişi hayatını kaybetti",
    "score": 0
   },
   {
@@ -138,22 +147,12 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Keçiörengücü Başkanı Sedat Tahiroğlu: — \"Galatasaray Başkanı Dursun Özbek, Barış Alper'in olası transferinde bizim hangi rakama razı olacağımızı sordu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "dogus"
+    "aa",
+    "demiroren",
+    "trt"
    ],
    "tips": [],
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
+   "title": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
    "score": 0
   }
  ],
