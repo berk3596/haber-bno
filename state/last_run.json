@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T14:30:05.709173+00:00",
- "items": 617,
+ "at": "2027-01-02T14:40:05.636996+00:00",
+ "items": 616,
  "recent": 595,
- "clusters": 425,
+ "clusters": 424,
  "errors": {},
  "counts": {
-  "AA": 11,
+  "AA": 12,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 67,
+  "Hürriyet": 66,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -20,7 +20,7 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 13
+  "BPT (ipucu)": 12
  },
  "top": [
   {
@@ -84,14 +84,15 @@
   },
   {
    "groups": [
-    "aa",
+    "ciner",
     "demiroren",
-    "sozcu",
-    "trt",
-    "turkuvaz"
+    "dogus",
+    "sozcu"
    ],
-   "tips": [],
-   "title": "Peş peşe açıklamalar: Türkiye'den ABD, İsrail ve İran'a ateşkes ve diplomasi çağrısı",
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Ulaştırma ve Altyapı Bakanı Uraloğlu, 12 Türk uçağının savaş bölgesindeki ülkelerde yerde beklediğini açıkladı",
    "score": 0
   },
   {
@@ -107,9 +108,42 @@
   },
   {
    "groups": [
+    "albayrak",
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "AK Parti Sözcüsü Ömer Çelik'ten ABD ve İsrail'in İran saldırılarına tepki: Diplomasi dışında çözüm yok",
+   "score": 0
+  },
+  {
+   "groups": [
     "aa",
+    "demiroren",
+    "sozcu",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Türkiye'den ABD, İsrail ve İran'a acil çağrı: Ateşkes ilan edin",
+   "score": 11.5
+  },
+  {
+   "groups": [
     "ciner",
     "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "ABD Başkanı Trump'tan açıklamalar",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "cumhuriyet",
     "trt"
    ],
    "tips": [],
@@ -118,54 +152,24 @@
   },
   {
    "groups": [
-    "ciner",
+    "albayrak",
     "cumhuriyet",
     "demiroren",
     "trt"
    ],
    "tips": [],
-   "title": "Bahçeli: Öfkeyle kalkan zararla oturur",
+   "title": "İran: Abadan Petrokimya Tesisine düzenlenen saldırıda 4 kişi hayatını kaybetti, 20 kişi yaralandı",
    "score": 0
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Ağrı Valiliğinden Gürbulak Gümrük Kapısı açıklaması",
-   "score": 9.5
-  },
-  {
-   "groups": [
-    "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "Adana'da korkunç olay! Genç kadın tartıştığı sevgilisini boğdu",
-   "score": 7.5
-  },
-  {
-   "groups": [
+    "aa",
     "cumhuriyet",
     "dw",
     "trt"
    ],
    "tips": [],
    "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Memur ve emeklinin gözü 4 Ocak'ta açıklanacak enflasyon rakamlarında",
    "score": 0
   }
  ],
