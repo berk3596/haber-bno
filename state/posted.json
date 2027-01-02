@@ -1334,5 +1334,32 @@
   "groups": 4,
   "ig": "17902638942616436",
   "yt": null
+ },
+ {
+  "at": "2027-01-02T11:50:05.615572+03:00",
+  "at_utc": "2027-01-02T08:50:05.615572+00:00",
+  "stems": [
+   "amacı",
+   "başba",
+   "değer",
+   "durum",
+   "eisen",
+   "güven",
+   "ilişk",
+   "iran",
+   "israi",
+   "saldı",
+   "yapac",
+   "yetki"
+  ],
+  "breaking": false,
+  "id": "20270102-1150-6260",
+  "headline": "İsrail Başbakanı Eisenkot, İran'a harekatın amacını açıkladı",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1150-6260.jpg",
+  "groups": 3,
+  "ig": "18132859936912831",
+  "yt": null,
+  "x": "6b38baeb5491fab3509d9eb1"
  }
 ]
