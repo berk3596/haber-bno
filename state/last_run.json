@@ -1,11 +1,11 @@
 {
- "at": "2027-01-01T23:00:05.667018+00:00",
- "items": 635,
- "recent": 615,
- "clusters": 458,
+ "at": "2027-01-02T00:00:05.800380+00:00",
+ "items": 615,
+ "recent": 597,
+ "clusters": 453,
  "errors": {},
  "counts": {
-  "AA": 23,
+  "AA": 2,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -20,22 +20,9 @@
   "BBC Türkçe": 16,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
-  "BPT (ipucu)": 17
+  "BPT (ipucu)": 18
  },
  "top": [
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
-   "score": 0
-  },
   {
    "groups": [
     "cumhuriyet",
@@ -50,14 +37,14 @@
   },
   {
    "groups": [
-    "aa",
-    "cumhuriyet",
+    "albayrak",
     "demiroren",
+    "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
    "score": 0
   },
   {
@@ -74,48 +61,14 @@
   },
   {
    "groups": [
-    "aa",
-    "ciner",
+    "cumhuriyet",
     "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Dışişleri Bakanlığı'ndan İsrail'e kınama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "bbc",
     "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes sona erdi",
-   "score": 11.5
-  },
-  {
-   "groups": [
-    "aa",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Avusturya'da yılbaşı kutlamalarında en az 30 kişi yaralandı",
+   "title": "Bakan Çiftçi'den Mucur Belediyesine ilişkin iddiaların incelenmesi için talimat",
    "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "İran'ın Meşhed kentinde üç ayrı patlama meydana geldiği bildirildi.",
-   "score": 6.79
   },
   {
    "groups": [
@@ -156,6 +109,46 @@
    "tips": [],
    "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "score": 0
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "trt",
+    "turkuvaz"
+   ],
+   "tips": [],
+   "title": "Siber saldırılar ABD'yi alarma geçirdi! 5 eyalette OHAL ilan edildi",
+   "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "PSG'den Kenan Yıldız'a servet: Maaşı ve imza parası belli oldu!",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dw",
+    "trt"
+   ],
+   "tips": [],
+   "title": "AB'de ilk: Yunanistan'dan sosyal medya kararı",
+   "score": 7.5
   }
  ],
  "picks": [],
