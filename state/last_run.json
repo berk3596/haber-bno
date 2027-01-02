@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T04:40:05.830599+00:00",
- "items": 609,
- "recent": 573,
- "clusters": 445,
+ "at": "2027-01-02T04:50:05.852634+00:00",
+ "items": 615,
+ "recent": 579,
+ "clusters": 448,
  "errors": {},
  "counts": {
   "AA": 6,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 59,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -81,51 +81,21 @@
    "groups": [
     "ciner",
     "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "SON DAKİKA... Trump: Mücteba Hamaney yüzde 70 öldü",
-   "score": 7.5
+   "title": "\"ABD ordusu İran'a saldırı başlattı\"",
+   "score": 0
   },
   {
    "groups": [
     "ciner",
     "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD basınından dikkat çeken iddia: İran'a yönelik saldırılar günlerce sürebilir",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Hulusi Akar'ın avukatından iddialara yanıt",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
-   "score": 0
+   "title": "Trump: Mücteba Hamaney, bu geceki saldırılarda ölmüş olabilir",
+   "score": 7.5
   },
   {
    "groups": [
@@ -139,12 +109,42 @@
   },
   {
    "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "score": 0
+  },
+  {
+   "groups": [
     "dogus",
     "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
+   "score": 7.5
+  },
+  {
+   "groups": [
+    "albayrak",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   }
  ],

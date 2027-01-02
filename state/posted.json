@@ -1,32 +1,5 @@
 [
  {
-  "at": "2026-12-31T07:50:05.616637+03:00",
-  "at_utc": "2026-12-31T04:50:05.616637+00:00",
-  "stems": [
-   "1000",
-   "adale",
-   "akın",
-   "alaca",
-   "alına",
-   "bakan",
-   "bin",
-   "gürle",
-   "hakim",
-   "kazan",
-   "savcı",
-   "teşki",
-   "yardı",
-   "yargı"
-  ],
-  "breaking": false,
-  "id": "20261231-0750-5486",
-  "headline": "Adalet Bakanlığı 1000 hakim ve savcı yardımcısı alacak",
-  "dry": false,
-  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20261231-0750-5486.jpg",
-  "groups": 4,
-  "ig": "17937329667163166"
- },
- {
   "at": "2026-12-31T08:40:05.595791+03:00",
   "at_utc": "2026-12-31T05:40:05.595791+00:00",
   "stems": [
