@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T04:30:05.860292+00:00",
- "items": 596,
- "recent": 560,
- "clusters": 436,
+ "at": "2027-01-02T04:40:05.830599+00:00",
+ "items": 609,
+ "recent": 573,
+ "clusters": 445,
  "errors": {},
  "counts": {
   "AA": 6,
@@ -10,7 +10,7 @@
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 46,
+  "Hürriyet": 59,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -23,40 +23,6 @@
   "BPT (ipucu)": 18
  },
  "top": [
-  {
-   "groups": [
-    "bbc",
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Son dakika... ABD ve İsrail, İran'ı vurdu... Tahran misilleme saldırıları düzenliyor",
-   "score": 0
-  },
-  {
-   "groups": [
-    "aa",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Türkiye'den İsrail'in Gazze'deki saldırılarına kınama",
-   "score": 0
-  },
   {
    "groups": [
     "aa",
@@ -81,6 +47,28 @@
   },
   {
    "groups": [
+    "albayrak",
+    "cumhuriyet",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "bbc",
+    "cumhuriyet",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Son dakika... ABD ve İsrail, İran'ı vurdu... Tahran misilleme saldırıları düzenliyor",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -88,6 +76,16 @@
    "tips": [],
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA... Trump: Mücteba Hamaney yüzde 70 öldü",
+   "score": 7.5
   },
   {
    "groups": [
@@ -101,6 +99,26 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Hulusi Akar'ın avukatından iddialara yanıt",
+   "score": 7.0
+  },
+  {
+   "groups": [
     "demiroren",
     "dogus",
     "trt"
@@ -111,23 +129,13 @@
   },
   {
    "groups": [
-    "bbc",
+    "ciner",
     "demiroren",
-    "sozcu"
+    "trt"
    ],
    "tips": [],
-   "title": "Konya'da Talha sitesinin çökmesi soruşturmasında yapı denetim sorumlusu tutuklandı",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "cumhuriyet",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
-   "score": 7.5
+   "title": "BBC 2026'nın en önemli 7 bilimsel keşfini sıraladı! Türkiye zirvede",
+   "score": 0
   },
   {
    "groups": [
@@ -137,16 +145,6 @@
    ],
    "tips": [],
    "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   }
  ],
