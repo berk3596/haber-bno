@@ -1,16 +1,16 @@
 {
- "at": "2027-01-02T11:20:05.651140+00:00",
- "items": 614,
- "recent": 591,
- "clusters": 470,
+ "at": "2027-01-02T11:30:05.891712+00:00",
+ "items": 610,
+ "recent": 587,
+ "clusters": 463,
  "errors": {},
  "counts": {
-  "AA": 12,
+  "AA": 11,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 64,
+  "Hürriyet": 61,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
@@ -34,32 +34,19 @@
     "trt"
    ],
    "tips": [],
-   "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından \"Türk hava sahası\" iddiasına yalanlama",
+   "title": "ABD ve İsrail İran'ı vurdu | MSB kaynaklarından Türk hava sahası iddiasına yalanlama",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
-    "demiroren",
-    "dw",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
-   "score": 0
-  },
-  {
-   "groups": [
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
     "dogus",
     "sozcu"
    ],
    "tips": [],
-   "title": "\"Türkiye'nin Havana Büyükelçiliği tahliye edildi\" iddiası",
-   "score": 9.5
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
+   "score": 0
   },
   {
    "groups": [
@@ -71,6 +58,18 @@
    "tips": [],
    "title": "EMEKLİ ZAMMI SON GELİŞME! Ocak 2027 SSK ve Bağ-Kur Emekli Maaş Zammı Ne Kadar Olacak? 2027 Emekli Maaş Zammı Ne Zaman Açıklanacak? SSK, Bağ-Kur ve Memur Emeklileri İçin Kritik Tarih",
    "score": 10.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "Çin, ABD ve İsrail’in İran’a yönelik yeniden başlattığı saldırıları kınadı ve askeri operasyonların derhal durdurulması çağrısında bulundu.",
+   "score": 0
   },
   {
    "groups": [
@@ -95,32 +94,22 @@
   {
    "groups": [
     "ciner",
-    "cumhuriyet",
-    "demiroren"
-   ],
-   "tips": [],
-   "title": "İran'a yönelik saldırılar... Hava sahaları kapandı, uçaklar İstanbul'a döndü",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA ABD-İSRAİL-İRAN SAVAŞ HABERLERİ! ABD-İsrail saldırısında öldüğü iddia edilmişti! Mücteba Hamaney yaşıyor mu? İran'dan ilk açıklama",
-   "score": 0
-  },
-  {
-   "groups": [
-    "ciner",
     "sozcu",
     "trt"
    ],
    "tips": [],
    "title": "İstanbul'da toptancılar Ramazan öncesi fiyatları sabitledi",
    "score": 0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren"
+   ],
+   "tips": [],
+   "title": "Hava sahaları kapandı, uçaklar İstanbul'a döndü",
+   "score": 7.5
   },
   {
    "groups": [
@@ -144,6 +133,16 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "dogus"
    ],
@@ -152,6 +151,68 @@
    "score": 0
   }
  ],
- "picks": [],
+ "picks": [
+  {
+   "id": "20270102-1430-220",
+   "headline": "Memur ve emekli zam oranlarını belirleyecek aralık ayı enflasyon verileri 4 Ocak'ta açıklanacak",
+   "summary": "Türkiye İstatistik Kurumu, aralık ayı enflasyon verilerini 4 Ocak Pazartesi günü saat 10.00'da duyuracak. Açıklanacak veriyle birlikte SSK, Bağ-Kur ve memur emeklileri ile memurların 6 aylık zam oranı netleşecek. AK Parti Grup Başkanı Abdullah Güler, düzenlemeleri içeren kanun teklifini gelecek hafta TBMM'ye sunacaklarını bildirdi.",
+   "x_text": "Memur ve emekli zammını belirleyecek aralık ayı enflasyon verileri 4 Ocak'ta açıklanacak. TÜİK'in duyuracağı veriyle 6 aylık zam oranı netleşecek. AK Parti'li Abdullah Güler, kanun teklifinin gelecek hafta TBMM'ye sunulacağını bildirdi.\n\nKaynak: CNN Türk, TRT Haber",
+   "category": "Ekonomi",
+   "hashtags": [
+    "enflasyon",
+    "emekli",
+    "memur",
+    "ekonomi"
+   ],
+   "image_hint": {
+    "kind": "building",
+    "query": "Grand National Assembly of Turkey building",
+    "must": [
+     "Grand National Assembly of Turkey"
+    ],
+    "alt": [
+     "TBMM building Ankara",
+     "Turkish Parliament building"
+    ]
+   },
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Building_of_the_Grand_National_Assembly_of_Turkey.jpg/1920px-Building_of_the_Grand_National_Assembly_of_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_of_the_Grand_National_Assembly_of_Turkey.jpg",
+    "title": "File:Building of the Grand National Assembly of Turkey.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Clemens Holzmeister (1893-1983) Makril",
+    "w": 2647,
+    "h": 1236
+   },
+   "icon": "ekonomi",
+   "sources": [
+    "CNN Türk",
+    "TRT Haber",
+    "BBC Türkçe",
+    "Cumhuriyet"
+   ],
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "breaking": false,
+   "model": "gemini-3.5-flash",
+   "links": [
+    "https://www.cnnturk.com/ekonomi/emekli-zammi-son-gelisme-ocak-2027-ssk-ve-bag-kur-emekli-maas-zammi-ne-kadar-olacak-2027-emekli-maas-zammi-ne-zaman-aciklanacak-ssk-3520123",
+    "https://www.trthaber.com/haber/gundem/memur-ve-emeklinin-gozu-4-ocakta-aciklanacak-enflasyon-rakamlarinda-968233.html",
+    "https://www.bbc.com/turkce/articles/c5pvvkmzmjedo?at_medium=RSS&at_campaign=rss",
+    "https://www.cumhuriyet.com.tr/ekonomi/2027-memur-zammi-ne-zaman-belli-olacak-2027-emekli-ve-memur-maas-zammi-hesaplama-2570011"
+   ],
+   "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1430-220.jpg",
+   "reel": "18115059644570369",
+   "ig": "18115059644570369",
+   "yt": "86G-qgWkv5k",
+   "x": "6b38e0814ded4d9c917c2eb6",
+   "story": "17923450899258087"
+  }
+ ],
  "summary": null
 }

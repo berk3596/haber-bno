@@ -1332,5 +1332,42 @@
   "ig": "17964846048337292",
   "yt": null,
   "x": "6b38d6c97dc5efb273c0560b"
+ },
+ {
+  "at": "2027-01-02T14:30:05.891712+03:00",
+  "at_utc": "2027-01-02T11:30:05.891712+00:00",
+  "stems": [
+   "2027",
+   "açıkl",
+   "bağ",
+   "bekle",
+   "belli",
+   "emekl",
+   "enfla",
+   "geliş",
+   "gözü",
+   "hesap",
+   "kriti",
+   "kur",
+   "maaş",
+   "memur",
+   "ocak",
+   "olaca",
+   "rakam",
+   "ssk",
+   "tarih",
+   "yönde",
+   "zaman",
+   "zammı"
+  ],
+  "breaking": false,
+  "id": "20270102-1430-220",
+  "headline": "Memur ve emekli zam oranlarını belirleyecek aralık ayı enflasyon verileri 4 Ocak'ta açıklanacak",
+  "dry": false,
+  "image": "https://raw.githubusercontent.com/berk3596/haber-bno/media/cards/20270102-1430-220.jpg",
+  "groups": 4,
+  "ig": "18115059644570369",
+  "yt": "86G-qgWkv5k",
+  "x": "6b38e0814ded4d9c917c2eb6"
  }
 ]
