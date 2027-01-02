@@ -1,28 +1,52 @@
 {
- "at": "2027-01-02T07:00:05.635013+00:00",
- "items": 609,
- "recent": 578,
- "clusters": 444,
+ "at": "2027-01-02T07:10:05.634243+00:00",
+ "items": 611,
+ "recent": 580,
+ "clusters": 441,
  "errors": {},
  "counts": {
-  "AA": 3,
+  "AA": 4,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
   "Habertürk": 30,
-  "Hürriyet": 63,
+  "Hürriyet": 65,
   "Milliyet": 20,
   "Sabah": 10,
   "Yeni Şafak": 60,
   "Sözcü": 50,
   "Cumhuriyet": 100,
   "Medyascope": 12,
-  "BBC Türkçe": 16,
+  "BBC Türkçe": 15,
   "DW Türkçe": 15,
   "Boşuna Tıklama (ipucu)": 18,
   "BPT (ipucu)": 17
  },
  "top": [
+  {
+   "groups": [
+    "bbc",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
+   "score": 0
+  },
+  {
+   "groups": [
+    "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "medyascope",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD ve İsrail İran’a yeniden saldırdı: Mücteba Hamaney hedefte, Tahran misilleme başlattı",
+   "score": 0
+  },
   {
    "groups": [
     "ciner",
@@ -36,13 +60,24 @@
   },
   {
    "groups": [
-    "albayrak",
+    "ciner",
+    "cumhuriyet",
     "demiroren",
-    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
+   "score": 9.5
+  },
+  {
+   "groups": [
+    "aa",
+    "ciner",
+    "sozcu",
     "trt"
    ],
    "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
+   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
    "score": 0
   },
   {
@@ -61,42 +96,10 @@
    "groups": [
     "cumhuriyet",
     "demiroren",
-    "trt"
-   ],
-   "tips": [
-    "tip_bpt"
-   ],
-   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
     "dogus"
    ],
    "tips": [],
    "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Çelik: Gazze'de masumlara yapılan saldırıları lanetliyoruz",
-   "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "İstanbul'un 7 ilçesinde elektrik kesintisi: Saat 09.00'da başlayacak 17.00'ye kadar sürecek",
    "score": 7.5
   },
   {
@@ -141,7 +144,7 @@
   },
   {
    "groups": [
-    "ciner",
+    "cumhuriyet",
     "demiroren",
     "trt"
    ],
