@@ -1,8 +1,8 @@
 {
- "at": "2027-01-02T05:30:05.651623+00:00",
+ "at": "2027-01-02T05:40:05.619011+00:00",
  "items": 612,
- "recent": 577,
- "clusters": 446,
+ "recent": 578,
+ "clusters": 451,
  "errors": {},
  "counts": {
   "AA": 3,
@@ -25,8 +25,18 @@
  "top": [
   {
    "groups": [
-    "aa",
     "bbc",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 0
+  },
+  {
+   "groups": [
+    "aa",
     "ciner",
     "sozcu",
     "trt"
@@ -59,17 +69,6 @@
   },
   {
    "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
-   "score": 0
-  },
-  {
-   "groups": [
     "ciner",
     "cumhuriyet",
     "dogus"
@@ -80,13 +79,53 @@
   },
   {
    "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "Hava Durumu (02-01-2027)",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Trump: Mücteba Hamaney, bu geceki saldırılarda ölmüş olabilir",
+   "title": "SON DAKİKA... Trump: Mücteba Hamaney yüzde 70 öldü",
    "score": 7.5
+  },
+  {
+   "groups": [
+    "ciner",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD basınından dikkat çeken iddia: İran'a yönelik saldırılar günlerce sürebilir",
+   "score": 0
+  },
+  {
+   "groups": [
+    "cumhuriyet",
+    "demiroren",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "Hulusi Akar'ın avukatından iddialara yanıt",
+   "score": 7.0
+  },
+  {
+   "groups": [
+    "demiroren",
+    "dogus",
+    "trt"
+   ],
+   "tips": [],
+   "title": "RİZE - Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
+   "score": 0
   },
   {
    "groups": [
@@ -100,26 +139,6 @@
   },
   {
    "groups": [
-    "demiroren",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Emine Erdoğan’dan Rize Kültür ve Sanat Merkezi'ne ziyaret",
-   "score": 0
-  },
-  {
-   "groups": [
-    "dogus",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Tarım ve Orman Bakanlığı'ndan beyaz et açıklaması",
-   "score": 0
-  },
-  {
-   "groups": [
     "bbc",
     "dogus",
     "sozcu"
@@ -127,26 +146,6 @@
    "tips": [],
    "title": "3 kişi hayatını kaybetmişti. Konya'da çöken binanın yapı sorumlusu tutuklandı",
    "score": 7.5
-  },
-  {
-   "groups": [
-    "albayrak",
-    "dogus",
-    "trt"
-   ],
-   "tips": [],
-   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
-   "score": 0
-  },
-  {
-   "groups": [
-    "albayrak",
-    "demiroren",
-    "dogus"
-   ],
-   "tips": [],
-   "title": "MHP’den Devlet Bahçeli’ye doğum günü kutlaması",
-   "score": 0
   }
  ],
  "picks": [
