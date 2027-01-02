@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T07:40:05.651333+00:00",
- "items": 616,
- "recent": 585,
+ "at": "2027-01-02T07:50:05.646311+00:00",
+ "items": 617,
+ "recent": 586,
  "clusters": 438,
  "errors": {},
  "counts": {
-  "AA": 8,
+  "AA": 9,
   "TRT Haber": 120,
   "NTV": 40,
   "CNN Türk": 35,
@@ -26,6 +26,17 @@
   {
    "groups": [
     "bbc",
+    "ciner",
+    "demiroren",
+    "sozcu",
+    "trt"
+   ],
+   "tips": [],
+   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dw",
@@ -34,18 +45,6 @@
    ],
    "tips": [],
    "title": "ABD ve İsrail İran’a yeniden saldırdı: Mücteba Hamaney hedefte, Tahran misilleme başlattı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "bbc",
-    "ciner",
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "ABD İran'ı \"tüm bombaların anası\" MOAB ile vurdu: Özellikleri ve geçmişi ne?",
    "score": 0
   },
   {
@@ -61,13 +60,35 @@
   },
   {
    "groups": [
+    "aa",
+    "demiroren",
+    "dogus",
+    "sozcu"
+   ],
+   "tips": [],
+   "title": "AKINCI'dan MORFOZ XR ile tam isabet",
+   "score": 12.0
+  },
+  {
+   "groups": [
+    "ciner",
+    "cumhuriyet",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [],
+   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "score": 0
+  },
+  {
+   "groups": [
     "ciner",
     "cumhuriyet",
     "demiroren",
     "sozcu"
    ],
    "tips": [],
-   "title": "Yeni yıl kutlamasında şüpheli ölüm! Sevgilisi gözaltında",
+   "title": "Manisa'da ova evinde şüpheli ölüm! Yeni yılı kutlamak için gitmişti: Erkek arkadaşı gözaltına alındı",
    "score": 0
   },
   {
@@ -84,6 +105,18 @@
   },
   {
    "groups": [
+    "bbc",
+    "demiroren",
+    "trt"
+   ],
+   "tips": [
+    "tip_bpt"
+   ],
+   "title": "ABD ve İsrail’in İran’a düzenlediği saldırılarda 2 yaşındaki bir çocuk hayatını kaybetti",
+   "score": 0
+  },
+  {
+   "groups": [
     "cumhuriyet",
     "demiroren",
     "dogus"
@@ -94,62 +127,32 @@
   },
   {
    "groups": [
-    "cumhuriyet",
     "demiroren",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "2 OCAK 2027 HAVA DURUMU! Kuvvetli Yağış Mı Geliyor? Bugün Hava Nasıl Olacak_ 2 Ocak 2027 MGM Hava Durumu Raporu",
-   "score": 0
-  },
-  {
-   "groups": [
-    "demiroren",
-    "sozcu",
-    "trt"
-   ],
-   "tips": [],
-   "title": "İzmir'de aracıyla drift atan sürücüye 434 bin 622 lira ceza uygulandı",
-   "score": 0
-  },
-  {
-   "groups": [
-    "cumhuriyet",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "Bursa’da minibüs ile hafif ticari araç çarpıştı: 2 yaralı",
-   "score": 7.0
-  },
-  {
-   "groups": [
-    "ciner",
-    "demiroren",
-    "sozcu"
-   ],
-   "tips": [],
-   "title": "SON DAKİKA... Trump: Mücteba Hamaney yüzde 70 öldü",
+   "title": "Çelik: Gazze'de masumlara yapılan saldırıları lanetliyoruz",
    "score": 7.5
   },
   {
    "groups": [
+    "albayrak",
     "cumhuriyet",
-    "demiroren",
-    "trt"
+    "dogus"
    ],
    "tips": [],
-   "title": "SON DAKİKA HABERİ: İran İsrail'e füze saldırısı başlattı",
+   "title": "Fatma Betül Sayan'ın AVM'de görüldüğünü iddia eden paylaşımlara soruşturma",
    "score": 0
   },
   {
    "groups": [
-    "ciner",
-    "sozcu",
+    "albayrak",
+    "dogus",
     "trt"
    ],
    "tips": [],
-   "title": "Fordo Nükleer Tesisi saldırıya uğradı",
+   "title": "Cumhurbaşkanı Erdoğan Rize'de: Valilikteki toplantıya başkanlık etti",
    "score": 0
   }
  ],
